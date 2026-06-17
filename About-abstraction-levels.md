@@ -100,4 +100,5 @@ And the crucial point is this:
 
 Lisp emphasises the timeless perspective. Logo emphasises the temporal perspective.
 
-Both complement each other, and together they form the bridge between these two modes.
+Both complement each other, and together they form the bridge between these two modes, 
+enabling transformations between semiotic registers..

@@ -12,7 +12,7 @@ That’s not a value judgment — it’s a difference in abstraction.
 
 ## Why Logo is more abstract than Lisp
 
-This sounds paradoxical at first — but it’s right.
+This may sound paradoxical at first — but it’s right.
 
 **Lisp**
 - Forces **explicit structure**

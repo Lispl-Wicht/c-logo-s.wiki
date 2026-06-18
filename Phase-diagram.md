@@ -36,8 +36,8 @@ Each layer corresponds to a *cognitive register*
 ## Phase 0 -- Textual input (surface syntax)
 
 ```logo
-with   [x 10  ~
-        y 20] ~
+with   [[x 10]  ~
+        [y 20]] ~
     print   sum :x ~
                 product  :x      :y
 ```

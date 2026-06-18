@@ -160,7 +160,7 @@ From NSF, it is still possible to:
 
 But:
 
-- exact original text reconstruction is not required, only close to the original
+- exact original text reconstruction is not required, only close to the input
 - stylistic loss is acceptable
 
 This is intentional.

@@ -131,7 +131,7 @@ From NSF, it is still possible to:
 
 But:
 
-- exact original text reconstruction is not required, only nearly possible
+- exact original text reconstruction is not required, only close to the original
 - stylistic loss is acceptable
 
 This is intentional.

@@ -95,8 +95,9 @@ However, there are **two modes of thoughts**:
 And the crucial point is this:
 
 > **They are not the same thing, and neither is more "real" than the other.**
+>
 > Ascending to timeless abstractions and descending to concrete details taking 
-> place in space and time is a continuous movement.
+> place in time and space is a continuous movement.
 
 Lisp emphasises the timeless perspective. Logo emphasises the temporal perspective.
 

@@ -1,13 +1,12 @@
 # The core idea: cLogos is a stratified system
 
-cLogos is a **stack of transformations**, each with a strict responsibility:
-
-> meaning flows downward, representation flows upward
+cLogos is a **stack of transformations**, each with a strict responsibility.
 
 **Invariant!**
 > Nothing is allowed to "reach backward" into a previous phase. 
 > -> Forward flow only.
 
+```
 TEXT
   ↓
 PARSING (syntax + infix + structure)
@@ -21,6 +20,7 @@ VALUE → RNODE (semantic normalization)
 RENDERING (context-sensitive presentation)
   ↓
 OUTPUT TEXT
+```
 
 Each layer corresponds to a *cognitive register*
 

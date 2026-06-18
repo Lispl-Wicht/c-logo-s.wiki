@@ -111,7 +111,7 @@ All decisions made in NSF are:
 - context-bounded
 - syntax-only
 
-No evaluation, no arity reasoning, no procedure lookup.
+No evaluation, no arity reasoning.
 
 Example:
 

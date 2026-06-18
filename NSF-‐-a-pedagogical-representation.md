@@ -119,7 +119,36 @@ Example:
 sum :a - 4
 ```
 
-remains unresolved semantically -- correctly.
+remains unresolved semantically, in this form:
+
+```
+(:DOCUMENT
+ ((:LINE
+   (#S(PROC
+       :NAME "sum"
+       :PACKAGE LOGO
+       :IMPLEMENTATION #<FUNCTION SUM>
+       :DEFAULT-ARITY 2
+       :OPTIONAL-ARITY -1
+       :VISIBILITY :PUBLIC)
+    (:WHITESPACE " ") #S(WD :STR "a" :NMB NIL :SYM NIL :FLAGS (:THING))
+    (:WHITESPACE " ")
+    #S(INFIX
+       :SIGN "-"
+       :WEIGHT 60
+       :ASSOCIATIVITY :LEFT
+       :PROCEDURE #S(PROC
+                     :NAME "difference"
+                     :PACKAGE LOGO
+                     :IMPLEMENTATION #<FUNCTION DIFFERENCE>
+                     :DEFAULT-ARITY 2
+                     :OPTIONAL-ARITY -1
+                     :VISIBILITY :PUBLIC))
+    (:WHITESPACE " ") #S(WD :STR "4" :NMB 4 :SYM NIL :FLAGS NIL))
+   :LINE-META (:LINE-NO 1)))
+ :META
+ (:STRUCTURE (:STATUS :BALANCED :DEPTH 0 :ISSUES NIL) :EOF (:STATUS :COMPLETE)))
+```
 
 ### 4.5 Reconstructability invariant (weak)
 

@@ -175,7 +175,7 @@ In NSF:
 - ```WD```, ```PROC```, ```INFIX``` delimiters are all explicit
 - Flags like ```:thing``` or ```:quoted``` are meaningful
 
-AST nodes **must not*** appear.
+AST nodes **must not** appear.
 
 ## 6. Relationship to ```GLOSS :SOURCE```
 

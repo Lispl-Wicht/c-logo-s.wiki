@@ -64,17 +64,14 @@ This
 > **"Loadable" ≠ "Compilable"**
 
 ---
-
-**Always listen to the warnings and style-warnings.**
-
 In SBCL (and most Common Lisps):
 
 - **STYLE-WARNING**
-  → non-fatal, informational
+  → non-fatal, informational: design smell / optional improvement
 - **WARNING**
-  → potentially serious, often correctness-related
+  → potentially serious, often correctness-related **(important)**
 - **ERROR**
-  → fatal
+  → fatal **(must fix)**
 
 > - ```load``` **works** with *warnings* and *style-warnings*;
 > - ```asdf:load-system``` **fails** when compilation signals *warnings* or errors.
@@ -83,7 +80,8 @@ In SBCL (and most Common Lisps):
 
 ## Clarification
 
-> - ```load``` loads the *source*.
-> - ```asdf:compile-system``` produces the *FASL files* (the files that contains the compiled code).
-> - ```asdf:load-system``` calls ```asdf:compile-system``` and then loads the *FASL* files.
+> - ```load``` executes code with minimal validation.
+> - ```asdf:compile-system``` checks code for consistency and produces compiled artifacts (FASL files).
+> - ```asdf:load-system``` nsures the system is compiled (via ```asdf:compile-system```) and then loads the resulting FASLs.
+> - In SBCL, warnings are generally not fatal unless explicitly escalated by build policy.
 > - **FASL file = fast-load file**

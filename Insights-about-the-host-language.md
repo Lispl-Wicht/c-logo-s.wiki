@@ -12,7 +12,7 @@ incomplete macro expansions
 
 All of these are legal — by design — because Lisp values **interactive development**.
 
-Compilation, however, is where Lisp asks the hard questions:
+Compilation, however, is where Common Lisp asks the hard questions:
 
 - Are all names bound?
 - Are function calls well-formed?

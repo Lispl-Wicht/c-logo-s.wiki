@@ -156,15 +156,15 @@ Examples:
 
 ## 3. Key insights
 
-> **Systems assemble code.**
-> **Packages organise names inside code.**
-> **"Libraries" are systems viewed from a reuse perspective.**
+> - **Systems assemble code.**
+> - **Packages organise names inside code.**
+> - **"Libraries" are systems viewed from a reuse perspective.**
 
 Or even tighter:
 
-> **ASDF builds programs.**
-> **Packages structure identifiers.**
-> **"Libraries" are reusable systems.**
+> - **ASDF builds programs.**
+> - **Packages structure identifiers.**
+> - **"Libraries" *are* reusable systems.**
 
 ## 4. Cross-language analogy
 

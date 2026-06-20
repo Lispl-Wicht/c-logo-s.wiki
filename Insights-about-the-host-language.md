@@ -65,7 +65,7 @@ This
 
 ---
 
-Always listen to warnings and style-warnings.
+**Always listen to the warnings and style-warnings.**
 
 In SBCL (and most Common Lisps):
 

@@ -153,8 +153,8 @@ So:
 > **All "libraries" are systems but not all systems are "libraries".**
 
 Examples:
-- ```str``` → library (string manipulation system)
-- ```cl-ppcre``` → library (regular expressions [regex] system)
+- ```str``` → library ([string manipulation system](https://github.com/vindarel/cl-str))
+- ```cl-ppcre``` → library ([regular expressions [regex] system](https://github.com/edicl/cl-ppcre/))
 - ```c-logo-s``` → application
 
 See:

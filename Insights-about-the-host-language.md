@@ -157,6 +157,9 @@ Examples:
 - ```cl-ppcre``` → library (regular expressions [regex] system)
 - ```c-logo-s``` → application
 
+See:
+- [Common Lisp (CL) libraries overview](https://common-lisp.net/libraries)
+- [Curated list of CL libraries](https://github.com/CodyReichert/awesome-cl)
 ---
 
 ## 3. Key insights

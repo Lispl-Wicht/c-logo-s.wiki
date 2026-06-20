@@ -59,9 +59,6 @@ This
 - recompiles downstream units
 - **fails fast if compilation emits errors or warnings**
 
-> - ```asdf:compile-system``` produces the FASL (the file that contains the compile code).
-> - ```asdf:load-system``` calls ```asdf:compile-system``` and then loads the FASLs.
-
 ---
 
 > **"Loadable" ≠ "Compilable"**
@@ -81,3 +78,11 @@ In SBCL (and most Common Lisps):
 
 > - ```load``` **works** with *warnings* and *style-warnings*;
 > - ```asdf:load-system``` **fails** when compilation signals *warnings* or errors.
+
+---
+
+## Clarification
+
+> - ```load``` loads the source.
+> - ```asdf:compile-system``` produces the FASL (the file that contains the compiled code).
+> - ```asdf:load-system``` calls ```asdf:compile-system``` and then loads the FASLs.

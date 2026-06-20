@@ -96,10 +96,93 @@ ASDF's default behaviour:
 
 ASDF = *Another System Definition Facility*
 
-Different programming language ecosystems use different names for the same things. The Common Lisp terminology is no exception:
+> - **ASDF builds systems.**
+> - **Packages define namespaces.**
+> - **"Libraries" are systems intended for reuse.**
 
-- > A System is a well-formed collection of related source files that form a program.
-  >
-  > More formal: A system is a graph of files with dependencies and build rules.
+Different programming language ecosystems use different names for similar concepts. Common Lisp is no exception, but it is stricter in separating concerns than many other languages.
 
-- > A Package is a distinct collection of names for variables and functions.
+---
+
+## 1. Core distinction
+
+> A **system** is *a build-level unit*.
+
+More precisely:
+
+> **A system is a directed graph of source files, dependencies, and build rules.**
+
+A system defines:
+
+- what files exist
+- in what order they must be compiled
+- what other systems are required
+- how the program is constructed
+
+It is **a build and loading abstraction**, not a naming abstraction.
+
+---
+
+> A **package** is *a name-resolution unit*.
+
+A package defines:
+
+- which symbols exist in a namespace
+- how names are resolved (symbol → value/function/class)
+- how code is organised at read/evaluation time
+
+It is **a symbol management abstraction**, not a build abstraction.
+
+## 2. Community terminology ("library")
+
+In Common Lisp practice:
+
+> An ASDF system is often informally called a "library" when it is intended for reuse.
+
+However:
+
+- "library" is **not a language or ASDF concept**
+- it is a **convention borrowed from other ecosystems (C, Python, etc.)**
+
+So:
+> **All "libraries" are systems but not all systems are "libraries".**
+
+Examples:
+- ```str``` → library (string manipulation system)
+- ```cl-ppcre``` → library (regular expressions [regex] system)
+- ```c-logo-s``` → application
+
+---
+
+## 3. Key insights
+
+> **Systems assemble code.**
+> **Packages organise names inside code.**
+> **"Libraries" are systems viewed from a reuse perspective.**
+
+Or even tighter:
+
+> **ASDF builds programs.**
+> **Packages structure identifiers.**
+> **"Libraries" are reusable systems.**
+
+## 4. Cross-language analogy
+
+|**Concept**|**Common Lisp**|**C/C++**|**Python**|**Java**|**JavaScript**|**Rust**|**Go**|
+|-|-|-|-|-|-|-|-|
+|system| system (ASDF)|build target/CMake target/project|project/distribution package|Maven/Gradle module|npm package/project|crate|module|       
+|package|package|namespace (```std::```)|module/import namespace|package|ES module scope|module namespace|package namespace|
+|"library" (informal Common Lisp term)|ASDF system intended for reuse|compiled library (```.a```, ```.so```)|pip-installable package|reusable jar/module|npm library|crate|reusable module|
+
+## 5. Important clarification
+
+n Common Lisp specifically:
+
+- ASDF systems **are not runtime objects**
+- packages **are runtime objects**
+- "library" is **purely descriptive terminology**
+
+So:
+
+> A system becomes a "library" only by *intended use*, not by structure.
+

@@ -83,6 +83,6 @@ In SBCL (and most Common Lisps):
 
 ## Clarification
 
-> - ```load``` loads the source.
-> - ```asdf:compile-system``` produces the FASL (the file that contains the compiled code).
-> - ```asdf:load-system``` calls ```asdf:compile-system``` and then loads the FASLs.
+> - ```load``` loads the *source*.
+> - ```asdf:compile-system``` produces the *FASL* (the file that contains the compiled code).
+> - ```asdf:load-system``` calls ```asdf:compile-system``` and then loads the *FASL*s.

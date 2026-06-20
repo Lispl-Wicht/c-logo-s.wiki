@@ -358,11 +358,9 @@ By the time ```compile-file``` runs, the reader has already decided:
 
 ## Final takeaway
 
-Final takeaway
-
+> - **Reading fixes identity.**
 > - **Loading checks behaviour.**
 > - **Compilation checks consistency.**
-> - **Reading fixes identity.**
 
 Or, more compactly:
 

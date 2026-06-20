@@ -233,7 +233,7 @@ When we write:
 (ql:quickload :str)
 ```
 Quicklisp
-1. Ensures that ```str``` exists locally (downloads it if needed)
+1. Ensures that ```str``` and its dependencies exists locally (downloads them if needed)
 2. Registers its ```.asd``` file
 3. Delegates everything else to ASDF
 

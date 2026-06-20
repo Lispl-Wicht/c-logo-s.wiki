@@ -74,7 +74,11 @@ In SBCL (and most Common Lisps):
   → fatal **(must fix)**
 
 > - ```load``` **works** with *warnings* and *style-warnings*;
-> - ```asdf:load-system``` **fails** when compilation signals errors and *may* fail on *warnings*.
+> - ```asdf:load-system``` **fails** when compilation signals errors, and *may* fail on *warnings* but not by default.
+
+ASDF's default behaviour:
+- ```asdf:*compile-file-failure-behaviour* ; => :ERROR```
+- ```asdf:*compile-file-warnings-behaviour* ; => :WARN```
 
 ---
 

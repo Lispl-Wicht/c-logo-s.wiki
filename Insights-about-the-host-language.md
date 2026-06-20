@@ -59,6 +59,9 @@ This
 - recompiles downstream units
 - **fails fast if compilation emits errors or warnings**
 
+> - ```asdf:compile-system``` produces the FASL (the file that contains the compile code).
+> - ```asdf:load-system``` calls ```asdf:compile-system``` and then loads the FASLs.
+
 ---
 
 > **"Loadable" ≠ "Compilable"**

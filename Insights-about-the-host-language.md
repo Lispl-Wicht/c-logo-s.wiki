@@ -53,6 +53,11 @@ which entails
 ```
 (asdf:compile-system :c-logo-s :force t)
 ```
+which in itself entails
+```
+compile-file
+```
+
 This
 - compiles first
 - assumes dependency correctness
@@ -186,3 +191,179 @@ So:
 
 > A system becomes a "library" only by *intended use*, not by structure.
 
+# Insight 3
+
+> **Quicklisp is not a build system.**
+
+Quicklisp is best understood as **a distribution and installation service**, not as part of the language or the build model.
+
+Quicklisp:
+
+- downloads source code
+- places it into a known directory structure
+- registers systems so ASDF can find them
+- manages versions and updates
+
+Quicklisp does **not**:
+
+- define compilation order
+- define dependencies between files
+- define packages
+- define how code is built
+
+That is entirely ASDF’s job.
+
+---
+
+**Mental Model**
+
+> **Quicklisp answers: *"Where does the code come from?"***
+> **ASDF answers: *"How is the code built and loaded?"***
+> Packages answer: *"How are names resolved?"*
+
+---
+
+## What ```ql:quickload``` really does
+
+When we write:
+```
+(ql:quickload :str)
+```
+Quicklisp
+1. Ensures that ```str``` exists locally (downloads it if needed)
+2. Registers its ```.asd``` file
+3. Delegates everything else to ASDF
+
+After that point, **Quicklisp steps aside completely**.
+
+---
+
+## Cross-language analogie
+
+
+|**Concept**|**Common Lisp**|**C/C++**|**Python**|**Java**|**JavaScript**|**Rust**|
+|-|-|-|-|-|-|-|
+|Distribution tool|Quicklisp|pip|npm|Maven|Central|crates.io|
+|Build system|ASDF|setuptools|npm|scripts|Maven/Gradle|Cargo
+
+> Quicklisp doesn't load the code, **it only makes systems available. ASDF loads them.**
+
+---
+
+## Practical takeaway
+
+If something:
+
+- fails during compilation → **ASDF**
+- fails to be found → **Quicklisp**
+- fails due to symbol conflicts → **packages**
+
+# Insight 4
+
+> **The reader commits early.**
+
+Before Common Lisp compiles code, before ASDF builds systems, and before any evaluation takes place, there is a distinct and decisive phase:
+
+> **Reading.**
+
+The Lisp reader transforms text into Lisp objects.
+
+**Once this happens, critical decisions are already fixed.**
+
+---
+
+In Common Lisp, before loading, before compiling, before ASDF, before Quicklisp, there is:
+
+> **The reader**
+
+The reader:
+
+- reads characters
+- produces Lisp objects
+- resolves packages at read time
+- expands reader macros (', #(...), #: etc.)
+
+---
+
+## What the reader does
+
+The reader:
+
+- turns characters into symbols, numbers, lists, strings, etc.
+- resolves package prefixes (foo:bar, foo::bar)
+- interns symbols into packages
+- expands reader macros (', `, ,, #(), #: …)
+
+All of this happens **before compilation** and **outside the control of ASDF**.
+
+---
+
+## What the reader does *not* do
+
+The reader does **not**:
+
+- evaluate code
+- know whether a function exists
+- check arity or types
+- care whether a symbol will be bound later
+
+It only decides what objects the code consists of.
+
+---
+
+## Why this matters
+
+Once code has been read:
+
+- symbol identity is fixed
+- package membership is fixed
+- macro expansion happens on already-read forms
+- compilation and evaluation can no longer "reinterpret" names
+
+This is why many Lisp problems are **reader problems**, not compiler problems.
+
+---
+
+## Typical reader-level errors
+
+- symbols read into the wrong package
+- missing or incorrect in-package
+- unintended symbol interning
+- macros failing before expansion
+- different behaviour depending on ```*package*``` at read time
+
+These errors often appear **before compilation even begins**.
+
+---
+
+## Key clarification
+
+> **Packages are a reader concern, not a compiler concern.**
+
+By the time ```compile-file``` runs, the reader has already decided:
+
+> *"These are the symbols you meant."*
+
+---
+
+## Mental model
+
+| **Phase** | **Question answered**                      |
+|-----------|--------------------------------------------|
+| Reader    | *What objects does this text denote?*      |
+| Compiler  | *Is this code consistent and optimisable?* |
+| Evaluator | *What happens when it runs?*               |
+
+---
+
+## Final takeaway
+
+Final takeaway
+
+> - **Loading checks behaviour.**
+> - **Compilation checks consistency.**
+> - **Reading fixes identity.**
+
+Or, more compactly:
+
+> **The reader commits early — and nothing later can undo that.**

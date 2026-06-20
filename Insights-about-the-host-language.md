@@ -184,7 +184,7 @@ Or even tighter:
 
 ## 5. Important clarification
 
-n Common Lisp specifically:
+In Common Lisp specifically:
 
 - ASDF systems **are not runtime objects**
 - packages **are runtime objects**
@@ -222,7 +222,7 @@ That is entirely ASDF’s job.
 
 > - **Quicklisp answers: *"Where does the code come from?"***
 > - **ASDF answers: *"How is the code built and loaded?"***
-> - Packages answer: *"How are names resolved?"*
+> - **Packages answer: *"How are names resolved?"**
 
 ---
 

@@ -57,7 +57,7 @@ This
 - compiles first
 - assumes dependency correctness
 - recompiles downstream units
-- **ails fast if compilation emits errors or warnings**
+- **fails fast if compilation emits errors or warnings**
 
 ---
 
@@ -65,7 +65,9 @@ This
 
 ---
 
-In SBCL (and most Lisps):
+Always listen to warnings and style-warnings.
+
+In SBCL (and most Common Lisps):
 
 - **STYLE-WARNING**
   → non-fatal, informational

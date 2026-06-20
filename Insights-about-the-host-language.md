@@ -218,11 +218,11 @@ That is entirely ASDF’s job.
 
 ---
 
-**Mental Model**
+## Mental Model
 
-> - **Quicklisp answers: *"Where does the code come from?"**
-> - **ASDF answers: *"How is the code built and loaded?"**
-> - **Packages answer: *"How are names resolved?"**
+> - **Quicklisp answers: *"Where does the code come from?"***
+> - **ASDF answers: *"How is the code built and loaded?"***
+> - **Packages answer: *"How are names resolved?"***
 
 ---
 

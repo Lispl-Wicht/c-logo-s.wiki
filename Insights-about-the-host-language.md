@@ -261,6 +261,13 @@ If something:
 - fails to be found → **Quicklisp**
 - fails due to symbol conflicts → **packages**
 
+## Practical hint
+
+If a system's source is for some reason not installed in ```quicklisp/quicklisp/software``` it can be located with:
+```
+ql:where-is-system
+```
+
 # Insight 4
 
 > **The reader commits early.**

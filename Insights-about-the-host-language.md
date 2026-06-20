@@ -82,6 +82,6 @@ In SBCL (and most Common Lisps):
 
 > - ```load``` executes code with minimal validation.
 > - ```asdf:compile-system``` checks code for consistency and produces compiled artifacts (FASL files).
-> - ```asdf:load-system``` nsures the system is compiled (via ```asdf:compile-system```) and then loads the resulting FASLs.
+> - ```asdf:load-system``` ensures the system is compiled (via ```asdf:compile-system```) and then loads the resulting FASLs.
 > - In SBCL, warnings are generally not fatal unless explicitly escalated by build policy.
 > - **FASL file = fast-load file**

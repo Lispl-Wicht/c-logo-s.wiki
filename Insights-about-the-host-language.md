@@ -89,3 +89,17 @@ ASDF's default behaviour:
 > - ```asdf:load-system``` ensures the system is compiled (via ```asdf:compile-system```) and then loads the resulting FASLs.
 > - In SBCL, warnings are generally not fatal unless explicitly escalated by build policy.
 > - **FASL file = fast-load file**
+
+# Insight 2
+
+> **Systems are not packages.**
+
+ASDF = *Another System Definition Facility*
+
+Different programming language ecosystems use different names for the same things. The Common Lisp terminology is no exception:
+
+- > A System is a well-formed collection of related source files that form a program.
+  >
+  > More formal: A system is a graph of files with dependencies and build rules.
+
+- > A Package is a distinct collection of names for variables and functions.

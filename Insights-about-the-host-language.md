@@ -1,0 +1,78 @@
+# Insight 1
+
+> **“Code that merely loads is still a draft.”**
+
+Common Lisp is unusually permissive at load time:
+
+- undefined variables
+- wrong arity calls
+- forward references
+- duplicate definitions
+incomplete macro expansions
+
+All of these are legal — by design — because Lisp values **interactive development**.
+
+Compilation, however, is where Lisp asks the hard questions:
+
+- Are all names bound?
+- Are function calls well-formed?
+- Are macros expanding sanely?
+- Are types at least internally consistent?
+- Is the code stable enough to optimise?
+
+So ```compile-file``` (and therefore **ASDF**) is the moment when Common Lisp says:
+
+> *"Alright. Are you serious about this?"*
+
+---
+
+## Exploratory loading
+
+```
+(progn
+  (ql:quickload '(parse-number str))
+  (load "packages.lisp")
+  (load "structs.lisp")
+  (load "top-vars-consts.lisp")
+  (load "primitives.lisp")
+  (load "reader.lisp"))
+```
+This:
+
+- allows undefined variables
+- defers resolution to runtime
+- permits inconsistent intermediate states
+- does **not** enforce compilation hygiene
+
+## System loading via ASDF
+
+```
+(asdf:load-system :c-logo-s :force t)
+```
+which entails
+```
+(asdf:compile-system :c-logo-s :force t)
+```
+This
+- compiles first
+- assumes dependency correctness
+- recompiles downstream units
+- **ails fast if compilation emits errors or warnings**
+
+---
+
+> **"Loadable" ≠ "Compilable"**
+
+---
+
+In SBCL (and most Lisps):
+
+- **STYLE-WARNING**
+  → non-fatal, informational
+- **WARNING**
+  → potentially serious, often correctness-related
+- **ERROR**
+  → fatal
+
+> ```load``` **works** with *warnings* and *style-warnings*;
+> ```asdf:load-system``` **fails** when compilation signals *warnings* or errors.

@@ -76,5 +76,5 @@ In SBCL (and most Common Lisps):
 - **ERROR**
   → fatal
 
-> ```load``` **works** with *warnings* and *style-warnings*;
-> ```asdf:load-system``` **fails** when compilation signals *warnings* or errors.
+> - ```load``` **works** with *warnings* and *style-warnings*;
+> - ```asdf:load-system``` **fails** when compilation signals *warnings* or errors.

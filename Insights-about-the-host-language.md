@@ -220,8 +220,8 @@ That is entirely ASDF’s job.
 
 **Mental Model**
 
-> - **Quicklisp answers: *"Where does the code come from?"***
-> - **ASDF answers: *"How is the code built and loaded?"***
+> - **Quicklisp answers: *"Where does the code come from?"**
+> - **ASDF answers: *"How is the code built and loaded?"**
 > - **Packages answer: *"How are names resolved?"**
 
 ---

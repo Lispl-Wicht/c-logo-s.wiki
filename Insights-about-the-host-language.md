@@ -1,6 +1,4 @@
-# Insight 1
-
-> **“Code that merely loads is still a draft.”**
+# Insight 1 - Code that merely loads is still a draft.
 
 Common Lisp is unusually permissive at load time:
 
@@ -117,9 +115,8 @@ That means:
   - and reconsidering style warnings
 
 Only then is the session considered *complete*.
-# Insight 2
 
-> **Systems are not packages.**
+# Insight 2 - Systems are not packages.
 
 [ASDF = *Another System Definition Facility*](https://lispcookbook.github.io/cl-cookbook/systems.html)
 
@@ -131,7 +128,7 @@ Different programming language ecosystems use different names for similar concep
 
 ---
 
-## 1. Core distinction
+## Core distinction
 
 > A **system** is *a build-level unit*.
 
@@ -160,7 +157,7 @@ A [package](https://lispcookbook.github.io/cl-cookbook/packages.html) defines:
 
 It is **a symbol management abstraction**, not a build abstraction.
 
-## 2. Community terminology ("library")
+## Community terminology ("library")
 
 In Common Lisp practice:
 
@@ -184,7 +181,7 @@ See:
 - [Curated list of CL libraries](https://github.com/CodyReichert/awesome-cl)
 ---
 
-## 3. Key insights
+## Key insights
 
 > - **Systems assemble code.**
 > - **Packages organise names inside code.**
@@ -196,7 +193,7 @@ Or even tighter:
 > - **Packages structure identifiers.**
 > - **"Libraries" *are* reusable systems.**
 
-## 4. Cross-language analogy
+## Cross-language analogy
 
 |**Concept**|**Common Lisp**|**C/C++**|**Python**|**Java**|**JavaScript**|**Rust**|**Go**|
 |-|-|-|-|-|-|-|-|
@@ -204,7 +201,7 @@ Or even tighter:
 |package|package|namespace (```std::```)|module/import namespace|package|ES module scope|module namespace|package namespace|
 |"library" (informal Common Lisp term)|ASDF system intended for reuse|compiled library (```.a```, ```.so```)|pip-installable package|reusable jar/module|npm library|crate|reusable module|
 
-## 5. Important clarification
+## Important clarification
 
 In Common Lisp specifically:
 
@@ -216,9 +213,7 @@ So:
 
 > A system becomes a "library" only by *intended use*, not by structure.
 
-# Insight 3
-
-> **Quicklisp is not a build system.**
+# Insight 3 - Quicklisp is not a build system.
 
 [Quicklisp](https://www.quicklisp.org/beta/) is best understood as 
 **a distribution and installation service**, not as part of the language or the build model. 
@@ -294,11 +289,7 @@ Example:
 ```
 (ql:where-is-system :cl-charms)
 ```
-
-
-# Insight 4
-
-> **The reader commits early.**
+# Insight 4 - The reader commits early.
 
 Before Common Lisp compiles code, before ASDF builds systems, and before any evaluation takes place, there is a distinct and decisive phase:
 

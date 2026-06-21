@@ -152,7 +152,7 @@ It is **a build and loading abstraction**, not a naming abstraction.
 
 > A **package** is *a name-resolution unit*.
 
-A package defines:
+A [package](https://lispcookbook.github.io/cl-cookbook/packages.html) defines:
 
 - which symbols exist in a namespace
 - how names are resolved (symbol → value/function/class)

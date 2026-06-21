@@ -101,6 +101,11 @@ ASDF's default behaviour:
 
 *"Without any prior REPL state."* = a freshly (re-)started Common Lisp session
 
+That means:
+
+> *Any successful tinkering ends with **tidying up** the source, restarting Common Lisp, 
+> and correcting the remaining errors and warnings, as well as reconsidering the style warnings.*
+
 # Insight 2
 
 > **Systems are not packages.**

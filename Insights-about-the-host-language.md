@@ -99,6 +99,8 @@ ASDF's default behaviour:
 
 > **Write code so that it works when loaded cold, without any prior REPL state.**
 
+*"Without any prior REPL state."* = a freshly (re-)started Common Lisp session
+
 # Insight 2
 
 > **Systems are not packages.**

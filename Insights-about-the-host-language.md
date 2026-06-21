@@ -290,6 +290,11 @@ If a system's source is for some reason not installed in ```quicklisp/quicklisp/
 ```
 ql:where-is-system
 ```
+Example:
+```
+(ql:where-is-system :cl-charms)
+```
+
 
 # Insight 4
 

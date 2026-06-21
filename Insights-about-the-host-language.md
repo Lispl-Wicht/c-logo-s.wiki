@@ -99,13 +99,24 @@ ASDF's default behaviour:
 
 > **Write code so that it works when loaded cold, without any prior REPL state.**
 
-*"Without any prior REPL state."* = a freshly (re-)started Common Lisp session
+*"Without any prior REPL state"* means:  
+a freshly (re-)started Common Lisp session.
 
 That means:
 
-> *Any successful tinkering ends with **tidying up** the source, restarting Common Lisp, 
-> and correcting the remaining errors and warnings, as well as reconsidering the style warnings.*
+**Any successful tinkering session**
+- **starts** by **defining a system** using appropriate tooling  
+  - **Recommended**:
+    - [Quickproject](https://www.xach.com/lisp/quickproject/) (small projects)
+    - [cl-project](https://github.com/fukamachi/cl-project) (larger projects)
+- or by **loading an existing system**
+- **proceeds** with interactive exploration
+- **ends** by **tidying up the sources**, restarting Common Lisp, and fixing:
+  - remaining errors
+  - warnings
+  - and reconsidering style warnings
 
+Only then is the session considered *complete*.
 # Insight 2
 
 > **Systems are not packages.**

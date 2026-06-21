@@ -121,7 +121,7 @@ Only then is the session considered *complete*.
 
 > **Systems are not packages.**
 
-ASDF = *Another System Definition Facility*
+[ASDF = *Another System Definition Facility*](https://asdf.common-lisp.dev/)
 
 > - **ASDF builds systems.**
 > - **Packages define namespaces.**

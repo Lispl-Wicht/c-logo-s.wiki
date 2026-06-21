@@ -1,4 +1,4 @@
-# Insight 1 - Code that merely loads is still a draft.
+# Insight 1: Code that merely loads is still a draft.
 
 Common Lisp is unusually permissive at load time:
 
@@ -116,7 +116,7 @@ That means:
 
 Only then is the session considered *complete*.
 
-# Insight 2 - Systems are not packages.
+# Insight 2: Systems are not packages.
 
 [ASDF = *Another System Definition Facility*](https://lispcookbook.github.io/cl-cookbook/systems.html)
 
@@ -213,7 +213,7 @@ So:
 
 > A system becomes a "library" only by *intended use*, not by structure.
 
-# Insight 3 - Quicklisp is not a build system.
+# Insight 3: Quicklisp is not a build system.
 
 [Quicklisp](https://www.quicklisp.org/beta/) is best understood as 
 **a distribution and installation service**, not as part of the language or the build model. 
@@ -289,7 +289,7 @@ Example:
 ```
 (ql:where-is-system :cl-charms)
 ```
-# Insight 4 - The reader commits early.
+# Insight 4: The reader commits early.
 
 Before Common Lisp compiles code, before ASDF builds systems, and before any evaluation takes place, there is a distinct and decisive phase:
 

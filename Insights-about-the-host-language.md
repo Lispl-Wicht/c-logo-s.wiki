@@ -365,7 +365,7 @@ This is why many Lisp problems are **reader problems**, not compiler problems.
 ## Typical reader-level errors
 
 - symbols read into the wrong package
-- missing or incorrect in-package
+- missing or incorrect ```in-package```
 - unintended symbol interning
 - macros failing before expansion
 - different behaviour depending on ```*package*``` at read time

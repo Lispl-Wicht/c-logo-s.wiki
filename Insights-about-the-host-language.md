@@ -220,7 +220,8 @@ So:
 
 > **Quicklisp is not a build system.**
 
-Quicklisp is best understood as **a distribution and installation service**, not as part of the language or the build model.
+[Quicklisp](https://www.quicklisp.org/beta/) is best understood as 
+**a distribution and installation service**, not as part of the language or the build model. 
 
 Quicklisp:
 

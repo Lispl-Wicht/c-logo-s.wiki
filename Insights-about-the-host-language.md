@@ -95,6 +95,10 @@ ASDF's default behaviour:
 > - In SBCL, warnings are generally not fatal unless explicitly escalated by build policy.
 > - **FASL file = fast-load file**
 
+## Practical hint
+
+> **Write code so that it works when loaded cold, without any prior REPL state.**
+
 # Insight 2
 
 > **Systems are not packages.**

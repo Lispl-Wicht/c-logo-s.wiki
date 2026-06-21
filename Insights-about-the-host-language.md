@@ -314,15 +314,6 @@ In Common Lisp, before loading, before compiling, before ASDF, before Quicklisp,
 
 > **The reader**
 
-The reader:
-
-- reads characters
-- produces Lisp objects
-- resolves packages at read time
-- expands reader macros (', #(...), #: etc.)
-
----
-
 ## What the reader does
 
 The reader:
@@ -330,7 +321,7 @@ The reader:
 - turns characters into symbols, numbers, lists, strings, etc.
 - resolves package prefixes (foo:bar, foo::bar)
 - interns symbols into packages
-- expands reader macros (', `, ,, #(), #: …)
+- expands reader macros (```'```, ```#(...)``` etc.)
 
 All of this happens **before compilation** and **outside the control of ASDF**.
 

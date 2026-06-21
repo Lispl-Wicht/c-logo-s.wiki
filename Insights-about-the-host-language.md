@@ -108,7 +108,7 @@ That means:
 - **starts** by **defining a system** using appropriate tooling  
   - **Recommended**:
     - [Quickproject](https://www.xach.com/lisp/quickproject/) (small projects)
-    - [cl-project](https://lispcookbook.github.io/cl-cookbook/systems.html#create-a-project-skeleton) (larger projects)
+    - [cl-project](https://github.com/fukamachi/cl-project) (larger projects)
 - or by **loading an existing system**
 - **proceeds** with interactive exploration
 - **ends** by **tidying up the sources**, restarting Common Lisp, and fixing:

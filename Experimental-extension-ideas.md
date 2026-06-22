@@ -207,7 +207,7 @@ semantics.
 
 Literal notation:
 ```Logo
-(0.0,1.4142135)c
+c(0.0,1.4142135)
 ```
 
 This corresponds to the Common Lisp representation: 
@@ -222,7 +222,7 @@ complex 0.0 1.4142135
 ```
 which evaluates to:
 ```Logo
-(0.0,1.4142135)c
+c(0.0,1.4142135) ;; internally: #C(0.0 1.4142135)
 ```
 analogous to how:
 ```Logo
@@ -234,3 +234,16 @@ evaluates to:
 ```
 No implicit coercions are introduced; complex numbers remain explicit symbolic
 objects.
+
+This allows to change the ```sqrt``` helptext of Berkeley Logo:
+```
+"SQRT num
+
+outputs the square root of the input, which must be nonnegative."
+```
+to
+```
+"SQRT num
+
+outputs the square root of the input, which can also be nonnegative."
+```

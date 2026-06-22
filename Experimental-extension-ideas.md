@@ -258,5 +258,5 @@ to
 ```
 "SQRT num
 
-outputs the square root of the input, which can also be nonnegative."
+outputs the square root of the input, which can also be negative."
 ```

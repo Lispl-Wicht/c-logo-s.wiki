@@ -222,7 +222,7 @@ complex 0.0 1.4142135
 ```
 which evaluates to:
 ```Logo
-c(0.0,1.4142135) ;; internally: #C(0.0 1.4142135)
+c(0.0,1.4142135) ;; surface representation, internally: #C(0.0 1.4142135)
 ```
 analogous to how:
 ```Logo

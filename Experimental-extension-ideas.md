@@ -235,6 +235,18 @@ evaluates to:
 No implicit coercions are introduced; complex numbers remain explicit symbolic
 objects.
 
+The helptext of cLogos ```complex``` can therefore be:
+```
+"COMPLEX num1 num2
+(COMPLEX num1)
+
+c(num1,num2)
+
+outputs a complex number with num1 as the real part, and num2 as the imaginary part. 
+
+The 'c' is the special quote for complex number words which must be represented as an ordered pair in conventional mathematical notation."
+```
+
 This allows to change the ```sqrt``` helptext of Berkeley Logo:
 ```
 "SQRT num

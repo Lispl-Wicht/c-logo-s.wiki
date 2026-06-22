@@ -214,7 +214,7 @@ This corresponds to the Common Lisp representation:
 ```Common-Lisp
 #C(0.0 1.14142135)
 ``` 
-and aligs naturally with vector notation used in turtle geometry.
+and aligns naturally with vector notation used in turtle geometry.
 
 This literal form is complemented by a constructor operation:
 ```Logo

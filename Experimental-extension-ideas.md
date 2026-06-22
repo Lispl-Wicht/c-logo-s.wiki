@@ -75,10 +75,10 @@ The concrete surface syntax shown here is illustrative, not normative. But this
 corresponds with the underlying Common Lisp constructor:
 
 ```common-lisp
-(define-infix :sign "^"
-  :weight 100
-  :associativity :right
-  :procedure (lookup-procedure "power"))
+(define-infix :sign "*+"
+  :weight 45
+  :associativity :left
+  :procedure (lookup-procedure "my.sum.product"))
 ```
 
 This enables two possible calls:

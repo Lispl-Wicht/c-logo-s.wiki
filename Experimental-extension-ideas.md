@@ -84,7 +84,7 @@ corresponds with the underlying Common Lisp constructor:
 This enables two possible calls:
 ```logo
 print my.sum.product 4 5
-print 4 ?: 5
+print 4 *+ 5
 ```
 The environment must make the presence of custom infix operators explicit and
 explainable. Therefore the following constraints apply:

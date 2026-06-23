@@ -281,7 +281,8 @@ If something:
 
 ## Practical hint
 
-If a system's source is for some reason not installed in ```quicklisp/quicklisp/software``` it can be located with:
+If a system's source is for some reason not installed in ```quicklisp/quicklisp/software```, 
+or ```quicklisp/local-projects```, of course, it can be located with:
 ```
 ql:where-is-system
 ```

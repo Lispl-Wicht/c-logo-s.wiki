@@ -501,7 +501,7 @@ int validate_document(Document *doc);
 **Common Lisp function declarations**
 - inform and guide the compiler
 - are **optional for correctness**
-- primarily serve optimization, documentation, and intent
+- primarily serve optimisation, documentation, and intent
 
 > - In Lisp, code loads and runs *without* declarations.
 > - In C, code often *cannot compile* without them.
@@ -539,7 +539,7 @@ These declarations do **not change semantics** -- they change how much the compi
 
 ---
 
-## Global (toplevel) optimization policy
+## Global (toplevel) optimisation policy
 
 Using ```declaim```, you can set compilation policy a file or system:
 ```common-lisp
@@ -565,7 +565,7 @@ This is **comparable** to ```-O3 -DNDEBUG``` in C, but explicitly controlled in 
 
 ---
 
-## Local optimization policy
+## Local optimisation policy
 
 Using ```declare```, the same controls can be applied **lexically**:
 
@@ -582,9 +582,9 @@ Here:
 
 ---
 
-## Combining type and optimization declarations
+## Combining type and optimisation declarations
 
-The stronges effect arises when **type and optimization cooperate**:
+The stronges effect arises when **type and optimisation cooperate**:
 ```common-lisp
 (defun fast-add (a b)
   (declare

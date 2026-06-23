@@ -529,7 +529,7 @@ int validate_document(Document *doc);
 
 # Insight 6: Declarations are compiler set screws
 
-> **Declarations are not required to make code work -- **
+> **Declarations are not required to make code work** -- 
 > **they are required to make code fast, silent, and intentional.**
 
 Beyond function signatures, Common Lisp allows explicit control over compilation policy

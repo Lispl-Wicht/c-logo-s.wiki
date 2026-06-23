@@ -508,7 +508,7 @@ int validate_document(Document *doc);
 
 - a declaration introduces **a required binding contract**
 - linker **must** resolve exactly one definition
-- Mḿismatches are compile/link errors
+- Mismatches are compile/link errors
 
 #### Common Lisp
 

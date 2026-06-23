@@ -473,7 +473,7 @@ enabling better diagnostics and optimisation.
 
 > These declarations are **promises, not guarantees**: 
 >
-> incorrect declarations may lead to undefined behavior **if *safety* is reduced**.
+> incorrect declarations may lead to undefined behaviour **if *safety* is reduced**.
 
 ---
 

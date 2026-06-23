@@ -541,7 +541,7 @@ These declarations do **not change semantics** -- they change how much the compi
 
 ## Global (toplevel) optimisation policy
 
-Using ```declaim```, you can set compilation policy a file or system:
+Using ```declaim```, you can set compilation policy of a file or system:
 ```common-lisp
 (declaim
   (optimize

@@ -618,3 +618,69 @@ The compiler responds by:
 >
 > Runtime performance, safety, debuggability, and compilation effort are first-class, 
 > adjustable dimensions of the language and its compiler.
+
+# Insight 6.5: Optimisation policy is not the same as compiler capability.
+
+In Common Lisp, especially in implementations like SBCL, there is an important distinction between:
+
+- what the programmer asks for, and
+- what the compiler is capable of doing anyway
+
+---
+
+## Optimisation policy (programmer-facing)
+
+Declarations such as:
+
+```common-lisp
+(declaim (optimize (speed 3) (safety 0)))
+```
+define a *policy contract*:
+
+- how much runtime safety may be removed
+- how aggressively the compiler may trade checks for speed
+- how much debugging information should be preserved
+
+This is a guidance layer, not a switch for compiler intelligence.
+
+## Compiler capability (implementation-facing)
+
+Independently of policy, SBCL always performs:
+
+- flow analysis
+- type inference
+- control-flow simplification
+- inlining and function specialization
+- intermediate representation (IR) transformations
+
+These mechanisms are **always active**, even at safe settings such as:
+```
+(optimize (safety 3) (speed 1))
+```
+
+---
+
+## Key Insight
+
+> **Lower safety does not make SBCL "more optimizing".**
+> **It only allows the optimiser to remove more runtime checks.**
+
+The compiler’s ability to optimise code is largely independent of the optimization policy.
+
+---
+
+## Practical consequence
+
+This leads to a counterintuitive but important fact:
+
+> **SBCL can generate highly optimised machine code even with high safety settings.**
+
+What changes between safety levels is mainly:
+
+- whether runtime type checks remain
+- whether certain errors are detected dynamically
+- how much trust is placed in type declarations
+
+not whether the compiler performs analysis at all.
+
+> *The compiler is always smart — policy only determines how free it is to act.*

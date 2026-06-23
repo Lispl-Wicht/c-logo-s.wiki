@@ -301,11 +301,6 @@ The Lisp reader transforms text into Lisp objects.
 **Once this happens, critical decisions are already fixed.**
 
 ---
-
-In Common Lisp, before loading, before compiling, before ASDF, before Quicklisp, there is:
-
-> **The reader**
-
 ## What the reader does
 
 The reader:

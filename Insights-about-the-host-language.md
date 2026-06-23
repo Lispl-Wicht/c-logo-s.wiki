@@ -541,11 +541,11 @@ Using ```declaim```, you can set compilation policy of a file or system:
 ```common-lisp
 (declaim
   (optimize
-    (speed 3) ; fastest executable code (runtime cost)
-    (safety 0) ; safety check off       (runtime cost)
-    (debug 0) ; debug informations off  (human-reasoning cost)
-    (compilation-speed 0))) ; longest compile time (most effort on optimisation)
-                           ;; (compile-time cost)
+    (speed 3)  ; fastest runtime performance  (runtime cost)
+    (safety 0) ; remove runtime safety checks (runtime cost)
+    (debug 0)  ; minimal debug information    (human-reasoning cost)
+    (compilation-speed 0))) ; allow compiler to spend more effort on optimization
+                           ;; (compile-time resource trade-off)
 ```
 This tells the compiler:
 

@@ -21,8 +21,6 @@
 > - a cultural bridge
 > - a representational experiment
 
-
-
 The infix operators 
 
 - ```^``` for ```power```, 
@@ -63,7 +61,7 @@ Fostering the invention of own infix symbols to support creative experiences may
 be possible in cLogos by making the representational shift explicit.
 
 For this purpose the keywords ```infix```, ```weight``` and ```associativity```
-are introduced, e.g.: 
+are introduced (✅ provided in the surface normalisation, 16 June 2026) , e.g.: 
 
 ```logo
 to [my.sum.product infix "*+ weight 45 associativity left] :a :b
@@ -201,7 +199,7 @@ Alternatives for the scope-related commands:
 These aliases make the effect of the command explicit, without altering
 semantics.
 
-## Complex numbers
+## Complex numbers ✅ (enabled *as core feature* on 22 June 2026 in the reader pipeline)
 
 *Complex numbers* may be introduced as an **explicit numeric extension**.
 

@@ -580,7 +580,7 @@ Here:
 
 ## Combining type and optimisation declarations
 
-The stronges effect arises when **type and optimisation cooperate**:
+The strongest effect arises when **type and optimisation cooperate**:
 ```common-lisp
 (defun fast-add (a b)
   (declare

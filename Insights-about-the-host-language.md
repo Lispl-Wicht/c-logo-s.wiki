@@ -26,7 +26,7 @@ So ```compile-file``` (and therefore **ASDF**) is the moment when Common Lisp sa
 
 ## Exploratory loading
 
-```
+```common-lisp
 (progn
   (ql:quickload '(parse-number str))
   (load "packages.lisp")
@@ -44,15 +44,15 @@ This:
 
 ## System loading via ASDF
 
-```
+```common-lisp
 (asdf:load-system :c-logo-s :force t)
 ```
 which entails
-```
+```common-lisp
 (asdf:compile-system :c-logo-s :force t)
 ```
 which in itself entails
-```
+```common-lisp
 compile-file
 ```
 
@@ -247,7 +247,7 @@ That is entirely ASDF’s job.
 ## What ```ql:quickload``` really does
 
 When we write:
-```
+```common-lisp
 (ql:quickload :str)
 ```
 Quicklisp
@@ -283,11 +283,11 @@ If something:
 
 If a system's source is for some reason not installed in ```quicklisp/quicklisp/software```, 
 or ```quicklisp/local-projects```, of course, it can be located with:
-```
+```common-lisp
 ql:where-is-system
 ```
 Example:
-```
+```common-lisp
 (ql:where-is-system :cl-charms)
 ```
 # Insight 4: The reader commits early.
@@ -654,7 +654,7 @@ Independently of policy, SBCL always performs:
 - intermediate representation (IR) transformations
 
 These mechanisms are **always active**, even at safe settings such as:
-```
+```common-lisp
 (optimize (safety 3) (speed 1))
 ```
 

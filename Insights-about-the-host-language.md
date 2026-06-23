@@ -613,3 +613,8 @@ The compiler responds by:
 - checking less
 - warning less
 - optimising more
+
+> Common Lisp exposes a “full cost model of execution” explicitly.
+>
+> Runtime performance, safety, debuggability, and compilation effort are first-class, 
+> adjustable dimensions of the language and its compiler.

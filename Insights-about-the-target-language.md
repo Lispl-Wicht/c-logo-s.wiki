@@ -152,5 +152,5 @@ The evaluation model of Lisp is based on algebraic conceptions (Kleene: recursio
 ## Conclusion
 
 > - Logo's evaluation model is natural-language oriented facing linear imperative sentences that symbolically express well-defined actions.
-> - Lisp's evaluation model is algebra oriented (recursion theorem, lambda calculus) facing explicitly defined relations in trees.
+> - Lisp's evaluation model is algebra oriented (recursion theorem, lambda calculus) facing relations explicitly defined in trees.
 

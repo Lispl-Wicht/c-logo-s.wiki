@@ -64,7 +64,7 @@ A Logo line is a **complete instruction** if a command (verb) precedes the expre
 ```logo
 print sum 2 3
 ```
-This makes each Logo instruction appear as strictly functional in style -- a composition of procedures of which the operations conclude in the command. 
+This makes each Logo instruction appear as strictly functional in style -- a composition of procedures of which the operations conclude in the effecting command. 
 
 But Logo instructions are also sentences which are read in European conventional reading-direction from left to right.
 

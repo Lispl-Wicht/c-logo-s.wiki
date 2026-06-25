@@ -99,6 +99,8 @@ These sentences are further structured through delimiters as punctuation marks.
   ```
   if left associativity is applied. (**Note:** cLogos allows controlled precedence and associativity experiments.)
 
+**Note:** Logo’s syntax reflects the linguistic insight from valency theory (Tesnière) and case grammar (Fillmore): verbs define actions and determine the number and roles of their participants. Logo procedures act as verbs that set the stage with as "little drama" (Tesniére) or "scenario" (Àgil) for their inputs, which fill semantic roles within an instruction.
+
 ## Lisp's syntax
 
 In Lisp, **symbolic expressions** (**S-expressions**), or **forms** synonymously, are the core abstraction that determines the syntax.
@@ -136,9 +138,12 @@ Because any list is a S-expression, any list returns at least one value (if not 
 
 In evaluation mode, this form returns ```23/6``` while, as input to ```print``` the value is shown on the screen **and** it is returned. 
 
-This determines a syntactical structure in Lisp, where parentheses delimit expressions and make the relations of combined processes explicitly visible through their tree structure. The evaluation model is based on algebraic conceptions (recursion theorem, lambda calculus).
+This determines a syntactical structure in Lisp, where parentheses delimit expressions and make the relations of combined processes explicitly visible through their tree structure. 
+
+**Note:** This evaluation model is based on algebraic conceptions (Kleene: recursion theorem, Church: lambda calculus).
 
 ## Conclusion
 
 > - Logo's evaluation model is natural-language oriented facing linear imperative sentences that symbolically express well-defined actions.
 > - Lisp's evaluation model is algebra oriented (recursion theorem, lambda calculus) facing explicitly defined relations in trees.
+

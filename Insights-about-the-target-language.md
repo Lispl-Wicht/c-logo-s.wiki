@@ -6,29 +6,33 @@
 - structural (delimiters)
 - relational (infix)
 
-These must be resolved during parsing:
+These systems are independent but coexist in a single Logo instruction.
+
+They must be resolved during parsing:
 
 **Procedural:**
 ```logo
 print sum 1 2
 ```
 
+**Structural:**
+```logo
+show (map "sum [1 2] [30 40] [500 600])
+
 **Relational:**
 ```logo
 print sum 1 2 + difference 4 3 * quotient 5 6
 ```
+Here, prefix procedures and infix operators coexist in a single linear sentence.
 
-**Structural:**
-```logo
-show (map "sum [1 2] [30 40] [500 600])
 ```
 
 # Insight 2: Logo and Lisp are different
 
 Both are symbolic, but in a sense with reversed pedagogical direction.
 
-> - In Logo, meaning flows from *action to structure.*
-> - In Lisp, meaning flows from *structure to effect.*
+> - In Logo, meaning flows from *action (command) to structure.*
+> - In Lisp, meaning flows from *structure (form) to effect.*
 
 ---
 
@@ -36,20 +40,20 @@ Both are symbolic, but in a sense with reversed pedagogical direction.
 
 **In principle (special cases excluded):** 
 
-A typical Logo line starts with a **command** that ideally is named as a **verb**. And this verb sets the stage for the **nouns** that are the **operations**. 
+A typical Logo line starts with a **command** that ideally is named as a **verb**. And this verb sets the stage for the **nouns**, which are **operations** producing values. 
 
 This clearly separates concerns among the two kinds of Logo **procedures**:
 - *Commands* have an effect, like *showing* a value.
 - *Operations* produce output values from their input values.
 
-Actually, there could be a third kind "*emitters*" for *nullary procedures*, i.e. procedures that take no arguments but output a value anyway, without operating on input values. Such procedures can only stand at the end of a Logo line, because otherwise they would interrupt the accumulation.
+Actually, there could be a third kind "*emitters*" for *nullary procedures*, i.e. procedures that take no arguments but output a value anyway, without operating on input values (e.g. ```pos``` that outputs the turtle's current position). Such procedures can only stand at the end of a Logo line, because otherwise they would interrupt the accumulation.
 
 An **expression** is a complete operation call:
 ```logo
 sum 2 3
 ```
 
-A Logo line is a **complete instruction** if a command (verb) precedes the expressions consisting of operations (nouns) and their arguments (maybe: *particles*). Thus Logo instructions form imperative sentence, e.g. 
+A Logo line is a **complete instruction** if a command (verb) precedes the expressions consisting of operations (nouns) and their arguments (maybe: *particles*). Thus Logo instructions form imperative sentences, e.g. 
 ```logo
 print sum 2 3
 ```
@@ -61,7 +65,7 @@ The syntax of these sentences is positional: A word in a sentence is either a pr
 
 These sentences are further structured through delimiters as punctuation marks.
 
-- **Parentheses** associate groups within a sentence in which a procedure's default arity is suspended.
+- **Parentheses** group parts of a sentence, temporarily suspending a procedure’s default arity.
   ```logo
   (print sum 2 3 4)
   ```
@@ -99,7 +103,7 @@ A Lisp form is either an Atom:
 - **Symbol**: ```'foo```
 - **Number**: ```3/2```
 
-Or a Lisp form is at least one **cons cell** (an ordered pair of pointers) that are combined as links to form **singly-linked lists** of arbitrary complexity which are especially suitable as lineary representation of a tree structure:
+Or a Lisp form is at least one **cons cell** (an ordered pair of pointers) that are combined as links to form **singly-linked lists** of arbitrary complexity which are especially suitable as linear representation of a tree structure:
 ```common-lisp
 (print (+ (+ 1 2) 
           (* (- 4 3)
@@ -112,19 +116,25 @@ Such list representation can either be used in **evaluation mode**, as above. Or
            (* (- 4 3)
               (/ 5 6))))
 ```
-
-Because any list is a S-expression, any list returns at least one value (if not explicitly suppressed). 
-
-The list in evaluation mode returns ```23/6```. The quoted list returns itself in data mode:
+The quoted list returns itself in data mode:
 ```common-lisp
 (print (+ (+ 1 2) 
           (* (- 4 3)
              (/ 5 6))))
 ```
 
+Because any list is a S-expression, any list returns at least one value (if not explicitly suppressed). And these values don't need to be channeled through an action. So, this is already sufficient to yield a value:
+```common-lisp
+(+ (+ 1 2) 
+   (* (- 4 3)
+      (/ 5 6))))
+```
+
+In evaluation mode, this form returns ```23/6``` while, as input to ```print``` the value is shown on the screen **and** it is returned. 
+
 This determines a syntactical structure in Lisp, where parentheses delimit expressions and make the relations of combined processes explicitly visible through their tree structure. The evaluation model is based on algebraic conceptions (recursion theorem, lambda calculus).
 
 ## Conclusion
 
-> - Logo's evaluation model is natural-language oriented facing lineary imperative sentences that symbolically express well-defined actions.
+> - Logo's evaluation model is natural-language oriented facing linear imperative sentences that symbolically express well-defined actions.
 > - Lisp's evaluation model is algebra oriented (recursion theorem, lambda calculus) facing explicitly defined relations in trees.

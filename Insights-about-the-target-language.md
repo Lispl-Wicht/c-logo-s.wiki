@@ -24,9 +24,11 @@ show (map "sum [1 2] [30 40] [500 600])
 ```logo
 print sum 1 2 + difference 4 3 * quotient 5 6
 ```
-
 Here, prefix procedures and infix operators coexist in a single linear sentence.
 
+This is equivalent to the following prefix form (directly accepted by Berkeley Logo):
+```logo
+print sum sum 1 2 product difference 4 3 quotient 5 6
 ```
 
 # Insight 2: Logo and Lisp are different

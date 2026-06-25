@@ -99,7 +99,7 @@ These sentences are further structured through delimiters as punctuation marks.
   ```
   if left associativity is applied. (**Note:** cLogos allows controlled precedence and associativity experiments.)
 
-**Note:** Logo’s syntax reflects the linguistic insight from valency theory (Tesnière) and case grammar (Fillmore): verbs define actions and determine the number and roles of their participants. Logo procedures act as verbs that set the stage with as "little drama" (Tesniére) or "scenario" (Àgil) for their inputs, which fill semantic roles within an instruction.
+**Note:** Logo’s syntax reflects the linguistic insight from valency theory (Tesnière) and case grammar (Fillmore): verbs define actions and determine the number and roles of their participants. Logo procedures act as verbs that set the stage as "little dramas" (Tesniére) or "scenarios" (Àgil) for their inputs, which fill semantic roles within an instruction.
 
 ## Lisp's syntax
 

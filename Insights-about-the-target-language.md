@@ -47,11 +47,11 @@ This clearly separates concerns among the two kinds of Logo **procedures**:
 
 Actually, there could be a third kind "*emitters*" for *nullary procedures*, i.e. procedures that take no arguments but output a value anyway, without operating on input values (e.g. ```pos``` that outputs the turtle's current position). Such procedures can only stand at the end of a Logo line, because otherwise they would interrupt the accumulation.
 
-An **expression** is a complete operation call:
+An **expression** is a complete operation call that outputs a values:
 ```logo
 sum 2 3
 ```
-or also an atom that yields itself, basically a word:
+It is also an atom that *evaluates to itself*, fundamentally a *word*:
 ```logo
 "foo
 ```

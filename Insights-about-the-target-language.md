@@ -51,6 +51,14 @@ An **expression** is a complete operation call:
 ```logo
 sum 2 3
 ```
+or also an atom that yields itself, basically a word:
+```logo
+"foo
+```
+In Logo, numbers are words too:
+```logo
+5
+```
 
 A Logo line is a **complete instruction** if a command (verb) precedes the expressions consisting of operations (nouns) and their arguments (maybe: *particles*). Thus Logo instructions form imperative sentences, e.g. 
 ```logo

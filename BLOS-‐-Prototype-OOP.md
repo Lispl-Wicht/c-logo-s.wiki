@@ -1,3 +1,5 @@
+*unfinished ...*
+
 # The Berkeley Logo Object System (BLOS) -- implemented without CLOS
 
 > Prototype OOP becomes problematic only when it hides its own lookup graph —

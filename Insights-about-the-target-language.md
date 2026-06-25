@@ -18,11 +18,13 @@ print sum 1 2
 **Structural:**
 ```logo
 show (map "sum [1 2] [30 40] [500 600])
+```
 
 **Relational:**
 ```logo
 print sum 1 2 + difference 4 3 * quotient 5 6
 ```
+
 Here, prefix procedures and infix operators coexist in a single linear sentence.
 
 ```

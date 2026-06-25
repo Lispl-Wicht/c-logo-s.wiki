@@ -51,7 +51,7 @@ An **expression** is a complete operation call that outputs a value:
 ```logo
 sum 2 3
 ```
-It is also an atom that *evaluates to itself*, fundamentally a *word*:
+An expression is also an atom that *evaluates to itself*, fundamentally a *word*:
 ```logo
 "foo
 ```

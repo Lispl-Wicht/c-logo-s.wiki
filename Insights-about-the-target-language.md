@@ -104,7 +104,7 @@ These sentences are further structured through delimiters as punctuation marks.
 
 **Note:** 
 
-Logo’s syntax reflects the linguistic insight from valency theory (Tesnière) and case grammar (Fillmore): verbs define actions and determine the number and roles of their participants. Logo procedures act as verbs that set the stage as "little dramas" (Tesniére) or "scenarios" (Àgil) for their inputs, which fill semantic roles within an instruction.
+Logo’s syntax reflects the linguistic insight from valency theory (Tesnière) and case grammar (Fillmore): verbs define actions and determine the number and roles of their participants. Logo procedures act as verbs that set the stage as "little dramas" (Tesnière) or "scenarios" (Àgil) for their inputs, which fill semantic roles within an instruction.
 
 ## Lisp's syntax
 

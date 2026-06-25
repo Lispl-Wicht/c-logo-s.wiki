@@ -99,7 +99,9 @@ These sentences are further structured through delimiters as punctuation marks.
   ```
   if left associativity is applied. (**Note:** cLogos allows controlled precedence and associativity experiments.)
 
-**Note:** Logo’s syntax reflects the linguistic insight from valency theory (Tesnière) and case grammar (Fillmore): verbs define actions and determine the number and roles of their participants. Logo procedures act as verbs that set the stage as "little dramas" (Tesniére) or "scenarios" (Àgil) for their inputs, which fill semantic roles within an instruction.
+**Note:** 
+
+Logo’s syntax reflects the linguistic insight from valency theory (Tesnière) and case grammar (Fillmore): verbs define actions and determine the number and roles of their participants. Logo procedures act as verbs that set the stage as "little dramas" (Tesniére) or "scenarios" (Àgil) for their inputs, which fill semantic roles within an instruction.
 
 ## Lisp's syntax
 
@@ -140,7 +142,9 @@ In evaluation mode, this form returns ```23/6``` while, as input to ```print``` 
 
 This determines a syntactical structure in Lisp, where parentheses delimit expressions and make the relations of combined processes explicitly visible through their tree structure. 
 
-**Note:** This evaluation model is based on algebraic conceptions (Kleene: recursion theorem, Church: lambda calculus).
+**Note:** 
+
+The evaluation model of Lisp is based on algebraic conceptions (Kleene: recursion theorem, Church: lambda calculus).
 
 ## Conclusion
 

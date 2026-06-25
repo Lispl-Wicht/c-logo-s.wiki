@@ -60,7 +60,7 @@ This makes each Logo instruction appear as strictly functional in style -- a com
 
 But Logo instructions are also sentences which are read in European conventional reading-direction from left to right.
 
-The syntax of these sentences is positional: A word in a sentence is either a procedure then what follows are its inputs according to the procedures arity.
+The syntax of these sentences is positional: A word in a sentence is either a procedure -- or it is a datum that follows a procedure as it input according to the procedure's arity.
 
 These sentences are further structured through delimiters as punctuation marks.
 

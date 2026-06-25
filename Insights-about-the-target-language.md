@@ -64,9 +64,9 @@ The syntax of these sentences is positional: A word in a sentence is either a pr
 
 These sentences are further structured through delimiters as punctuation marks.
 
-- **Parentheses** group parts of a sentence, temporarily suspending a procedure’s default arity.
+- **Parentheses** associate parts of a sentence as groups, temporarily suspending a procedure’s default arity.
   ```logo
-  (print sum 2 3 4)
+  print (sum 2 3 4)
   ```
 - **Square brackets** associate list elements.
   ```logo

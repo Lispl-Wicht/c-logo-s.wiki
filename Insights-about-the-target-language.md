@@ -90,7 +90,7 @@ These sentences are further structured through delimiters as punctuation marks.
   ```
   implies
   ```logo
-  print difference 4 difference 3 2
+  print difference (difference 4 3) 2
   ```
   if left associativity is applied. (**Note:** cLogos allows controlled precedence and associativity experiments.)
 

@@ -727,17 +727,16 @@ Readers and parsers are notorious for producing plausible but wrong structures.
 
 Therefore it is very helpful during development.
 
-Example: 
+> Assertions often encode sentences, not conditions — they document intent.
+
+Examples: 
 ```
 (defun resolve-infix (chunks)
   (dolist (c chunks)
     (assert (not (eq (chunk-kind c) :call))
             () "Infix resolver must not see :CALL chunks")))
-```
 
-> Assertions often encode sentences, not conditions — they document intent.
 
-```
 ;; Phase invariant:
 (assert (every #'chunk-p chunks)
         () "Resolver must only receive CHUNK objects")

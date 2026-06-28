@@ -684,3 +684,69 @@ What changes between safety levels is mainly:
 not whether the compiler performs analysis at all.
 
 > *The compiler is always smart — policy only determines how free it is to act.*
+
+# Insight 6.6: Failures can be localised
+
+> An assertion failure always indicts earlier phases, never the phase in which it appears.
+
+This is about **epistemology of systems**:
+
+- what the system knows
+- where it is allowed to know it
+- how knowledge is validated
+
+> Assertions let the interpreter say "this cannot be wrong here," making errors local, structural, and honest.
+
+So in Common Lisp:
+```
+(assert condition &optional datum &rest arguments)
+```
+means:
+> "I claim this must be true *here*.
+> If it isn't, something upstream violated the contract."
+
+It is **not**:
+
+- error handling
+- recovery
+- user-facing diagnostics
+
+It is:
+
+- *internal truth checking*
+
+---
+
+Readers and parsers are notorious for producing plausible but wrong structures.
+
+[```assert```](https://www.lispworks.com/documentation/HyperSpec/Body/m_assert.htm) prevents:
+
+- silent structural drift
+- accidental phase bleed
+- malformed chunks that look OK but aren’t
+
+Therefore it is very helpful during development.
+
+Example: 
+```
+(defun resolve-infix (chunks)
+  (dolist (c chunks)
+    (assert (not (eq (chunk-kind c) :call))
+            () "Infix resolver must not see :CALL chunks")))
+```
+
+> Assertions often encode sentences, not conditions — they document intent.
+
+```
+;; Phase invariant:
+(assert (every #'chunk-p chunks)
+        () "Resolver must only receive CHUNK objects")
+```
+
+---
+
+## Caveat
+
+> Assertions should not attempt recovery; once triggered, execution should stop.
+
+That keeps them from turning into ad-hoc control flow.

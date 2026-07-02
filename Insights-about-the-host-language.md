@@ -754,74 +754,76 @@ That keeps them from turning into ad-hoc control flow.
 
 # Insight 7: Common Lisp is about choosing where meaning lives
 
-While Lisp folklore often seems to emphasise singly-linked lists and preferring side-effect free programming, during working on a project like c-Logo-s Common Lisp demonstrates that it is about deliberate decisions whether meaning lives in structure, in state, or in transformation.
+Lisp is often presented as a language centered on lists and functional composition. In practice, especially when building systems such as **cLogos**, it becomes clear that *Common Lisp's* central strength is something more general:
 
-Common Lisp provides:
-- explicit state (structs, CLOS, places)
-- explicit identity (objects instead of ephemeral lists)
-- staged design (multiple passes, not single elegant recursion)
+> **Common Lisp allows the programmer to decide where meaning resides: in structure, in state, or in identity.**
 
-beneath the possibility to favour
-- recursion over structure
-- abstraction via higher-order functions
-- elimination of incidental state
-- treating code/data uniformly
+Rather than enforcing a single paradigm, it provides multiple complementary models:
 
-During building c-Logo-s you get to choose:
-- functional purity where it helps reasoning (e.g. transforms over ```chunk``` trees)
-- controlled mutation where it reflects reality (e.g. parser stack, incremental construction)
+- explicit state (mutation, assignment, control flow)
+- explicit identity (objects, CLOS instances, structs)
+- uniform structure (lists, trees, S-expressions)
+- transformational style (higher-order functions, recursion)
+
+This makes it possible to design systems where different concerns are represented in different ways, rather than forcing everything into a single abstraction style.
 
 ---
 
-**As a lesson so far:**
+## Design consequence
 
-1. Representation matters more than elegance
-   - It is **not**: "can I express this as a list transformation?"
-   - It is: **"does my representation preserve the distinctions I need later?"**
-2. State is not an accident — it is structure over time
-   - If I use a stack in a Logo parser, for instance, this is **a temporal model of syntactic commitments** 
-     which is **fundamentally stateful**.
-   - Trying to "purify this away" appears as more effort than gain.
-3. In Common Lisp, the question is not "functional or imperative".
-   - It is: **"where does mutation make the system easier to reason about, and where does it obscure it?"**
+In a system like cLogos, this leads to a practical distinction:
+
+- functional purity is used where transformations dominate (e.g. tree rewriting, chunk processing)
+- stateful design is used where temporal structure matters (e.g. parser stacks, incremental construction)
+
+> **State is not an impurity -- it is a representation of time in the model.**
 
 ---
 
-**Concretely**
+## Three guiding principles
 
-A stack frame implemented with ```defstructs``` like
+1. **Representation matters more than elegance**
+   - The key question is not whether a transformation is "pure", but whether the representation 
+     preserves the distinctions needed later.
+2. **State encodes temporal structure**
+   - A parser stack, for example, is not incidental mutation, but a record of evolving syntactic commitments.
+3. **Choice of model is the real abstraction**
+   - The central question is not "functional or imperative", but:
+     > Where should meaning live so that the system remains understandable?
+
+---
+
+## Example: structured vs unstructured representation
+
+A stack frame defined as a structure:
 ```common-lisp
 (defstruct frame
   (kind nil :type symbol)
   (start-pos 0 :type integer)
   (chunks nil :type (or null list)))
 ```
-- encodes meaning locally
-- interpretation is distributed across objects
-- provides a set of appropriate constructor, accessor and predicate functions as basic interface.
+encodes meaning explicitly:
 
-So:
-```common-lisp
-(push (make-frame :kind kind
-                  :start-pos pos
-                  :chunks nil)
-      stack)
-```
-is self-documenting.
+- fields are named
+- access is structured
+- interpretation is distributed across accessors
 
-In turn, lists:
-- encode everything
-- interpretation is external
-
-So, a stack frame as a list
+Whereas a list-based representation:
 ```common-lisp
 (push (list kind pos chunks) stack)
 ```
-is flexible but semantically opaque:
-- positional fields
-- no guarantees
-- easy to mix meanings accidentally
+is more flexible, but:
+
+- relies on positional interpretation
+- provides no enforced field semantics
+- increases risk of accidental misuse
 
 ---
 
+## Conclusion
 
+Common Lisp does not enforce a single model of meaning.
+
+Instead, it provides *a palette of representational strategies*, and places responsibility on the programmer to decide:
+
+> Where should meaning live: in structure, in state, or in identity?

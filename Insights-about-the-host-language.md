@@ -801,6 +801,11 @@ A stack frame defined as a structure:
   (kind nil :type symbol)
   (start-pos 0 :type integer)
   (chunks nil :type (or null list)))
+
+(push (make-frame :kind kind
+                  :start-pos start-pos
+                  :chunks nil)
+      stack)
 ```
 encodes meaning explicitly:
 
@@ -810,7 +815,8 @@ encodes meaning explicitly:
 
 Whereas a list-based representation:
 ```common-lisp
-(push (list kind pos chunks) stack)
+(push (list kind pos chunks) 
+      stack)
 ```
 is more flexible, but:
 

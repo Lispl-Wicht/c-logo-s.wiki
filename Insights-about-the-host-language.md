@@ -698,7 +698,7 @@ This is about **epistemology of systems**:
 > Assertions let the interpreter say "this cannot be wrong here," making errors local, structural, and honest.
 
 So in Common Lisp:
-```
+```common-lisp
 (assert condition &optional datum &rest arguments)
 ```
 means:
@@ -730,7 +730,7 @@ Therefore it is very helpful during development.
 > Assertions often encode sentences, not conditions — they document intent.
 
 Examples: 
-```
+```common-lisp
 (defun resolve-infix (chunks)
   (dolist (c chunks)
     (assert (not (eq (chunk-kind c) :call))
@@ -749,3 +749,79 @@ Examples:
 > Assertions should not attempt recovery; once triggered, execution should stop.
 
 That keeps them from turning into ad-hoc control flow.
+
+---
+
+# Insight 7: Common Lisp is about choosing where meaning lives
+
+While Lisp folklore often seems to emphasise singly-linked lists and preferring side-effect free programming, during working on a project like c-Logo-s Common Lisp demonstrates that it is about deliberate decisions whether meaning lives in structure, in state, or in transformation.
+
+Common Lisp provides:
+- explicit state (structs, CLOS, places)
+- explicit identity (objects instead of ephemeral lists)
+- staged design (multiple passes, not single elegant recursion)
+
+beneath the possibility to favour
+- recursion over structure
+- abstraction via higher-order functions
+- elimination of incidental state
+- treating code/data uniformly
+
+During building c-Logo-s you get to choose:
+- functional purity where it helps reasoning (e.g. transforms over ```chunk``` trees)
+- controlled mutation where it reflects reality (e.g. parser stack, incremental construction)
+
+---
+
+**As a lesson so far:**
+
+1. Representation matters more than elegance
+   - It is **not**: "can I express this as a list transformation?"
+   - It is: **"does my representation preserve the distinctions I need later?"**
+2. State is not an accident — it is structure over time
+   - If I use a stack in a Logo parser, for instance, this is **a temporal model of syntactic commitments** 
+     which is **fundamentally stateful**.
+   - Trying to "purify this away" appears as more effort than gain.
+3. In Common Lisp, the question is not "functional or imperative".
+   - It is: **"where does mutation make the system easier to reason about, and where does it obscure it?"**
+
+---
+
+**Concretely**
+
+A stack frame implemented with ```defstructs``` like
+```common-lisp
+(defstruct frame
+  (kind nil :type symbol)
+  (start-pos 0 :type integer)
+  (chunks nil :type (or null list)))
+```
+- encodes meaning locally
+- interpretation is distributed across objects
+- provides a set of appropriate constructor, accessor and predicate functions as basic interface.
+
+So:
+```common-lisp
+(push (make-frame :kind kind
+                  :start-pos pos
+                  :chunks nil)
+      stack)
+```
+is self-documenting.
+
+In turn, lists:
+- encode everything
+- interpretation is external
+
+So, a stack frame as a list
+```common-lisp
+(push (list kind pos chunks) stack)
+```
+is flexible but semantically opaque:
+- positional fields
+- no guarantees
+- easy to mix meanings accidentally
+
+---
+
+

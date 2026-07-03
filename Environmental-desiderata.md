@@ -8,7 +8,7 @@ The [Normalized Syntactic Form (NSF)](NSF-%E2%80%90-a-pedagogical-representation
 
 > NSF + subsequent passes form a semantic trace, not just a compiler pipeline.
 
-Each stage may potentially answers a different pedagogical question:
+Each stage may potentially answer a different pedagogical question:
 
 | **Stage**                  | What it reveals about the learner     |
 |----------------------------|---------------------------------------|

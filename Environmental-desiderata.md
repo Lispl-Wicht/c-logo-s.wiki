@@ -125,3 +125,28 @@ Analytics store
  ↓
 lisp-stat / notebooks / visualisation
 ```
+
+---
+
+**Crucially:**
+
+- the language runtime stays pure
+- analytics is an observer, not a driver
+
+So contaminating semantics can be avoided.
+
+---
+
+## Ratio
+
+Logo is about:
+
+- thinking in procedures
+- understanding flow
+- composing actions
+
+The system can reveal:
+
+- when learners think "functionally"
+- when they think "imperatively"
+- when they confuse sequencing with nesting

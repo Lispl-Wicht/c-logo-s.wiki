@@ -33,7 +33,7 @@ This collapses:
 
 For education, this is extremely problematic, because it removes responsibility and understanding.
 
-Agency confusion externalizes blame and suppresses learning. The goal is not to police language, but to restore distinctions that make thinking possible.
+Agency confusion externalises blame and suppresses learning. The goal is not to police language, but to restore distinctions that make thinking possible.
 
 ---
 
@@ -174,7 +174,7 @@ Includes:
 
 These are:
 
-- machine-recognizable
+- machine-recognisable
 - spec-defined
 - detected *before* or *at invocation*
 - non-negotiable violations of form
@@ -331,7 +331,7 @@ Often surfaced as:
 Example:
 ```common-lisp
 (defmethod foo ((x t)) ...)
-;; style-warning: method specialization too general
+;; style-warning: method specialisation too general
 ```
 
 These are:

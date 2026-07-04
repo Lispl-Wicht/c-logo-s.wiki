@@ -56,7 +56,7 @@ The metaphor was:
 - **they leave indirect traces**
 - **they may disappear when observed**
 
-This metaphor maps perfectly to *logic errors* and emergent behavior — not just hardware faults.
+This metaphor maps perfectly to *logic errors* and emergent behaviour — not just hardware faults.
 
 So historically, **"bug" was always blurred**, even before software existed.
 
@@ -72,8 +72,8 @@ A *bug* is:
 
 Here:
 
-- unexpected behavior = bug only if it violates a formal or informal spec
-- if behavior is “surprising but correct”, it’s not a bug
+- unexpected behaviour = bug only if it violates a formal or informal spec
+- if behaviour is “surprising but correct”, it’s not a bug
 
 This tradition dominates:
 
@@ -123,7 +123,7 @@ Leaving the appropriate notion of CT undecided here, still it is necessary as we
 
 However, the term "bug" is overloaded, because:
 
-> “Unexpected behavior” is not a single phenomenon.
+> "Unexpected behaviour" is not a single phenomenon.
 
 Calling everything a bug collapses distinctions between:
 
@@ -148,7 +148,7 @@ Such a taxonomy should be historically faithful but *recover lost distinctions* 
 
 Not bugs at all.
 
-- intended behavior
+- intended behaviour
 - system limitation
 - performance artefacts
 - external constraints
@@ -239,7 +239,7 @@ Properties:
 
 - no error messages
 - no exceptions
-- behavior is surprising
+- behaviour is surprising
 - reveals a misconception
 
 > Nothing is wrong in a narrower sense but *something is learned*.

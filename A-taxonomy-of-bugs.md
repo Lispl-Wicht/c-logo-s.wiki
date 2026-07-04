@@ -100,7 +100,7 @@ This is the tradition most programmers might actually operate in.
 
 ---
 
-### 3. Constructionist / Papert tradition
+### 3. Constructionist / Papert tradition (mathematics education)
 
 A *bug* is:
 

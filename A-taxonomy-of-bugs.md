@@ -176,10 +176,8 @@ These are:
 - machine-recognisable
 - spec-defined
 - detected *before* or *at invocation*
-- non-negotiable violations of form
 
-
-> Level-1 bugs are violations of form.
+> Level-1 bugs are non-negotiable violations of form.
 
 [**Common Lisp manifestations:**](Insights-about-the-host-language#system-loading-via-asdf)
 

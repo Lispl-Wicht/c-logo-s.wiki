@@ -77,7 +77,7 @@ Everything is still a **flat sequence** inside lines.
 
 ### 4.2 Disambiguation invariant
 
-All syntactic ambiguities that are resolvable *without semmantic knowledge*
+All syntactic ambiguities that are resolvable *without semantic knowledge*
 **must already be resolved**.
 
 This includes:

@@ -396,7 +396,7 @@ Berkeley Logo's canonical list of Logo error messages demonstrates this:
 | ```28``` | ```Couldn’t initialize graphics```                             | Level-0 / system      | 
 | ```29``` | ```Macro returned value instead of a list```                   | Level-2 / Level-3     |
 | ```30``` | ```You don’t say what to do with <value>```                    | Level-3               |
-| ```31``` | ```Can only use STOP or OUTPUT inside a procedure``            | Level-1               |
+| ```31``` | ```Can only use STOP or OUTPUT inside a procedure```           | Level-1               |
 | ```32``` | ```APPLY doesn’t like <badthing> as input```                   | Level-2               |
 | ```33``` | ```END inside multi-line instruction```                        | Level-1               |
 | ```34``` | ```Really out of memory``` (can’t be caught)                   | Level-0 / system      |

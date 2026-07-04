@@ -114,6 +114,11 @@ Papert’s key move was reframing:
 
 In [*Mindstorms*](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf) (see pp. 22-23, 60-62, 79-93), a bug is **neither moral nor technical** -- it is epistemic.
 
+> **Note:** Papert did not introduce the idea that errors can be epistemically meaningful. 
+> Rather, he integrated existing traditions from mathematics education and cognitive 
+> development into a computational setting, where debugging becomes a direct interaction 
+> with the learner’s model of the world.
+
 --- 
 
 # Why a clear taxonomy is crucial in the Computational Thinking (CT) discourse

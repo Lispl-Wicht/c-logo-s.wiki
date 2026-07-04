@@ -268,7 +268,7 @@ Pedagogical stance: *The learner, not the machine, must notice the mismatch.*
 
 ---
 
-### Side note: Bug vs. Kludge (/kluːdʒ/) -- orthogonal concepts
+### Side note: Level-3 Bug vs. Kludge (/kluːdʒ/) -- orthogonal concepts
 
 A word that circulated orally in U.S. engineering and electronics slang during the 1940s-50s before written down:
 > A kludge is an awkward, improvised, inelegant but effective solution.

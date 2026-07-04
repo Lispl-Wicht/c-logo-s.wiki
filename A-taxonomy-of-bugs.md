@@ -33,7 +33,7 @@ This collapses:
 
 For education, this is extremely problematic, because it removes responsibility and understanding.
 
-> Agency confusion externalizes blame and suppresses learning.
+Agency confusion externalizes blame and suppresses learning. The goal is not to police language, but to restore distinctions that make thinking possible.
 
 ---
 
@@ -265,6 +265,43 @@ This is where:
   - REPL experimentation
 
 Pedagogical stance: *The learner, not the machine, must notice the mismatch.*
+
+---
+
+### Side note: Bug vs. Kludge (/kluːdʒ/) -- orthogonal concepts
+
+A word that circulated orally in U.S. engineering and electronics slang during the 1940s-50s before written down:
+> A kludge is an awkward, improvised, inelegant but effective solution.
+
+A kludge feels:
+- clever and
+- clumsy
+
+So maybe it stems from Yiddish/German roots: *klug* = *clever* / *klotz* = *clump*
+
+A kludge is a solution that **functions correctly** but whose structure is **driven by contingency rather than understanding.**
+It is therefore not a language failure, but **a design choice under pressure.**
+
+**Important distinctions:**
+
+- Bugs can be fixed without changing design
+- Kludges are design debt
+- Removing a kludge often requires re-thinking, not patching
+
+A system may be:
+
+- buggy but elegant
+- correct but kludged
+- both
+- neither
+
+Kludges often originate when:
+
+- Level-3 bugs are silenced rather than resolved
+- constraints force premature commitment
+- local fixes accumulate without revisiting representation
+
+> In Papert’s sense, a kludge reflects unrepaired thinking, not merely incorrect thinking.
 
 ---
 

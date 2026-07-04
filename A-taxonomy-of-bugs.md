@@ -74,7 +74,7 @@ A *bug* is:
 Here:
 
 - unexpected behaviour = bug only if it violates a formal or informal spec
-- if behaviour is “surprising but correct”, it’s not a bug
+- if behaviour is "surprising but correct", it’s not a bug
 
 This tradition dominates:
 

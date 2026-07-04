@@ -406,6 +406,6 @@ Berkeley Logo's canonical list of Logo error messages demonstrates this:
 | ```38``` | ```Can’t use OUTPUT or STOP inside RUNRESULT```                | Level-1               |
 | ```39``` | ```Assuming you meant ’FD 100’, not FD100``` (or similar)      | Level-4               |
 | ```40``` | ```I can’t open file <filename>```                             | Level-2               |
-| ```41``` | ```File <filename> already open``                              | Level-4               |
+| ```41``` | ```File <filename> already open```                             | Level-4               |
 | ```42``` | ```File <filename> not open```                                 | Level-2               |
 | ```43``` | ```Runlist [<expr> <expr>] has more than one expression.```    | Level-1               |

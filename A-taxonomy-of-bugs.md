@@ -182,7 +182,7 @@ These are:
 
 > Level-1 bugs are violations of form.
 
-**Common Lisp manifestations:**
+[**Common Lisp manifestations:**](Insights-about-the-host-language#system-loading-via-asdf)
 
 - ```reader-error```
 - ```program-error```
@@ -324,8 +324,8 @@ These are often:
 **Common Lisp alignment:**
 
 Often surfaced as:
-- ```warning```
-- ```style-warning```
+- [```warning```](Insights-about-the-host-language#system-loading-via-asdf)
+- [```style-warning```](Insights-about-the-host-language#system-loading-via-asdf)
 - ```custom non-error conditions```
 
 Example:

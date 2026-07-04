@@ -83,7 +83,7 @@ This tradition dominates:
 
 ---
 
-## 2. Programming practice tradition
+### 2. Programming practice tradition
 
 A *bug* is:
 
@@ -99,7 +99,7 @@ This is the tradition most programmers might actually operate in.
 
 ---
 
-## 3. Constructionist / Papert tradition
+### 3. Constructionist / Papert tradition
 
 A *bug* is:
 

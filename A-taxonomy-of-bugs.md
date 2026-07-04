@@ -1,4 +1,4 @@
-# Current situation of the term "bug"
+# Current situation of the term "bug" (4 July 2026)
 
 The meaning of "bug" is perfectly blurred today: Particularly less-informed "gaming influencer" assume a graphical application as "bugging" if the animated graphics are lagging. And this assumption may even lead to the conclusion, if something "bugs" it is most likely "hacked".
 
@@ -32,6 +32,8 @@ This collapses:
 - malice
 
 For education, this is extremely problematic, because it removes responsibility and understanding.
+
+> Agency confusion externalizes blame and suppresses learning.
 
 ---
 
@@ -113,5 +115,261 @@ In [*Mindstorms*](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.p
 
 --- 
 
-# Why a clear taxonomy is crucial in the Computational Thinking discourse
+# Why a clear taxonomy is crucial in the Computational Thinking (CT) discourse
 
+CT has become a curricular shorthand as "analytical approach" mainly based on [Brennan and Resnick's](https://scratched.gse.harvard.edu/ct/files/AERA2012.pdf) focus on certain skills, such as *testing and debugging* ([Sun et. al. 2024](https://doi.org/10.1177/07356331241227793)).
+
+Leaving the appropriate notion of CT undecided here, still it is necessary as well for an analytical approach as for curricular decision making to have a clear notion of *bugs* to guarantee the identified core skill  of *debugging* as analysable and teachable.
+
+However, the term "bug" is overloaded, because:
+
+> “Unexpected behavior” is not a single phenomenon.
+
+Calling everything a bug collapses distinctions between:
+
+- syntax
+- semantics
+- intention
+- expectation
+- environment
+- pedagogy
+
+This may be unproblematic for seasoned engineers, but not so for learning contexts.
+
+---
+
+Such a taxonomy should be historically faithful but *recover lost distinctions* and make them usable again.
+
+---
+
+# Level-n bug taxonomy
+
+## Level-0: Non-bugs
+
+Not bugs at all.
+
+- intended behavior
+- system limitation
+- performance artifacts
+- external constraints
+
+**Common Lisp alignment:**
+
+- No condition at all
+- Or possibly style-warning (optional, advisory)
+
+Pedagogical stance: *explain, don’t debug* or: *"This is how the system works."*
+
+---
+
+## Level-1 bugs: Formal bugs
+
+> Violations detectable without running the program
+
+Includes:
+
+- syntax errors
+- arity mismatches
+- static semantic violations
+
+These are:
+
+- machine-recognizable
+- spec-defined
+- detected *before* or *at invocation*
+- non-negotiable violations of form
+
+
+> Level-1 bugs are violations of form.
+
+**Common Lisp manifestations:**
+
+- ```reader-error```
+- ```program-error```
+- ```compile-time error```
+- ```simple-error``` (sometimes)
+
+Example:
+
+```common-lisp
+(cons 'a)
+;; invalid number of arguments: 1
+```
+
+Engineering stance: *fix before thinking further*
+
+Pedagogical stance: *Rule learning, grammar, surface structure*
+
+---
+
+## Level-2 bugs: Runtime bugs
+
+> Failures during execution
+
+Includes:
+
+- division by zero
+- wrong type at runtime
+- unhandled conditions
+
+> Level-2 bugs are violations of execution.
+
+**Canonical Common Lisp conditions:**
+- ```type-error```
+- ```division-by-zero```
+- ```unbound-variable```
+- ```file-error```
+- ```cell-error```
+
+Key point: *These are **recoverable by design**.*
+
+The debugger offers **restarts**, not just a *stack trace*.
+
+Engineering stance: *handle or redesign*
+
+Pedagogical stance: *"Your model of execution was incomplete."*
+
+---
+
+## Level-3 bugs: Epistemic bugs ("Papert's bugs")
+
+> The program is correct, but the mental model is not.
+
+Properties:
+
+- no error messages
+- no exceptions
+- behavior is surprising
+- reveals a misconception
+
+> Nothing is wrong in a narrower sense but *something is learned*.
+
+This is where:
+
+- debugging = thinking
+- running the program = probing the ideas
+
+> The most important bugs are the ones the computer cannot detect.
+
+**In Common Lisp:**
+
+- these bugs manifest as **values**
+- intentionally **no conditions**
+  - the system cannot know the programmer’s intent
+  - the semantics are correct
+  - raising a condition would be lying
+- debugging uses:
+  - ```trace```
+  - ```step```
+  - ```inspection```
+  - REPL experimentation
+
+Pedagogical stance: *The learner, not the machine, must notice the mismatch.*
+
+---
+
+## Level-4 bugs: Pragmatic / interaction bugs
+
+> Mismatch between user expectation and system design
+
+Includes:
+
+- evaluation order surprises
+- precedence misunderstandings
+- scope confusions
+- interaction design flaws
+
+These are often:
+
+- not fixable by "correct code"
+- solvable by better explanation or tooling
+
+**Common Lisp alignment:**
+
+Often surfaced as:
+- ```warning```
+- ```style-warning```
+- ```custom non-error conditions```
+
+Example:
+```common-lisp
+(defmethod foo ((x t)) ...)
+;; style-warning: method specialization too general
+```
+
+These are:
+
+- not wrong
+- but suspicious
+- socially negotiated between programmer and system
+
+Pedagogical stance: *meta-reflection* or: *"This works -- but are you sure this is what you mean?”*
+
+---
+
+# Logo's error processing
+
+Logo's error processing is designed to recast many Level-1 and Level-2 situations into Level-3 learning opportunities. This is because Logo’s error system is **asymmetric by design**:
+
+| **System**  | **Default response to error**               |
+|-------------|---------------------------------------------| 
+| Common Lisp | Invoke debugger, expose control             |
+| Logo        | Explain intention mismatch, resume dialogue |
+
+Thus:
+
+- Some errors that would be Level-2 in CL are presented as Level-3 in Logo.
+- Warnings are linguistically softened into suggestions (“Assuming you meant…”).
+
+This is not a weakness -- it is *didactic intent*.
+
+Berkeley Logo's canonical list of Logo error messages demonstrates this:
+
+[Reference manual, pp. 93-94](https://people.eecs.berkeley.edu/~bh/downloads/ucblogo.pdf) plus Level-n bug column (dicussable):
+
+| **Code** | **Message**                                                    | **Level-n bug**       |
+|----------|----------------------------------------------------------------|-----------------------|
+| ```0```  | ```Fatal internal error``` (can't be caught)                   | Level-0 / system      |
+| ```1```  | ```Out of memory```                                            | Level-2               |
+| ```2```  | ```Stack overflow```                                           | Level-2               |
+| ```3```  | ```Turtle out of bounds```                                     | Level-3               |                      
+| ```4```  | ```<proc> doesn’t like datum as input``` (not recoverable)     | Level-2               |
+| ```5```  | ```<proc> didn’t output to <proc>```                           | Level-3               |
+| ```6```  | ```Not enough inputs to <proc>```                              | Level-1               |
+| ```7```  | ```<proc> doesn’t like datum as input``` (recoverable)         | Level-2               |
+| ```8```  | ```Too much inside ()’s```                                     | Level-1               |
+| ```9```  | ```You don’t say what to do with <datum>```                    | Level-3               |
+| ```10``` | ```')' not found```                                            | Level-1               |
+| ```11``` | ```<var> has no value```                                       | Level-3               |
+| ```12``` | ```Unexpected ')'```                                           | Level-1               |
+| ```13``` | ```I don’t know how to <proc>``` (recoverable)                 | Level-3               |
+| ```14``` | ```Can’t find catch tag for <throwtag>```                      | Level-2               |
+| ```15``` | ```<proc> is already defined```                                | Level-4               |
+| ```16``` | ```Stopped```                                                  | Level-4               |
+| ```17``` | ```Already dribbling```                                        | Level-4               |
+| ```18``` | ```File system error```                                        | Level-0 / system      |
+| ```19``` | ```Assuming you mean IFELSE, not IF``` (warning only)          | Level-4               |
+| ```20``` | ```<var> shadowed by local in procedure call``` (warning only) | Level-4               |
+| ```21``` | ```Throw "Error```                                             | Level-3 (intentional) |
+| ```22``` | ```<proc> is a primitive```                                    | Level-4               |
+| ```23``` | ```Can’t use TO inside a procedure```                          | Level-1 / Level-4     |
+| ```24``` | ```I don’t know how to <proc>``` (not recoverable)             | Level-2               |
+| ```25``` | ```IFTRUE/IFFALSE without TEST```                              | Level-3               |
+| ```26``` | ```Unexpected ']'```                                           | Level-1               |
+| ```27``` | ```Unexpected '}'```                                           | Level-1               |
+| ```28``` | ```Couldn’t initialize graphics```                             | Level-0 / system      | 
+| ```29``` | ```Macro returned value instead of a list```                   | Level-2 / Level-3     |
+| ```30``` | ```You don’t say what to do with <value>```                    | Level-3               |
+| ```31``` | ```Can only use STOP or OUTPUT inside a procedure``            | Level-1               |
+| ```32``` | ```APPLY doesn’t like <badthing> as input```                   | Level-2               |
+| ```33``` | ```END inside multi-line instruction```                        | Level-1               |
+| ```34``` | ```Really out of memory``` (can’t be caught)                   | Level-0 / system      |
+| ```35``` | ```user-generated error message (THROW "ERROR message)```      | Level-3 (explicit)    |
+| ```36``` | ```END inside multi-line instruction```                        | Level-1               |
+| ```37``` | ```Bad default expression for optional input: <expr>```        | Level-4               |
+| ```38``` | ```Can’t use OUTPUT or STOP inside RUNRESULT```                | Level-1               |
+| ```39``` | ```Assuming you meant ’FD 100’, not FD100``` (or similar)      | Level-4               |
+| ```40``` | ```I can’t open file <filename>```                             | Level-2               |
+| ```41``` | ```File <filename> already open``                              | Level-4               |
+| ```42``` | ```File <filename> not open```                                 | Level-2               |
+| ```43``` | ```Runlist [<expr> <expr>] has more than one expression.```    | Level-1               |

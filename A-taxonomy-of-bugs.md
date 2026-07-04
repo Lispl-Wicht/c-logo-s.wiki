@@ -117,7 +117,7 @@ In [*Mindstorms*](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.p
 
 # Why a clear taxonomy is crucial in the Computational Thinking (CT) discourse
 
-CT has become a curricular shorthand as "analytical approach" mainly based on [Brennan and Resnick's](https://scratched.gse.harvard.edu/ct/files/AERA2012.pdf) focus on certain skills, such as *testing and debugging* ([Sun et. al. 2024](https://doi.org/10.1177/07356331241227793)).
+CT has become a curricular shorthand as "analytical approach" ([Sun et. al. 2024](https://doi.org/10.1177/07356331241227793)) mainly based on [Brennan and Resnick's](https://scratched.gse.harvard.edu/ct/files/AERA2012.pdf) focus on certain skills, such as *testing and debugging*.
 
 Leaving the appropriate notion of CT undecided here, still it is necessary as well for an analytical approach as for curricular decision making to have a clear notion of *bugs* to guarantee the identified core skill  of *debugging* as analysable and teachable.
 

@@ -33,7 +33,8 @@ This collapses:
 
 For education, this is extremely problematic, because it removes responsibility and understanding.
 
-Agency confusion externalises blame and suppresses learning. The goal is not to police language, but to restore distinctions that make thinking possible.
+Agency confusion externalises blame and suppresses learning. Therefore, here the goal is not to police language, 
+but to restore distinctions that make thinking possible.
 
 ---
 

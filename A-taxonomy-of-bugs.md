@@ -1,6 +1,6 @@
 # Current situation of the term "bug"
 
-The meaning of "bug" is perfectly blurred today: Particularly "gaming influencer" assume a graphical application as "bugging" if the animated graphics are lagging. And this assumption may even lead to the conclusion, if something "bugs" it is most likely "hacked".
+The meaning of "bug" is perfectly blurred today: Particularly less-informed "gaming influencer" assume a graphical application as "bugging" if the animated graphics are lagging. And this assumption may even lead to the conclusion, if something "bugs" it is most likely "hacked".
 
 So there are two degradations of the term observable:
 

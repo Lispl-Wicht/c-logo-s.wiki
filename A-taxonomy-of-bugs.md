@@ -43,7 +43,7 @@ A frequently quoted humorous note of an incident of finding a moth in a [Mark II
 
 > *"actual bug"* only makes sense if *bug* was already metaphorical.
 
-- Thomas Edison (1870s) used *bug* to mean a technical defect or glitch.
+- [Thomas Edison (1870s) used *bug*](https://spectrum.ieee.org/did-you-know-edison-coined-the-term-bug) to mean a technical defect or glitch.
 - Early radio engineers used *bug* for intermittent faults.
 
 The term already meant:

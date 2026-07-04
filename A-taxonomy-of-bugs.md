@@ -57,3 +57,61 @@ The metaphor was:
 This metaphor maps perfectly to *logic errors* and emergent behavior — not just hardware faults.
 
 So historically, **"bug" was always blurred**, even before software existed.
+
+---
+
+## Three dominant terminological traditions
+
+### 1. Engineering / Systems tradition
+
+A *bug* is:
+
+> a deviation from the specification
+
+Here:
+
+- unexpected behavior = bug only if it violates a formal or informal spec
+- if behavior is “surprising but correct”, it’s not a bug
+
+This tradition dominates:
+
+- compilers
+- operating systems
+- standards-driven languages (C, Java, Common Lisp spec)
+
+---
+
+## 2. Programming practice tradition
+
+A *bug* is:
+
+> something that makes the program not do what the programmer intended
+
+Here:
+
+- intention matters
+- "it runs but does the wrong thing" is definitely a bug
+- this includes logic errors, algorithmic mistakes, wrong assumptions
+
+This is the tradition most programmers might actually operate in.
+
+---
+
+## 3. Constructionist / Papert tradition
+
+A *bug* is:
+
+> a productive misunderstanding revealed by execution
+
+Papert’s key move was reframing:
+
+- bugs are not failures
+- they are artifacts of thinking
+- they are opportunities to inspect one’s mental model
+
+In [*Mindstorms*](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf) (see pp. 22-23, 60-62, 79-93), a bug is **neither moral nor technical** -- it is epistemic.
+
+--- 
+
+# Why a clear taxonomy is crucial in the Computational Thinking discourse
+

@@ -117,15 +117,14 @@ In [*Mindstorms*](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.p
 
 # Why a clear taxonomy is crucial in the Computational Thinking (CT) discourse
 
-CT has become a curricular shorthand as "analytical approach" ([Sun et. al. 2024](https://doi.org/10.1177/07356331241227793)) mainly based on [Brennan and Resnick's](https://scratched.gse.harvard.edu/ct/files/AERA2012.pdf) focus on certain skills, such as *testing and debugging*.
+CT is often used as a curricular shorthand for an “analytical approach” to problem solving, drawing on work such as Brennan and Resnick’s framework, which emphasises practices like *testing and debugging* ([Sun et. al. 2024](https://doi.org/10.1177/07356331241227793); [Brennan & Resnick 2012](https://scratched.gse.harvard.edu/ct/files/AERA2012.pdf)).
 
-Leaving the appropriate notion of CT undecided here, still it is necessary as well for an analytical approach as for curricular decision making to have a clear notion of *bugs* to guarantee the identified core skill  of *debugging* as analysable and teachable.
+For both analytical work and curriculum design, however, a precise notion of what counts as a bug is essential. Without it, the core skill of debugging cannot be cleanly defined, taught, or assessed.
 
-However, the term "bug" is overloaded, because:
-
+The difficulty is that the term “bug” is highly overloaded.
 > "Unexpected behaviour" is not a single phenomenon.
 
-Calling everything a bug collapses distinctions between:
+In practice, calling everything a bug collapses important distinctions between:
 
 - syntax
 - semantics
@@ -134,11 +133,11 @@ Calling everything a bug collapses distinctions between:
 - environment
 - pedagogy
 
-This may be unproblematic for seasoned engineers, but not so for learning contexts.
+This collapse is often harmless for experienced practitioners, but it becomes a serious obstacle in learning contexts, where these distinctions are exactly what needs to be acquired.
 
 ---
-
-Such a taxonomy should be historically faithful but *recover lost distinctions* and make them usable again.
+A useful taxonomy therefore should be historically grounded, but more importantly it should 
+**recover and operationalise distinctions that are otherwise lost in everyday usage.**
 
 ---
 

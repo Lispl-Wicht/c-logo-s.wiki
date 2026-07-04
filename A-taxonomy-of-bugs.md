@@ -108,7 +108,7 @@ A *bug* is:
 Papert’s key move was reframing:
 
 - bugs are not failures
-- they are artifacts of thinking
+- they are artefacts of thinking
 - they are opportunities to inspect one’s mental model
 
 In [*Mindstorms*](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf) (see pp. 22-23, 60-62, 79-93), a bug is **neither moral nor technical** -- it is epistemic.
@@ -150,7 +150,7 @@ Not bugs at all.
 
 - intended behavior
 - system limitation
-- performance artifacts
+- performance artefacts
 - external constraints
 
 **Common Lisp alignment:**

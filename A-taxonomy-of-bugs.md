@@ -349,7 +349,7 @@ Pedagogical stance: *meta-reflection* or: *"This works -- but are you sure this 
 
 # Logo's error processing
 
-Logo's error processing is designed to recast many Level-1 and Level-2 situations into Level-3 learning opportunities. This is because Logo’s error system is **asymmetric by design**:
+Logo's error processing is designed to recast many [Level-1](https://github.com/Lispl-Wicht/c-logo-s/wiki/A-taxonomy-of-bugs#level-1-bugs-formal-bugs) and [Level-2](https://github.com/Lispl-Wicht/c-logo-s/wiki/A-taxonomy-of-bugs#level-2-bugs-runtime-bugs) situations into [Level-3](https://github.com/Lispl-Wicht/c-logo-s/wiki/A-taxonomy-of-bugs#level-3-bugs-epistemic-bugs-paperts-bugs) learning opportunities. This is because Logo’s error system is **asymmetric by design**:
 
 | **System**  | **Default response to error**               |
 |-------------|---------------------------------------------| 

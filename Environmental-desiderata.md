@@ -64,7 +64,8 @@ This provides:
 
 ### Error classification
 
-Logo's messages ("You don’t say what to do with 11") are diagnostic.
+[Logo's messages](https://github.com/Lispl-Wicht/c-logo-s/wiki/A-taxonomy-of-bugs#logos-error-processing) 
+("You don’t say what to do with 11") are diagnostic.
 
 Each one maps to a misconception:
 

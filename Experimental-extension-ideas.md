@@ -42,7 +42,8 @@ The assignment operator ```←``` emphasises a physical L-value/R-value notion b
 highlighting the assignment direction instead of suggesting equivalence of both
 values with a ```=``` or a purely mathematical definition context with
 ```:=```. It provides an unequivocal use of the equal sign and connects with
-formal CS notation, used e.g. by Donald Knuth. 
+formal CS notation, used e.g. by Donald Knuth (also adopted in [R](https://www.r-project.org/) 
+as ```<-```). 
 
 **Note:** The assignment operator or ```make``` operator is *not* part of the infix operator 
 machinery. Therefore it is not considered an infix operator in cLogos terminology. 

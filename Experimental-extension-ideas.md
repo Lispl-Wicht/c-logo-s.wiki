@@ -31,7 +31,7 @@ The infix operators
 - ```<``` and ```>```  for ```lessp``` and ```greaterp```,
 - ```<=``` or ```≤``` for ```lessequalp```, 
 - ```>=```, ```≥```  for ```greaterequalp```,
-- and ```←``` for ```make```
+- ~~and ```←``` for ```make```~~
 
 constitute an exception to Logo's regular prefix notation.
 
@@ -42,16 +42,22 @@ The assignment operator ```←``` emphasises a physical L-value/R-value notion b
 highlighting the assignment direction instead of suggesting equivalence of both
 values with a ```=``` or a purely mathematical definition context with
 ```:=```. It provides an unequivocal use of the equal sign and connects with
-formal CS notation, used e.g. by Donald Knuth.
+formal CS notation, used e.g. by Donald Knuth. 
 
-However, infix operators in Logo are directives that are syntactic sugar over
-procedures.  Logo's regular prefixed syntax lets instructions be read nearly as
-natural language sentences. This is the priority. 
+**Note:** The assignment operator or ```make``` operator is *not* part of the infix operator 
+machinery. Therefore it is not considered an infix operator in cLogos terminology. 
+It is syntactic sugar sui generis that is resolved earlier in the reader pipeline to 
+the regular prefixed ```make``` call.
+
+However, **infix operators** in Logo are directives (realised through defstructures) that are 
+syntactic sugar over arithmetic procedures.  Logo's regular prefixed syntax lets instructions 
+be read nearly as natural language sentences. This is the priority. 
 
 Infix operators introduce a relational perspective which is represented in a
 highly condensed symbolised form and cannot be read as an action unfolding in
 time. Therefore, the flow of reading is interrupted through the integration of a
-different semiotic register in Duval's sense.
+different semiotic register in 
+[Duval's sense](https://link.springer.com/article/10.1007/s10649-006-0400-z).
 
 To justify the use of infix operators beyond the connection to conventional math
 class customs and honour Logo's primary representation style at the same time,
@@ -120,7 +126,7 @@ overshadow the stable operators in the core of the language.
 > "The assignment operator does not compute values; it assigns values to
 >  variables and cannot be redefined.” 
 > But still, the error messages is:
-> "set.infix.weight/set.infix.assoc doesn't like ← as input."
+> ```set.infix.weight/set.infix.assoc doesn't like ← as input.```
 
 ## Alternatives for reconciliation
 

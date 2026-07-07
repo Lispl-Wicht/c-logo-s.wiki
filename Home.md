@@ -2,6 +2,10 @@
 
 ## Mission Statement
 
+> We need a theory and practice of programming environments as conceptual instruments, 
+> where different languages and representations serve different cognitive purposes.
+
+As one medium, language and representation on the road to this theory and practice,
 **cLogos** is a faithful, living implementation of **Berkeley Logo** designed to 
 preserve Logo’s pedagogical depth while extending its expressive power for
 contemporary learners and systems. 

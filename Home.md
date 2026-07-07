@@ -5,9 +5,9 @@
 > We need a theory and practice of programming environments as conceptual instruments, 
 > where different languages and representations serve different cognitive purposes.
 
-As one medium, language and representation on the road to this theory and practice,
-**cLogos** is a faithful, living implementation of **Berkeley Logo** designed to 
-preserve Logo’s pedagogical depth while extending its expressive power for
+As one conceptual instrument, language and representation on the road to this theory 
+and practice,  **cLogos** is a faithful, living implementation of **Berkeley Logo** 
+designed to  preserve Logo’s pedagogical depth while extending its expressive power for
 contemporary learners and systems. 
 
 Its mission is to support **thinking with symbols, structures, and actions** --

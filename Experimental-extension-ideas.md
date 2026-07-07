@@ -46,12 +46,12 @@ formal CS notation, used e.g. by Donald Knuth.
 
 **Note:** The assignment operator or ```make``` operator is *not* part of the infix operator 
 machinery. Therefore it is not considered an infix operator in cLogos terminology. 
-It is syntactic sugar sui generis that is resolved earlier in the reader pipeline to 
+It is **syntactic sugar sui generis** that resolves earlier in the reader pipeline into 
 the regular prefixed ```make``` call.
 
-However, **infix operators** in Logo are directives (realised through defstructures) that are 
-syntactic sugar over arithmetic procedures.  Logo's regular prefixed syntax lets instructions 
-be read nearly as natural language sentences. This is the priority. 
+However, **infix operators** in Logo are directives (realised through defstructures in the pipeline) 
+that are  syntactic sugar over arithmetic or logic procedures.  Logo's regular prefixed syntax lets 
+instructions  be read nearly as natural language sentences. This is the priority. 
 
 Infix operators introduce a relational perspective which is represented in a
 highly condensed symbolised form and cannot be read as an action unfolding in

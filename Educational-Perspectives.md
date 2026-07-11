@@ -67,5 +67,5 @@ sociology, and philosophy, however, constructionism (often discussed as social c
 some contexts related to social constructivism) refers to theories investigating how meaning, knowledge, 
 and social reality are constituted through communication and social practices. Although these traditions 
 share an emphasis on construction rather than passive reception, they address different questions and 
-should not be conflated. Therefore, throughout this page, Papert's constructionism is used as a precise 
+should not be conflated. Therefore, throughout this page, *Papert's constructionism* is used as a precise 
 attribution to distinguish this educational theory from other meanings associated with the term.

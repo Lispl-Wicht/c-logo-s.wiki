@@ -1,7 +1,8 @@
 *under development*
 
-Papert's [constructionism](https://dailypapert.com/wp-content/uploads/2021/02/Constructionism-NSF-Proposal.pdf) 
-is one of the most [profound and influential](https://dailypapert.com/wp-content/uploads/2025/06/Stager-Constructionism-2025-paper.pdf) interpretations of Logo. cLogos seeks to preserve the characteristics of Logo that have enabled such interpretations 
+[Papert](https://dailypapert.com/about-seymour-papert/)'s [constructionism](https://dailypapert.com/wp-content/uploads/2021/02/Constructionism-NSF-Proposal.pdf) is one of the 
+most [profound and influential](https://dailypapert.com/wp-content/uploads/2025/06/Stager-Constructionism-2025-paper.pdf) 
+interpretations of Logo. cLogos seeks to preserve the characteristics of Logo that have enabled such interpretations 
 to emerge, without committing the language itself to a single pedagogical framework.
 
 > cLogos is not committed to one educational theory as the lens through which Logo *must* be understood.

@@ -60,7 +60,7 @@ and developed through a *pragmatist perspective* gained in educational practice.
 > use it only to perform activities imposed on them by teachers. We mean that they use it
 > for purposes they experience as their own.
 
-It is worth noting that the term constructionism has acquired different meanings in different disciplines. 
+It is worth noting that the term *constructionism* has acquired different meanings in different disciplines. 
 In educational theory, it is primarily associated with Papert's extension of Piagetian constructivism, 
 emphasising learning through the construction of personally meaningful artefacts. In parts of psychology, 
 sociology, and philosophy, however, constructionism (often discussed as social constructionism, and in 

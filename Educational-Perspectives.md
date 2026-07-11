@@ -13,5 +13,5 @@ to emerge, without committing the language itself to a single pedagogical framew
 > are [specifications](https://github.com/Lispl-Wicht/c-logo-s/blob/development/README.md#design-commitments), 
 > not examples. Likewise, learning theories are lenses, not implementations.
 
-To consider such lenses, this page will be the place to gradually outline such lenses, starting with constructionism 
+To consider such lenses, this page will be the place to gradually outline them, starting with constructionism 
 as the one typically associated with Logo.

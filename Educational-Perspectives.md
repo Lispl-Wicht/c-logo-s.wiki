@@ -13,7 +13,7 @@ to emerge, without committing the language itself to a single pedagogical framew
 > But educational theories are lenses through which Logo *can* be interpreted in complementary ways.
 > Different lenses illuminate different aspects of the language. None of them exhausts it.
 >
-> Or: For cLogos, the relevant textbooks 
+> The same distinction applies here as elsewhere in cLogos: The relevant textbooks 
 > are [specifications](https://github.com/Lispl-Wicht/c-logo-s/blob/development/README.md#design-commitments), 
 > not examples. In turn, learning theories are lenses, not implementations.
 

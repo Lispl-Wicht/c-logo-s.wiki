@@ -8,6 +8,10 @@ to emerge, without committing the language itself to a single pedagogical framew
 > cLogos is not committed to one educational theory as the lens through which Logo *must* be understood.
 > But educational theories are lenses through which Logo *can* be interpreted in complementary ways.
 > Different lenses illuminate different aspects of the language. None of them exhausts it.
+>
+> Or: For cLogos, the relevant textbooks 
+> are [specifications for cLogos](https://github.com/Lispl-Wicht/c-logo-s/blob/development/README.md#design-commitments), 
+> not examples. Likewise, learning theories are lenses, not implementations.
 
 To consider such lenses, this page will be the place to gradually outline such lenses, starting with constructionism 
 as the one typically associated with Logo.

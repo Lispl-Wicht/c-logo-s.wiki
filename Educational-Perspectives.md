@@ -22,7 +22,7 @@ to emerge, without committing the language itself to a single pedagogical framew
 
 This page will gradually outline such lenses, beginning with constructionism as the perspective most commonly associated with Logo.
 
-# Constructionism
+# Papert's Constructionism
 
 From the abstract of Papert's 1986 proposal to the U.S. National Science Foundation 
 "Constructionism: A New Opportunity For Elementary Science Education":
@@ -60,3 +60,11 @@ and developed through a *pragmatist perspective* gained in educational practice.
 > use it only to perform activities imposed on them by teachers. We mean that they use it
 > for purposes they experience as their own.
 
+It is worth noting that the term constructionism has acquired different meanings in different disciplines. 
+In educational theory, it is primarily associated with Papert's extension of Piagetian constructivism, 
+emphasising learning through the construction of personally meaningful artefacts. In parts of psychology, 
+sociology, and philosophy, however, constructionism (often discussed as social constructionism, and in 
+some contexts related to social constructivism) refers to theories investigating how meaning, knowledge, 
+and social reality are constituted through communication and social practices. Although these traditions 
+share an emphasis on construction rather than passive reception, they address different questions and 
+should not be conflated.

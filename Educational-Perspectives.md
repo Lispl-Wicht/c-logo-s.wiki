@@ -1,6 +1,6 @@
 *under development*
 
-[Papert](https://dailypapert.com/about-seymour-papert/)'s [constructionism] is one of the 
+[Papert](https://dailypapert.com/about-seymour-papert/)'s constructionism is one of the 
 most [profound and influential](https://dailypapert.com/wp-content/uploads/2025/06/Stager-Constructionism-2025-paper.pdf) 
 interpretations of Logo. However, constructionism and Logo have distinct histories: 
 Logo predates [constructionism as a named educational theory](https://dailypapert.com/wp-content/uploads/2021/02/Constructionism-NSF-Proposal.pdf), while constructionism became a [central theoretical framework](https://constructionism2025.inf.ethz.ch/) 

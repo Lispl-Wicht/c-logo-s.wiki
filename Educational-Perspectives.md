@@ -35,7 +35,7 @@ From the abstract of Papert's 1986 proposal to the U.S. National Science Foundat
 > experiences as **constructing a meaningful product** (for example, a work of art, a
 > functioning machine, a research report or a computer program.)
 
-Papert's constructionism started as a *theory of science education* based on Piaget inspired developmental constructivism 
+Papert's constructionism started as a *theory of science education* based on Piaget-inspired developmental constructivism 
 and developed through a *pragmatist perspective* gained in educational practice. From the proposal's Section 1.2.4:
 
 > Constructionism is a synthesis of the constructivist theory of developmental

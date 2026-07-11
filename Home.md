@@ -38,5 +38,5 @@ cLogos is not trying to make programming easier; it is trying to make structural
 thinking expressible at the level at which it is already being formed in the
 learner’s mind.
 
-[Charter Text](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown)
+[Charter Text](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown) | 
 [Contribution Guidelines](https://github.com/Lispl-Wicht/c-logo-s/blob/development/CONTRIBUTING.md)

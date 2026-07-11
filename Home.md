@@ -1,9 +1,9 @@
+> We need a theory and practice of programming environments as **conceptual instruments**,
+> where different languages and representations serve different **cognitive purposes**.
+
 # From the cLogos Charter
 
 ## Mission Statement
-
-> We need a theory and practice of programming environments as **conceptual instruments**,
-> where different languages and representations serve different **cognitive purposes**.
 
 As one conceptual instrument, language and representation on the road to this theory 
 and practice,  **cLogos** is a faithful, living implementation of **Berkeley Logo** 
@@ -39,3 +39,4 @@ thinking expressible at the level at which it is already being formed in the
 learner’s mind.
 
 [Charter Text](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown)
+[Contribution Guidelines](https://github.com/Lispl-Wicht/c-logo-s/blob/development/CONTRIBUTING.md)

@@ -10,7 +10,7 @@ to emerge, without committing the language itself to a single pedagogical framew
 > Different lenses illuminate different aspects of the language. None of them exhausts it.
 >
 > Or: For cLogos, the relevant textbooks 
-> are [specifications for cLogos](https://github.com/Lispl-Wicht/c-logo-s/blob/development/README.md#design-commitments), 
+> are [specifications](https://github.com/Lispl-Wicht/c-logo-s/blob/development/README.md#design-commitments), 
 > not examples. Likewise, learning theories are lenses, not implementations.
 
 To consider such lenses, this page will be the place to gradually outline such lenses, starting with constructionism 

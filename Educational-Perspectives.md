@@ -166,7 +166,7 @@ didactic processes, carefully designed tasks, and instructional scaffolding are 
 means of supporting this constructive development.
 
 A [compatible perspective](https://www.verband-sonderpaedagogik.de/wp-content/uploads/2022/04/zfh_1999_471.pdf), 
-drawing on Luhmann's systems theory—which itself owes much to cybernetics—describes the relationship between learner, content, and teacher as an *interactional field* between the *structure of appropriation*, the *structure of the subject matter*, and the *structure of mediation*. Within this view, communication breakdowns may contribute to learning difficulties. Conversely, productive co-constructive communication remains possible.
+drawing on Luhmann's systems theory—which itself owes much to cybernetics—describes the relationship between learner, content, and teacher as an *interactional field* between the *structure of appropriation*, the *structure of the subject matter*, and the *structure of mediation*. Within this view, communication breakdowns may contribute to learning difficulties. Conversely, productive *co-constructive* communication remains possible.
 
 # Cultural-historical (Activity) Theories (Leontiev/Vygotsky/Engeström)
 

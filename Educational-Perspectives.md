@@ -1,5 +1,7 @@
 *under development*
 
+> cLogos intentionally distinguishes between the implementation of Logo and educational theories that help interpret its use.
+
 # Introduction
 
 [Papert](https://dailypapert.com/about-seymour-papert/)'s constructionism is one of the 

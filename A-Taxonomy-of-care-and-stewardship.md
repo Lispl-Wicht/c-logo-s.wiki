@@ -5,7 +5,7 @@
 - **White Tree** → normative cLogos Language Core
   - **Heartwood** → compatibility layer and normative reference
 - **Coloured Trees** → experimental forks/cultivation spaces
-- **Garden** → the wider ecosystem of users, educators, researchers, and developers
+- **Garden** → the wider ecosystem or biotope of users, educators, researchers, and developers
 - **Gardeners/Stewards** → those who cultivate, evaluate, and care for growth
 
 # Caring for the identity of the language

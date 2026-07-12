@@ -146,7 +146,7 @@ through which cognitive structures are continually reorganised in response
 to experience (von Glasersfeld 2014, p.96).
 
 In critical engagement with Piaget and in combination with [cybernetics views](https://cepa.info/fulltexts/1707.pdf), 
-in the 1970s von Glasersfeld comes to the conclusion that learning is solely based on hypotheses about the world that 
+von Glasersfeld publishes his conclusion in 1974 that learning is solely based on hypotheses about the world that 
 we cannot experience immediately. Any individual constructs individual cognitive structures that are locally adjusted during 
 equilibration when the schemata do not match concrete experiences. 
 

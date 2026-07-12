@@ -97,8 +97,6 @@ attribution to distinguish this educational theory from other meanings associate
 
 # *A possible later structure for rearrangement:*
 
-Educational Perspectives
-
 ## Development and cognition
 - Piaget
 - Cognitive load perspectives

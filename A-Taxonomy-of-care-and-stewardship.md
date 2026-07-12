@@ -18,12 +18,12 @@
 - [Charter principles](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown)
 - Caring for exploration
 
-## Coloured Trees
+## [Coloured Trees](https://github.com/Lispl-Wicht/c-logo-s/blob/development/CONTRIBUTING.md#what-is-a-pull-request)
 
-- [experimental extensions](https://github.com/Lispl-Wicht/c-logo-s/blob/development/CONTRIBUTING.md#what-is-a-pull-request)
+- [experimental extensions](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown#7-extension-disciplin)
 - research directions
 - alternative representations
-- [pedagogical experiments](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown#7-extension-disciplin)
+- pedagogical experiments
 - Caring for understanding
 
 ## The Garden

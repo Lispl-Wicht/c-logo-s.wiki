@@ -88,7 +88,7 @@ structures is dependant from the cultural material that surrounds the children (
 He identifies them as "'objects-to-think-with', objects in which there is an 
 intersection of cultural presence, embedded knowledge, and the possibility for
 personal identification", and asks how computational environments could provide 
-new *objects-to-think-with* that reshape what kinds of reasoning become accessible.
+new *objects-to-think-with* that reshape what kinds of reasoning become accessible (p. 11).
 
 Piaget in turn investigated the development of cognitive structures and the conditions 
 under which certain forms of reasoning emerge, and identified distinguishable

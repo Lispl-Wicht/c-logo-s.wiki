@@ -3,7 +3,7 @@
 # Categories 🌳🐢
 
 - **White Tree** → normative cLogos Language Core
-  - **Heartwood** → full Berkeley Logo compatibility
+  - **Heartwood** → compatibility layer and normative reference
 - **Coloured Trees** → experimental forks/cultivation spaces
 - **Garden** → the wider ecosystem of users, educators, researchers, and developers
 - **Gardeners/Stewards** → those who cultivate, evaluate, and care for growth

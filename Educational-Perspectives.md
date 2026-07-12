@@ -24,6 +24,9 @@ to emerge, without committing the language itself to a single pedagogical framew
 
 This page will gradually outline such lenses, beginning with constructionism as the perspective most commonly associated with Logo.
 
+
+*The following is an assemblage of subjects so far, to be rearranged and elaborated later.*
+
 # Papert's Constructionism
 
 From the abstract of Papert's 1986 proposal to the U.S. National Science Foundation 
@@ -72,8 +75,6 @@ share an emphasis on construction rather than passive reception, they address di
 should not be conflated. Therefore, throughout this page, *Papert's constructionism* is used as a precise 
 attribution to distinguish this educational theory from other meanings associated with the term.
 
-*The following is an assemblage of subjects so far, to be reorganised and elaborated later.*
-
 # Cognitive Constructivism (Piaget)
 
 # Cultural-historical (Activity) Theories (Leontiev/Vygotsky/Engeström)
@@ -82,6 +83,42 @@ attribution to distinguish this educational theory from other meanings associate
 
 ### Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)
 
-# Theory of experiential learning (Dewey)
+# Cognitive Load Theory (Sweller/Chandler)
+
+# Experiential learning (Dewey)
+
+# "Help me to help myself" (Montessori)
+
+# Approaches to "Formation" ("Bildung") (Fröbel/Klafki)
+
+# Dialogue, agency, and critical literacy (Freire)
+
+# Creating socially meaningful artefacts supported by teachers (Freinet)
+
+# *A possible later structure for rearrangement:*
+
+## Cognitive perspectives
+- Piaget: cognitive constructivism
+- Cognitive load theory
+
+## Cultural-historical perspectives
+- Vygotsky
+- Leontiev
+- Engeström
+- Shared object of inquiry (Feuser/Wocken/Holzkamp)
+
+## Construction and creation perspectives
+- Papert: constructionism
+- Freinet: productive and social learning
+
+## Bildung perspectives
+- Fröbel
+- Klafki
+
+## Experiential and pragmatic perspectives
+- Dewey
+
+## Critical and emancipatory perspectives
+- Freire
 
 

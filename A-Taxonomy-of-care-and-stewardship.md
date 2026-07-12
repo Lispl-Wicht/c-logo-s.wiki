@@ -39,7 +39,7 @@
 > - **Orange Tree** → Enabling constraint-based visualisation and dependency-driven structure with a (Euclidean) geometry layer.
 
 Coloured trees are cultivation spaces for experimental branches. So, colours do *not* indicate a hierarchy in a sense of 
-*stable*, *testing*, *unstable*. They are just different colors in the garden.
+*stable*, *testing*, *unstable*. They are just different colours in the garden.
 
 Mature branches may be offered as grafts to the White Tree through a Pull Request, where their compatibility with the core is discussed.
 

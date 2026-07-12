@@ -119,7 +119,7 @@ Piaget would have expected that mathematical reasoning could start to develop in
 concrete operational stage. But certain concepts could not be acquired before the age of eleven.
 For Papert, Logo provided new "objects-to-think-with": computational objects that could make 
 abstract ideas manipulable, inspectable, and personally meaningful (p.22) and therefore become 
-accessible at an earlier age and therefore enable earlier transitions.
+accessible at an earlier age enabling earlier transitions.
 
 Piaget's theory is associated with four key factors:
 1. Biological maturation: the prerequisites of sensory and brain development influence the 

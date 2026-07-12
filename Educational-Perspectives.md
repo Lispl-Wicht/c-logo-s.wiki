@@ -76,7 +76,7 @@ attribution to distinguish this educational theory from other meanings associate
 
 # Cognitive Constructivism (Piaget)
 
-# Cultural-historical (Activity) Theories (Leontiev/Vygotsky/Engström)
+# Cultural-historical (Activity) Theories (Leontiev/Vygotsky/Engeström)
 
 ## Inclusive pedagogy
 

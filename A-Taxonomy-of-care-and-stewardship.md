@@ -67,7 +67,8 @@ Exploration may happen freely. Integration requires care.
 
 > **Note:** 
 > The garden metaphor naturally led to the image of trees as living structures within the cLogos ecosystem. 
-> Their cultivation and stewardship recalled Tolkien's Ents and the White Tree of Gondor as literary symbols of continuity and care.
+> Their cultivation and stewardship recalled Tolkien's *Ents* and the *White Tree of Gondor* as literary symbols 
+> of continuity and care.
 >
 > The terms *White Tree* and *Coloured Trees* are therefore used purely as botanical and classificatory metaphors: 
 > the White Tree denotes the normative language core, while Coloured Trees denote spaces for experimental growth. 

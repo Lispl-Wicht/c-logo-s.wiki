@@ -69,3 +69,17 @@ and social reality are constituted through communication and social practices. A
 share an emphasis on construction rather than passive reception, they address different questions and 
 should not be conflated. Therefore, throughout this page, *Papert's constructionism* is used as a precise 
 attribution to distinguish this educational theory from other meanings associated with the term.
+
+*The following is an assemblage of subjects so far, to be reorganised and elaborated later.*
+
+# Cognitive Constructivism (Piaget)
+
+# Cultural-historical Activity Theories (Leontiev/Vygotsky/Engström)
+
+## Inclusive pedagogy
+
+### Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)
+
+# Theory of experiential learning (Dewey)
+
+

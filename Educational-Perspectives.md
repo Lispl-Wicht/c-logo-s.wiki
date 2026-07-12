@@ -22,10 +22,8 @@ to emerge, without committing the language itself to a single pedagogical framew
 > are [specifications](https://github.com/Lispl-Wicht/c-logo-s/blob/development/README.md#design-commitments), 
 > not examples. In turn, learning theories are lenses, not implementations.
 
-This page will gradually outline such lenses, beginning with constructionism as the perspective most commonly associated with Logo.
-
-
-*The following is an assemblage of subjects so far, to be rearranged and elaborated later.*
+This page will gradually outline such lenses, starting from constructionism 
+in Papert's own voice as the perspective most commonly associated with Logo.
 
 # Papert's Constructionism
 
@@ -74,6 +72,8 @@ and social reality are constituted through communication and social practices. A
 share an emphasis on construction rather than passive reception, they address different questions and 
 should not be conflated. Therefore, throughout this page, *Papert's constructionism* is used as a precise 
 attribution to distinguish this educational theory from other meanings associated with the term.
+
+*The following is an assemblage of subjects so far, to be rearranged and elaborated later.*
 
 # Cognitive Constructivism (Piaget)
 

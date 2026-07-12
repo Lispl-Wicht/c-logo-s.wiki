@@ -14,7 +14,7 @@
 
 - cLogos Language Core
 - [Berkeley Logo as heartwood](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown#1-core-identity)
-- [compatibility commitments](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown)
+- [compatibility commitments](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown#mission-statement)
 - [Charter principles](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown)
 - Caring for exploration
 

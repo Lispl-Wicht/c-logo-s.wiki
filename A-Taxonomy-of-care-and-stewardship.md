@@ -12,7 +12,14 @@
 
 ## The White Tree
 
-- cLogos Language Core
+- cLogos Language Core, currently:
+  - includes [BLOS](BLOS-‐-Prototype-OOP) by default
+  - includes [complex numbers](Experimental-extension-ideas#complex-numbers--enabled-as-core-feature-on-22-june-2026-in-the-reader-pipeline)
+  - provides [the definition of custom infix operators, the redefinition of the primitive infix operators, and adds ← as infix ```make``` 
+    operator](Experimental-extension-ideas#logos-infix-operators-8-june-2026). 
+  - adds [line-based lexical scope](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown#4-lexical-scope-is-a-line-based-extension-not-a-replacement)
+
+  
 - [Berkeley Logo as heartwood](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown#1-core-identity)
 - [compatibility commitments](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown#mission-statement)
 - [Charter principles](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown)

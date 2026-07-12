@@ -139,8 +139,10 @@ But before these approaches are considered, Piagets influence beyond Papert shou
 
 ## Radical constructivism (von Glasersfeld)
 
-The position that *learning involves the active construction of knowledge structures by the individual* 
-with particular emphasis on the processes of "[assimilation and accomodation](https://www.aippc.it/wp-content/uploads/2019/04/2014.02.094.107.pdf)" through which cognitive structures are continually reorganised in response 
+The position that *learning involves the active construction of knowledge structures by the individual* inspired
+further interpretations with particular emphasis on the processes 
+of "[assimilation and accomodation](https://www.aippc.it/wp-content/uploads/2019/04/2014.02.094.107.pdf)" 
+through which cognitive structures are continually reorganised in response 
 to experience (von Glasersfeld 2014, p.96).
 
 In critical engagement with Piaget and in combination with [cybernetics views](https://cepa.info/fulltexts/1707.pdf), 

@@ -40,6 +40,8 @@
 > - **Blue Tree** → Integrating symbolic transformation and constraint reasoning with a ```math:``` layer.
 > - **Orange Tree** → Enabling constraint-based visualisation and dependency-driven structure with a (Euclidean) geometry layer.
 
+Colors do *not* indicate a hierarchy in a sense of *stable*, *testing*, *unstable*. They are just different colors in the garden.
+
 ## The Garden
 
 - documentation

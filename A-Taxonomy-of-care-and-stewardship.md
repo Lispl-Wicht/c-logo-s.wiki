@@ -24,7 +24,6 @@
 - [compatibility commitments](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown#mission-statement)
 - [Charter principles](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown)
 - Caring for identity
-
 ## [Coloured Trees](https://github.com/Lispl-Wicht/c-logo-s/blob/development/CONTRIBUTING.md#what-is-a-pull-request)
 
 - [experimental extensions](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown#7-extension-disciplin)
@@ -63,3 +62,14 @@ Exploration may happen freely. Integration requires care.
 - programmers
 - users who become contributors
 - [Caring for responsible growth](https://github.com/Lispl-Wicht/c-logo-s/blob/development/CONTRIBUTING.md#relationship-between-the-charter-and-contribution-guidelines)
+
+---
+
+> **Note:** 
+> The garden metaphor naturally led to the image of trees as living structures within the cLogos ecosystem. 
+> Their cultivation and stewardship, in turn, recalled Tolkien's Ents and the White Tree of Gondor as literary 
+> symbols of continuity and care. The terms *White Tree* and *Coloured Trees* therefore serve purely as a botanical 
+> and classificatory metaphor: the *White Tree* denotes the normative language core, while *Coloured Trees* denote 
+> spaces for experimental growth. The choice of *white* is also fitting in the optical sense: white light is 
+> composed of the full visible spectrum. The term therefore suggests a stable whole rather than the absence of colour.
+> No symbolism beyond this metaphor is intended.

@@ -13,28 +13,28 @@
 ## The White Tree
 
 - cLogos Language Core
-- Berkeley Logo as heartwood
-- compatibility commitments
-- Charter principles
+- [Berkeley Logo as heartwood](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown#1-core-identity)
+- [compatibility commitments](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown)
+- [Charter principles](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown)
 - Caring for exploration
 
 ## Coloured Trees
 
-- experimental extensions
+- [experimental extensions](https://github.com/Lispl-Wicht/c-logo-s/blob/development/CONTRIBUTING.md#what-is-a-pull-request)
 - research directions
 - alternative representations
-- pedagogical experiments
+- [pedagogical experiments](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown#7-extension-disciplin)
 - Caring for understanding
 
 ## The Garden
 
 - documentation
 - examples
-- educational perspectives
-- discussions
-- Caring for continuity
+- [educational perspectives](Educational-Perspectives)
+- [discussions](https://github.com/Lispl-Wicht/c-logo-s/discussions)
+- [Caring for continuity](https://github.com/Lispl-Wicht/c-logo-s/blob/development/CONTRIBUTING.md#relationship-between-the-charter-and-contribution-guidelines)
 
-## The Gardeners / Stewards
+## [The Gardeners / Stewards](https://github.com/Lispl-Wicht/c-logo-s/blob/development/CONTRIBUTING.md#different-forms-of-contribution)
 
 - maintainers
 - educators

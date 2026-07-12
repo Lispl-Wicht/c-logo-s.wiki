@@ -77,6 +77,94 @@ attribution to distinguish this educational theory from other meanings associate
 
 # Cognitive Constructivism (Piaget)
 
+Central to Piaget's theory is that learning involves the active construction of 
+knowledge structures by the individual through interaction with the environment.
+
+In "[Mindstorms](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf)" 
+Papert describes Piaget's position as recognising "children as builders of their own 
+intellectual structures" which they acquire by "'Piagetian learning' or 
+'learning without being taught'" (Papert 1980, p. 7). Papert posits that development of knowledge 
+structures is dependant from the cultural material that surrounds the children (ibid.). 
+He identifies them as "'objects-to-think-with', objects in which there is an 
+intersection of cultural presence, embedded knowledge, and the possibility for
+personal identification", and asks how computational environments could provide 
+new *objects-to-think-with* that reshape what kinds of reasoning become accessible.
+
+Piaget in turn investigated the development of cognitive structures and the conditions 
+under which certain forms of reasoning emerge, and identified distinguishable
+[developmental stages](https://www.simplypsychology.org/piaget.html). 
+
+The following table summarises Piaget's classical stage model; later research has questioned 
+the strictness and universality of these boundaries.
+|**Age**|     **Stage**        |   **Thinking**       |
+|-------|----------------------|----------------------|
+|  0-2  | Sensorimotor         | Object permanence    | 
+|  2-7  | Preoperational       | Symbolic thought     |
+|  7-11 | Concrete Operational | Logical thought      |
+| 11+   | Formal Operational   | Scientific reasoning |
+
+Also Papert assumed that the boundaries between these stages are less strict, particularly between 
+the development of symbolic and logical thought, and scientific reasoning.
+
+Typically, Piaget is summarised in a compatible way: 
+1. Any child goes through the same stages at an individual rate.
+2. Later stages are not necessarily reached by every individual to the same extent.
+3. Biological maturation and environmental interaction determine child development.
+4. The child's thinking changes qualitatively in each stage.
+5. Each stage is characterised by a distinct type of intelligence.
+6. The children's cognitive development is an interplay of acquiring more information
+   about the environment, and experiencing qualitative changes in thinking.
+
+Piaget would have expected that mathematical reasoning could start to develop in the 
+concrete operational stage. But certain concepts could not be acquired before the age of eleven.
+For Papert, Logo provided new "objects-to-think-with": computational objects that could make 
+abstract ideas manipulable, inspectable, and personally meaningful (p.22) and therefore become 
+accessible at an earlier age and therefore enable earlier transitions.
+
+Piaget's theory is associated with four key factors:
+1. Biological maturation: the prerequisites of sensory and brain development influence the 
+   stage transitions.
+2. Interaction with the environment: engaging with the tangible surrounding world shapes the 
+   children's learning processes and understanding.
+3. Social experiences: interacting with the surrounding peers and adults provide further learning
+   opportunities.
+4. Equilibration: the process of reaching a balance between new experiences and acquired knowledge
+   that develops cognitive schemata.
+
+The relative importance of individual construction and social mediation became one of the central 
+points of divergence between Piagetian 
+and [cultural-historical approaches](#cultural-historical-activity-theories-leontievvygotskyengestr%C3%B6m).
+
+But before these approaches are considered, Piagets influence beyond Papert should be contextualised a bit further.
+
+## Radical constructivism (von Glasersfeld)
+
+The position that *learning involves the active construction of knowledge structures by the individual* 
+with particular emphasis on the processes of "[assimilation and accomodation](https://www.aippc.it/wp-content/uploads/2019/04/2014.02.094.107.pdf)" through which cognitive structures are continually reorganised in response 
+to experience (von Glasersfeld 2014, p.96).
+
+In critical engagement with Piaget and in combination with [cybernetics views](https://cepa.info/fulltexts/1707.pdf), 
+in the 1970s von Glasersfeld comes to the conclusion that learning is solely based on hypotheses about the world that 
+we cannot experience immediately. Any individual constructs individual cognitive structures that are locally adjusted during 
+equilibration when the schemata do not match concrete experiences. 
+
+Learning theories inspired by radical constructivism fundamentally question transmissive conceptions of teaching. 
+If knowledge cannot simply be transferred from one mind to another, the educational task shifts from transmitting 
+knowledge to creating situations in which learners can construct viable understandings for themselves. This raises 
+important questions about how learning environments should be designed, how teachers can provide meaningful learning 
+opportunities, and how shared understanding can emerge despite individually constructed knowledge.
+
+## "Moderate" Constructivism
+
+Particularly in German mathematics education, since the 1980/90s a position often described as *moderate constructivism* 
+emerged in response to the stronger epistemological conclusions of radical constructivism. Like Piagetian and radical 
+constructivist approaches, it understands learning as an active process in which learners construct cognitive 
+structures for themselves. Unlike radical constructivism, however, it assigns a more explicit role to teaching: 
+didactic processes, carefully designed tasks, and instructional scaffolding are regarded as *possible* meaningful 
+means of supporting this constructive development.
+
+
+
 # Cultural-historical (Activity) Theories (Leontiev/Vygotsky/Engeström)
 
 ## Inclusive pedagogy

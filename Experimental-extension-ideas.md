@@ -31,7 +31,7 @@ The infix operators
 - ```<``` and ```>```  for ```lessp``` and ```greaterp```,
 - ```<=``` or ```≤``` for ```lessequalp```, 
 - ```>=```, ```≥```  for ```greaterequalp```,
-- ~~and ```←``` for ```make```~~
+- and ```←``` for ```make```
 
 constitute an exception to Logo's regular prefix notation.
 

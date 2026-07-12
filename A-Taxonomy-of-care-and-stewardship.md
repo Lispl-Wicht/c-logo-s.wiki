@@ -16,8 +16,8 @@
   - [BLOS](BLOS-‐-Prototype-OOP) by default
   - [complex numbers](Experimental-extension-ideas#complex-numbers--enabled-as-core-feature-on-22-june-2026-in-the-reader-pipeline)
   - [Infix extensions](Experimental-extension-ideas#logos-infix-operators-8-june-2026)
-    - the definition of custom infix operators 
-    - the redefinition of the primitive arithmetic and logic infix operators
+    - the possible definition of custom infix operators 
+    - the possible redefinition of the primitive arithmetic and logic infix operators
     - ```←``` as infix ```make``` operator (assignment). 
   - [line-based lexical scope](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown#4-lexical-scope-is-a-line-based-extension-not-a-replacement)
 

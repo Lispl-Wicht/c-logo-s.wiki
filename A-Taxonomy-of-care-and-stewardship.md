@@ -25,8 +25,6 @@
 - [Charter principles](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown)
 - Caring for identity
 
-
-
 ## [Coloured Trees](https://github.com/Lispl-Wicht/c-logo-s/blob/development/CONTRIBUTING.md#what-is-a-pull-request)
 
 - [experimental extensions](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown#7-extension-disciplin)
@@ -35,7 +33,7 @@
 - pedagogical experiments
 - Caring for exploration
 
-> **Initial not terminal definition:**
+**Initial not terminal definition:**
 > - **Green Tree** → Integrating general symbolic computation via a ```cl:``` bridge.
 > - **Blue Tree** → Integrating symbolic transformation and constraint reasoning with a ```math:``` layer.
 > - **Orange Tree** → Enabling constraint-based visualisation and dependency-driven structure with a (Euclidean) geometry layer.

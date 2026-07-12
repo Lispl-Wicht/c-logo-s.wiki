@@ -40,13 +40,13 @@
 > - **Blue Tree** → Integrating symbolic transformation and constraint reasoning with a ```math:``` layer.
 > - **Orange Tree** → Enabling constraint-based visualisation and dependency-driven structure with a (Euclidean) geometry layer.
 
-> Coloured trees are cultivation spaces for experimental branches. So, colours do *not* indicate a hierarchy in a sense of 
-> *stable*, *testing*, *unstable*. They are just different colors in the garden.
->
-> Mature branches may be offered as grafts to the White Tree through a Pull Request, where their compatibility with the core is discussed.
->
-> Exploration may happen freely. Integration requires care.  
->
+Coloured trees are cultivation spaces for experimental branches. So, colours do *not* indicate a hierarchy in a sense of 
+*stable*, *testing*, *unstable*. They are just different colors in the garden.
+
+Mature branches may be offered as grafts to the White Tree through a Pull Request, where their compatibility with the core is discussed.
+
+Exploration may happen freely. Integration requires care.  
+
 > The White Tree is not the tree that wins. It is the tree that *everyone* agrees to care for.
 
 ## The Garden

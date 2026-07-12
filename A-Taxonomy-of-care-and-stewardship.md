@@ -35,11 +35,10 @@
 - pedagogical experiments
 - Caring for understanding
 
-> **Initial definition, not terminal:**
+> **Initial not terminal definition:**
 > - **Green Tree** → Integrating general symbolic computation via a ```cl:``` bridge.
 > - **Blue Tree** → Integrating symbolic transformation and constraint reasoning with a ```math:``` layer.
 > - **Orange Tree** → Enabling constraint-based visualisation and dependency-driven structure with a (Euclidean) geometry layer.
-> Blue Tree: 
 
 ## The Garden
 

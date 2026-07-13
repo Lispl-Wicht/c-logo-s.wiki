@@ -224,7 +224,7 @@ Netherlands rests on prior works
 of [Toeplitz](https://www.cambridge.org/core/journals/science-in-context/article/abs/otto-toeplitzs-1927-paper-on-the-genetic-method-in-the-teaching-of-mathematics/F4E7C617306D1A90BAC835E6C1C7C530)
 and [Klein](https://link.springer.com/content/pdf/10.1007/978-3-662-11652-4.pdf) from the 1920s and 1930s on the *genetic method*—a pedagogical approach that seeks to reconstruct the genesis of mathematical ideas within the learner rather than merely presenting their finished form.
 
-A closely related concept concept of *genetic learning* introduced 
+A closely related concept of *genetic learning* introduced 
 by [*Wagenschein*](https://link.springer.com/content/pdf/10.1007/BF03338693.pdf) 
 in Germany during the 1950s onwards was developed in the same tradition, explicitly engaging with Piaget and with a focus on science 
 education, also influenced by [Banholzer's dissertation](https://elibrary.utb.de/doi/abs/10.35468/9783781552579) (1936)

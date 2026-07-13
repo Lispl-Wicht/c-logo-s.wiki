@@ -154,7 +154,9 @@ throughout later learning.
 Unlike Piaget's developmental stages, Bruner's modes are not mutually exclusive. Once acquired, 
 enactive, iconic, and symbolic representations remain available and may complement one 
 another throughout life. Learning therefore need not rely on verbal explanation alone 
-but may combine action, visual representation, and symbolic reasoning.
+but may combine action, visual representation, and symbolic reasoning in ways that support 
+[**discovery learning**](https://link.springer.com/content/pdf/10.1007/978-3-030-43620-9_13.pdf?pdf=inline%20link): 
+learning through active exploration, problem-solving, and the learner's own construction of meaning.
 
 Bruner's work already supports Papert's conviction that abstract thinking can become 
 accessible earlier than Piaget's stage theory might suggest. For Papert, programming 

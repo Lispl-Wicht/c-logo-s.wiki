@@ -67,7 +67,9 @@ It is worth noting that the term *constructionism* has acquired different meanin
 In educational theory, it is primarily associated with Papert's extension of Piagetian constructivism, 
 emphasising learning through the construction of personally meaningful artefacts. In parts of psychology, 
 sociology, and philosophy, however, constructionism (often discussed as social constructionism, and in 
-some contexts related to social constructivism) refers to theories investigating how meaning, knowledge, 
+some contexts related 
+to [social constructivism](https://link.springer.com/content/pdf/10.1007/978-3-658-45155-4_6.pdf?pdf=inline%20link)) 
+refers to theories investigating how meaning, knowledge, 
 and social reality are constituted through communication and social practices. Although these traditions 
 share an emphasis on construction rather than passive reception, they address different questions and 
 should not be conflated. Therefore, throughout this page, *Papert's constructionism* is used as a precise 

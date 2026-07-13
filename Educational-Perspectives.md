@@ -228,7 +228,7 @@ A closely related concept of *genetic learning* introduced
 by [*Wagenschein*](https://link.springer.com/content/pdf/10.1007/BF03338693.pdf) 
 in Germany during the 1950s onwards was developed in the same tradition, explicitly engaging with Piaget and with a focus on science 
 education, also influenced by [Banholzer's dissertation](https://elibrary.utb.de/doi/abs/10.35468/9783781552579) (1936)
-on children's question in physics education in the light of Piaget's work.
+on children's questions in physics education in the light of Piaget's work.
 
 During the 1970s, eventually the concept of 
 *basic notions* ("[Grundvorstellungen](https://link.springer.com/content/pdf/10.1007/BF03338785.pdf)") became influential in German mathematics education as well in dialogue with Piaget's as with Bruner's work, describing how learners develop stable cognitive schemata (= basic notions) that support movement between enactive, iconic, and symbolic representations through processes of equilibration. The engagement with Bruner is mirrored by the [terminological blurring](https://link.springer.com/content/pdf/10.1007/s13138-016-0086-4.pdf)

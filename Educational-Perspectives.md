@@ -77,7 +77,7 @@ attribution to distinguish this educational theory from other meanings associate
 
 # Cognitive Constructivism (Piaget)
 
-Central to Piaget's theory is that learning involves the active construction of 
+Central to Piaget's theory from the 1930s is that learning involves the active construction of 
 knowledge structures by the individual through interaction with the environment.
 
 In "[Mindstorms](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf)" 
@@ -137,6 +137,38 @@ and [cultural-historical approaches](#cultural-historical-activity-theories-leon
 
 But before these approaches are considered, Piagets influence beyond Papert should be contextualised a bit further.
 
+## Cognitive development (Bruner)
+
+Another influential approach, developed from the 1960s onwards in dialogue with Piaget's work, is Jerome Bruner's theory 
+of [three modes of representation](https://www.simplypsychology.org/bruner.html). Bruner proposed that human knowledge can 
+be represented in complementary ways that become available successively during development while continuing to coexist 
+throughout later learning.
+| **Typical Age** | **Mode** | **Primary representation**                             |
+|-----------------|----------|--------------------------------------------------------|
+| 0-1             | Enactive | Knowledge through physical action                      |
+| 1-4             | Iconic   | Knowledge organised in sensory images                  |
+| 4-7             | Symbolic | Knowledge organised in symbol systems such as language |
+
+Unlike Piaget's developmental stages, Bruner's modes are not mutually exclusive. Once acquired, 
+enactive, iconic, and symbolic representations remain available and may complement one 
+another throughout life. Learning therefore need not rely on verbal explanation alone 
+but may combine action, visual representation, and symbolic reasoning.
+
+Bruner's work already supports Papert's conviction that abstract thinking can become 
+accessible earlier than Piaget's stage theory might suggest. For Papert, programming 
+environments such as Logo provide opportunities to move continuously between acting, 
+seeing, and symbolic description. In this sense, Logo becomes a medium in which 
+enactive, iconic, and symbolic representations interact rather than remaining separate.
+
+Papert appreciated Bruner's emphasis on multiple forms of representation, but argued 
+that the distinction between these modes still remained too strongly centred on language. 
+He suggested that knowledge always contains aspects that can be verbalised as well as 
+aspects that resist verbal description while nevertheless remaining communicable through 
+activity and shared practice (Papert 1980, p. 96). To illustrate this point, Papert 
+contrasts two programming tasks whose development involves intertwined enactive, 
+iconic, and symbolic processes rather than a simple progression from one 
+representation to another (pp. 100–113).
+
 ## Radical constructivism (von Glasersfeld)
 
 The position that *learning involves the active construction of knowledge structures by the individual* inspired
@@ -167,6 +199,8 @@ means of supporting this constructive development.
 
 A [compatible perspective](https://www.verband-sonderpaedagogik.de/wp-content/uploads/2022/04/zfh_1999_471.pdf), 
 drawing on Luhmann's systems theory—which itself owes much to cybernetics—describes the relationship between learner, content, and teacher as an *interactional field* between the *structure of appropriation*, the *structure of the subject matter*, and the *structure of mediation*. Within this view, communication breakdowns may contribute to learning difficulties. Conversely, productive *co-constructive* communication remains possible.
+
+
 
 # Cultural-historical (Activity) Theories (Leontiev/Vygotsky/Engeström)
 

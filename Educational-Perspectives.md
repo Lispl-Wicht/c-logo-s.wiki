@@ -252,8 +252,6 @@ Whether or not these traditions directly influenced one another, they offer comp
 
 ## Register shifts as transformations (Duval)
 
-## Semiotic registers mathematics (Duval)
-
 ## Dual conceptions and mathematical discourse (Sfard)
 
 ## Semiotic activity in social practice (Radford)

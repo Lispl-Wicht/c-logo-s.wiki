@@ -220,7 +220,8 @@ Within this view, communication breakdowns may contribute to learning difficulti
 
 The concept of *guided re-invention* introduced 
 by [Freudenthal](https://link.springer.com/rwe/10.1007/978-3-030-15789-0_170) during the 1960s and 1970s in the 
-Netherlands can be interpreted in terms of Bruner's discovery learning although it is closer to a tradition leading
+Netherlands can be interpreted in terms of Bruner's discovery learning although 
+[it is closer to a tradition](https://link.springer.com/content/pdf/10.1007/s11858-022-01376-0.pdf) leading
 back to [Klein](https://link.springer.com/content/pdf/10.1007/978-3-662-11652-4.pdf)
 and [Toeplitz](https://www.cambridge.org/core/journals/science-in-context/article/abs/otto-toeplitzs-1927-paper-on-the-genetic-method-in-the-teaching-of-mathematics/F4E7C617306D1A90BAC835E6C1C7C530)
 from the 1920s and 1930s on the *genetic method*—a pedagogical approach that seeks to reconstruct the genesis of mathematical ideas within the learner rather than merely presenting their finished form.

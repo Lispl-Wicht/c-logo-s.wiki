@@ -102,7 +102,8 @@ new *objects-to-think-with* that reshape what kinds of reasoning become accessib
 
 Piaget in turn investigated the development of cognitive structures and the conditions 
 under which certain forms of reasoning emerge, and identified distinguishable
-[developmental stages](https://www.simplypsychology.org/piaget.html). 
+[developmental stages](https://www.simplypsychology.org/piaget.html). Nonetheless, Piaget
+as well regarded development as "[inter-individual relations](https://www.sciencedirect.com/science/article/pii/S0732118X1100078X/pdfft?md5=5e1a88a530c18d6419c8b593a698228c&pid=1-s2.0-S0732118X1100078X-main.pdf)."
 
 The following table summarises Piaget's classical stage model; later research has questioned 
 the strictness and universality of these boundaries.

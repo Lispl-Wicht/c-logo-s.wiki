@@ -237,6 +237,8 @@ with Bruner's *basic idea*, and *fundamental ideas* which refer to different con
 These traditions developed largely independently of Papert's work and are rarely discussed alongside constructionism in the Logo literature.
 Whether or not these traditions directly influenced one another, they offer complementary perspectives on Logo as implemented in cLogos, connecting its central object of inquiry with broader traditions in mathematics and science education.
 
+*This section remains open to parallel approaches from different educational traditions.*
+
 # Cultural-historical (Activity) Theories (Leontiev/Vygotsky/Engeström)
 
 ## Inclusive pedagogy

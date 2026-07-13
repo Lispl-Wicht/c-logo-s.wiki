@@ -253,7 +253,7 @@ Whether or not these traditions directly influenced one another, they offer comp
 
 # "Help me to help myself" (Montessori)
 
-# Approaches to "Formation" ("Bildung") (Fröbel/Klafki)
+# Approaches to *Formation* ("Bildung") (Fröbel/Klafki)
 
 # Dialogue, agency, and critical literacy (Freire)
 

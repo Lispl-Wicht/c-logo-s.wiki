@@ -70,10 +70,18 @@ sociology, and philosophy, however, constructionism (often discussed as social c
 some contexts related 
 to [social constructivism](https://link.springer.com/content/pdf/10.1007/978-3-658-45155-4_6.pdf?pdf=inline%20link)) 
 refers to theories investigating how meaning, knowledge, 
-and social reality are constituted through communication and social practices. Although these traditions 
-share an emphasis on construction rather than passive reception, they address different questions and 
-should not be conflated. Therefore, throughout this page, *Papert's constructionism* is used as a precise 
-attribution to distinguish this educational theory from other meanings associated with the term.
+and social reality are constituted through communication and social practices. 
+
+A further meaning appears in the foundations of mathematics. Mathematical constructivist traditions, 
+such as [Brouwer's intuitionism](https://link.springer.com/content/pdf/10.1007/978-3-662-72179-7_8.pdf?pdf=inline%20link), 
+understand mathematical objects not as independently existing entities to be discovered, but as constructions generated through 
+mathematical activity. This use of *constructivism* concerns the epistemological foundations of mathematics rather than theories 
+of learning or education. Nevertheless, it forms part of a broader historical background in which ideas of construction, activity, 
+and the generation of knowledge have developed.
+
+Although these traditions share an emphasis on construction rather than passive reception, they address different questions and 
+should not be conflated. Therefore, throughout this page, *Papert's constructionism* is used as a precise attribution to 
+distinguish this *educational theory* from other meanings associated with the term.
 
 *The following is an assemblage of subjects so far, to be rearranged and elaborated later.*
 
@@ -207,6 +215,27 @@ much to cybernetics—describes the relationship between learner, content, and t
 between the *structure of appropriation*, the *structure of the subject matter*, and the *structure of mediation*. 
 Within this view, communication breakdowns may contribute to learning difficulties. Conversely, productive 
 *co-constructive* communication remains possible.
+
+## Related approaches in mathematics and science education
+
+The concept of *guided re-invention* introduced 
+by [Freudenthal](https://link.springer.com/rwe/10.1007/978-3-030-15789-0_170) during the 1960s and 1970s in the 
+Netherlands rests on prior works 
+of [Toeplitz](https://www.cambridge.org/core/journals/science-in-context/article/abs/otto-toeplitzs-1927-paper-on-the-genetic-method-in-the-teaching-of-mathematics/F4E7C617306D1A90BAC835E6C1C7C530)
+and [Klein](https://link.springer.com/content/pdf/10.1007/978-3-662-11652-4.pdf) from the 1920s and 1930s on the *genetic method*—a pedagogical approach that seeks to reconstruct the genesis of mathematical ideas within the learner rather than merely presenting their finished form.
+
+A closely related concept concept of *genetic learning* introduced 
+by [*Wagenschein*](https://link.springer.com/content/pdf/10.1007/BF03338693.pdf) 
+in Germany during the 1950s onwards was developed in the same tradition, explicitly engaging with Piaget and with a focus on science 
+education, also influenced by [Banholzer's dissertation](https://elibrary.utb.de/doi/abs/10.35468/9783781552579) (1936)
+on children's question in physics education in the light of Piaget's work.
+
+During the 1970s, eventually the concept of 
+*basic notions* ("[Grundvorstellungen](https://link.springer.com/content/pdf/10.1007/BF03338785.pdf)") became influential in German mathematics education as well in dialogue with Piaget's as with Bruner's work, describing how learners develop stable cognitive schemata (= basic notions) that support movement between enactive, iconic, and symbolic representations through processes of equilibration. The engagement with Bruner is mirrored by the [terminological blurring](https://link.springer.com/content/pdf/10.1007/s13138-016-0086-4.pdf)
+with Bruner's *basic idea*, and *fundamental ideas* which refer to different concepts.
+
+These traditions developed largely independently of Papert's work and are rarely discussed alongside constructionism in the Logo literature.
+Whether or not these traditions directly influenced one another, they offer complementary perspectives on Logo as implemented in cLogos, connecting its central object of inquiry with broader traditions in mathematics and science education.
 
 # Cultural-historical (Activity) Theories (Leontiev/Vygotsky/Engeström)
 

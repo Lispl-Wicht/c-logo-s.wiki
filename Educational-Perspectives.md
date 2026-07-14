@@ -246,9 +246,7 @@ Whether or not these traditions directly influenced one another, they offer comp
 
 ## Artifact-centred activity and instrumental genesis (Rabardel)
 
-## Inclusive pedagogy
-
-### Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)
+## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)
 
 # Semiotic mediation
 

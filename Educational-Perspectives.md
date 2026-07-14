@@ -261,7 +261,7 @@ Whether or not these traditions directly influenced one another, they offer comp
 
 ## Dual conceptions and mathematical discourse (Sfard)
 
-## Artifact-centred activity and instrumental genesis (Rabardel)
+## Artefact-centred activity and instrumental genesis (Rabardel)
 
 ## Semiotic activity in social practice (Radford)
 

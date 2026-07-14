@@ -265,6 +265,8 @@ Whether or not these traditions directly influenced one another, they offer comp
 
 ## Semiotic activity in social practice (Radford)
 
+# Heuristic inquiry (Pólya)
+
 # Cognitive Load Theory (Sweller/Chandler)
 
 # Experiential learning (Dewey)

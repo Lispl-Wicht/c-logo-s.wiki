@@ -131,7 +131,7 @@ concrete operational stage. But it would be considered highly unusual if certain
 would be acquired before the age of eleven.  
 
 For Papert, Logo provided new "objects-to-think-with": computational objects that could make 
-abstract ideas manipulable, inspectable, and personally meaningful (p.22) and therefore become 
+abstract ideas manipulable, inspectable, and personally meaningful (p. 22) and therefore become 
 accessible at an earlier age enabling earlier transitions.
 
 Piaget's theory is associated with four key factors:

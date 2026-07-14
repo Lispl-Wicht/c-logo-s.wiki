@@ -216,7 +216,8 @@ means of supporting this constructive development.
 A [compatible perspective](https://www.verband-sonderpaedagogik.de/wp-content/uploads/2022/04/zfh_1999_471.pdf), 
 drawing on [Luhmann's systems theory](https://doi.org/10.1093/acrefore/9780190228637.013.7)—which itself owes 
 much to cybernetics—describes the relationship between learner, content, and teacher as an *interactional field* 
-between the *structure of appropriation*, the *structure of the subject matter*, and the *structure of mediation*. 
+between the *structure of appropriation*, the *structure of the subject matter*, and the *structure of mediation* 
+(another description of the [didactic triangle](https://link.springer.com/content/pdf/10.1007/s11858-012-0449-3.pdf)). 
 Within this view, communication breakdowns may contribute to learning difficulties. Conversely, productive 
 *co-constructive* communication remains possible.
 

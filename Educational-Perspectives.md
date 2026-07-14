@@ -276,33 +276,3 @@ Whether or not these traditions directly influenced one another, they offer comp
 # Dialogue, agency, and critical literacy (Freire)
 
 # Creating socially meaningful artefacts supported by teachers (Freinet)
-
-# *A possible later structure for rearrangement:*
-
-## Development and cognition
-- Piaget
-- Cognitive load perspectives
-
-## Cultural and social mediation
-- Vygotsky
-- Leontiev
-- Engeström
-- Shared object of inquiry (Feuser/Wocken/Holzkamp)
-
-## Prepared and enabling environments
-- Fröbel
-- Montessori
-- Freinet
-- Papert
-
-## Bildung and human development
-- Klafki
-
-## Experience, inquiry, and pragmatism
-- Dewey
-
-## Critical and emancipatory perspectives
-- Freire
-
-
-

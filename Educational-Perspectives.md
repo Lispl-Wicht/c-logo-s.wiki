@@ -130,7 +130,7 @@ Piaget would have expected that mathematical reasoning could start to develop in
 concrete operational stage. But it would be considered highly unusual if certain concepts 
 would be acquired before the age of eleven.  
 
-For Papert, Logo provided new "objects-to-think-with": computational objects that could make 
+For Papert, Logo provided new *objects-to-think-with*: computational objects that could make 
 abstract ideas manipulable, inspectable, and personally meaningful (p. 22) and therefore become 
 accessible at an earlier age enabling earlier transitions.
 

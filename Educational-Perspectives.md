@@ -27,8 +27,8 @@ in Papert's own voice as the perspective most commonly associated with Logo.
 
 # Papert's Constructionism
 
-From the abstract of Papert's 1986 proposal to the U.S. National Science Foundation 
-"Constructionism: A New Opportunity For Elementary Science Education":
+From the abstract of Papert's 1986 proposal to the 
+U.S. National Science Foundation "[Constructionism: A New Opportunity For Elementary Science Education](https://dailypapert.com/wp-content/uploads/2021/02/Constructionism-NSF-Proposal.pdf)":
 
 > The word **constructionism** is a mnemonic for two aspects of the theory of
 > science education underlying this proposal. From **constructivist** theories of

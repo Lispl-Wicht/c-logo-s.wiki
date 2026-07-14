@@ -239,7 +239,7 @@ on children's questions in physics education in the light of Piaget's work.
 
 During the 1970s, eventually the concept of 
 *basic notions* ("[Grundvorstellungen](https://link.springer.com/content/pdf/10.1007/BF03338785.pdf)") became influential in German mathematics education as well in dialogue with Piaget's as with Bruner's work, utilising the learners' development of viable cognitive schemata (= basic notions) that support movement between enactive, iconic, and symbolic representations through processes of equilibration.—The engagement with Bruner is mirrored by the [terminological blurring](https://link.springer.com/content/pdf/10.1007/s13138-016-0086-4.pdf)
-with Bruner's *basic idea*, and *fundamental ideas* which refer to different concepts. (Also a topics *core idea*, and a student's *initial idea* or [*preconception*](https://link.springer.com/chapter/10.1007/978-3-662-70080-8_2) are distinct terms.)
+with Bruner's *basic idea*, and *fundamental ideas* which refer to different concepts. (Also a topic's *core idea*, and a student's *initial idea* or [*preconception*](https://link.springer.com/chapter/10.1007/978-3-662-70080-8_2) are distinct terms.)
 
 These traditions developed largely independently of Papert's work and are rarely discussed alongside constructionism in the Logo literature.
 Whether or not these traditions directly influenced one another, they offer complementary perspectives on Logo as implemented in cLogos, connecting its central object of inquiry with broader traditions in mathematics and science education.

@@ -127,7 +127,9 @@ Typically, Piaget is summarised in a compatible way:
    about the environment, and experiencing qualitative changes in thinking.
 
 Piaget would have expected that mathematical reasoning could start to develop in the 
-concrete operational stage. But certain concepts could not be acquired before the age of eleven.
+concrete operational stage. But it would be considered highly unusual if certain concepts 
+would be acquired before the age of eleven.  
+
 For Papert, Logo provided new "objects-to-think-with": computational objects that could make 
 abstract ideas manipulable, inspectable, and personally meaningful (p.22) and therefore become 
 accessible at an earlier age enabling earlier transitions.
@@ -244,9 +246,9 @@ Whether or not these traditions directly influenced one another, they offer comp
 
 # Cultural-historical (Activity) Theories (Leontiev/Vygotsky/Engeström)
 
-## Artifact-centred activity and instrumental genesis (Rabardel)
-
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)
+
+## Artifact-centred activity and instrumental genesis (Rabardel)
 
 # Semiotic mediation
 

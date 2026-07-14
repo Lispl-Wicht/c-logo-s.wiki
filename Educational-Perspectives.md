@@ -251,6 +251,10 @@ Whether or not these traditions directly influenced one another, they offer comp
 
 # Semiotics and symbolic interaction
 
+## Symbolic Interactionism (Blumer)
+
+## Semiotics and Programming Languages (Zemanek)
+
 ## Theory of Semiotic Mediation (Bartolini Bussi/Mariotti)
 
 ## Register shifts as transformations (Duval)

@@ -249,13 +249,15 @@ Whether or not these traditions directly influenced one another, they offer comp
 
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)
 
-## Artifact-centred activity and instrumental genesis (Rabardel)
+# Semiotics and symbolic interaction
 
-# Semiotic mediation
+## Theory of Semiotic Mediation (Bartolini Bussi/Mariotti)
 
 ## Register shifts as transformations (Duval)
 
 ## Dual conceptions and mathematical discourse (Sfard)
+
+## Artifact-centred activity and instrumental genesis (Rabardel)
 
 ## Semiotic activity in social practice (Radford)
 

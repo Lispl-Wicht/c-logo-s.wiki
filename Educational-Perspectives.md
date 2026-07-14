@@ -144,8 +144,9 @@ Piaget's theory is associated with four key factors:
 4. Equilibration: the process of reaching a balance between new experiences and acquired knowledge
    that develops cognitive schemata.
 
-The relative importance of individual construction and social mediation became one of the central 
-points of divergence between Piagetian 
+The relative importance of individual construction and social 
+mediation [was seen as one](https://www.sciencedirect.com/science/article/pii/S0732118X1100078X/pdfft?md5=5e1a88a530c18d6419c8b593a698228c&pid=1-s2.0-S0732118X1100078X-main.pdf) 
+of the central points of divergence between Piagetian 
 and [cultural-historical approaches](#cultural-historical-activity-theories-leontievvygotskyengestr%C3%B6m).
 
 But before these approaches are considered, Piagets influence beyond Papert should be contextualised a bit further.

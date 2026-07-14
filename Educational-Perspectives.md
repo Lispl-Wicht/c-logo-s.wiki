@@ -83,7 +83,7 @@ Although these traditions share an emphasis on construction rather than passive 
 should not be conflated. Therefore, throughout this page, *Papert's constructionism* is used as a precise attribution to 
 distinguish this *educational theory* from other meanings associated with the term.
 
-*The following is an assemblage of subjects so far, to be rearranged and elaborated later.*
+*The following is an assemblage of subjects so far—perhaps to be rearranged and elaborated later.*
 
 # Cognitive Constructivism (Piaget)
 

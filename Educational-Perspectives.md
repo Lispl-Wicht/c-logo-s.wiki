@@ -249,7 +249,7 @@ Whether or not these traditions directly influenced one another, they offer comp
 
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)
 
-# Semiotics and symbolic interaction
+# Representation, mediation, and meaning
 
 ## Symbolic Interactionism (Blumer)
 

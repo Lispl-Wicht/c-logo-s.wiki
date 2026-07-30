@@ -371,3 +371,7 @@ But they draw opposing conclusions:
 # Dialogue, agency, and critical literacy (Freire)
 
 # Creating socially meaningful artefacts supported by teachers (Freinet)
+
+# Education for Self-Reliance (Nyerere)
+
+# Education in a language that is not one's own (Ngũgĩ wa Thiong'o)

@@ -314,7 +314,7 @@ But they draw opposing conclusions:
   tastes" ([p. 61](https://archive.org/details/howwethink000838mbp/page/n73/mode/2up)).  
   The excessive naturalists, in turn, insist in material that covers "certain steps 
   arranged in a certain order, which expresses preëminently an understanding of the
-  subject, and the pupil is made to 'analyze' his procedure into these 
+  subject, and the [pupils are] made to 'analyze' [their] procedure into these 
   steps" ([p. 60](https://archive.org/details/howwethink000838mbp/page/n73/mode/2up)). 
 - These naturalists tend to believe "in the almost magical educative efficacy of any kind
   of activity, granted it is an activity and not a passive absorption of academic and 
@@ -323,7 +323,16 @@ But they draw opposing conclusions:
   "a ... concession to the necessity of having occasional relief, or to the ... outside
   utilitarian demands upon the 
   school" ([p. 43](https://archive.org/details/howwethink000838mbp/page/n55/mode/2up)).
-- 
+- The former understand discipline "as a painfully disagreeable forcing of mind from channels
+  congenial to it into channels of constraint" and regard freedom as undirected self-expression
+  ([p. 58-59](https://archive.org/details/howwethink000838mbp/page/n71/mode/2up)), that should
+  remain undisturbed from any 
+  obstacles ([p. 65](https://archive.org/details/howwethink000838mbp/page/n77/mode/2up)).
+  The latter agree with the painful forcing yet consider it "as [necessary] preparation for a
+  more or less remote future" and "then regard [discipline] as 
+  drill" ([p. 64](https://archive.org/details/howwethink000838mbp/page/n77/mode/2up)).
+
+
 
 # Cultural-historical (Activity) Theories (Leontiev/Vygotsky/Engeström)
 

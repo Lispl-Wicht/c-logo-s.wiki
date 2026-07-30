@@ -270,6 +270,24 @@ that it is worthwhile to make the relation explicit which already the first part
 Dewey's "[How We Think](https://archive.org/details/howwethink000838mbp)" unveils—written 
 as early as 1910.
 
+Dewey (born in 1859) developed his educational philosophy influenced by Darwin's evolution theory,
+as Piaget (born in 1896) did develop his theory of psychologic development. Dewey's research and teaching 
+covered the fields of philosophy, psychology, and pedagogy—empirically based in regular school work by 
+founding and leading the *[The Laboratory School](https://doi.org/10.1007/978-3-031-65219-6)* 
+at the University of Chicago from 1894 to 1903, where he tested his educational assumptions. 
+
+As the work of Piaget that covered the fields of philosophy, psychology, and sociology, was particularly 
+informed also by observations through own teaching experiences, Dewey's philosophical work was the
+reflection of his practice-based systematic inquiry instead of abstract philosophical reasoning. So he 
+could already provide more than mere philosophical arguments.
+
+There is another connection to the lineage that ultimately lead to 
+Constructionism: *[Wiener](https://www.norbertwiener.org/)*—who termed the foundational discipline
+of self-regulatory systems as "Cybernetics" that also was the starting point of later computer 
+sciences—was [deeply influenced by Dewey's philosphy](https://doi.org/10.1109/NORBERT.2014.6893928). 
+
+
+
 # Cultural-historical (Activity) Theories (Leontiev/Vygotsky/Engeström)
 
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)

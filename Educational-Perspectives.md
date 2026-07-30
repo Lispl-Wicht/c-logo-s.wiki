@@ -284,7 +284,7 @@ reasoning. So he could already provide more than mere philosophical arguments.
 There is another connection to the lineage that ultimately lead to 
 Constructionism: *[Wiener](https://www.norbertwiener.org/)*—who termed the foundational discipline
 of self-regulatory systems as "Cybernetics" that also was an important starting point of later computer 
-science—was [deeply influenced by Dewey's philosphy](https://doi.org/10.1109/NORBERT.2014.6893928). 
+science—was [deeply influenced by Dewey's philosophy](https://doi.org/10.1109/NORBERT.2014.6893928). 
 
 These superficial historical aspects already indicate a deeper intersection of compatible approaches that
 might most likely cross-fertilise, by asking slightly different questions to the same problem.

@@ -306,7 +306,7 @@ Dewey recognises a spectrum of naturalistically oriented educational theories, c
 oriented theories ([p. 58-59](https://archive.org/details/howwethink000838mbp/page/n71/mode/2up)). 
 At the extreme ends of this spectrum, *training of thought* becomes ineffective.
 
-Both extreme positions reject the capability of logical thinking in the child's mind. 
+Both extreme positions reject the capability of logical thinking in children's minds. 
 But they draw opposing conclusions:
 - While both agree that "the 'logical' is ... wholly artificial and extraneous", 
   the one-eyed naturalists will reject any emphasis on logical thought, and 

@@ -303,8 +303,8 @@ He also characterises the teachers' problem as **the need of being**
 > themselves. (Dewey 1910, [p. 46](https://archive.org/details/howwethink000838mbp/page/n59/mode/2up))
 
 Dewey recognises a spectrum of naturalistically oriented educational theories, contrasting rationalistically 
-oriented theories. At the extreme ends of this spectrum, *training of thought* is 
-ineffective (Dewey 1910, [p. 58-59](https://archive.org/details/howwethink000838mbp/page/n71/mode/2up)).
+oriented theories (Dewey 1910, [p. 58-59](https://archive.org/details/howwethink000838mbp/page/n71/mode/2up)). 
+At the extreme ends of this spectrum, *training of thought* is ineffective.
 
 # Cultural-historical (Activity) Theories (Leontiev/Vygotsky/Engeström)
 

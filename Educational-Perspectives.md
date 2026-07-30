@@ -277,14 +277,30 @@ founding and leading the *[The Laboratory School](https://doi.org/10.1007/978-3-
 at the University of Chicago from 1894 to 1903, where he tested his educational assumptions. 
 
 As the work of Piaget that covered the fields of philosophy, psychology, and sociology, was particularly 
-informed also by observations through own teaching experiences, Dewey's philosophical work was the
+informed also by observations through own teaching experiences, Dewey's philosophical work was thus the
 reflection of his practice-based systematic inquiry instead of abstract philosophical reasoning. So he 
 could already provide more than mere philosophical arguments.
 
 There is another connection to the lineage that ultimately lead to 
 Constructionism: *[Wiener](https://www.norbertwiener.org/)*—who termed the foundational discipline
-of self-regulatory systems as "Cybernetics" that also was the starting point of later computer 
-sciences—was [deeply influenced by Dewey's philosphy](https://doi.org/10.1109/NORBERT.2014.6893928). 
+of self-regulatory systems as "Cybernetics" that also was an important starting point of later computer 
+science—was [deeply influenced by Dewey's philosphy](https://doi.org/10.1109/NORBERT.2014.6893928). 
+
+These superficial historical aspects already indicate a deeper intersection of compatible approaches that
+might most likely cross-fertilise, by asking slightly different questions to the same problem.
+
+Dewey identifies the *problem of education* as **how to discover**
+> the forms of activity 
+> a) which are most congenial, best adapted to the immature stage of development;
+> b) which have the most ulterior promise as preparation for the social responsibilities of adult life; and 
+> c) which, at the same time, have the maximum of influence in forming habits of acute observation and of 
+>    consecutive inference. (Dewey 1910, [p. 44](https://archive.org/details/howwethink000838mbp/page/n57/mode/2up))
+
+He also characterises the teachers' problem as **the need of being**
+> [students] of individual traits and habits; on the other side, [they need] to be [students]
+> of the conditions that modify for better or worse the directions in which individual powers 
+> habitually express 
+> themselves. (Dewey 1910, [p. 46](https://archive.org/details/howwethink000838mbp/page/n59/mode/2up))
 
 
 

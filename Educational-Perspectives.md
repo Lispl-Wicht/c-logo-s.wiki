@@ -305,7 +305,8 @@ Dewey already characterises the teachers' problem as **the need of being**
 
 *Because:*
 > ... the teacher [needs] an insight into existing habits and tendencies, 
-> the natural resources with which he has to ally himself.
+> the natural resources with which he has to ally 
+> himself. ([p. 30](https://archive.org/details/howwethink000838mbp/page/n43/mode/2up))
 
 Dewey recognises a spectrum of naturalistically oriented educational theories, contrasting rationalistically 
 oriented theories ([p. 58-59](https://archive.org/details/howwethink000838mbp/page/n71/mode/2up)). 

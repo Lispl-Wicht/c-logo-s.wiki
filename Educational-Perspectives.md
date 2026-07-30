@@ -115,7 +115,7 @@ the strictness and universality of these boundaries.
 | 11+   | Formal Operational   | Scientific reasoning |
 
 Also Papert assumed that the boundaries between these stages are less strict, particularly between 
-the development of symbolic and logical thought, and scientific reasoning.
+the development of symbolic and logical thought, and scientific reasoning (Papert 1980, p. 21-22).
 
 Typically, Piaget is summarised in a compatible way: 
 1. Any child goes through the same stages at an individual rate.
@@ -271,23 +271,22 @@ Dewey's "[How We Think](https://archive.org/details/howwethink000838mbp)" unveil
 as early as 1910.
 
 Dewey (born in 1859) developed his educational philosophy influenced by Darwin's evolution theory,
-as Piaget (born in 1896) did develop his theory of psychologic development. Dewey's research and teaching 
-covered the fields of philosophy, psychology, and pedagogy—empirically based in regular school work by 
-founding and leading the *[The Laboratory School](https://doi.org/10.1007/978-3-031-65219-6)* 
-at the University of Chicago from 1894 to 1903, where he tested his educational assumptions. 
-
-As the work of Piaget—that covered the fields of philosophy, psychology, and sociology—was also 
-particularly informed by observations through own teaching experiences, Dewey's philosophical work 
-was thus the reflection of his practice-based systematic inquiry instead of abstract philosophical 
-reasoning. So he could already provide more than mere philosophical arguments.
+as Piaget (born in 1896) did develop his theory of psychologic development. Like Piaget's later work, 
+Dewey's research crossed the boundaries of philosophy, psychology, and education. His philosophical 
+reflections emerged not primarily from abstract speculation but from sustained engagement with 
+educational practice, most notably through the 
+*[The Laboratory School](https://doi.org/10.1007/978-3-031-65219-6)* at the University of 
+Chicago from 1894 to 1903. In this respect, Dewey already exemplifies the reflective 
+integration of theory and practice that would later characterise much of educational constructivism.
 
 There is another connection to the lineage that ultimately lead to 
 Constructionism: *[Wiener](https://www.norbertwiener.org/)*—who termed the foundational discipline
 of self-regulatory systems as "Cybernetics" that also was an important starting point of later computer 
 science—was [deeply influenced by Dewey's philosophy](https://doi.org/10.1109/NORBERT.2014.6893928). 
 
-These superficial historical aspects already indicate a deeper intersection of compatible approaches that
-might most likely cross-fertilise, by asking slightly different questions to the same problem.
+These historical connections are only the visible traces of deeper conceptual intersections 
+of compatible approaches that might most likely cross-fertilise, by asking slightly different 
+questions to the same problem.
 
 Dewey identifies the *problem of education* as **how to discover**
 > the forms of activity 
@@ -296,11 +295,13 @@ Dewey identifies the *problem of education* as **how to discover**
 > c) which, at the same time, have the maximum of influence in forming habits of acute observation and of 
 >    consecutive inference. (Dewey 1910, [p. 44](https://archive.org/details/howwethink000838mbp/page/n57/mode/2up))
 
-He also characterises the teachers' problem as **the need of being**
+This is highly compatible with Papert's notion of designing and cultivating *objects-to-think-with*. 
+As he furthermore claims that "the educator must be an anthropologist" (Papert 1980, p. 32), 
+Dewey already characterises the teachers' problem as **the need of being**
 > [students] of individual traits and habits; on the other side, [they need] to be [students]
 > of the conditions that modify for better or worse the directions in which individual powers 
 > habitually express 
-> themselves. ([p. 46](https://archive.org/details/howwethink000838mbp/page/n59/mode/2up))
+> themselves. (Dewey 1910, [p. 46](https://archive.org/details/howwethink000838mbp/page/n59/mode/2up))
 
 Dewey recognises a spectrum of naturalistically oriented educational theories, contrasting rationalistically 
 oriented theories ([p. 58-59](https://archive.org/details/howwethink000838mbp/page/n71/mode/2up)). 

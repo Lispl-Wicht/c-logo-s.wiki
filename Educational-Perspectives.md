@@ -276,10 +276,10 @@ covered the fields of philosophy, psychology, and pedagogy—empirically based i
 founding and leading the *[The Laboratory School](https://doi.org/10.1007/978-3-031-65219-6)* 
 at the University of Chicago from 1894 to 1903, where he tested his educational assumptions. 
 
-As the work of Piaget that covered the fields of philosophy, psychology, and sociology, was particularly 
-informed also by observations through own teaching experiences, Dewey's philosophical work was thus the
-reflection of his practice-based systematic inquiry instead of abstract philosophical reasoning. So he 
-could already provide more than mere philosophical arguments.
+As the work of Piaget—that covered the fields of philosophy, psychology, and sociology—was also 
+particularly informed by observations through own teaching experiences, Dewey's philosophical work 
+was thus the reflection of his practice-based systematic inquiry instead of abstract philosophical 
+reasoning. So he could already provide more than mere philosophical arguments.
 
 There is another connection to the lineage that ultimately lead to 
 Constructionism: *[Wiener](https://www.norbertwiener.org/)*—who termed the foundational discipline
@@ -300,11 +300,30 @@ He also characterises the teachers' problem as **the need of being**
 > [students] of individual traits and habits; on the other side, [they need] to be [students]
 > of the conditions that modify for better or worse the directions in which individual powers 
 > habitually express 
-> themselves. (Dewey 1910, [p. 46](https://archive.org/details/howwethink000838mbp/page/n59/mode/2up))
+> themselves. ([p. 46](https://archive.org/details/howwethink000838mbp/page/n59/mode/2up))
 
 Dewey recognises a spectrum of naturalistically oriented educational theories, contrasting rationalistically 
-oriented theories (Dewey 1910, [p. 58-59](https://archive.org/details/howwethink000838mbp/page/n71/mode/2up)). 
-At the extreme ends of this spectrum, *training of thought* is ineffective.
+oriented theories ([p. 58-59](https://archive.org/details/howwethink000838mbp/page/n71/mode/2up)). 
+At the extreme ends of this spectrum, *training of thought* becomes ineffective.
+
+Both extreme positions reject the capability of logical thinking in the child's mind. 
+But they draw opposing conclusions:
+- While both agree that "the 'logical' is ... wholly artificial and extraneous", 
+  the one-eyed naturalists will reject any emphasis on logical thought, and 
+  solely "work towards the expression of existing aptitudes and 
+  tastes" ([p. 61](https://archive.org/details/howwethink000838mbp/page/n73/mode/2up)).  
+  The excessive naturalists, in turn, insist in material that covers "certain steps 
+  arranged in a certain order, which expresses preëminently an understanding of the
+  subject, and the pupil is made to 'analyze' his procedure into these 
+  steps" ([p. 60](https://archive.org/details/howwethink000838mbp/page/n73/mode/2up)). 
+- These naturalists tend to believe "in the almost magical educative efficacy of any kind
+  of activity, granted it is an activity and not a passive absorption of academic and 
+  theoretical material" ([p. 43-44](https://archive.org/details/howwethink000838mbp/page/n55/mode/2up)).
+  Those rationalists "neglect activities almost entirely", if they don't admit to them as 
+  "a ... concession to the necessity of having occasional relief, or to the ... outside
+  utilitarian demands upon the 
+  school" ([p. 43](https://archive.org/details/howwethink000838mbp/page/n55/mode/2up)).
+- 
 
 # Cultural-historical (Activity) Theories (Leontiev/Vygotsky/Engeström)
 

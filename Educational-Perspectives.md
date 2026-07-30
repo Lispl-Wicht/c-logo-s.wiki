@@ -246,6 +246,30 @@ Whether or not these traditions directly influenced one another, they offer comp
 
 *This section remains open to parallel approaches from different educational traditions.*
 
+# Experiential learning (Dewey)
+
+Papert ended [his article](https://dailypapert.com/computers-in-the-classroom-agents-of-change/) 
+in the *The Washington Post Education Review Sunday, October 27, 1996* with this reference to Dewey:
+
+> It is 100 years since John Dewey began arguing for the kind of change that would move schools 
+> away from authoritarian classrooms with abstract notions to environments in which learning 
+> is achieved through experimentation, practice and exposure to the real world. I, for one, 
+> believe the computer makes Dewey’s vision far more accessible epistemologically. It also 
+> makes it politically more likely to happen, for where Dewey had nothing but philosophical 
+> arguments, the present day movement for change has an army of agents. The ultimate pressure 
+> for the change will be child power.
+
+In a footnote of *Mindstorms* he remarked:
+
+> People have lived with children for a long time. The fact that we had to wait for Piaget
+> to tell us how children think and what we all forget about our thinking as children is so 
+> remarkable that it suggests a Freudian model of "cognitive repression." (Papert 1980, p. 41)
+
+However, Dewey's work is such a close ally to Papert's work that it is worthwhile to make the 
+relation explicit which already the first part of 
+Dewey's "[How We Think](https://archive.org/details/howwethink000838mbp)" from as early as 1910 
+unveils.
+
 # Cultural-historical (Activity) Theories (Leontiev/Vygotsky/Engeström)
 
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)
@@ -269,8 +293,6 @@ Whether or not these traditions directly influenced one another, they offer comp
 # Heuristic inquiry (Pólya)
 
 # Cognitive Load Theory (Sweller/Chandler)
-
-# Experiential learning (Dewey)
 
 # "Help me to help myself" (Montessori)
 

@@ -302,6 +302,7 @@ Dewey already characterises the teachers' problem as **the need of being**
 > of the conditions that modify for better or worse the directions in which individual powers 
 > habitually express 
 > themselves. (Dewey 1910, [p. 46](https://archive.org/details/howwethink000838mbp/page/n59/mode/2up))
+
 *Because:*
 > ... the teacher [needs] an insight into existing habits and tendencies, 
 > the natural resources with which he has to ally himself.

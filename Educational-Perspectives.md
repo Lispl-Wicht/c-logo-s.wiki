@@ -265,8 +265,8 @@ In a footnote of *Mindstorms* he remarked:
 > to tell us how children think and what we all forget about our thinking as children is so 
 > remarkable that it suggests a Freudian model of "cognitive repression." (Papert 1980, p. 41)
 
-However, Dewey's work is such a close ally to Papert's work that it is worthwhile to make the 
-relation explicit which already the first part of 
+However, Dewey's work is such a close ally to Papert's work and his Constructionism framework
+that it is worthwhile to make the relation explicit which already the first part of 
 Dewey's "[How We Think](https://archive.org/details/howwethink000838mbp)" from as early as 1910 
 unveils.
 

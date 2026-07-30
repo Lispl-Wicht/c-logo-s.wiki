@@ -267,8 +267,8 @@ In a footnote of *Mindstorms* he remarked:
 
 However, Dewey's work is such a close ally to Papert's work and his Constructionism framework
 that it is worthwhile to make the relation explicit which already the first part of 
-Dewey's "[How We Think](https://archive.org/details/howwethink000838mbp)" from as early as 1910 
-unveils.
+Dewey's "[How We Think](https://archive.org/details/howwethink000838mbp)" unveils—written 
+as early as 1910.
 
 # Cultural-historical (Activity) Theories (Leontiev/Vygotsky/Engeström)
 

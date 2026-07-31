@@ -340,10 +340,10 @@ But they draw opposing conclusions:
 
 The naturalistic orientation may be identified approximately with what is often described 
 as "learner-centred progressive" or "reform" pedagogy, while the rationalistic orientation 
-approximates what may commonly be described as "teacher-centred conservative and authoritarian" 
-pedagogy.  These contemporary expressions are used only as heuristic points of orientation and 
-should not be understood as synonymous with the more fundamental distinction between naturalistic 
-and rationalistic educational orientations.
+approximates what may commonly be described as "teacher-centred conservative", often 
+"authoritarian" pedagogy.  These contemporary expressions are used only as heuristic points 
+of orientation and should not be understood as synonymous with the more fundamental distinction 
+between naturalistic and rationalistic educational orientations.
 
 Both orientations represent characteristic attempts to address enduring educational problems. 
 Although Dewey is commonly regarded as a progressive educator, his educational philosophy can 

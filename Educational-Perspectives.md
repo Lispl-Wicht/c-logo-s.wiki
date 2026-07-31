@@ -256,7 +256,7 @@ meaning of the cited passages and are indicated where appropriate.
 ---
 
 Papert ended [his article](https://dailypapert.com/computers-in-the-classroom-agents-of-change/) 
-in the *The Washington Post Education Review Sunday, October 27, 1996* with this reference to Dewey:
+in *The Washington Post Education Review Sunday, October 27, 1996* with this reference to Dewey:
 
 > It is 100 years since John Dewey began arguing for the kind of change that would move schools 
 > away from authoritarian classrooms with abstract notions to environments in which learning 

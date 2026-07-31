@@ -346,6 +346,8 @@ tendencies as in their extreme versions.
 
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)
 
+# Basic forms of teaching (Aebli)
+
 # Representation, mediation, and meaning
 
 ## Symbolic Interactionism (Blumer)

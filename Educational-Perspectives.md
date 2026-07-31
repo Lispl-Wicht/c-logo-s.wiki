@@ -395,7 +395,12 @@ This is remarkably close to the educational orientation later developed by Paper
 framework, and the foundation of an educational framework in its own right which can support the design of 
 learning opportunities through Logo.
 
+---
+Quotations have occasionally been adapted by replacing singular masculine generics with equivalent plural 
+constructions where this improves readability. Such editorial changes do not alter the meaning of the cited 
+passages and are indicated where appropriate.
 
+---
 
 # Cultural-historical (Activity) Theories (Leontiev/Vygotsky/Engeström)
 

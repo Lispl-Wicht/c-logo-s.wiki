@@ -385,7 +385,7 @@ Thus:
 > This development affords an opportunity for thinking of a more comprehensive and abstract type
 > then previously obtained. [But] thinking itself remains just what it has been all the time: 
 > a matter of following up and testing conclusions suggested by the facts and events of life. 
-> Thinking begins as soon as the [babies] who lost their ball that [they are] playing with 
+> Thinking begins as soon as the [babies] who lost [their] ball that [they are] playing with 
 > begin to foresee the possibility of something not yet existing—its recovery; and begin to 
 > forecast steps toward the realization of this possibility, and, by experimentation, to guide 
 > [their] acts by [their] ideas and thereby also test the 

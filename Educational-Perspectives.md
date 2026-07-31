@@ -432,7 +432,7 @@ Another aspect of Dewey's educational philosophy naturally leads towards the cul
 follow. While *How We Think* primarily develops an account of reflective inquiry in the individual, Dewey's broader 
 educational philosophy increasingly situates learning within social life and shared activity.
 
-In Democracy and Education (1922), Dewey discusses the spectrum of educational ideas inherited from the eighteenth 
+In *Democracy and Education* (1922), Dewey discusses the spectrum of educational ideas inherited from the eighteenth 
 century, giving particular attention to [Rousseau](https://www.britannica.com/biography/Jean-Jacques-Rousseau) 
 and his influential thought experiment [*Émile*](https://www.gutenberg.org/cache/epub/5427/pg5427-images.html) 
 (Dewey 1922, [pp. 106-108](https://archive.org/details/democracyeducati0000john/page/106/mode/2up)). Rousseau's 

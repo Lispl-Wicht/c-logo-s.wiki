@@ -338,9 +338,11 @@ But they draw opposing conclusions:
   more or less remote future" and "then regard [discipline] as 
   drill" ([p. 64](https://archive.org/details/howwethink000838mbp/page/n77/mode/2up)).
 
-The naturalistic orientation may be identified with "progressive" or "reform" pedagogy, while 
-the rationalistic orientation most likely appears as "conservative" pedagogy—both as well in 
-their tendencies as in their extreme versions.
+The naturalistic orientation may be identified with "learner-centered progressive" or 
+"reform" pedagogy, while the rationalistic orientation most likely appears as "teacher-centered 
+conservative" pedagogy—both as well in their tendencies as in their extreme versions.
+
+However, both currents represent typical heuristics to solve the problems that occur in education.
 
 # Cultural-historical (Activity) Theories (Leontiev/Vygotsky/Engeström)
 

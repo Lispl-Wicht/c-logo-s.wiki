@@ -338,14 +338,18 @@ But they draw opposing conclusions:
   more or less remote future" and "then regard [discipline] as 
   drill" ([p. 64](https://archive.org/details/howwethink000838mbp/page/n77/mode/2up)).
 
-The naturalistic orientation may be identified with "learner-centered progressive" or 
-"reform" pedagogy, while the rationalistic orientation most likely appears as "teacher-centered 
-conservative" pedagogy—both as well in their tendencies as in their extreme versions.
+The naturalistic orientation may be identified approximately with what is often described 
+as "learner-centred progressive" or "reform" pedagogy, while the rationalistic orientation 
+approximates what may commonly be described as "teacher-centred conservative" pedagogy. 
+These contemporary expressions are used only as heuristic points of orientation and should 
+not be understood as synonymous with the more fundamental distinction between naturalistic 
+and rationalistic educational orientations.
 
-However, both currents represent typical heuristics to solve the problems that occur in education.
-Dewey's educational philosophy is considered as progressive, but then it is one that moderates 
-both currents in respect of the model of teaching of thought he developed adapted to his conception 
-of the development of thought.
+Both orientations represent characteristic attempts to address enduring educational problems. 
+Although Dewey is commonly regarded as a progressive educator, his educational philosophy can 
+also be understood as an attempt to transcend this opposition. Rather than rejecting either 
+orientation outright, his model of reflective thinking integrates concerns for the learner's 
+activity with the careful guidance and organisation required for the development of thought.
 
 
 

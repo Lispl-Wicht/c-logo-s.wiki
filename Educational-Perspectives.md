@@ -402,6 +402,8 @@ This is remarkably close to the educational orientation later developed by Paper
 framework, and the foundation of an educational framework in its own right which can support the design of 
 learning opportunities through Logo.
 
+Seen in this light, Dewey's educational philosophy offers more than historical context. It also provides 
+concrete design heuristics for educational technologies whose purpose is to support reflective inquiry.
 Several of Dewey's observations directly illuminate design decisions made in cLogos: 
 > The difficulties that present themselves within the development of an experience, are, however, to be
 > cherished by the educator, not minimized, for they are the natural stimuli to reflective 

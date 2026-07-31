@@ -288,7 +288,7 @@ These historical connections are only the visible traces of deeper conceptual in
 of compatible approaches that might most likely cross-fertilise, by asking slightly different 
 questions to the same problem.
 
-Dewey identifies the *problem of education* as **how to discover**
+Dewey identifies *the problem of education* as **how to discover**
 > the forms of activity 
 > a) which are most congenial, best adapted to the immature stage of development;
 > b) which have the most ulterior promise as preparation for the social responsibilities of adult life; and 
@@ -297,7 +297,7 @@ Dewey identifies the *problem of education* as **how to discover**
 
 This is highly compatible with Papert's notion of designing and cultivating *objects-to-think-with*. 
 As he furthermore claims that "the educator must be an anthropologist" (Papert 1980, p. 32), 
-Dewey already characterises the teachers' problem as **the need of being**
+Dewey already characterises *the teachers' problem* as **the need of being**
 > [students] of individual traits and habits; on the other side, [they need] to be [students]
 > of the conditions that modify for better or worse the directions in which individual powers 
 > habitually express 
@@ -340,9 +340,9 @@ But they draw opposing conclusions:
 
 The naturalistic orientation may be identified approximately with what is often described 
 as "learner-centred progressive" or "reform" pedagogy, while the rationalistic orientation 
-approximates what may commonly be described as "teacher-centred conservative" pedagogy. 
-These contemporary expressions are used only as heuristic points of orientation and should 
-not be understood as synonymous with the more fundamental distinction between naturalistic 
+approximates what may commonly be described as "teacher-centred conservative and authoritarian" 
+pedagogy.  These contemporary expressions are used only as heuristic points of orientation and 
+should not be understood as synonymous with the more fundamental distinction between naturalistic 
 and rationalistic educational orientations.
 
 Both orientations represent characteristic attempts to address enduring educational problems. 

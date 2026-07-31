@@ -309,7 +309,7 @@ Dewey already characterises the teachers' problem as **the need of being**
 > himself. ([p. 30](https://archive.org/details/howwethink000838mbp/page/n43/mode/2up))
 
 Dewey recognises a spectrum of naturalistically oriented educational theories, contrasting rationalistically 
-oriented theories ([p. 58-59](https://archive.org/details/howwethink000838mbp/page/n71/mode/2up)). 
+oriented theories ([pp. 58-59](https://archive.org/details/howwethink000838mbp/page/n71/mode/2up)). 
 At the extreme ends of this spectrum, *training of thought* becomes ineffective.
 
 Both extreme positions reject the capability of logical thinking in children's minds. 
@@ -324,14 +324,14 @@ But they draw opposing conclusions:
   steps" ([p. 60](https://archive.org/details/howwethink000838mbp/page/n73/mode/2up)). 
 - These naturalists tend to believe "in the almost magical educative efficacy of any kind
   of activity, granted it is an activity and not a passive absorption of academic and 
-  theoretical material" ([p. 43-44](https://archive.org/details/howwethink000838mbp/page/n55/mode/2up)).
+  theoretical material" ([pp. 43-44](https://archive.org/details/howwethink000838mbp/page/n55/mode/2up)).
   Those rationalists "neglect activities almost entirely", if they don't admit to them as 
   "a ... concession to the necessity of having occasional relief, or to the ... outside
   utilitarian demands upon the 
   school" ([p. 43](https://archive.org/details/howwethink000838mbp/page/n55/mode/2up)).
 - The former understand discipline "as a painfully disagreeable forcing of mind from channels
   congenial to it into channels of constraint" and regard freedom as undirected self-expression
-  ([p. 58-59](https://archive.org/details/howwethink000838mbp/page/n71/mode/2up)), that should
+  ([pp. 58-59](https://archive.org/details/howwethink000838mbp/page/n71/mode/2up)), that should
   remain undisturbed from any 
   obstacles ([p. 65](https://archive.org/details/howwethink000838mbp/page/n77/mode/2up)).
   The latter agree with the painful forcing yet consider it "as [necessary] preparation for a

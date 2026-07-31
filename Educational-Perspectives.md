@@ -343,6 +343,11 @@ The naturalistic orientation may be identified with "learner-centered progressiv
 conservative" pedagogy—both as well in their tendencies as in their extreme versions.
 
 However, both currents represent typical heuristics to solve the problems that occur in education.
+Dewey's educational philosophy is considered as progressive, but then it is one that moderates 
+both currents in respect of the model of teaching of thought he developed adapted to his conception 
+of the development of thought.
+
+
 
 # Cultural-historical (Activity) Theories (Leontiev/Vygotsky/Engeström)
 

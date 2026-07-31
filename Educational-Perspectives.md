@@ -351,6 +351,50 @@ also be understood as an attempt to transcend this opposition. Rather than rejec
 orientation outright, his model of reflective thinking integrates concerns for the learner's 
 activity with the careful guidance and organisation required for the development of thought.
 
+Thus the problem of education can also be restated as
+> How to recognise and cultivate the logic already immanent in the learners' activity
+> without either abandoning it to mere spontaneity, or replacing it by external organisation?
+
+Because "drill" methods "in fact restrict and deaden intellectual activity" but also unreflected
+"direct immediate discharge or expression of an impulsive tendency is fatal 
+to thinking" ([pp. 63-64](https://archive.org/details/howwethink000838mbp/page/n75/mode/2up)). 
+Therefore Dewey concludes that "any teacher who is alive to the modes of thought naturally operative 
+in the experience of the normal child will have no difficulty in avoiding" these 
+extremes ([p. 62](https://archive.org/details/howwethink000838mbp/page/n75/mode/2up)).
+> Such a teacher will have no difficulty in seeing that the real problem of intellectual education
+> is the transformation of natural powers into expert, tested powers: the transformation of more 
+> or less casual curiosity and sporadic suggestion into attitudes of alert, cautious, and thorough 
+> inquiry. He will see that the *psychological* and the *logical*, instead of being opposed to each 
+> other (or even independent of each other), are connected *as the earlier and the later stages 
+> in one continuous process of normal growth.* (ibid.)
+
+Dewey's discussion suggests that Piaget entered an already ongoing conversation concerning the 
+development of thought, one in which education and psychology had long been closely intertwined:
+> Only by making the most of the thought-factor, already active in the experiences of childhood, is 
+> there any promise or warrant for the emergence of superior reflective power at adolescence, or at 
+> any later period. ([p. 66](https://archive.org/details/howwethink000838mbp/page/n79/mode/2up))
+
+Thus:
+> Adolescence is not ... a synonym for magic. [... childhood is [not] almost entirely 
+> unreflective—a period of mere sensory, motor, and memory development while adolescence suddenly
+> brings the manifestation of thought and reason.] Doubtless youth should bring with it an enlargement
+> of the horizon of childhood, a susceptibility to larger concerns and issues, a more generous and 
+> a more general standpoint toward nature and social 
+> life ([p. 65](https://archive.org/details/howwethink000838mbp/page/n77/mode/2up)).
+
+> This development affords an opportunity for thinking of a more comprehensive and abstract type
+> then previously obtained. [But] thinking itself remains just what it has been all the time: 
+> a matter of following up and testing conclusions suggested by the facts and events of life. 
+> Thinking begins as soon as the [babies] who lost their ball that [they are] playing with 
+> begin to foresee the possibility of something not yet existing—its recovery; and begin to 
+> forecast steps toward the realization of this possibility, and, by experimentation, to guide 
+> [their] acts by [their] ideas and thereby also test the 
+> ideas ([p. 66](https://archive.org/details/howwethink000838mbp/page/n79/mode/2up)).
+
+This is remarkably close to the educational orientation later developed by Papert within his constructionist 
+framework, and the foundation of an educational framework in its own right which can support the design of 
+learning opportunities through Logo.
+
 
 
 # Cultural-historical (Activity) Theories (Leontiev/Vygotsky/Engeström)

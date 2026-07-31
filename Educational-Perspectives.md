@@ -248,6 +248,13 @@ Whether or not these traditions directly influenced one another, they offer comp
 
 # Experiential learning (Dewey)
 
+---
+**Notice**: Quotations in this section have occasionally been adapted by replacing singular masculine generics with 
+equivalent plural constructions where this improves readability. Such editorial changes do not alter the 
+meaning of the cited passages and are indicated where appropriate.
+
+---
+
 Papert ended [his article](https://dailypapert.com/computers-in-the-classroom-agents-of-change/) 
 in the *The Washington Post Education Review Sunday, October 27, 1996* with this reference to Dewey:
 
@@ -421,14 +428,26 @@ to notice, express, and discuss. Thus an equivalent formulation of the principle
 This also explains the *extension discipline* made contractual in Section 7 of the cLogos Charter:
 > *Logo is a medium for thinking, and cLogos must preserve the conditions under which that thinking remains valid.*
 
+Another aspect of Dewey's educational philosophy naturally leads towards the cultural-historical theories that 
+follow. While *How We Think* primarily develops an account of reflective inquiry in the individual, Dewey's broader 
+educational philosophy increasingly situates learning within social life and shared activity.
 
+In Democracy and Education (1922), Dewey discusses the spectrum of educational ideas inherited from the eighteenth 
+century, giving particular attention to [Rousseau](https://www.britannica.com/biography/Jean-Jacques-Rousseau) 
+and his influential thought experiment [*Émile*](https://www.gutenberg.org/cache/epub/5427/pg5427-images.html) 
+(Dewey 1922, [pp. 106-108](https://archive.org/details/democracyeducati0000john/page/106/mode/2up)). Rousseau's 
+educational ideal can be understood as a response to the political and social conditions of his time, envisioning 
+an educational relationship in which a single mentor carefully arranges the learner's experiences while shielding 
+the child from the corrupting influences of society. Whether or [not]((https://www.jstor.org/stable/23768624)) 
+one accepts Dewey's historical interpretation in every detail, his central observation remains instructive: such 
+a model necessarily assigns only a limited role to the social processes through which meaning itself is constituted.
 
----
-Quotations have occasionally been adapted by replacing singular masculine generics with equivalent plural 
-constructions where this improves readability. Such editorial changes do not alter the meaning of the cited 
-passages and are indicated where appropriate.
-
----
+Dewey, by contrast, gradually develops an educational philosophy in which communication, participation, and shared 
+inquiry become constitutive of learning itself. His conception of education as a democratic form of associated 
+living ([p. 100](https://archive.org/details/democracyeducati0000john/page/100/mode/2up)) therefore provides a 
+natural bridge towards cultural-historical theories, which investigates learning not merely as an individual 
+cognitive process but as a socially mediated activity.  The following section therefore examines how this social 
+dimension became the central object of inquiry within the cultural-historical tradition.
 
 # Cultural-historical (Activity) Theories (Leontiev/Vygotsky/Engeström)
 

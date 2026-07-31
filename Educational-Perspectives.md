@@ -311,9 +311,9 @@ Dewey already characterises *the teachers' problem* as **the need of being**
 > themselves. (Dewey 1910, [p. 46](https://archive.org/details/howwethink000838mbp/page/n59/mode/2up))
 
 *Because:*
-> ... the teacher [needs] an insight into existing habits and tendencies, 
-> the natural resources with which he has to ally 
-> himself. ([p. 30](https://archive.org/details/howwethink000838mbp/page/n43/mode/2up))
+> ... the [teachers need] an insight into existing habits and tendencies, 
+> the natural resources with which [they have] to ally 
+> [themselves]. ([p. 30](https://archive.org/details/howwethink000838mbp/page/n43/mode/2up))
 
 Dewey recognises a spectrum of naturalistically oriented educational theories, contrasting rationalistically 
 oriented theories ([pp. 58-59](https://archive.org/details/howwethink000838mbp/page/n71/mode/2up)). 
@@ -355,7 +355,7 @@ between naturalistic and rationalistic educational orientations.
 Both orientations represent characteristic attempts to address enduring educational problems. 
 Although Dewey is commonly regarded as a progressive educator, his educational philosophy can 
 also be understood as an attempt to transcend this opposition. Rather than rejecting either 
-orientation outright, his model of reflective thinking integrates concerns for the learner's 
+orientation outright, his model of reflective thinking integrates concerns for the learners' 
 activity with the careful guidance and organisation required for the development of thought.
 
 Thus the problem of education can also be restated as

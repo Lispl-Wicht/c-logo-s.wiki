@@ -352,8 +352,8 @@ orientation outright, his model of reflective thinking integrates concerns for t
 activity with the careful guidance and organisation required for the development of thought.
 
 Thus the problem of education can also be restated as
-> How to recognise and cultivate the logic already immanent in the learners' activity
-> without either abandoning it to mere spontaneity, or replacing it by external organisation?
+> **How to recognise and cultivate the logic already immanent in the learners' activity**
+> **without either abandoning it to mere spontaneity, or replacing it by external organisation?**
 
 Because "drill" methods "in fact restrict and deaden intellectual activity" but also unreflected
 "direct immediate discharge or expression of an impulsive tendency is fatal 
@@ -394,6 +394,34 @@ Thus:
 This is remarkably close to the educational orientation later developed by Papert within his constructionist 
 framework, and the foundation of an educational framework in its own right which can support the design of 
 learning opportunities through Logo.
+
+Several of Dewey's observations directly illuminate design decisions made in cLogos: 
+> The difficulties that present themselves within the development of an experience, are, however, to be
+> cherished by the educator, not minimized, for they are the natural stimuli to reflective 
+> inquiry. ([pp. 64-65](https://archive.org/details/howwethink000838mbp/page/n77/mode/2up))
+ 
+Likewise, the [cLogos Charter](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown) 
+states that "cLogos is not trying to make programming easier." Further Dewey's "transformation of natural powers into expert, 
+tested powers" describes an educational movement that is mirrored in the Charter as the implementation "is trying to make 
+structural thinking expressible at the level at which it is already being formed in the learner’s mind."
+
+Together with Dewey's remark about instruments
+> All forms of artificial apparatus are intentionally designed modifications of natural things 
+> in order that they may serve better than in their natural estate to indicate the hidden, 
+> the absent, and the remote. ([p. 16](https://archive.org/details/howwethink000838mbp/page/n29/mode/2up))
+
+a design heuristic can be derived in the light of today's challenges from applications of generative AI:
+> *Educational technology should make thinking more accessible without making the learner's thinking disappear.*
+
+The question is therefore not what a tool can do instead of the learner, but what it enables the learner 
+to notice, express, and discuss. Thus an equivalent formulation of the principle could also be:
+> *A good educational technology does not replace thinking. It shifts thinking to places where it becomes more*
+> *visible, discussable, and open to reflection.*
+
+This also explains the *extension discipline* made contractual in Section 7 of the cLogos Charter:
+> *Logo is a medium for thinking, and cLogos must preserve the conditions under which that thinking remains valid.*
+
+
 
 ---
 Quotations have occasionally been adapted by replacing singular masculine generics with equivalent plural 

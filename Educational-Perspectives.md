@@ -437,7 +437,7 @@ century, giving particular attention to [Rousseau](https://www.britannica.com/bi
 and his influential thought experiment [*Émile*](https://www.gutenberg.org/cache/epub/5427/pg5427-images.html) 
 (Dewey 1922, [pp. 106-108](https://archive.org/details/democracyeducati0000john/page/106/mode/2up)). Rousseau's 
 educational ideal can be understood as a response to the political and social conditions of his time, envisioning 
-an educational relationship in which a single mentor carefully arranges the learner's experiences while shielding 
+an educational relationship in which a single mentor carefully arranges a single learner's experiences while shielding 
 the child from the corrupting influences of society. Whether or [not](https://www.jstor.org/stable/23768624) one
 accepts Dewey's historical interpretation in every detail, his central observation remains instructive: such 
 a model necessarily assigns only a limited role to the social processes through which meaning itself is constituted.

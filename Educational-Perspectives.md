@@ -507,6 +507,8 @@ to the conversation with Papert's constructionism and to the design reasoning of
 
 # Basic forms of teaching (Aebli)
 
+# Heuristic inquiry (Pólya)
+
 # Representation, mediation, and meaning
 
 ## Symbolic Interactionism (Blumer)
@@ -522,8 +524,6 @@ to the conversation with Papert's constructionism and to the design reasoning of
 ## Artefact-centred activity and instrumental genesis (Rabardel)
 
 ## Semiotic activity in social practice (Radford)
-
-# Heuristic inquiry (Pólya)
 
 # Cognitive Load Theory (Sweller/Chandler)
 

@@ -492,7 +492,7 @@ development of perception" ([Vasileva/Balyasnikova 2019, p. 5](https://doi.org/1
 
 Within this current of developmental psychology, the social aspect of learning was in focus, shedding light 
 on the interactional effects of learners instead of circling around the individual. In the following, Vygotsky's
-work is considered through informed sources, which contextualise his work, also in relation to Piaget.  
+work is considered through informed sources, which contextualise his work, also in relation to Piaget. 
 Subsequently, Engeström's expansion of Leontiev's Activity Theory—in itself "a departure from Vygotsky's 
 own ideas" (ibid.) is addressed, as well as the influence of Vygotsky on German special education. 
 The discussion adds a further layer to the conversation with Papert's constructionism and to the design reasoning 

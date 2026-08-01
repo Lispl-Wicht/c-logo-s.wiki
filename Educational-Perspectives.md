@@ -487,8 +487,8 @@ as described by Dewey.
 
 Against this background, [Vygotsky's](https://www.britannica.com/biography/L-S-Vygotsky) project can be 
 understood as addressing precisely this reduction in the discipline of psychology: 
-"to study psychological functions individually, e.g., to study development of memory or development 
-of perception" ([Vasileva/Balyasnikova 2019, p. 5](https://doi.org/10.3389/fpsyg.2019.01515)).
+"it is a mistake to study psychological functions individually, e.g., to study development of memory or 
+development of perception" ([Vasileva/Balyasnikova 2019, p. 5](https://doi.org/10.3389/fpsyg.2019.01515)).
 
 Within this current of developmental psychology, the social aspect of learning was in focus, shedding light 
 on the interactional effects of learners instead of circling around the individual. In the following, Vygotsky's

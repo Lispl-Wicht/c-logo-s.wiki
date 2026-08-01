@@ -480,10 +480,10 @@ However, this -Ism is not undisputed also in European—and European-derived thi
 brittle category on the terrestrial globe.  Considered in the light of the Cartesian coordinate 
 system—another instrument that was advertised by Descartes as a mathematician—this separation can already 
 be dissolved tangibly, with the body and the mind understood as its orthogonal axes: examining the body 
-alone takes place on one axis, investigating the mind occurs on the other. The holistic considering of
-body and mind expands as the graph of their correlation. Rejecting this correlation eventually yields the
-form of reductionism, that is evidenced in the extreme forms of naturalism and rationalism in education 
-as described by Dewey.
+alone takes place on one axis, investigating the mind occurs on the other. The holistic consideraration of
+body and mind as synthesis expands as the graph of their correlation. Rejecting this correlation 
+eventually yields the form of reductionism, that is evidenced in the extreme forms of naturalism and 
+rationalism in education as described by Dewey.
 
 Against this background, [Vygotsky's](https://www.britannica.com/biography/L-S-Vygotsky) project can be 
 understood as addressing precisely this reduction in the discipline of psychology: 

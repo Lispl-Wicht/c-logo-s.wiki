@@ -453,6 +453,16 @@ dimension became the central object of inquiry within the cultural-historical tr
 
 # Cultural-historical (Activity) Theories (Leontiev/Vygotsky/Engeström)
 
+Naturalistically oriented educators and rationalistically oriented educators agree in their extremes 
+to the extent that the child's mind initially provides no capacity for logical thinking. Their 
+disagreement lies in their assumptions how the learner acquires logical thinking. The one-eyed 
+naturalists see it emerging instantly from years of spontaneous self-expression and unguided play 
+in an environment with a variety of learning opportunities independently chosen by the learners. 
+The excessive rationalists see logical thinking .as something that can be cultivated primarily 
+through highly structured external guidance. Both therefore identify with a Cartesian position of rational mind
+and natural body being separated entities, conflating the epistemological analytic technique of 
+ignoring one aspect of a system in favour of examining another. *Both can be interpreted as reifying what is fundamentally an analytic distinction: temporarily isolating one aspect of a complex system for purposes of investigation.*
+
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)
 
 # Basic forms of teaching (Aebli)

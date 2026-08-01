@@ -494,9 +494,9 @@ Within this current of developmental psychology, the social aspect of learning w
 on the interactional effects of learners instead of circling around the individual. In the following, Vygotsky's
 work is considered through informed sources, which contextualise his work, also in relation to Piaget. 
 Subsequently, Engeström's expansion of Leontiev's Activity Theory—in itself "a departure from Vygotsky's 
-own ideas" (ibid.) is addressed, as well as the influence of Vygotsky on German special education. 
-The discussion adds a further layer to the conversation with Papert's constructionism and to the design reasoning 
-of cLogos.
+own ideas" (ibid.)—is addressed, as well as the influence of the "Cultural-historical School" on German 
+special education. The discussion adds a further layer to the conversation with Papert's constructionism 
+and to the design reasoning of cLogos.
 
 ## Vygotsky's circle
 

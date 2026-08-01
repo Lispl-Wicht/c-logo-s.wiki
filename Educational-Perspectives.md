@@ -451,17 +451,56 @@ natural bridge towards cultural-historical theories, which investigates learning
 cognitive process but as a socially mediated activity.  The following section therefore examines how this social 
 dimension became the central object of inquiry within the cultural-historical tradition.
 
-# Cultural-historical (Activity) Theories (Leontiev/Vygotsky/Engeström)
+# Cultural-historical (Activity) Theories (Vygotsky/Leontiew/Luria/Engeström)
 
 Naturalistically oriented educators and rationalistically oriented educators agree in their extremes 
 to the extent that the child's mind initially provides no capacity for logical thinking. Their 
 disagreement lies in their assumptions how the learner acquires logical thinking. The one-eyed 
 naturalists see it emerging instantly from years of spontaneous self-expression and unguided play 
 in an environment with a variety of learning opportunities independently chosen by the learners. 
-The excessive rationalists see logical thinking .as something that can be cultivated primarily 
-through highly structured external guidance. Both therefore identify with a Cartesian position of rational mind
-and natural body being separated entities, conflating the epistemological analytic technique of 
-ignoring one aspect of a system in favour of examining another. *Both can be interpreted as reifying what is fundamentally an analytic distinction: temporarily isolating one aspect of a complex system for purposes of investigation.*
+The excessive rationalists see logical thinking as something that can be cultivated primarily 
+through highly structured external guidance. Despite their opposition, both positions may be 
+understood as sharing a Cartesian inheritance. They can be interpreted as reifying what is 
+fundamentally an analytic distinction: temporarily isolating one aspect of a complex system 
+for purposes of investigation.
+
+It is this movement which became prominent in European thinking since 
+[Descartes'](https://www.britannica.com/biography/Rene-Descartes) philosophical work was giving one 
+of the most influential formulations of 
+the [mind-body-problem](https://www.britannica.com/topic/mind-body-problem) 
+as a dualism—that ["I think, therefore I am"](https://humanidades.com/en/i-think-therefore-i-am/) can 
+be considered an analytic separation of body and mind: even if one may doubt the own senses, starting from 
+the certainty of the own thought stands beyond, forming self-consciousness and identity of the mind
+([Descartes 1901, p. 11](https://dn760000.eu.archive.org/0/items/RMCG0002/Descartes-Meditations-a1.pdf)).
+Elevating this analytic means to a dominant mindset of *Cartesianism* in European philosophy and science 
+is sometimes termed as 
+"Western ways of knowing" ([Gutiérrez et. al 2024, p. 759](https://doi.org/10.1007/s10857-024-09627-5)).
+
+However, this -Ism is not undisputed also in European—and European-derived thinking, and the "West" is a 
+brittle category on the terrestrial globe.  Considered in the light of the Cartesian coordinate 
+system—another instrument that was advertised by Descartes as a mathematician—this separation can already 
+be dissolved tangibly, with the body and the mind understood as its orthogonal axes: examining the body 
+alone takes place on one axis, investigating the mind occurs on the other. The holistic considering of
+body and mind expands as the graph of their correlation. Rejecting this correlation eventually yields the
+form of reductionism, that is evidenced in the extreme forms of naturalism and rationalism in education 
+as described by Dewey.
+
+Against this background, [Vygotsky's](https://www.britannica.com/biography/L-S-Vygotsky) project can be 
+understood as addressing precisely this reduction in the discipline of psychology: 
+"to study psychological functions individually, e.g., to study development of memory or development 
+of perception" ([Vasileva/Balyasnikova 2019, p. 5](https://doi.org/10.3389/fpsyg.2019.01515)).
+
+Within this current of developmental psychology, the social aspect of learning was in focus, shedding light 
+on the interactional effects of learners instead of circling around the individual. In the following, Vygotsky's
+work is considered through informed sources, which contextualise his work, also in relation to Piaget.  
+Subsequently, Engeström's expansion of Leontiev's Activity Theory—in itself "a departure from Vygotsky's 
+own ideas" (ibid.) is addressed, as well as the influence of Vygotsky on German special education. 
+The discussion adds a further layer to the conversation with Papert's constructionism and to the design reasoning 
+of cLogos.
+
+## Vygotsky's circle
+
+## Engeström's activity theory
 
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)
 

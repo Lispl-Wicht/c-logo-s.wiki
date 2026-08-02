@@ -502,9 +502,13 @@ adds a further layer to the conversation with Papert's constructionism and to th
 
 ## Vygotsky's circle
 
-Vygotsky was born in the same year as Piaget (1896), but died prematurely in 1934 from tuberculosis. During 
-the last years of his life, from 1929 onwards, he increasingly devoted himself to theoretical work, knowing 
-that his illness severely limited the time available to him. Much of this work remained unfinished and was 
+Vygotsky was born in the same year as Piaget (1896), but died prematurely from tuberculosis in the Soviet 
+Union in 1934. Two years later, Piaget published *La naissance de l'intelligence chez l'enfant* (The Origins 
+of Intelligence in Children) in Switzerland, one of the landmark works in a research programme that he would 
+continue to develop for several more decades.
+
+During the last years of his life, from 1929 onwards, Vygotsky increasingly devoted himself to theoretical work, 
+knowing that his illness severely limited the time available to him. Much of this work remained unfinished and was 
 intended to be continued and empirically elaborated by his collaborators rather than prepared for publication 
 by Vygotsky himself ([Vasileva/Balyasnikova 2019, p. 3](https://doi.org/10.3389/fpsyg.2019.01515)). Consequently, 
 today's understanding of Vygotsky is mediated to a remarkable extent through later editors, collaborators, 

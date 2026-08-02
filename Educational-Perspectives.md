@@ -542,7 +542,8 @@ conceiving development as a quantitative accumulation that eventually activates 
 capacities—the kind of increase expected by nativist accounts (ibid.).
 
 By contrast, Vygotsky's "systemic approach to the development of mind" identifies the object of research as 
-"*psychological systems*" instead of "*individual functions*" (p. 5). 
+"*psychological systems*" instead of "*individual functions*," systems that rather consist "of interdependent
+elements" of which none "can be changed without affecting the whole system"  (p. 5). 
 
 ## Engeström's activity theory
 

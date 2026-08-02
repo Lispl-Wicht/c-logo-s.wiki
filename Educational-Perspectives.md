@@ -524,15 +524,21 @@ but also to the continuing dialogue through which his unfinished theoretical pro
 extended, criticised, and transformed.
 
 Vygotsky's research programme developed within the political system of the Soviet Union established during the 
-October Revolution of 1917. His particular interest in the development of the children's mind was inseminated
+October Revolution of 1917. His particular interest in the development of the children's mind was shaped 
 by the demands of the expanding educational system to form masses of undereducated children from precarious 
-circumstances to productive, well-being members of the "new socialist society" (pp. 3-4).
+circumstances to productive members of the "new socialist society" (pp. 3-4).
 
-His network of like-minded researchers opposed reductionist psychological views such 
-as [Pavlov's](https://www.britannica.com/biography/Ivan-Pavlov) position, that tend to identify certain brain 
-regions through structural analysis as responsible for specific psychological phenomena (p. 7).  Today, nativism
-in psychology is seen as contrasting the Vygotskian view, "postulating that psychological abilities are 
-largely innate or pre-formed" (p. 6).
+His network of like-minded researchers opposed reductionist psychological views that attempted to explain complex 
+psychological phenomena through isolated biological mechanisms, such as the localisation of specific functions in 
+particular brain structures (p. 7).  Today, *nativism* is seen as contrasting the Vygotskian view in psychology, 
+"postulating that psychological abilities are largely innate or pre-formed" (p. 6). 
+
+Such approaches share with the extreme naturalist and rationalist educational positions Cartesian inheritance 
+insofar as they reify analytical distinctions between components of a complex developmental system. Perhaps 
+they also support each other. When either logical thinking is assumed to emerge automatically after years of 
+playful exploration, or to be installed through meticulously pre-structured material, both positions risk 
+conceiving development as a quantitative accumulation that eventually activates already-existing cognitive 
+capacities—the kind of increase expected by nativist accounts (ibid.).
 
 ## Engeström's activity theory
 

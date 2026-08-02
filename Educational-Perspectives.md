@@ -518,7 +518,7 @@ of their own research interests and scientific traditions (p. 2).
 Therefore the "Troika," or the "*Big Three*" of Vygotsky's lifetime (himself, 
 [Luria](https://www.britannica.com/biography/A-R-Luria) (born 1903), and Leontiev (born 1902), and their "first
 generation student's" forming the "*Big Five*" as the "core of the so-called Vygotskian Circle" (p. 4), may be 
-understood as the historical nucleus of a wider circle that continues through ongoing ongoing critical with 
+understood as the historical nucleus of a wider circle that continues through ongoing critical engagement with 
 Vygotsky's legacy. The term "circle" therefore refers not only to the historical group surrounding Vygotsky, 
 but also to the continuing dialogue through which his unfinished theoretical project has been interpreted, 
 extended, criticised, and transformed.

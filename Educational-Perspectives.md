@@ -515,7 +515,7 @@ today's understanding of Vygotsky is mediated to a remarkable extent through lat
 translators, and interpreters, each inevitably interpreting his manuscripts through the conceptual frameworks 
 of their own research interests and scientific traditions (p. 2).
 
-Therefore the "Troika," or the "*Big Three*" of Vygotsky's lifetime (himself, 
+Therefore the "Troika," or the "*Big Three*" of Vygotsky's lifetime—himself, 
 [Luria](https://www.britannica.com/biography/A-R-Luria) (born 1903), and Leontiev (born 1902), and their "first
 generation student's" forming the "*Big Five*" as the "core of the so-called Vygotskian Circle" (p. 4), may be 
 understood as the historical nucleus of a wider circle that continues through ongoing critical engagement with 

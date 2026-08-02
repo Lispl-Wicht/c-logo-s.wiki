@@ -523,6 +523,17 @@ Vygotsky's legacy. The term "circle" therefore refers not only to the historical
 but also to the continuing dialogue through which his unfinished theoretical project has been interpreted, 
 extended, criticised, and transformed.
 
+Vygotsky's research programme developed within the political system of the Soviet Union established during the 
+October Revolution of 1917. His particular interest in the development of the children's mind was inseminated
+by the demands of the expanding educational system to form masses of undereducated children from precarious 
+circumstances to productive, well-being members of the "new socialist society" (pp. 3-4).
+
+His network of like-minded researchers opposed reductionist psychological views such 
+as [Pavlov's](https://www.britannica.com/biography/Ivan-Pavlov) position, that tend to identify certain brain 
+regions through structural analysis as responsible for specific psychological phenomena (p. 7).  Today, nativism
+in psychology is seen as contrasting the Vygotskian view, "postulating that psychological abilities are 
+largely innate or pre-formed" (p. 6).
+
 ## Engeström's activity theory
 
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)

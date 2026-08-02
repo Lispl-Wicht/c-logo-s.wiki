@@ -512,7 +512,7 @@ knowing that his illness severely limited the time available to him. Much of thi
 intended to be continued and empirically elaborated by his collaborators rather than prepared for publication 
 by Vygotsky himself ([Vasileva/Balyasnikova 2019, p. 3](https://doi.org/10.3389/fpsyg.2019.01515)). Consequently, 
 today's understanding of Vygotsky is mediated to a remarkable extent through later editors, collaborators, 
-translators, and interpreters, each inevitably reading his manuscripts through the conceptual frameworks 
+translators, and interpreters, each inevitably interpreting his manuscripts through the conceptual frameworks 
 of their own research interests and scientific traditions (p. 2).
 
 ## Engeström's activity theory

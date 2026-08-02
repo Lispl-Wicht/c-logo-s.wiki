@@ -495,11 +495,20 @@ on the interactional effects of learners instead of circling around the individu
 work is considered through informed sources, which contextualise his work, also in relation to Piaget. 
 Subsequently, [Engeström's](https://researchportal.helsinki.fi/en/persons/yrj%C3%B6-engestr%C3%B6m/) expansion 
 of [Leontiev's](https://study.sagepub.com/sites/default/files/Aleksei%20N.%20Leontiev.pdf) Activity 
-Theory—in itself "a departure from Vygotsky's own ideas" (ibid.)—is addressed, as well as the influence 
-of the "cultural-historical approach" on German special education. The discussion adds a further layer 
-to the conversation with Papert's constructionism and to the design reasoning of cLogos.
+Theory—in itself "a departure from Vygotsky's own 
+ideas" ([Vasileva/Balyasnikova 2019, p. 5](https://doi.org/10.3389/fpsyg.2019.01515))—is addressed, 
+as well as the influence of the "cultural-historical approach" on German special education. The discussion 
+adds a further layer to the conversation with Papert's constructionism and to the design reasoning of cLogos.
 
 ## Vygotsky's circle
+
+Vygotsky was born in the same year as Piaget (1896), but died prematurely in 1934 from tuberculosis. During 
+the last years of his life, from 1929 onwards, he increasingly devoted himself to theoretical work, knowing 
+that his illness severely limited the time available to him. Much of this work remained unfinished and was 
+intended to be continued and empirically elaborated by his collaborators rather than prepared for publication 
+by Vygotsky himself (Vasileva & Balyasnikova 2019, p. 3). Consequently, today's understanding of Vygotsky is 
+mediated to a remarkable extent through later editors, collaborators, translators, and interpreters, each 
+inevitably reading his manuscripts through the conceptual frameworks of their own scientific traditions (p. 2).
 
 ## Engeström's activity theory
 

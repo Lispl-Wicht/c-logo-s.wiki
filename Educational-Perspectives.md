@@ -506,9 +506,10 @@ Vygotsky was born in the same year as Piaget (1896), but died prematurely in 193
 the last years of his life, from 1929 onwards, he increasingly devoted himself to theoretical work, knowing 
 that his illness severely limited the time available to him. Much of this work remained unfinished and was 
 intended to be continued and empirically elaborated by his collaborators rather than prepared for publication 
-by Vygotsky himself (Vasileva & Balyasnikova 2019, p. 3). Consequently, today's understanding of Vygotsky is 
-mediated to a remarkable extent through later editors, collaborators, translators, and interpreters, each 
-inevitably reading his manuscripts through the conceptual frameworks of their own scientific traditions (p. 2).
+by Vygotsky himself ([Vasileva/Balyasnikova 2019, p. 3](https://doi.org/10.3389/fpsyg.2019.01515)). Consequently, 
+today's understanding of Vygotsky is mediated to a remarkable extent through later editors, collaborators, 
+translators, and interpreters, each inevitably reading his manuscripts through the conceptual frameworks 
+of their own scientific traditions (p. 2).
 
 ## Engeström's activity theory
 

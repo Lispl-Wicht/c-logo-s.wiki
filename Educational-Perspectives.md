@@ -541,6 +541,9 @@ playful exploration, or to be installed through meticulously pre-structured mate
 conceiving development as a quantitative accumulation that eventually activates already-existing cognitive 
 capacities—the kind of increase expected by nativist accounts (ibid.).
 
+By contrast, Vygotsky's "systemic approach to the development of mind" identifies the object of research as 
+"*psychological systems*" instead of "*individual functions*" (p. 5). 
+
 ## Engeström's activity theory
 
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)

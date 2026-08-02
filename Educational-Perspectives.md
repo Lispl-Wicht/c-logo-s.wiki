@@ -534,16 +534,42 @@ particular brain structures (p. 7).  Today, [*nativism*](https://psychologydicti
 contrasting the Vygotskian view in psychology, "postulating that psychological abilities are largely innate or 
 pre-formed" (p. 6). 
 
-Such approaches share with the extreme naturalist and rationalist educational positions Cartesianist inheritance 
+Such approaches share with the extreme naturalist and rationalist educational positions a Cartesian inheritance 
 insofar as they reify analytical distinctions between components of a complex developmental system. Perhaps 
 they also support each other: when either logical thinking is assumed to emerge automatically after years of 
 playful exploration, or to be installed through meticulously pre-structured material, both positions risk 
-conceiving development as a quantitative accumulation that eventually activates already-existing cognitive 
-capacities—the kind of increase expected by nativist accounts (ibid.).
+conceiving development as a quantitative accumulation that eventually enables already-existing cognitive 
+capacities to unfold—the kind of maturation-oriented increase expected by nativist accounts. (ibid.).
 
 By contrast, Vygotsky's "systemic approach to the development of mind" identifies the object of research as 
-"*psychological systems*" instead of "*individual functions*," systems that rather consist "of interdependent
-elements" of which none "can be changed without affecting the whole system"  (p. 5). 
+"*psychological systems*" instead of "*individual functions*," systems constituted by "interdependent
+elements" of which none "can be changed without affecting the whole system" (p. 5). A notion of quantitatively 
+accumulated development is rejected, as well as that "the human mind becomes *qualitatively* different 
+[from animal cognition] once it becomes semiotically mediated" (ibid.).  In this framework, the animal cognition 
+is distributed among "lower psychological functions (LPF) ... such as memory and concept formation," while 
+the semiotically mediated processes constitute "higher psychological functions (HPF)", through which originally 
+natural processes become reorganised into culturally mediated forms, including "decision-making, speech and language, 
+and cultural transmission of knowledge" (p. 6). Vygotsky assumed that "initially isolated LPF merge with developmentally 
+older HPF" during individual development, which yields new components in the mental system that modify both the system's 
+state and "the properties of the component" (ibid.).
+
+This suggests a gradual development of mind, but with a more flexible notion of developmental stages: stages of qualitatively different functional systems rather than fixed age-related states—enabling the investigation "which aspects of ability X change as they enter other 
+functional systems, to what extend do they change, and under what environmental influences" (ibid.).  
+
+Here, the concept of the *Zone of Proximal Development (ZPD)* becomes  relevant (originally: зона ближайшего развития, 
+spoken: "zona blizhaysheva razvitiya" = zone of the *nearest* development), perhaps the most prominent term from Vygotsky's 
+framework. The term implies two further concepts: the *Actual Level of Development (ALD)* and the 
+*Potential Level of Development (PLD)*. The ALD designates the current state of matured problem-solving skills in a young 
+learner's mind, and the PLD signifies the capacity that becomes accessible "under adult guidance or in collaboration with 
+more capable peers"; the gap between these two levels determines the 
+ZPD ([Podolskiy 2012 in: Seel (Ed.), Encyclopedia of the Sciences of Learning ](https://doi.org/10.1007/978-1-4419-1428-6), 
+p. 3485).
+
+It has therefore been argued that the ZPD is more convincingly interpreted as a relational concept, that aims at 
+"the interaction between students, and between the students and their teacher" rather then an absolute state in 
+an individual learner's mind ([Radford 2010](https://www.jstor.org/stable/20749442), p. 3).
+
+
 
 ## Engeström's activity theory
 

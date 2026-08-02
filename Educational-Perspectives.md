@@ -530,8 +530,9 @@ circumstances to productive members of the "new socialist society" (pp. 3-4).
 
 His network of like-minded researchers opposed reductionist psychological views that attempted to explain complex 
 psychological phenomena through isolated biological mechanisms, such as the localisation of specific functions in 
-particular brain structures (p. 7).  Today, *nativism* is seen as contrasting the Vygotskian view in psychology, 
-"postulating that psychological abilities are largely innate or pre-formed" (p. 6). 
+particular brain structures (p. 7).  Today, [*nativism*](https://psychologydictionary.org/nativism/) is seen as 
+contrasting the Vygotskian view in psychology, "postulating that psychological abilities are largely innate or 
+pre-formed" (p. 6). 
 
 Such approaches share with the extreme naturalist and rationalist educational positions Cartesian inheritance 
 insofar as they reify analytical distinctions between components of a complex developmental system. Perhaps 

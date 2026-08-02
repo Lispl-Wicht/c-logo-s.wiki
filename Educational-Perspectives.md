@@ -536,7 +536,7 @@ pre-formed" (p. 6).
 
 Such approaches share with the extreme naturalist and rationalist educational positions Cartesianist inheritance 
 insofar as they reify analytical distinctions between components of a complex developmental system. Perhaps 
-they also support each other. When either logical thinking is assumed to emerge automatically after years of 
+they also support each other: when either logical thinking is assumed to emerge automatically after years of 
 playful exploration, or to be installed through meticulously pre-structured material, both positions risk 
 conceiving development as a quantitative accumulation that eventually activates already-existing cognitive 
 capacities—the kind of increase expected by nativist accounts (ibid.).

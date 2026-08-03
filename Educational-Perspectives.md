@@ -603,6 +603,27 @@ sign and language, in which these processes take place, is understood by Vygotsk
 minds through internal psychological processes based on socially constructed meaning (p. 9)—which reveals a conceptual 
 affinity between Vygotsky's account and Blumer's [Symbolic Interactionism](https://soztheo.com/sociology/key-works-in-sociology/herbert-blumer-symbolic-interactionism-perspective-and-method-1969/).
 
+Also Piaget's work can fruitfully be read in dialogue with Vygotsky, shown by numerous attempts to point out 
+differences, similarities, and overlaps of both research 
+programmes ([Lourenço 2012](https://www.sciencedirect.com/science/article/pii/S0732118X1100078X), pp. 281-284).
+They share the developmental, non-reductionist, non-dualistic, procedural perspective, emphasise action as 
+crucial for cognitive development and "focus ... the *qualitative* changes over quantitative ones" (p. 282).
+Both approaches are considered dialectic in their common emphasis on qualitative developmental changes,
+thus Piagets concept of assimilation/accomodation is seen as closely aligned with Vygotsky's successive 
+"internalizations/externalizations" (p. 283). Also the priorly assumed difference of a 
+"individualistic-collectivist" opposition of Piaget and Vygotsky could be refuted by Piaget's explicit emphasis on
+"inter-individual relations" in development (p. 282).
+
+However, interprets this difference as a contrast between Piaget's orientation toward "an *autonomous* subject when she 
+confronts the physical ..., and the social world" whose responsibilty for "all his or her actions, operations, and social 
+interactions" follows the subject's equilibration—and Vygotsky's emphasis on a subject whose higher psychological 
+functions initially emerge through externally mediated activity (p. 284). This adds a layer of moral reasoning inherent 
+to Piaget's framework, elaborated in his book *Le jugement moral chez l’enfant* from 1932 (The judgement of the child) 
+(p. 284). However, questions about the initial development of moral distinctions are considered "meaningless in a 
+systemic perspective"—instead the qualitative changes by taking account of the environmental influences become 
+relevant (Vasileva/Balyasnikova 2019, p. 6). To what extent these orientations might be understandable by the ethical 
+frameworks Piaget and Vygotsky committed (Lourenço 2012, pp. 284-285) may remain undecided. The claim shows at least 
+the complementary quality of both approaches that might appear as a fruitful sustaining tension.
 
 
 

@@ -614,7 +614,7 @@ thus Piagets concept of assimilation/accomodation is seen as closely aligned wit
 "individualistic-collectivist" opposition of Piaget and Vygotsky could be refuted by Piaget's explicit emphasis on
 "inter-individual relations" in development (p. 282).
 
-However, interprets this difference as a contrast between Piaget's orientation toward "an *autonomous* subject when she 
+Lourenço interprets this difference as a contrast between Piaget's orientation toward "an *autonomous* subject when she 
 confronts the physical ..., and the social world" whose responsibilty for "all his or her actions, operations, and social 
 interactions" follows the subject's equilibration—and Vygotsky's emphasis on a subject whose higher psychological 
 functions initially emerge through externally mediated activity (p. 284). This adds a layer of moral reasoning inherent 

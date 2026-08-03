@@ -510,7 +510,7 @@ continue to develop for several more decades.
 During the last years of his life, from 1929 onwards, Vygotsky increasingly devoted himself to theoretical work, 
 knowing that his illness severely limited the time available to him. Much of this work remained unfinished and was 
 intended to be continued and empirically elaborated by his collaborators rather than prepared for publication 
-by Vygotsky himself ([Vasileva/Balyasnikova 2019, p. 3](https://doi.org/10.3389/fpsyg.2019.01515)). Consequently, 
+by Vygotsky himself ([Vasileva/Balyasnikova 2019](https://doi.org/10.3389/fpsyg.2019.01515), p. 3). Consequently, 
 today's understanding of Vygotsky is mediated to a remarkable extent through later editors, collaborators, 
 translators, and interpreters, each inevitably interpreting his manuscripts through the conceptual frameworks 
 of their own research interests and scientific traditions (p. 2).
@@ -565,9 +565,25 @@ more capable peers"; the gap between these two levels determines the
 ZPD ([Podolskiy 2012 in: Seel (Ed.), Encyclopedia of the Sciences of Learning ](https://doi.org/10.1007/978-1-4419-1428-6), 
 p. 3485).
 
-It has therefore been argued that the ZPD is more convincingly interpreted as a relational concept, that aims at 
-"the interaction between students, and between the students and their teacher" rather then an absolute state in 
-an individual learner's mind ([Radford 2010](https://www.jstor.org/stable/20749442), p. 3).
+It has therefore been argued that the ZPD is more convincingly interpreted as a relational concept, which concerns 
+"the interaction between students, and between the students and their teacher" rather then an absolute state located
+within an individual learner's mind ([Radford 2010](https://www.jstor.org/stable/20749442), p. 3).  This is in line with
+Vygotsky's thinking which "highlights the agency of various learners and the ... child's interaction with the 
+environment" where the "role of the teacher ... is to sustain this interaction and not simply relay 
+decontextualized knowledge" (Vasileva/Balyasnikova 2019, p. 10)—a position a position remarkably consistent with Dewey's 
+view that the educator's task is to organise conditions under which reflective inquiry can emerge.
+
+Vygotsky's empirical research deliberately took place within the cultural-developmental context of the learners, their
+"*socio-cultural semiotic environment*" (p. 9)—which, in turn, "should be studied not in absolute terms as is, but in 
+relation to a child" whose experiences differ according to individual circumstances such as age, family background 
+etc. (p. 11). This aligns with Papert's conviction 
+of [the influence of the cultural material that surrounds the children](#cognitive-constructivism-piaget).
+
+[In contrast to Papert](#cognitive-development-bruner)—but in alignment with Bruner, who wrote the introduction to the 
+English translation of Vygotsky's *Thought and Language* in the 
+1960s, [published by MIT press](https://mitpress.mit.edu/9780262720014/thought-and-language/)—Language was central 
+to Vygotsky's developmental research from his position that language mediates human psychological processes 
+semiotically (p. 9). 
 
 
 

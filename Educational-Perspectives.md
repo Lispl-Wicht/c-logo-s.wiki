@@ -570,7 +570,7 @@ It has therefore been argued that the ZPD is more convincingly interpreted as a 
 within an individual learner's mind ([Radford 2010](https://www.jstor.org/stable/20749442), p. 3).  This is in line with
 Vygotsky's thinking which "highlights the agency of various learners and the ... child's interaction with the 
 environment" where the "role of the teacher ... is to sustain this interaction and not simply relay 
-decontextualized knowledge" (Vasileva/Balyasnikova 2019, p. 10)—a position a position remarkably consistent with Dewey's 
+decontextualized knowledge" (Vasileva/Balyasnikova 2019, p. 10)—a position remarkably consistent with Dewey's 
 view that the educator's task is to organise conditions under which reflective inquiry can emerge.
 
 Vygotsky's empirical research deliberately took place within the cultural-developmental context of the learners, their

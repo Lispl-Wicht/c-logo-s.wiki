@@ -597,11 +597,16 @@ According to Vygotsky, language is established within the social dimension, wher
 later becomes internalized into mental processes" (p. 9). The crucial intertwining of "thought and speech" around 
 the age of two constitutes the emergence of inner speech (p. 10). Within the ZPD, capacities represented by the PLD 
 are transformed into independent abilities at the ALD through interpsychological activities between interacting 
-individuals, which later become intrapsychological processes within the child's individual thinking (p. 9).  The environment of 
-sign and language, in which these processes take place, is understood by Vygotsky as culture. Linguistic signs are
-"internalized human-specific cultural tools" (p. 11) that enable humans to coordinate meanings across individual 
-minds through internal psychological processes based on socially constructed meaning (p. 9)—which reveals a conceptual 
-affinity between Vygotsky's account and Blumer's [Symbolic Interactionism](https://soztheo.com/sociology/key-works-in-sociology/herbert-blumer-symbolic-interactionism-perspective-and-method-1969/).
+individuals, which later become intrapsychological processes within the child's individual thinking (p. 9). 
+Understanding learning as "a step ahead" of development, emerging while a child is "completing a challenging task 
+with the help of a teacher or peers" (p. 10), allows connections 
+to [Bandura's](https://www.britannica.com/biography/Albert-Bandura) [Theory of 
+Self-efficacy](https://doi.org/10.1007/978-3-319-24612-3_1167).
+
+The environment of sign and language, in which these processes take place, is understood by Vygotsky as culture. 
+Linguistic signs are "internalized human-specific cultural tools" (p. 11) through which humans coordinate socially 
+constructed meanings and develop internal psychological processes (p. 9)—which reveals a conceptual affinity between 
+Vygotsky's account and Blumer's [Symbolic Interactionism](https://soztheo.com/sociology/key-works-in-sociology/herbert-blumer-symbolic-interactionism-perspective-and-method-1969/).
 
 Also Piaget's work can fruitfully be read in dialogue with Vygotsky, shown by numerous attempts to point out 
 differences, similarities, and overlaps of both research 
@@ -614,9 +619,9 @@ thus Piagets concept of assimilation/accomodation is seen as closely aligned wit
 "individualistic-collectivist" opposition of Piaget and Vygotsky could be refuted by Piaget's explicit emphasis on
 "inter-individual relations" in development (p. 282).
 
-Lourenço interprets this difference as a contrast between Piaget's orientation toward "an *autonomous* subject when she 
-confronts the physical ..., and the social world" whose responsibilty for "all his or her actions, operations, and social 
-interactions" follows the subject's equilibration—and Vygotsky's emphasis on a subject whose higher psychological 
+However, Lourenço interprets this difference as a contrast between Piaget's orientation toward "an *autonomous* subject 
+when she confronts the physical ..., and the social world" whose responsibilty for "all his or her actions, operations, 
+and social interactions" follows the subject's equilibration—and Vygotsky's emphasis on a subject whose higher psychological 
 functions initially emerge through externally mediated activity (p. 284). This adds a layer of moral reasoning inherent 
 to Piaget's framework, elaborated in his book *Le jugement moral chez l’enfant* from 1932 (The judgement of the child) 
 (p. 284). However, questions about the initial development of moral distinctions are considered "meaningless in a 

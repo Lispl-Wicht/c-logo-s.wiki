@@ -606,7 +606,9 @@ Self-efficacy](https://doi.org/10.1007/978-3-319-24612-3_1167).
 The environment of sign and language, in which these processes take place, is understood by Vygotsky as culture. 
 Linguistic signs are "internalized human-specific cultural tools" (p. 11) through which humans coordinate socially 
 constructed meanings and develop internal psychological processes (p. 9)—which reveals a conceptual affinity between 
-Vygotsky's account and Blumer's [Symbolic Interactionism](https://soztheo.com/sociology/key-works-in-sociology/herbert-blumer-symbolic-interactionism-perspective-and-method-1969/).
+Vygotsky's account 
+and [Blumer's](https://www.encyclopedia.com/people/social-sciences-and-law/sociology-biographies/herbert-blumer) [Symbolic 
+Interactionism](https://soztheo.com/sociology/key-works-in-sociology/herbert-blumer-symbolic-interactionism-perspective-and-method-1969/).
 
 Also Piaget's work can fruitfully be read in dialogue with Vygotsky, shown by numerous attempts to point out 
 differences, similarities, and overlaps of both research 

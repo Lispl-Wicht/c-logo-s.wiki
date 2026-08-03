@@ -583,7 +583,13 @@ of [the influence of the cultural material that surrounds the children](#cogniti
 English translation of Vygotsky's *Thought and Language* in the 
 1960s, [published by MIT press](https://mitpress.mit.edu/9780262720014/thought-and-language/)—Language was central 
 to Vygotsky's developmental research from his position that language mediates human psychological processes 
-semiotically (p. 9). 
+semiotically (p. 9). As Vasileva and Balyasnikova point out, Bruner's decision to use "*image*" for Russian знак ("*znak*")
+instead of the more obvious "*sign*" might have influenced interpretations of Vygotsky's thinking outside its original
+context (p. 3). If "a linguistic sign (a word)" is understood as a cultural tool, closely related to the behaviour of a 
+developing organism and comparable to the physical tools children employ in joint activity with others as they develop 
+(p. 9), then the conceptual distance between Vygotsky and Papert becomes considerably smaller. Under this interpretation, 
+Vygotsky's account aligns not only with Papert's emphasis on powerful cultural artefacts, but also with Dewey's understanding 
+of inquiry as mediated by instruments.
 
 
 

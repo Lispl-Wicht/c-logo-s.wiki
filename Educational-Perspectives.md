@@ -589,8 +589,20 @@ context (p. 3). If "a linguistic sign (a word)" is understood as a cultural tool
 developing organism and comparable to the physical tools children employ in joint activity with others as they develop 
 (p. 9), then the conceptual distance between Vygotsky and Papert becomes considerably smaller. Under this interpretation, 
 Vygotsky's account aligns not only with Papert's emphasis on powerful cultural artefacts, but also with Dewey's understanding 
-of inquiry as mediated by instruments. This perspective also forms the foundation of Luria's neuropsychological approach, in which complex functional systems "do not mature by themselves but are formed in the process of communication and material activity of a 
-child" ([Luria 1969](https://books.google.de/books/about/%D0%92%D1%8B%D1%81%D1%88%D0%B8%D0%B5_%D0%BA%D0%BE%D1%80%D0%BA%D0%BE%D0%B2%D1%8B%D0%B5_%D1%84%D1%83%D0%BD%D0%BA%D1%86.html?id=wJ_ODwAAQBAJ&redir_esc=y), p. 34; cited in Vasileva/Balyasnikova 2019, p. 7).
+of inquiry as mediated by instruments. This understanding of signs as cultural tools leads directly to Luria's 
+neuropsychological perspective, in which complex functional systems "do not mature by themselves but are formed in the process of communication and material activity of a 
+child" ([Luria 1969](https://books.google.de/books/about/%D0%92%D1%8B%D1%81%D1%88%D0%B8%D0%B5_%D0%BA%D0%BE%D1%80%D0%BA%D0%BE%D0%B2%D1%8B%D0%B5_%D1%84%D1%83%D0%BD%D0%BA%D1%86.html?id=wJ_ODwAAQBAJ&redir_esc=y), p. 34; cited in Vasileva/Balyasnikova 2019, p. 7). 
+
+According to Vygotsky, language is established within the social dimension, where "speech develops first ... and 
+later becomes internalized into mental processes" (p. 9). The crucial intertwining of "thought and speech" around 
+the age of two constitutes the emergence of inner speech (p. 10). Within the ZPD, capacities represented by the PLD 
+are transformed into independent abilities at the ALD through interpsychological activities between interacting 
+individuals, which later become intrapsychological processes within the child's individual thinking (p. 9).  The environment of 
+sign and language, in which these processes take place, is understood by Vygotsky as culture. Linguistic signs are
+"internalized human-specific cultural tools" (p. 11) that enable humans to to coordinate meanings across individual 
+minds through internal psychological processes based on socially constructed meaning (p. 9)—which reveals a conceptual 
+affinity between Vygotsky's account and Blumer's [Symbolic Interactionism](https://soztheo.com/sociology/key-works-in-sociology/herbert-blumer-symbolic-interactionism-perspective-and-method-1969/).
+
 
 
 

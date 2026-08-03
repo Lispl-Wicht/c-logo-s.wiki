@@ -589,7 +589,8 @@ context (p. 3). If "a linguistic sign (a word)" is understood as a cultural tool
 developing organism and comparable to the physical tools children employ in joint activity with others as they develop 
 (p. 9), then the conceptual distance between Vygotsky and Papert becomes considerably smaller. Under this interpretation, 
 Vygotsky's account aligns not only with Papert's emphasis on powerful cultural artefacts, but also with Dewey's understanding 
-of inquiry as mediated by instruments.
+of inquiry as mediated by instruments. This perspective also forms the foundation of Luria's neuropsychological approach, in which complex functional systems "do not mature by themselves but are formed in the process of communication and material activity of a 
+child" ([Luria 1969](https://books.google.de/books/about/%D0%92%D1%8B%D1%81%D1%88%D0%B8%D0%B5_%D0%BA%D0%BE%D1%80%D0%BA%D0%BE%D0%B2%D1%8B%D0%B5_%D1%84%D1%83%D0%BD%D0%BA%D1%86.html?id=wJ_ODwAAQBAJ&redir_esc=y), p. 34; cited in Vasileva/Balyasnikova 2019, p. 7).
 
 
 

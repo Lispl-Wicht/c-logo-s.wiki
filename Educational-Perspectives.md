@@ -599,7 +599,7 @@ the age of two constitutes the emergence of inner speech (p. 10). Within the ZPD
 are transformed into independent abilities at the ALD through interpsychological activities between interacting 
 individuals, which later become intrapsychological processes within the child's individual thinking (p. 9).  The environment of 
 sign and language, in which these processes take place, is understood by Vygotsky as culture. Linguistic signs are
-"internalized human-specific cultural tools" (p. 11) that enable humans to to coordinate meanings across individual 
+"internalized human-specific cultural tools" (p. 11) that enable humans to coordinate meanings across individual 
 minds through internal psychological processes based on socially constructed meaning (p. 9)—which reveals a conceptual 
 affinity between Vygotsky's account and Blumer's [Symbolic Interactionism](https://soztheo.com/sociology/key-works-in-sociology/herbert-blumer-symbolic-interactionism-perspective-and-method-1969/).
 

@@ -632,7 +632,60 @@ relevant (Vasileva/Balyasnikova 2019, p. 6). To what extent these orientations m
 frameworks Piaget and Vygotsky committed (Lourenço 2012, pp. 284-285) may remain undecided. The claim shows at least 
 the complementary quality of both approaches that might appear as a fruitful sustaining tension.
 
+## An application with Logo:
 
+A Vygotsky-informed position of the use of Logo in cooperative learning arrangements was contrasted with Papert's 
+assumption, that already translating an intuition into a program increases the accessibility to 
+reflection ([Mevarech/Kramarski 1993](https://bpspsychub.onlinelibrary.wiley.com/doi/abs/10.1111/j.2044-8279.1993.tb01044.x), 
+p. 99). Papert's full assumption from Mindstorms is as follows:
+> I see the computer as helping in two ways. First, the computer
+> allows, or obliges, the child to externalize intuitive expectations.
+> When the intuition is translated into a program it becomes more
+> obtrusive and more accessible to reflection. Second, computational
+> ideas can be taken up as materials for the work of remodeling 
+> intuitive knowledge. (Papert 1980, p. 145)
+
+The assumption is illustrated in Mindstorms with a problem to solve with Logo 
+in [*Turtle Talk*](Insights-about-the-target-language#in-general). For their study on the effects of differently 
+designed Logo learning arrangements regarding creativity and social relationships, Mevarech and Kramarski concluded, 
+that Papert's assumption supports the view of 
+> Logo, by its very nature, increases cognisance processes and creates a situation of shared expertise 
+> where the computer is the expert and the student is the novice. ... According to this approach, it is the computer,
+> rather than a peer or adult, which constructs the zone of proximal development. (Mevarech/Kramarski 1993, p. 99)
+
+This interpretation shifts the locus of guidance from the social relation between learners to the 
+interaction between learner and computational environment. On the one hand, this might be contrary what 
+Papert had in mind:
+> In many schools today, the phrase "computer-aided instruction"
+> means making the computer teach the child. One might say *the*
+> *computer is being used to program the child*. In my vision, *the*
+> *child programs the computer* and, in doing so, both acquires a
+> sense of mastery over a piece of the most modern and powerful
+> technology and establishes an intimate contact with some of the
+> deepest ideas from science, from mathematics, and from the art of
+> intellectual model building. (Papert 1980, p. 5)
+
+Still, within a Vygotskyan framework, Papert's assumption may have the consequence concluded
+by Mevarech and Kremarski.  Yet it is also possible, that their interpretation of the ZPD differs slightly from
+the interpretation suggested by Radford, which focuses *the relation* between the child and the computer, as well
+as between child, adult or more competent peer, and other peers, rather than understanding the expert as the ZPD's 
+constructor.  Furthermore, within this interpretation, the computer remains part of the socio-cultural environment 
+as *tool*, not as participant.  From this perspective, the computer may transform the conditions under which the 
+ZPD emerges without itself becoming one of the interacting subjects constituting it. Papert's vision is not necessarily 
+incompatible with this relational notion of the ZPD.
+
+These theoretical nuances do not diminish the methodological value of the study. Rather, the study provides an exemplary 
+design for comparing cooperative and individual Logo-based computer-aided *learning* (CAL) environments with non-CAL 
+control conditions within the ordinary context of schooling—90 minutes per week over the course of an academic year.
+
+Together with a parallel study designed to examine possible effects on participants' creativity and interpersonal 
+relationships in a problem-solving-oriented Logo learning environment, an instructive Logo programming class termed 
+"Guided-Logo environment," and a non-computer-aided mathematics class
+([Mevarech/Kramarski 1992](https://www.sciencedirect.com/science/article/abs/pii/095947529290012B?via%3Dihub)),
+Mevarech and Kramarski presented results—despite methodological constraints (p. 107; Mevarech/Kramarski 1993, 
+p. 273)—suggesting significant differences between the cooperative, problem-oriented learning environments, 
+the individualised instructive environments, and the control groups. Overall, the cooperative, problem-oriented 
+groups showed the most favourable outcomes among the compared arrangements.
 
 ## Engeström's activity theory
 

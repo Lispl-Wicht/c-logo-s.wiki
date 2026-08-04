@@ -287,13 +287,17 @@ The important thing is
 
 That's why Turtle Talk could migrate into
 
-- Smalltalk
-- Pascal
-- Lisp
-- Scratch
-- Python
-- JavaScript
+- Smalltalk: ```turtle forward: 100.```
+- Pascal: ```Forward(100);```
+- (Common) Lisp: ```(logo:forward 100)
+- Scratch: ```move 100 steps```
+- Python: ```t.forward(100)```
+- JavaScript ```forward(100);```
 
-without ceasing to be Turtle Talk.
+without ceasing to be Turtle Talk. The semantics travelled, the syntax changed.
 
-The semantics travelled, the syntax changed.
+Although the surrounding programming paradigms differ radically—message passing, 
+procedural programming, functional programming, object-oriented programming, 
+or visual programming—the learner encounters essentially the same embodied action. 
+
+Turtle Talk therefore behaves less like a language feature than like a transferable conceptual interface.

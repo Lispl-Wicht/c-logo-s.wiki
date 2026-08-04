@@ -272,7 +272,8 @@ but itself a subset of Logo's instruction set of primitives.
 
 That means:
 
-**Turtle Talk is not defined by Logo's syntax. It is defined by its semantics.**
+**Turtle Talk is not defined by Logo's concrete syntax. It is defined by 
+the conceptual semantics of embodied movement in a geometric world.**
 
 Exactly because
 ```logo

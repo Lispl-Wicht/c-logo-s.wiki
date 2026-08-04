@@ -154,3 +154,144 @@ The evaluation model of Lisp is based on algebraic conceptions (Kleene: recursio
 > - Logo's evaluation model is natural-language oriented facing linear imperative sentences that symbolically express well-defined actions.
 > - Lisp's evaluation model is algebra oriented (recursion theorem, lambda calculus) facing relations explicitly defined in trees.
 
+# Insight 3: "Turtle Talk" is a (small) *subset* of Logo
+
+Papert introduced Logo to a larger audience in his influential book *Mindstorms* with a strong emphasis on
+**TURTLE TALK** ([Papert 1980](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf), p. 56). 
+This follows necessarily from his approach to use the Turtle as primary object-to-think-with in learning
+environments targeting children. See his third note from Mindstorm's introduction:
+> The history of the Turtle in the LOGO project is as follows. In 1968-1969, the first
+> class of twelve "average" seventh-grade students at the Muzzy Junior High School in Lexington, 
+> Massachusetts, worked with LOGO through the whole school year in place of their
+> normal mathematics curriculum. At that time the LOGO system had no graphics. The stu-
+> dents wrote programs that could translate English to "Pig Latin," programs that could play
+> games of strategy, and programs to generate concrete poetry. This was the first confirmation
+> that LOGO was a learnable language for computer "novices." However, I wanted to see the
+> demonstration extended to fifth graders, third graders, and ultimately to preschool children.
+> It seemed obvious that even if the LOGO language was learnable at these ages, the programming
+> topics would not be. I proposed the Turtle as a programming domain that could
+> be interesting to people at all ages. This expectation has subsequently been borne out by experience, 
+> and the Turtle as a learning device has been widely adopted. Pioneer work in using
+> the Turtle to teach very young children was done by Radia Perlman who demonstrated,
+> while she was a student at MIT, that four-year-old children could learn to control mechanical 
+> Turtles. Cynthia Solomon used screen Turtles in the first demonstration that first graders 
+> could learn to program. At the other end of the age spectrum, it is encouraging to see
+> that Turtle programming is being used at a college level to teach PASCAL. See Kenneth L.
+> Bowles, Problem Solving Using PASCAL (New York: Springer-Verlag, 1977). Controlling
+> Turtles has proven to be an engaging activity for retarded children, for autistic children, and
+> for children with a variety of "learning disorders." See for example, Paul Goldenberg, Special 
+> Technology for Special Children (Baltimore: University Park Press, 1979). Turtles have
+> been incorporated into the SMALLTALK computer system at the Xerox Palo Alto Re-
+> search Center. See Alan Kay and Adele Goldberg, "Personal Dynamic Media" (Palo Alto,
+> Calif.: Xerox, Palo Alto Research Center, 1976).
+
+However, Papert's pedagogical success with Turtle Graphics gradually eclipsed the broader 
+language that made this success possible. For many later authors, Logo became synonymous 
+with the turtle environment through which they first encountered it. A common misconception 
+is repeated by the inventor of the [Hedy](https://github.com/hedyorg/hedy) teaching 
+programming language:
+> mini or toy languages specifically aimed at teaching, such as Scratch [ 47] or LOGO [42 ],
+> ...
+>
+> **Mini-languages:** Mini-languages are languages that are small
+> and especially designed to support learning to program. A
+> well-known example of a mini-language is Papert’s LOGO [ 42].
+> More modern examples of mini-languages are Scratch [ 47]
+> and Karel the Robot [ 10 ]. Mini-languages are said to 
+> "provide a solid foundation for learning a general purpose 
+> language" [ 13 ], but learning a mini-language can also be a goal
+> in itself, leading to the acquisition of algorithmic thinking.
+> 
+> **Sub-languages:** In the sub-language approach, programming
+> is taught to novices using only a set of commands from a
+> bigger programming language, which typically is one that
+> is used in practice such as Pascal or later, Java. Initially the
+> idea of sub-languages was not to have them successively
+> grow, but to simply select a subset to teach. Examples are
+> Helium, a subset of Haskell for educational purposes [ 26 ],
+> and MiniJava [48] and ProfessorJ [25] for Java. 
+> 
+> ([Hermans 2020](https://dl.acm.org/doi/epdf/10.1145/3372782.3406262), pp. 259-260)
+
+Logo is neither a mini-language, nor is *Turtle Talk* a sub-language. 
+Papert's second note from Mindstorm's introduction already classifies it
+correctly:
+> LOGO is the name of a philosophy of education in a growing family of computer languages 
+> that goes with it. Characteristic features of the LOGO family of languages include
+> procedural definitions with local variables to permit recursion. Thus, in LOGO it is possible
+> to define new commands and functions which then can be used exactly like primitive ones.
+> LOGO is an interpretive language. This means that it can be used interactively. The modern
+> LOGO systems have full list structure, that is to say, the language can operate on lists whose
+> members can themselves be lists, lists of lists, and so forth.
+> Some versions have elements of parallel processing and of message passing in order to facilitate 
+> graphics programming. An example of a powerful use of list structure is the representation 
+> of LOGO procedures themselves as lists of lists so that LOGO procedures can construct, 
+> modify, and run other LOGO procedures. Thus LOGO is not a "toy," a language only for children. 
+> The examples of simple uses of LOGO in this book do however illustrate
+> some ways in which LOGO is special in that it is designed to provide very early and easy entry 
+> routes into programming for beginners with no prior mathematical knowledge. The subset of LOGO 
+> containing Turtle commands, the most used "entry route" for beginners, is referred to in this 
+> book as "TURTLE TALK" to take account of the fact that other computer languages, for example 
+> SMALLTALK and PASCAL, have implemented Turtles on their systems using commands originally 
+> developed in the LOGO language. The TURTLE TALK subset of LOGO is easily transportable to 
+> other languages.
+> 
+> It should be carefully remembered that LOGO is never conceived as a final product or
+> offered as "the definitive language." Here I present it as a sample to show that something
+> better is possible. Precisely because LOGO is not a toy, but a powerful computer language, 
+> it requires considerably larger memory than less powerful languages such as BASIC. This has 
+> meant that until recently LOGO was only to be implemented on relatively large computers. With the
+> lowering cost of memory this situation is rapidly changing. As this book goes to press, prototypes 
+> of LOGO systems are running on a 48K Apple II system and on a TI 99/4 with extended memory. Readers 
+> who would like to be kept informed of the status of LOGO implementations can write to me at LOGO 
+> project, MIT Artificial Intelligence Laborary, 545 Technology Square, Cambridge, Mass. 02139. 
+> See S. Papert et al., LOGO: A Language For Learning (Morristown, N.J.: Creative Computing Press, 
+> forthcoming, Summer 1980).
+
+## In general:
+
+*Turtle Talk* started as a subset of Logo without adopting a different syntax within Logo.
+As a caveat: this subset didn't follow exactly the Logo syntax in terms of actions (effecting procedures) 
+are termed as verbs, and operations (outputting procedures) are termed as nouns. 
+Actions are termed as directions instead (FORWARD, BACKWARD, LEFT, RIGHT, etc.).
+However, this alone doesn't make Turtle Talk a Domain Specific Language of Logo, because the 
+naming convention is not a syntactic property. (Anyway, cLogos might once add 
+a [Charter-respecting](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown#6-visual-syntactic-programming) [alternative layer](Experimental-extension-ideas#meta-commands-for-turtle-motion)
+to restore naming discipline.)
+
+Since Turtle Talk constitutes the interface to the turtle graphics system which is accessible only at 
+runtime, it is not 
+a [library](Insights-about-the-host-language#community-terminology-library) defined with Logo primitives, 
+but itself a subset of Logo's instruction set of primitives.
+
+# Insight 3.5: "Turtle talk" is a transferable *conceptual* interface
+
+> The TURTLE TALK subset of LOGO is easily transportable to 
+> other languages.
+
+That means:
+
+**Turtle Talk is not defined by Logo's syntax. It is defined by its semantics.**
+
+Exactly because
+```logo
+FORWARD 100
+```
+isn't important.
+
+The important thing is
+
+> "Move an embodied agent through a geometric world."
+
+That's why Turtle Talk could migrate into
+
+- Smalltalk
+- Pascal
+- Lisp
+- Scratch
+- Python
+- JavaScript
+
+without ceasing to be Turtle Talk.
+
+The semantics travelled, the syntax changed.

@@ -632,7 +632,7 @@ relevant (Vasileva/Balyasnikova 2019, p. 6). To what extent these orientations m
 frameworks Piaget and Vygotsky committed (Lourenço 2012, pp. 284-285) may remain undecided. The claim shows at least 
 the complementary quality of both approaches that might appear as a fruitful sustaining tension.
 
-## An application with Logo:
+### An application with Logo:
 
 A Vygotsky-informed position of the use of Logo in cooperative learning arrangements was contrasted with Papert's 
 assumption, that already translating an intuition into a program increases the accessibility to 

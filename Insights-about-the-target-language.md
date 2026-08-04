@@ -289,7 +289,7 @@ That's why Turtle Talk could migrate into
 
 - Smalltalk: ```turtle forward: 100.```
 - Pascal: ```Forward(100);```
-- (Common) Lisp: ```(logo:forward 100)
+- (Common) Lisp: ```(logo:forward 100)```
 - Scratch: ```move 100 steps```
 - Python: ```t.forward(100)```
 - JavaScript ```forward(100);```

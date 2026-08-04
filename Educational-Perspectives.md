@@ -654,7 +654,7 @@ that Papert's assumption supports the view of
 > rather than a peer or adult, which constructs the zone of proximal development. (Mevarech/Kramarski 1993, p. 99)
 
 This interpretation shifts the locus of guidance from the social relation between learners to the 
-interaction between learner and computational environment. On the one hand, this might be contrary what 
+interaction between learner and computational environment. On the one hand, this might be contrary to what 
 Papert had in mind:
 > In many schools today, the phrase "computer-aided instruction"
 > means making the computer teach the child. One might say *the*

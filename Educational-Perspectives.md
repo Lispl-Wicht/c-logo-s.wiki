@@ -609,8 +609,10 @@ constructed meanings and develop internal psychological processes (p. 9)—which
 Vygotsky's account 
 and [Blumer's](https://www.encyclopedia.com/people/social-sciences-and-law/sociology-biographies/herbert-blumer) [Symbolic 
 Interactionism](https://soztheo.com/sociology/key-works-in-sociology/herbert-blumer-symbolic-interactionism-perspective-and-method-1969/).
+This perspective also offers another lens through which Cynthia Solomon's reflections on the distinctive "computer culture" at MIT may be understood, particularly her emphasis on its educational significance for learning programming with Logo 
+([Solomon in: Solomon et. al. 2020](https://doi.org/10.1145/3386329) pp. 10-13,34.35).
 
-Also Piaget's work can fruitfully be read in dialogue with Vygotsky, shown by numerous attempts to point out 
+As well Piaget's work can fruitfully be read in dialogue with Vygotsky, shown by numerous attempts to point out 
 differences, similarities, and overlaps of both research 
 programmes ([Lourenço 2012](https://www.sciencedirect.com/science/article/pii/S0732118X1100078X), pp. 281-284).
 They share the developmental, non-reductionist, non-dualistic, procedural perspective, emphasise action as 

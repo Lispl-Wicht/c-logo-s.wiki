@@ -251,7 +251,7 @@ correctly:
 ## In general:
 
 *Turtle Talk* started as a subset of Logo without adopting a different syntax within Logo.
-As a caveat: this subset didn't follow exactly the Logo naming convention of actions 
+As a caveat: this subset didn't follow exactly the Logo naming convention where actions 
 (effecting procedures) are termed as verbs, and operations (outputting procedures) are termed as nouns. 
 Instead actions—i.e. moving the turtle and drawing lines—are termed as directions
 (FORWARD, BACKWARD, LEFT, RIGHT, etc.). However, this alone doesn't make Turtle Talk a domain 

@@ -687,8 +687,8 @@ p. 273)—suggesting significant differences between the cooperative, problem-or
 the individualised instructive environments, and the control groups. Overall, the cooperative, problem-oriented 
 groups showed the most favourable outcomes among the compared arrangements.
 
-(A review of further Logo studies, including research on the social dimensions of computer-aided learning with 
-Logo from 1985 onwards, is provided by Clements and 
+(Further research on Logo-based learning environments, including studies addressing their social dimensions 
+from 1985 onwards, is reviewed by Clements and 
 Sarama ([1997](https://www.tandfonline.com/doi/abs/10.1300/J025v14n01_02), p. 25--28).)
 
 ## Engeström's activity theory

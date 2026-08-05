@@ -731,7 +731,7 @@ shared object toward which an activity is directed, rather than to the philosoph
 programming paradigm of object-oriented programming.
 
 The relation between these concepts—*subject*, *object*, *mediating tool*, *action*, *operation*, and *activity*—may be illustrated 
-through a simple Logo programming activity
+through a simple Logo programming activity.
 
 
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)

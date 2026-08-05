@@ -414,7 +414,7 @@ states that "cLogos is not trying to make programming easier." Further Dewey's "
 tested powers" describes an educational movement that is mirrored in the Charter as the implementation "is trying to make 
 structural thinking expressible at the level at which it is already being formed in the learner’s mind."
 
-This is close to the so-called "[Papert's principle](https://dailypapert.com/paperts-principle)":
+This also mirrors the so-called, Piaget-informed "[Papert's principle](https://dailypapert.com/paperts-principle)":
 
 > *Some of the most crucial steps in mental growth are based not simply on acquiring new skills,*
 > *but on acquiring new administrative ways to use what one already knows.* 
@@ -550,7 +550,7 @@ capacities to unfold—the kind of maturation-oriented increase expected by nati
 By contrast, Vygotsky's "systemic approach to the development of mind" identifies the object of research as 
 "*psychological systems*" instead of "*individual functions*," systems constituted by "interdependent
 elements" of which none "can be changed without affecting the whole system" (p. 5). A notion of quantitatively 
-accumulated development is rejected, as well as that "the human mind becomes *qualitatively* different 
+accumulated development is rejected, instead "the human mind becomes *qualitatively* different 
 [from animal cognition] once it becomes semiotically mediated" (ibid.).  In this framework, the animal cognition 
 is distributed among "lower psychological functions (LPF) ... such as memory and concept formation," while 
 the semiotically mediated processes constitute "higher psychological functions (HPF)", through which originally 
@@ -560,7 +560,11 @@ older HPF" during individual development, which yields new components in the men
 state and "the properties of the component" (ibid.).
 
 This suggests a gradual development of mind, but with a more flexible notion of developmental stages: stages of qualitatively different functional systems rather than fixed age-related states—enabling the investigation "which aspects of ability X change as they enter other 
-functional systems, to what extend do they change, and under what environmental influences" (ibid.).  
+functional systems, to what extend do they change, and under what environmental influences" (ibid.).  Again, "Papert's principle" of 
+> *a mind cannot really grow very much merely by accumulating knowledge. It must also develop better ways to use what it already knows.*
+> (Minsky 1988, p. 102)
+
+has another point of contact in another framework.
 
 Here, the concept of the *Zone of Proximal Development (ZPD)* becomes  relevant (originally: зона ближайшего развития, 
 spoken: "zona blizhaysheva razvitiya" = zone of the *nearest* development), perhaps the most prominent term from Vygotsky's 

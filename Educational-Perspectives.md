@@ -747,11 +747,13 @@ Sarama ([1997](https://www.tandfonline.com/doi/abs/10.1300/J025v14n01_02), p. 25
 # Education in a language that is not one's own (Ngũgĩ wa Thiong'o)
 
 # Annotations
-[1] Dewey introduced "Education as Conservative and Progressive" through his sixth chapter of 
-"Democracy *and* Education." The conservative education he describes relates 
-to [Herbartianism](https://www.britannica.com/topic/Herbartianism) of the late 19th century, 
-he opposed. Conservative education then is retrospectively "accomodating the future 
-to the past", while progressive education prospectively utilises "the past for a resource in a developing future" 
+[1] Dewey introduced "Education as Conservative and Progressive" through 
+his [sixth chapter](https://archive.org/details/democracyeducati0000john/page/80/mode/2up) 
+of "Democracy *and* Education." The conservative model of education discussed by Dewey is 
+largely directed at the [Herbartian](https://www.britannica.com/topic/Herbartianism) tradition that 
+had become influential by the late nineteenth century, which he opposed. Dewey contrasts these 
+orientations by characterising conservative education as "accommodating the future to the past," 
+whereas progressive education uses "the past as a resource in a developing future"
 (Dewey 1922, [pp. 92-93](https://archive.org/details/democracyeducati0000john/page/92/mode/2up)). 
 
 [2] A contemporary example (2026) of a predominantly CAI-oriented environment is 

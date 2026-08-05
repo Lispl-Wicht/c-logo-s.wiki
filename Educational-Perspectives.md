@@ -414,6 +414,12 @@ states that "cLogos is not trying to make programming easier." Further Dewey's "
 tested powers" describes an educational movement that is mirrored in the Charter as the implementation "is trying to make 
 structural thinking expressible at the level at which it is already being formed in the learner’s mind."
 
+This is close to the so-called "[Papert's principle](https://dailypapert.com/paperts-principle)":
+
+> *Some of the most crucial steps in mental growth are based not simply on acquiring new skills,*
+> *but on acquiring new administrative ways to use what one already knows.* 
+> ([Minsky 1988](https://www.simonandschuster.com/books/Society-Of-Mind/Marvin-Minsky/9780671657130), p. 102)
+
 Together with Dewey's remark about instruments
 > All forms of artificial apparatus are intentionally designed modifications of natural things 
 > in order that they may serve better than in their natural estate to indicate the hidden, 

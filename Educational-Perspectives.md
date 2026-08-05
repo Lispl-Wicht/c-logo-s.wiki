@@ -689,11 +689,11 @@ ZPD emerges without itself becoming one of the interacting subjects constituting
 incompatible with this relational notion of the ZPD.
 
 These theoretical nuances do not diminish the methodological value of the study. Rather, the study provides an exemplary 
-design for comparing cooperative and individual Logo-based *computer-aided **learning*** (CAL) environments with non-CAL 
-control conditions within the ordinary context of schooling—90 minutes per week over the course of an academic year. 
-Here, CAL denotes open learning environments that support exploration and problem solving, in contrast to 
-*computer-aided **instruction*** (CAI), where the computer primarily presents predefined tasks together with 
-evaluative feedback.[[1]](#Annotations)
+design for comparing cooperative and individual Logo-based *computer-aided **learning*** (CAL) 
+environments with non-CAL control conditions within the ordinary context of schooling—90 minutes per week over the 
+course of an academic year.  Here, CAL denotes open learning environments that support exploration and problem solving, 
+in contrast to *computer-aided **instruction*** (CAI), where the computer primarily presents predefined tasks together with 
+evaluative feedback ([Clements/Nastasi 1985](https://doi.org/10.1300/J025v02n02_04), p. 17).[[1]](#Annotations)
 
 Together with a parallel study designed to examine possible effects on participants' creativity and interpersonal 
 relationships in a problem-solving-oriented Logo learning environment, an instructive Logo programming class termed 

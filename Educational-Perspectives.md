@@ -693,7 +693,7 @@ design for comparing cooperative and individual Logo-based *computer-aided **lea
 environments with non-CAL control conditions within the ordinary context of schooling—90 minutes per week over the 
 course of an academic year.  Here, CAL denotes open learning environments that support exploration and problem solving, 
 in contrast to *computer-aided **instruction*** (CAI), where the computer primarily presents predefined tasks together with 
-evaluative feedback ([Clements/Nastasi 1985](https://doi.org/10.1300/J025v02n02_04), p. 17).[[1]](#Annotations)
+evaluative feedback ([Clements/Nastasi 1985](https://doi.org/10.1300/J025v02n02_04), p. 17).[[2]](#Annotations)
 
 Together with a parallel study designed to examine possible effects on participants' creativity and interpersonal 
 relationships in a problem-solving-oriented Logo learning environment, an instructive Logo programming class termed 

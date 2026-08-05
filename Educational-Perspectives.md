@@ -710,15 +710,29 @@ Sarama ([1997](https://www.tandfonline.com/doi/abs/10.1300/J025v14n01_02), p. 25
 
 ## Engeström's activity theory
 
-Engeström's activity theory is considered the third generation, succeding Leontiev as founder of the second 
-generation of activity theory, whose first generation originates in Vygotsky's work 
+Engeström's activity theory is considered the third generation of Cultural-Historical Activity Theory (CHAT), 
+succeeding Leontiev's second generation, which itself developed from the first generation originating in Vygotsky's work
 ([Burner/Svendsen 2025](https://doi.org/10.1007/978-3-031-81351-1_18), pp. 315-319).
 
-Here, another advanced definition of the ZPD is applied:
+Here, another advanced definition of the ZPD is applied. Engeström reinterprets the concept from individual development 
+towards collective transformation of activity systems:
 > It is the distance between the present everyday actions of the individuals and the historically new form
 > of the societal activity that can be collectively generated as a solution to the double bind potentially 
 > embedded in the everyday actions. ([Engeström 1987](https://researchportal.helsinki.fi/en/publications/learning-by-expanding-an-activity-theoretical-approach-to-develop-2/), p. 174; cited 
 in: [Engeström, 2001](https://doi.org/10.1080/13639080020028747), p. 137).
+
+This definition already contains two terms of Leontiev's Activity Theory: *action* and *activity*. His third distinction was 
+that of the *operation* (Burner/Svendsen 2025, p. 317). These analytic distinctions extend Vygotsky's account of mediated action 
+(p. 316) by differentiating the structure of purposeful human practice, while retaining semiotic mediation as the central explanatory principle.
+
+Focusing "the object and motive", as Leontiev suggested (p. 317), clarifies that the term "object" does not primarily denote 
+the opposite of "subject" in this framework. Instead, the "*object* is the goal of the activity" (p. 318), which is the "response" in Vygotsky's "basic triangle" on which the subject cannot act directly (p. 316). In this sense, *object-oriented* (p. 314) refers to the 
+shared object toward which an activity is directed, rather than to the philosophical subject-object distinction or the 
+programming paradigm of object-oriented programming.
+
+The relation between these concepts—*subject*, *object*, *mediating tool*, *action*, *operation*, and *activity*—may be illustrated 
+through a simple Logo programming activity
+
 
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)
 

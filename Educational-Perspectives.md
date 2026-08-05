@@ -680,7 +680,7 @@ These theoretical nuances do not diminish the methodological value of the study.
 design for comparing cooperative and individual Logo-based *computer-aided **learning*** (CAL) environments with non-CAL 
 control conditions within the ordinary context of schooling—90 minutes per week over the course of an academic year. 
 Here, CAL denotes open learning environments that support exploration and problem solving, in contrast to 
-**computer-aided **instruction*** (CAI), where the computer primarily presents predefined tasks together with 
+*computer-aided **instruction*** (CAI), where the computer primarily presents predefined tasks together with 
 evaluative feedback.[[1]](#Annotations)
 
 Together with a parallel study designed to examine possible effects on participants' creativity and interpersonal 

@@ -736,5 +736,6 @@ Sarama ([1997](https://www.tandfonline.com/doi/abs/10.1300/J025v14n01_02), p. 25
 
 # Annotations
 
-[1] A contemporary example (2026) of a predominantly CAI-oriented environment is the Anton app, which is widely 
-used in primary schools in Berlin and other German educational contexts.
+[1] A contemporary example (2026) of a predominantly CAI-oriented environment is 
+the [Anton app](https://anton.app/en_us/), which is widely used in primary schools in Berlin and other 
+German educational contexts.

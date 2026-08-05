@@ -728,7 +728,8 @@ that of the *operation* (Burner/Svendsen 2025, p. 317). These analytic distincti
 Focusing "the object and motive", as Leontiev suggested (p. 317), clarifies that the term "object" does not primarily denote 
 the opposite of "subject" in this framework. Instead, the "*object* is the goal of the activity" (p. 318), which is the "response" in Vygotsky's "basic triangle" on which the subject cannot act directly (p. 316). In this sense, "object-oriented theory" (p. 314) 
 refers to the shared object toward which an activity is directed, rather than to the philosophical subject-object distinction 
-or the programming paradigm of object-oriented programming.
+or the programming paradigm of object-oriented programming. This object "is both the resistant raw material and the future-oriented 
+purpose of an activity", or "the true carrier of the motive of the activity" (p. 319).
 
 The relation between these concepts—*subject*, *object*, *mediating tool*, *action*, *operation*, and *activity*—may be illustrated 
 through a simple Logo programming activity.

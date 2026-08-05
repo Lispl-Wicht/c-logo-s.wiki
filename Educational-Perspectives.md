@@ -348,7 +348,7 @@ But they draw opposing conclusions:
 The naturalistic orientation may be identified approximately with what is often described 
 as "learner-centred progressive" or "reform" pedagogy, while the rationalistic orientation 
 approximates what may commonly be described as "teacher-centred conservative", often 
-"authoritarian" pedagogy.[1](#Annotations)  These expressions are used only as heuristic points 
+"authoritarian" pedagogy.[[1]](#Annotations)  These expressions are used only as heuristic points 
 of orientation and should not be understood as synonymous with the more fundamental distinction 
 between naturalistic and rationalistic educational orientations.
 
@@ -751,7 +751,7 @@ Sarama ([1997](https://www.tandfonline.com/doi/abs/10.1300/J025v14n01_02), p. 25
 "Democracy *and* Education." The conservative education he describes relates 
 to [Herbartianism](https://www.britannica.com/topic/Herbartianism) of the late 19th century, 
 he opposed. Conservative education then is retrospectively "accomodating the future 
-to the past", while progressive education prospectively utilizes "the past for a resource in a developing future" 
+to the past", while progressive education prospectively utilises "the past for a resource in a developing future" 
 (Dewey 1922, [pp. 92-93](https://archive.org/details/democracyeducati0000john/page/92/mode/2up)). 
 
 [2] A contemporary example (2026) of a predominantly CAI-oriented environment is 

@@ -710,6 +710,16 @@ Sarama ([1997](https://www.tandfonline.com/doi/abs/10.1300/J025v14n01_02), p. 25
 
 ## Engeström's activity theory
 
+Engeström's activity theory is considered the third generation, succeding Leontiev as founder of the second 
+generation of activity theory, whose first generation originates in Vygotsky's work 
+([Burner/Svendsen 2025](https://doi.org/10.1007/978-3-031-81351-1_18), pp. 315-319).
+
+Here, another advanced definition of the ZPD is applied:
+> It is the distance between the present everyday actions of the individuals and the historically new form
+> of the societal activity that can be collectively generated as a solution to the double bind potentially 
+> embedded in the everyday actions. ([Engeström 1987](https://researchportal.helsinki.fi/en/publications/learning-by-expanding-an-activity-theoretical-approach-to-develop-2/), p. 174; cited 
+in: [Engeström, 2001](https://doi.org/10.1080/13639080020028747), p. 137).
+
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)
 
 # Basic forms of teaching (Aebli)

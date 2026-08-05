@@ -559,12 +559,14 @@ and cultural transmission of knowledge" (p. 6). Vygotsky assumed that "initially
 older HPF" during individual development, which yields new components in the mental system that modify both the system's 
 state and "the properties of the component" (ibid.).
 
-This suggests a gradual development of mind, but with a more flexible notion of developmental stages: stages of qualitatively different functional systems rather than fixed age-related states—enabling the investigation "which aspects of ability X change as they enter other 
-functional systems, to what extend do they change, and under what environmental influences" (ibid.).  Again, "Papert's principle" of 
-> *a mind cannot really grow very much merely by accumulating knowledge. It must also develop better ways to use what it already knows.*
+Again, "Papert's principle" finds another point of contact: 
+> *a mind cannot really grow very much merely by accumulating knowledge. 
+> It must also develop better ways to use what it already knows.*
 > (Minsky 1988, p. 102)
 
-has another point of contact in another framework.
+Vygotsky's conception suggests a gradual development of mind, but with a more flexible notion of developmental stages: stages of 
+qualitatively different functional systems rather than fixed age-related states—enabling the investigation "which aspects of ability 
+X change as they enter other functional systems, to what extend do they change, and under what environmental influences" (ibid.).  
 
 Here, the concept of the *Zone of Proximal Development (ZPD)* becomes  relevant (originally: зона ближайшего развития, 
 spoken: "zona blizhaysheva razvitiya" = zone of the *nearest* development), perhaps the most prominent term from Vygotsky's 

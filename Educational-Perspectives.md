@@ -790,7 +790,7 @@ This regular triangular visualisation enables certain forms of modelling interac
 
 Such a heuristic attempt to capture the relations may at first foster a topological view, as another conceptual instrument for creatively exploring the changing foci on the space. Such experimentation—changing directions, adjusting emphasis, or adding further activity systems whose objects intersect—may reveal additional interpretive layers.
 
-Canonically, the interaction of at least two interacting activity systems is represented in triangular form.
+Canonically, the interaction of at least two interacting activity systems is represented in triangular form (p. 136).
 
 ![Engeström's minimal model of interacting activity 
 systems](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Engstr%C3%B6m-Two_activity_systems.png)
@@ -801,7 +801,7 @@ Here, in a context of applying the activity theory in an intervention study in t
 > (object 2, e.g., the patient constructed as a specimen of a biomedical disease category and thus an instantiation of 
 > the general object of illness/health), and to potentially shared or jointly constructed object (object 3, e.g., 
 > a collaboratively constructed understanding of the patient's life situation and care plan). 
-> (p. 136)
+> (ibid.)
 
 This clear representation emphasises the points of contact in an elegantly structured diagrammatic way. A Graphviz 
 representation may dynamically yield surprising visual cues by rearranging the connected graphs with each added node 

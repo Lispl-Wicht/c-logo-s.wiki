@@ -783,10 +783,91 @@ system", hence applying Leontiev's framework (p. 134-135):
 
 The placement of "Mediating artifacts" in the expanded activity system diagram appears somewhat ambiguous, as artefacts function not as an independent element comparable to object, rules, or community, but as mediational means through which subjects orient themselves toward objects.[[3]](#Annotations) Yet apart from that, this extended graph enables several observations. The oval depicting the object is supposed to indicate, that "object-oriented actions are always, explicitly or implicitly, characterized by ambiguity, surprise, interpretation, sense making, and potential for change" (p. 134). Beyond that, the *subject*, the *community*, and the *object* are mutually related with all nodes of the system. Therefore, each represents a point of intersection among five relations within the whole system, whereas *mediating artefacts* (or *tools and signs*), *rules*, and *division of labour* appear as structural conditions of the activity system, connecting three edges. So this advanced triangle communicates: the activity system is not merely a collection of external constraints around an individual; subject, object, and community are mutually constituted within a shared activity.
 
-This regular triangular visualisation enables certain modelling processes of interacting activity systems. However, an alternative visualisation—created with [Graphviz](https://www.graphviz.org/) from 
-[this](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/AT-system.dot) source—that recalls Vygotsky's emphasis on mediation may highlight the activity system's character as a network of relations, or relational space for further analytical purposes:
+This regular triangular visualisation enables certain forms of modelling interacting activity systems. However, an alternative visualisation—created with [Graphviz](https://www.graphviz.org/) from 
+[this](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/AT-system.dot) source—that recalls Vygotsky's emphasis on mediation may instead highlight the activity system as a network of relations, or even as a *relational space*, thereby opening different analytical perspectives.
 
 ![Activity system graph](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/AT-system.png)
+
+Such a heuristic attempt to capture the relations may at first foster a topological view, as another conceptual instrument for creatively exploring the changing foci on the space. Such experimentation—changing directions, adjusting emphasis, or adding further activity systems whose objects intersect—may reveal additional interpretive layers.
+
+Canonically, the interaction of at least two interacting activity systems is represented in triangular form.
+
+![Engeström's minimal model of interacting activity 
+systems](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Engstr%C3%B6m-Two_activity_systems.png)
+
+Here, in a context of applying the activity theory in an intervention study in the field of medical child care
+> the object moves from an initial state of unreflected, situationally given 'raw material' (object 1; e.g., a specific
+> patient entering a physician's office) to a collectively meaningful object constructed by the activity system 
+> (object 2, e.g., the patient constructed as a specimen of a biomedical disease category and thus an instantiation of 
+> the general object of illness/health), and to potentially shared or jointly constructed object (object 3, e.g., 
+> a collaboratively constructed understanding of the patient's life situation and care plan). 
+> (p. 136)
+
+This clear representation emphasises the points of contact in an elegantly structured diagrammatic way. A Graphviz 
+representation may dynamically yield surprising visual cues by rearranging the connected graphs with each added node 
+and edge. This alternative perspective does not replace the canonical representation. Rather, it may support different 
+analytical conjectures by foregrounding relational structure instead of triangular decomposition.
+
+Engeström summarises the third generation of Activity Theory in five interrelated principles: (p. 136-137):
+
+1. The *prime unit of analysis* is "a collective, artifact-mediated and object-oriented activity system, seen
+   in its network relations to other activity systems." Notice: As the graph representation suggests, internally 
+   an activity system is also a network of relations, which is made explicit through the second principle.
+
+2. Activity systems are *multi-voiced*. They are always communities "of multiple point of views, traditions 
+   and interests. The division of labor in an activity creates different positions for the participants, the 
+   participants carry their own histories, and the activity system itself carries multiple layers and strands
+   of history engraved in its artifacts, rules and conventions." This implies tension that supports conflicts
+   and also innovations.
+
+3. Activity systems have a vivid *history*—as consequence of the second principle. "Activity systems take shape and
+   get transformed over lengthy periods of time. Their problems and potentials can only be understood against
+   their own history."
+
+4. For activity systems, contradictions serve "as sources of change and development"—following from both the third 
+   and the second principle. "Contradictions are not the same as problems or conflicts. Contradictions are 
+   historically accumulating structural tensions within and between activity systems."
+
+5. Activity systems have the potential of "expansive transformations. [...] An expansive transformation is 
+   accomplished when the object and motive of the activity are reconceptualized" by participants to dissolve 
+   contradictions and therefore "to embrace a radically wider horizon of possibilities than in the previous mode 
+   of the activity. A full cycle of expansive transformation may be understood as a collective journey through the 
+   *zone of proximal development* of the activity.
+
+In the light of these principles, Engeström's expanded definition of the ZPD can be revisited:
+> It is the distance between the present everyday actions of the individuals and the historically new form
+> of the societal activity that can be collectively generated as a solution to the double bind potentially 
+> embedded in the everyday actions.
+
+As *a collective journey through the ZPD of the activity*, the activity system's expansive transformation 
+constitutes a mutual learning process of the participants and the activity system itself. Informed by 
+*Bateson's theory of learning* (1972) of whom he adopts the *double bind* concept that Bateson applied 
+in his (deliberately provocative) distinction of "three levels of learning" (pp. 138-139): 
+
+- *Learning I* "refers to conditioning, acquisition of responses deemed correct in the given context," such as
+  learning environments restricted to the transmission and reproduction of predefined responses.
+- *Learning II* denotes the result of such a setting which manifests in adapting to "the deep seated rules and 
+  patterns of behavior characteristics to the context itself." Here, the potential for a *double bind* becomes
+  relevant, if "the context bombards participants with contradictory demands" which leaves them unsettled and
+  incapable of acting.
+- *Learning III* is seen as "essentially a collective endeavor," when the pressure of the continuous double bind
+  moves "a person or a group ... to radically question the sense and meaning of the context and to construct a
+  wider alternative context."
+
+In a positive interpretation of the potential of changing a system that is partly dysfunctional, the *cycle of*
+*expansive transformation* of an activity-system as *collective journey through the system's ZPD*, the zones 
+definition entails *Learning III* "as learning activity" that becomes the "object of expansive learning activity 
+[of] the entire activity system in which the learners are engaged." 
+
+This makes the ZPD *the distance between the activity system's level of actual development, in which contradictions 
+manifest as unresolved tensions and breakdowns, and that level of potential development, in which these 
+contradictions may be dissolved.*
+
+The reformulation allows for a narrower assessment: While Engeström's CHAT framework was developed primarily for 
+analysing expansive learning in organisations and workplaces, its conceptual vocabulary provides valuable tools 
+for examining educational settings. At the same time, classroom learning introduces additional concerns—notably 
+the simultaneous development of disciplinary understanding and individual learners within heterogeneous 
+communities—which call for complementary perspectives. 
 
 
 

@@ -786,35 +786,8 @@ The placement of "Mediating artifacts" in the expanded activity system diagram a
 This regular triangular visualisation enables certain modelling processes of interacting activity systems. However, an alternative visualisation—created with [Graphviz](https://www.graphviz.org/) from 
 [this](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/AT-system.dot) source—that recalls Vygotsky's emphasis on mediation may highlight the activity system's character as a network of relations, or relational space for further analytical purposes:
 
-[Activity system graph](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/AT-system.png)
+![Activity system graph](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/AT-system.png)
 
-The diagram is generated from this source:
-```
-graph {
-  /*rankdir = LR;*/
-  s [label = "Subject"];
-  o [label = "Object"];
-  c [label = "Community"];
-  m [label = "Mediating artefact"];
-  r [label = "Rules"];
-  d [label =" Division of labour"];
-
-  s -- o [ style=dashed ];
-  s -- c;
-  s -- m;
-  s -- r;
-  s -- d;
-  
-  c -- o [ style=dashed ];
-  c -- m;
-  c -- r;
-  c -- d;
-
-  o -- m;
-  o -- d;
-  o -- r;
-}
-```
 
 
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)

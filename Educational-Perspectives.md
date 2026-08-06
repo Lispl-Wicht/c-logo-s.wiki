@@ -732,7 +732,29 @@ or the programming paradigm of object-oriented programming. This object "is both
 purpose of an activity", or "the true carrier of the motive of the activity" (p. 319).
 
 The relation between these concepts—*subject*, *object*, *mediating tool*, *action*, *operation*, and *activity*—may be illustrated 
-through a simple Logo programming activity.
+through a simple Logo programming activity (following the structure of the example of shifting gears, p. 317).
+
+When a learner enters a complete Logo instruction at the Logo prompt ```?```, such as:
+```
+? show 2 + 3
+```
+or equivalently
+```
+? show sum 2 3
+```
+the composition of the procedure ```sum``` with the procedure ```show``` is the *action* of asking Logo to display the value 
+which ```sum``` outputs to ```show``` by using its inputs ```2``` and ```3```. As the learner becomes fluent in composing 
+complete Logo instructions, consciously combining procedures gradually ceases to require deliberate planning. Under stable 
+conditions, what initially demanded conscious action becomes routinised *operation*.
+
+**Terminological caveat.** Activity Theory and Logo both employ the terms 'action' and 'operation', but with different meanings. 
+Within Logo, an *operation* is a procedure that outputs a value, whereas an *action* (or *command*) produces an observable effect. 
+In Activity Theory, by contrast, *action* and *operation* denote different analytical levels of human activity. Consequently, 
+analyses of Logo programming informed by Activity Theory require careful separation between the conceptual vocabulary used to 
+describe the learner's activity and the technical vocabulary of the programming language itself.
+
+
+
 
 
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)

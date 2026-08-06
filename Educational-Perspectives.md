@@ -869,6 +869,8 @@ for examining educational settings. At the same time, classroom learning introdu
 the simultaneous development of disciplinary understanding and individual learners within heterogeneous 
 communities—which call for complementary perspectives. 
 
+### Third Space
+
 
 
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)

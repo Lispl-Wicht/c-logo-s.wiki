@@ -773,7 +773,7 @@ Engeström started with "graphically" expanding Vygotsky's "basic triangle" as t
 
 The first theoretical shift was already accomplished before Engeström, by turning Vygotsky's triangle "upside down" 
 (Burner/Svendsen 2025, p. 318), and replacing the edges of the undirected graph with bidirectional arrows, each drawn through. 
-Whereas Vygotsky's original diagram emphasises that subject S and response R are connected only through mediation, the common 
+Whereas Vygotsky's original diagram emphasises that subject S and response R are connected only through mediation by X, the common 
 reinterpretation therefore visually suggests direct relations between all nodes. 
 
 This triangle represents individual actions interrelated with underlying group actions, together "embedded in a collective activity 

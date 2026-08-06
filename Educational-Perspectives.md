@@ -750,10 +750,9 @@ conditions, what initially demanded conscious action becomes routinised *operati
 Logo—whose *object* is to learn by *teaching the computer* to carry out tasks—"is realized through actions" (ibid.).
 
 **Terminological caveat.** Activity Theory and Logo both employ the terms 'action' and 'operation', but with different meanings. 
-Within Logo, an *operation* is a procedure that outputs a value, whereas an *action* (or *command*) produces an observable effect. 
-In Activity Theory, by contrast, *action* and *operation* denote different analytical levels of human activity. Consequently, 
-analyses of Logo programming informed by Activity Theory require careful separation between the conceptual vocabulary used to 
-describe the learner's activity and the technical vocabulary of the programming language itself.
+Within Logo, an *operation* is a procedure that outputs a value, whereas an *action* (or *command*) produces an observable 
+effect (see [here](Insights-about-the-target-language#logos-syntax)). In Activity Theory, by contrast, *action* and *operation* denote different analytical levels of human activity. Consequently, analyses of Logo programming informed by Activity Theory require careful separation between the conceptual vocabulary used to describe the learner's activity and the technical vocabulary of the programming 
+language itself.
 
 
 

@@ -757,21 +757,30 @@ complete Logo instructions, consciously combining procedures gradually ceases to
 conditions, what initially demanded conscious action becomes routinised *operation*. Thus the *activity* of programming in 
 Logo—whose *object* is to learn by *teaching the computer* to carry out tasks—"is realized through actions" (ibid.).
 
-**Terminological caveat.** Activity Theory and Logo both employ the terms 'action' and 'operation', but with different meanings. 
+**Terminological caveat.** Activity Theory and Logo both employ the terms 'action' and 'operation', but assign them different meanings. 
 Within Logo, an *operation* is a procedure that outputs a value, whereas an *action* (or *command*) produces an observable 
 effect (see [here](Insights-about-the-target-language#logos-syntax)). In Activity Theory, by contrast, *action* and *operation* denote different analytical levels of human activity. Consequently, analyses of Logo programming informed by Activity Theory require careful separation between the conceptual vocabulary used to describe the learner's activity and the technical vocabulary of the programming 
 language itself.
 
-The third generation of activity theory was faced by tensions that increased the need for cross-cultural research, largely underdeveloped 
-in the former generations of the cultural-historical approach (Burner/Svendsen 2025, p. 318; Vasileva/Balyasnikove 2019 pp. 8-9; Engeström 2001, pp. 135-136). 
+The third generation of activity theory emerged in response to tensions that highlighted the need for cross-cultural research, 
+which had remained comparatively underdeveloped in earlier generations of the cultural-historical approach (Burner/Svendsen 2025, p. 318; 
+Vasileva/Balyasnikove 2019 pp. 8-9; Engeström 2001, pp. 135-136). 
 
-Engeström started with "graphically" expanding Vygotsky's "basic triangle" as the "tip of the iceberg"—in "its common reformulation"—that 
-includes Leontievs framework as the *activity system* which is constituted by the interellated aspects of the cultural environment 
-(Engeström 2001, pp. 134-135). 
+Engeström started with "graphically" expanding Vygotsky's "basic triangle" as the "tip of the iceberg"—in "its common reformulation" 
+(Engeström 2001, pp. 134): 
 
 ![Vygotsky's "basic triangle"](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Vygotskys_triangle.png)
 
-The first theoretical shift was already accomplished by turning Vygotsky's triangle "upside down" (Burner/Svendsen 2025, p. 318).
+The first theoretical shift was already accomplished before Engeström, by turning Vygotsky's triangle "upside down" 
+(Burner/Svendsen 2025, p. 318), and replacing the edges of the undirected graph with bidirectional arrows, each drawn through. 
+Thus, the common reinterpretation visually suggests direct relations between all nodes, whereas Vygotsky's original diagram emphasised that subject S and response R are connected only through mediation. 
+
+This triangle represents individual actions interrelated with underlying group actions, together "embedded in a collective activity 
+system", hence applying Leontiev's framework (p. 134-135):
+
+![Engeström's activity system](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Engestr%C3%B6ms_activity_system.png)
+
+The placement of "Mediating artifacts" in the expanded activity system diagram appears somewhat ambiguous, as artifacts function not as an independent element comparable to object, rules, or community, but as mediational means through which subjects orient themselves toward objects.[3](#Annotations) Yet apart from that, this extended graph enables several observations. The oval depicting the object is supposed to indicate, that "object-oriented actions are always, explicitly or implicitly, characterized by ambiguity, surprise, interpretation, sense making, and potential for change" (p. 134). Beyond that, the *subject*, the *community*, and the *object* are mutually related with all nodes of the system. Therefore, represents a point of intersection among five relations within the whole system, whereas *mediating artefacts* (or *tools and signs*), *rules*, and *division of labor* appear as structural conditions of the activity system, connecting three edges. So this advanced triangle communicates: the activity system is not merely a collection of external constraints around an individual; subject, object, and community are mutually constituted within a shared activity.
 
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)
 
@@ -822,3 +831,6 @@ whereas progressive education uses "the past as a resource in a developing futur
 [2] A contemporary example (2026) of a predominantly CAI-oriented environment is 
 the [Anton app](https://anton.app/en_us/), which is widely used in primary schools in Berlin and other 
 German educational contexts.
+
+[3] The present analysis follows the spatial logic of the diagram as published by Engeström (1987), although 
+the placement differs from the clearer mediation relation represented in Vygotsky's original triangle.

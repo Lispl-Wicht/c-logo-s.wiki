@@ -745,8 +745,8 @@ or equivalently
 the composition of the procedure ```sum``` with the procedure ```show``` is the *action* of asking Logo to display the value 
 which ```sum``` outputs to ```show``` by using its inputs ```2``` and ```3```. As the learner becomes fluent in composing 
 complete Logo instructions, consciously combining procedures gradually ceases to require deliberate planning. Under stable 
-conditions, what initially demanded conscious action becomes routinised *operation*. Thus the activity of programming in 
-Logo—whose object is to learn by *teaching the computer* to carry out tasks—"is realized through actions" (ibid.).
+conditions, what initially demanded conscious action becomes routinised *operation*. Thus the *activity* of programming in 
+Logo—whose *object* is to learn by *teaching the computer* to carry out tasks—"is realized through actions" (ibid.).
 
 **Terminological caveat.** Activity Theory and Logo both employ the terms 'action' and 'operation', but with different meanings. 
 Within Logo, an *operation* is a procedure that outputs a value, whereas an *action* (or *command*) produces an observable effect. 

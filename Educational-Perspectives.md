@@ -710,16 +710,17 @@ Sarama ([1997](https://www.tandfonline.com/doi/abs/10.1300/J025v14n01_02), p. 25
 
 ## Engeström's activity theory
 
-Engeström's activity theory is situated in the third generation of Cultural-Historical Activity Theory (CHAT), 
-succeeding Leontiev's second generation, which itself developed from the first generation originating in Vygotsky's work
-([Burner/Svendsen 2025](https://doi.org/10.1007/978-3-031-81351-1_18), pp. 315-319).
+Engeström's activity theory is situated within what he describes as the third generation of Cultural-Historical Activity 
+Theory (CHAT), succeeding Leontiev's second generation, which itself developed from the first generation originating in Vygotsky's work
+([Burner/Svendsen 2025](https://doi.org/10.1007/978-3-031-81351-1_18), pp. 315-319; 
+[Engeström, 2001](https://doi.org/10.1080/13639080020028747), pp. 134-135).
 
 Here, another advanced definition of the ZPD is applied. Engeström reinterprets the concept from individual development 
 towards collective transformation of activity systems:
 > It is the distance between the present everyday actions of the individuals and the historically new form
 > of the societal activity that can be collectively generated as a solution to the double bind potentially 
 > embedded in the everyday actions. ([Engeström 1987](https://researchportal.helsinki.fi/en/publications/learning-by-expanding-an-activity-theoretical-approach-to-develop-2/), p. 174; cited 
-in: [Engeström, 2001](https://doi.org/10.1080/13639080020028747), p. 137).
+in: Engeström 2001, p. 137).
 
 This definition already contains two terms of Leontiev's Activity Theory: *action* and *activity*. His third distinction was 
 that of the *operation* (Burner/Svendsen 2025, p. 317). These analytic distinctions extend Vygotsky's account of mediated action 
@@ -728,14 +729,16 @@ that of the *operation* (Burner/Svendsen 2025, p. 317). These analytic distincti
 Focusing "the object and motive", as Leontiev suggested (p. 317), clarifies that the term "object" does not primarily denote 
 the opposite of "subject" in this framework. Instead, the "*object* is the goal of the activity" (p. 318), which is the "response" in Vygotsky's "basic triangle" on which the subject cannot act directly (p. 316). In this sense, "object-oriented theory" (p. 314) 
 refers to the shared object toward which an activity is directed, rather than to the philosophical subject-object distinction 
-or the programming paradigm of object-oriented programming. Engeström summarises this shift from Piaget to Vygotsky as follows:
+or the programming paradigm of object-oriented programming. Engeström characterises this shift in the understanding of objects 
+between Piagetian and cultural-historical perspectives as follows:
 > This meant that objects ceased to be just raw material for the formation of logical operations in the subject as they were 
 > for Piaget. Objects became cultural entities and the object-orientedness of action became the key to understanding human psyche.
 > (Engeström 2001, p. 134)
+
 Papert's constructivist framing shares important affinities with cultural-historical perspectives, although he articulated these 
 primarily through Piagetian concepts.
 
-The relation between these concepts—*subject*, *object*, *mediating tool*, *action*, *operation*, and *activity*—may be illustrated 
+The relation between *subject*, *object*, *mediating tool*, *action*, *operation*, and *activity* may be illustrated 
 through a simple Logo programming activity (following the structure of the example of shifting gears, Burner/Svendsen 2025 p. 317), 
 where the Logo environment functions as the mediating tool.
 

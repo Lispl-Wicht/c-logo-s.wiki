@@ -767,10 +767,11 @@ in the former generations of the cultural-historical approach (Burner/Svendsen 2
 
 Engeström started with "graphically" expanding Vygotsky's "basic triangle" as the "tip of the iceberg"—in "its common reformulation"—that 
 includes Leontievs framework as the *activity system* which is constituted by the interellated aspects of the cultural environment 
-(Engeström 2001, pp. 134-135). The first theoretical shift was already accomplished by turning Vygotsky's triangle "upside down" (Burner/Svendsen 2025, p. 318).
+(Engeström 2001, pp. 134-135). 
 
 ![Vygotsky's "basic triangle"](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Vygotskys_triangle.png)
 
+The first theoretical shift was already accomplished by turning Vygotsky's triangle "upside down" (Burner/Svendsen 2025, p. 318).
 
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)
 

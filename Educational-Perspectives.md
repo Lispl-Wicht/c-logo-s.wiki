@@ -760,9 +760,9 @@ language itself.
 
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)
 
-# Basic forms of teaching (Aebli)
-
 # Heuristic inquiry (Pólya)
+
+# Basic forms of teaching (Aebli)
 
 # Representation, mediation, and meaning
 

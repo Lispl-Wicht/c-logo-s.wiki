@@ -717,7 +717,7 @@ Theory (CHAT), succeeding Leontiev's second generation, which itself developed f
 
 Here, another advanced definition of the ZPD is applied, also understood as a "Third Space" constituted by 
 "discursive spaces" ([Gutierrez et. al 1999](https://doi.org/10.1080/10749039909524733), pp. 286-287). 
-Engeström reinterprets the concept the ZPD from individual development towards collective transformation of activity systems:
+Engeström reinterprets the concept of the ZPD from individual development towards collective transformation of activity systems:
 > It is the distance between the present everyday actions of the individuals and the historically new form
 > of the societal activity that can be collectively generated as a solution to the double bind potentially 
 > embedded in the everyday actions. ([Engeström 1987](https://researchportal.helsinki.fi/en/publications/learning-by-expanding-an-activity-theoretical-approach-to-develop-2/), p. 174; cited 

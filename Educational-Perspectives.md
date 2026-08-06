@@ -728,12 +728,14 @@ that of the *operation* (Burner/Svendsen 2025, p. 317). These analytic distincti
 Focusing "the object and motive", as Leontiev suggested (p. 317), clarifies that the term "object" does not primarily denote 
 the opposite of "subject" in this framework. Instead, the "*object* is the goal of the activity" (p. 318), which is the "response" in Vygotsky's "basic triangle" on which the subject cannot act directly (p. 316). In this sense, "object-oriented theory" (p. 314) 
 refers to the shared object toward which an activity is directed, rather than to the philosophical subject-object distinction 
-or the programming paradigm of object-oriented programming. This object "is both the resistant raw material and the future-oriented 
-purpose of an activity", or "the true carrier of the motive of the activity" (p. 319).
+or the programming paradigm of object-oriented programming. Engeström summarises this shift from Piaget to Vygotsky as follows:
+> This meant that objects ceased to be just raw material for the formation of logical operations in the subject as they were 
+> for Piaget. Objects became cultural entities and the object-orientedness of action became the key to understanding human psyche.
+> (Engeström 2001, p. 134)
 
 The relation between these concepts—*subject*, *object*, *mediating tool*, *action*, *operation*, and *activity*—may be illustrated 
-through a simple Logo programming activity (following the structure of the example of shifting gears, p. 317), where the Logo 
-environment functions as the mediating tool.
+through a simple Logo programming activity (following the structure of the example of shifting gears, Burner/Svendsen 2025 p. 317), 
+where the Logo environment functions as the mediating tool.
 
 When a learner enters a complete Logo instruction at the Logo prompt ```?```, such as:
 ```

@@ -762,8 +762,14 @@ Within Logo, an *operation* is a procedure that outputs a value, whereas an *act
 effect (see [here](Insights-about-the-target-language#logos-syntax)). In Activity Theory, by contrast, *action* and *operation* denote different analytical levels of human activity. Consequently, analyses of Logo programming informed by Activity Theory require careful separation between the conceptual vocabulary used to describe the learner's activity and the technical vocabulary of the programming 
 language itself.
 
+The third generation of activity theory was faced by tensions that increased the need for cross-cultural research, largely underdeveloped 
+in the former generations of the cultural-historical approach (Burner/Svendsen 2025, p. 318; Vasileva/Balyasnikove 2019 pp. 8-9; Engeström 2001, pp. 135-136). 
 
+Engeström started with "graphically" expanding Vygotsky's "basic triangle" as the "tip of the iceberg"—in "its common reformulation"—that 
+includes Leontievs framework as the *activity system* which is constituted by the interellated aspects of the cultural environment 
+(Engeström 2001, pp. 134-135). The first theoretical shift was already accomplished by turning Vygotsky's triangle "upside down" (Burner/Svendsen 2025, p. 318).
 
+![Vygotsky's "basic triangle"](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Vigotskys_triangle.png)
 
 
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)

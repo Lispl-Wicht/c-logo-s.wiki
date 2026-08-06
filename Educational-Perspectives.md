@@ -710,7 +710,7 @@ Sarama ([1997](https://www.tandfonline.com/doi/abs/10.1300/J025v14n01_02), p. 25
 
 ## Engeström's activity theory
 
-Engeström's activity theory is considered the third generation of Cultural-Historical Activity Theory (CHAT), 
+Engeström's activity theory is situated in the third generation of Cultural-Historical Activity Theory (CHAT), 
 succeeding Leontiev's second generation, which itself developed from the first generation originating in Vygotsky's work
 ([Burner/Svendsen 2025](https://doi.org/10.1007/978-3-031-81351-1_18), pp. 315-319).
 
@@ -732,6 +732,8 @@ or the programming paradigm of object-oriented programming. Engeström summarise
 > This meant that objects ceased to be just raw material for the formation of logical operations in the subject as they were 
 > for Piaget. Objects became cultural entities and the object-orientedness of action became the key to understanding human psyche.
 > (Engeström 2001, p. 134)
+Papert's constructivist framing shares important affinities with cultural-historical perspectives, although he articulated these 
+primarily through Piagetian concepts.
 
 The relation between these concepts—*subject*, *object*, *mediating tool*, *action*, *operation*, and *activity*—may be illustrated 
 through a simple Logo programming activity (following the structure of the example of shifting gears, Burner/Svendsen 2025 p. 317), 

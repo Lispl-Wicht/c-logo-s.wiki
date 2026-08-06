@@ -783,9 +783,10 @@ system", hence applying Leontiev's framework (p. 134-135):
 
 The placement of "Mediating artifacts" in the expanded activity system diagram appears somewhat ambiguous, as artefacts function not as an independent element comparable to object, rules, or community, but as mediational means through which subjects orient themselves toward objects.[[3]](#Annotations) Yet apart from that, this extended graph enables several observations. The oval depicting the object is supposed to indicate, that "object-oriented actions are always, explicitly or implicitly, characterized by ambiguity, surprise, interpretation, sense making, and potential for change" (p. 134). Beyond that, the *subject*, the *community*, and the *object* are mutually related with all nodes of the system. Therefore, each represents a point of intersection among five relations within the whole system, whereas *mediating artefacts* (or *tools and signs*), *rules*, and *division of labour* appear as structural conditions of the activity system, connecting three edges. So this advanced triangle communicates: the activity system is not merely a collection of external constraints around an individual; subject, object, and community are mutually constituted within a shared activity.
 
-This regular triangular visualisation enables certain modelling processes of interacting activity systems. However, an alternative visualisation—created with [Graphviz](https://www.graphviz.org/)—that recalls Vygotsky's emphasis on mediation may highlight the activity system's character as a network of relations, or relational space for further analytical purposes:
+This regular triangular visualisation enables certain modelling processes of interacting activity systems. However, an alternative visualisation—created with [Graphviz](https://www.graphviz.org/) from 
+[this](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/AT-system.dot) source—that recalls Vygotsky's emphasis on mediation may highlight the activity system's character as a network of relations, or relational space for further analytical purposes:
 
-![Activity system graph](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/AT-system.png)
+[Activity system graph](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/AT-system.png)
 
 The diagram is generated from this source:
 ```

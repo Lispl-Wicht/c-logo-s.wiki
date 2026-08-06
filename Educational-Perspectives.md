@@ -732,7 +732,8 @@ or the programming paradigm of object-oriented programming. This object "is both
 purpose of an activity", or "the true carrier of the motive of the activity" (p. 319).
 
 The relation between these concepts—*subject*, *object*, *mediating tool*, *action*, *operation*, and *activity*—may be illustrated 
-through a simple Logo programming activity (following the structure of the example of shifting gears, p. 317).
+through a simple Logo programming activity (following the structure of the example of shifting gears, p. 317), where the Logo 
+environment functions as the mediating tool.
 
 When a learner enters a complete Logo instruction at the Logo prompt ```?```, such as:
 ```

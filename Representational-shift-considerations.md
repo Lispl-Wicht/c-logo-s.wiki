@@ -78,7 +78,8 @@ number of inputs.
 
 # Turtle space
 
-cLogos will provide two alternative turtle shapes, called "Elmer" and "Elsie" in memory of Gray Walter's cybernetic tortoises
+cLogos will provide two alternative turtle shapes, called "Elmer" and "Elsie" in memory of Gray Walter's cybernetic tortoises:
+"ELectro MEchanical Robots, Light Sensitive, with Internal and External stability" 
 ([Gray Walter 1950](https://www.jstor.org/stable/10.2307/24967456), p. 43).
 
 The first triangular shape is adopted from 
@@ -108,8 +109,9 @@ So does [Logo Blocks](https://logoblocks.terrapinlogo.com/).
 ![Logo Blocks turtle](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Turtle-Logo_Blocks.png)
 
 cLogos will, however, separate these two representational functions. Rather than concretising the conceptual spatial tool itself, 
-the system will adopt a Scratch-like notion of selectable costumes. A costume can then be understood as a visual representation 
-that is virtually “plugged onto” the underlying turtle shape.
+the system will adopt a Scratch-like notion of selectable 
+costumes—following [Atari Logo](https://archive.org/details/AtariLOGOReferenceManual/mode/2up) in spirit. A costume can then be 
+understood as a visual representation that is virtually “plugged onto” the underlying turtle shape.
 
 This distinction allows the turtle to remain conceptually stable while its appearance may change. The turtle's geometrical form 
 belongs to the spatial model; the costume belongs to its visual representation. Consequently, changing the turtle's appearance 
@@ -119,3 +121,22 @@ In this sense, the costume constitutes a further representational layer rather t
 therefore encounter the same computational and geometrical object under different visual guises without the underlying spatial 
 relation having to be re-established.
 
+The *Turtle Tailor Shop* will extend the tradition of Atari Logo's *Turtle Shape Editor*
+(Atari Logo Reference Manual, pp. 
+[48-49](https://archive.org/details/AtariLOGOReferenceManual/page/n53/mode/2up;
+[Atari Logo Introducation Manual](https://atariwiki.org/wiki/attach/Logo/Atari%20LOGO%20Introduction%20To%20Programing%20Through%20Turtle%20Graphics%20%282-sided%29.pdf), 
+pp. 118-120) by providing four optional modes for creating costumes: 
+
+- **Rectangular editor.** The first mode will follow the original two-dimensional, rectangular Turtle Shape Editor. 
+- **Matrix editor.** The second mode will provide a scalable two-dimensional matrix ranging from 3×3 to 16×16 fields.
+- **Voxel editor.** The third mode will extend this principle into three dimensions, providing a scalable matrix of 
+  3×3×3 to 16×16×16 fields.
+- **Drawing tool.* The fourth mode will provide a conventional drawing interface for creating less geometrically 
+  constrained costumes.
+
+In all four modes, the costume will be anchored to the underlying turtle at its centre. Its extent will determine the 
+turtle's effective visual size and, where collision detection is enabled, its collision envelope. Thus, the costume 
+does not merely decorate the turtle: it may also provide a representation of the spatial extent with which the turtle 
+interacts with its environment.
+
+The Turtle Tailor Shop thereby treats appearance itself as something that can be constructed, transformed, and substituted—manually and through programming, without altering the underlying turtle as a computational and geometrical object.

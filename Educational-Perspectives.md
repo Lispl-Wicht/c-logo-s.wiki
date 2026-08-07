@@ -855,7 +855,7 @@ in his (deliberately provocative) distinction of "three levels of learning" (pp.
   wider alternative context."
 
 In a positive interpretation of the potential of changing a system that is partly dysfunctional, the *cycle of*
-*expansive transformation* of an activity-system as *collective journey through the system's ZPD*, the zones 
+*expansive transformation* of an activity-system as *collective journey through the system's ZPD*, the zone's 
 definition entails *Learning III* "as learning activity" that becomes the "object of expansive learning activity 
 [of] the entire activity system in which the learners are engaged." Or:
 > Expansive learning is understood as a circular process in which strategic actions based on contradictions drive 

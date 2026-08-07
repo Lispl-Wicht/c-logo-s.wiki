@@ -730,8 +730,8 @@ that of the *operation* (Burner/Svendsen 2025, p. 317). These analytic distincti
 Focusing "the object and motive", as Leontiev suggested (p. 317), clarifies that the term "object" does not primarily denote 
 the opposite of "subject" in this framework. Instead, the "*object* is the goal of the activity" (p. 318), which is the "response" in Vygotsky's "basic triangle" on which the subject cannot act directly (p. 316). In this sense, "object-oriented theory" (p. 314) 
 refers to the shared object toward which an activity is directed, rather than to the philosophical subject-object distinction 
-or the programming paradigm of object-oriented programming. Engeström characterises this shift in the understanding of objects 
-between Piagetian and cultural-historical perspectives as follows:
+or the programming paradigm of object-oriented programming.[[3]](#Annotations) Engeström characterises this shift in the 
+understanding of objects between Piagetian and cultural-historical perspectives as follows:
 > This meant that objects ceased to be just raw material for the formation of logical operations in the subject as they were 
 > for Piaget. Objects became cultural entities and the object-orientedness of action became the key to understanding human psyche.
 > (Engeström 2001, p. 134)
@@ -781,7 +781,7 @@ system", hence applying Leontiev's framework (p. 134-135):
 
 ![Engeström's activity system](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Engestr%C3%B6ms_activity_system.png)
 
-The placement of "Mediating artifacts" in the expanded activity system diagram appears somewhat ambiguous, as artefacts function not as an independent element comparable to object, rules, or community, but as mediational means through which subjects orient themselves toward objects.[[3]](#Annotations) Yet apart from that, this extended graph enables several observations. The oval depicting the object is supposed to indicate, that "object-oriented actions are always, explicitly or implicitly, characterized by ambiguity, surprise, interpretation, sense making, and potential for change" (p. 134). Beyond that, the *subject*, the *community*, and the *object* are mutually related with all nodes of the system. Therefore, each represents a point of intersection among five relations within the whole system, whereas *mediating artefacts* (or *tools and signs*), *rules*, and *division of labour* appear as structural conditions of the activity system, connecting three edges. So this advanced triangle communicates: the activity system is not merely a collection of external constraints around an individual; subject, object, and community are mutually constituted within a shared activity.
+The placement of "Mediating artifacts" in the expanded activity system diagram appears somewhat ambiguous, as artefacts function not as an independent element comparable to object, rules, or community, but as mediational means through which subjects orient themselves toward objects.[[4]](#Annotations) Yet apart from that, this extended graph enables several observations. The oval depicting the object is supposed to indicate, that "object-oriented actions are always, explicitly or implicitly, characterized by ambiguity, surprise, interpretation, sense making, and potential for change" (p. 134). Beyond that, the *subject*, the *community*, and the *object* are mutually related with all nodes of the system. Therefore, each represents a point of intersection among five relations within the whole system, whereas *mediating artefacts* (or *tools and signs*), *rules*, and *division of labour* appear as structural conditions of the activity system, connecting three edges. So this advanced triangle communicates: the activity system is not merely a collection of external constraints around an individual; subject, object, and community are mutually constituted within a shared activity.
 
 This regular triangular visualisation enables certain forms of modelling interacting activity systems. However, an alternative visualisation—created with [Graphviz](https://www.graphviz.org/) from 
 [this](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/AT-system.dot) source—that recalls Vygotsky's emphasis on mediation may instead highlight the activity system as a network of relations, or even as a *relational space*, thereby opening different analytical perspectives.
@@ -925,5 +925,20 @@ whereas progressive education uses "the past as a resource in a developing futur
 the [Anton app](https://anton.app/en_us/), which is widely used in primary schools in Berlin and other 
 German educational contexts.
 
-[3] The present analysis follows the spatial logic of the diagram as published by Engeström (1987), although 
+[3] Miettinen ([1999](https://doi.org/10.1080/10749039909524725), p. 175) uses "object-oriented" for
+German "gegenständliche" in 
+Marx's *[Theses on Feuerbach](https://www.marxists.org/deutsch/archiv/marx-engels/1845/thesen/thesfeue-or.htm)* 
+(1845), who in his first thesis states: "aber er [i.e. Feuerbach] faßt die menschliche Tätigkeit selbst nicht 
+als gegenständliche Tätigkeit." (= "but Feuerbach does not conceive the human activity in itself as 
+'*object-oriented*' activity:"). Miettinen's translation is particularly relevant here because it connects 
+Marx's *gegenständliche Tätigkeit* to the later activity-theoretical notion of object-oriented activity. 
+The proposition forms part of Marx's critique of the philosophical tradition 
+of "[materialism](https://www.philosophos.org/metaphysics-materialism)" in his time, 
+which he characterises as "der anschauende Materialismus" ("contemplative materialism") in the ninth thesis. 
+This materialism is described in the first thesis as merely conceiving the object, the reality, the sensuality 
+as *objects of contemplation* ("nur unter der Form des *Objekts oder der Anschauung gefaßt*"). Marx opposes this 
+contemplative materialism with a conception of reality grounded in practical, social human activity, developed 
+more fully in his later *[historical-materialist](https://doi.org/10.1007/978-981-95-7401-8_1)* work.
+
+[4] The present analysis follows the spatial logic of the diagram as published by Engeström (1987), although 
 the placement differs from the clearer mediation relation represented in Vygotsky's original triangle.

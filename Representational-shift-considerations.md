@@ -50,11 +50,12 @@ instructions.
 
 ![```repeat``` ```increment```](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Logo-visualisation-5.png)
 
-A command frame adapts to its input. If its input is an operation, it provides connectors;
-otherwise, it remains straight. Unquoted names that are not procedure names are interpreted as
-variable names. Explicit variable items are provided for using them (shown here in blue).
+A frame like ```TO``` always expects complete Logo instructions as inputs thus it remains straight. 
 
-![```to``` ```doeble```](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Logo-visualisation-6.png)
+Unquoted names that are not procedure names are interpreted as variable names. Explicit variable items are provided 
+for using them in the visual-syntactic register (shown here in blue). 
+
+![```to``` ```double```](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Logo-visualisation-6.png)
 
 Logo is generous with combinations. The former definition of ```DOUBLE``` using the ```OUTPUT```
 frame is correct. However, the following alternative can also be defined without producing an
@@ -68,7 +69,7 @@ You don't say what to do with 10  in double
 ```
 The visual-syntactic form of TO indicates this problem by *not* adapting visually to the input.
 
-The last drawing shows the same adaptive behaviour within a list frame.
+By contrast, the last drawing shows how a list frame adapts to data instead of instructions.
 
 ![```to``` ```doeble2```](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Logo-visualisation-8.png)
 

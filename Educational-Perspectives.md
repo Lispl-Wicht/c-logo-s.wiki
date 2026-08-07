@@ -857,7 +857,9 @@ in his (deliberately provocative) distinction of "three levels of learning" (pp.
 In a positive interpretation of the potential of changing a system that is partly dysfunctional, the *cycle of*
 *expansive transformation* of an activity-system as *collective journey through the system's ZPD*, the zones 
 definition entails *Learning III* "as learning activity" that becomes the "object of expansive learning activity 
-[of] the entire activity system in which the learners are engaged." 
+[of] the entire activity system in which the learners are engaged." Or:
+> Expansive learning is understood as a circular process in which strategic actions based on contradictions drive 
+> new strategic actions and contradictions in a cyclic process. (Burner/Svendsen 2025, p. 319)
 
 This makes the ZPD *the distance between the activity system's level of actual development, in which contradictions 
 manifest as unresolved tensions and breakdowns, and that level of potential development, in which these 

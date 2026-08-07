@@ -54,3 +54,5 @@ The visual-syntactic form of ```TO``` indicates this problem by *not* adapting v
 The last drawing shows the same visually adapting behaviour within a list frame:
 
 ![```to``` ```doeble2```](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Logo-visualisation-8.png)
+
+In the left part of the frames there remains enough room for meta-informations such as the default number of inputs. 

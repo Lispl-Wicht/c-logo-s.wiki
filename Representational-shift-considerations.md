@@ -123,8 +123,9 @@ relation having to be re-established.
 
 The *Turtle Tailor Shop* will extend the tradition of Atari Logo's *Turtle Shape Editor*
 (Atari Logo Reference Manual, pp. 
-[48-49](https://archive.org/details/AtariLOGOReferenceManual/page/n53/mode/2up;
-[Atari Logo Introducation Manual](https://atariwiki.org/wiki/attach/Logo/Atari%20LOGO%20Introduction%20To%20Programing%20Through%20Turtle%20Graphics%20%282-sided%29.pdf), 
+[48-49](https://archive.org/details/AtariLOGOReferenceManual/page/n53/mode/2up);
+[Atari Logo Introduction 
+Manual](https://atariwiki.org/wiki/attach/Logo/Atari%20LOGO%20Introduction%20To%20Programing%20Through%20Turtle%20Graphics%20%282-sided%29.pdf), 
 pp. 118-120) by providing four optional modes for creating costumes: 
 
 - **Rectangular editor.** The first mode will follow the original two-dimensional, rectangular Turtle Shape Editor. 

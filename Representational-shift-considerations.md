@@ -75,3 +75,47 @@ By contrast, the last drawing shows how a list frame adapts to data instead of i
 
 The left side of the frames retains sufficient space for meta-information, such as the default
 number of inputs. 
+
+# Turtle space
+
+cLogos will provide two alternative turtle shapes, called "Elmer" and "Elsie" in memory of Gray Walter's cybernetic tortoises
+([Gray Walter 1950](https://www.jstor.org/stable/10.2307/24967456), p. 43).
+
+The first triangular shape is adopted from 
+the [Video demonstration](https://www.media.mit.edu/videos/144-lisp-logo-demonstration-henry-liberman/) of the 
+historical [A.I. Lab LISP LOGO (LLOGO) implementation](https://dspace.mit.edu/entities/publication/e872965e-f6e2-423c-885e-33163c9d3d63).
+The additional dot indicating the current pen state is likewise taken from the LLOGO demonstration. Its position near the rear of the 
+*screen turtle* is probably not accidental: the *floor turtle* used in the A.I. Lab—that is, the physical robot controlled by the Logo environment—appears to have carried a mechanism at its rear for raising and lowering a pen.
+
+![Elmar](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Turtle-Elmer.png)
+
+The second circular shape is an idealised turtle.
+
+![Elsie](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Turtle-Elsie.png)
+
+The idealised turtle deliberately retains a minimum of visual commitment. The circle is itself a basic geometric form and 
+can therefore be continued consistently by the filled circles used as indicators for the turtle's head, legs, and pen. 
+In this form, the turtle is less a depiction of an animal than a spatial instrument: its shape provides an orientation 
+and a point of interaction without prescribing a particular creature.
+
+More concrete representations have nevertheless been used in Logo-related educational environments.
+[Turtle Math](https://www.jstor.org/stable/3483059), for example, employed a more figurative turtle.
+
+![Turtle Math turtle](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Turtle_Math-turtle.png)
+
+So does [Logo Blocks](https://logoblocks.terrapinlogo.com/).
+
+![Logo Blocks turtle](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Turtle-Logo_Blocks.png)
+
+cLogos will, however, separate these two representational functions. Rather than concretising the conceptual spatial tool itself, 
+the system will adopt a Scratch-like notion of selectable costumes. A costume can then be understood as a visual representation 
+that is virtually “plugged onto” the underlying turtle shape.
+
+This distinction allows the turtle to remain conceptually stable while its appearance may change. The turtle's geometrical form 
+belongs to the spatial model; the costume belongs to its visual representation. Consequently, changing the turtle's appearance 
+does not entail changing the spatial object that moves, turns, draws, and serves as the reference for turtle geometry.
+
+In this sense, the costume constitutes a further representational layer rather than another kind of turtle. The learner may 
+therefore encounter the same computational and geometrical object under different visual guises without the underlying spatial 
+relation having to be re-established.
+

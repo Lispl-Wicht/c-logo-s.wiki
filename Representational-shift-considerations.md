@@ -131,7 +131,7 @@ pp. 118-120) by providing four optional modes for creating costumes:
 - **Matrix editor.** The second mode will provide a scalable two-dimensional matrix ranging from 3×3 to 16×16 fields.
 - **Voxel editor.** The third mode will extend this principle into three dimensions, providing a scalable matrix of 
   3×3×3 to 16×16×16 fields.
-- **Drawing tool.* The fourth mode will provide a conventional drawing interface for creating less geometrically 
+- **Drawing tool.** The fourth mode will provide a conventional drawing interface for creating less geometrically 
   constrained costumes.
 
 In all four modes, the costume will be anchored to the underlying turtle at its centre. Its extent will determine the 

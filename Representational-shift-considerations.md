@@ -129,8 +129,8 @@ pp. 118-120) by providing four optional modes for creating costumes:
 
 - **Rectangular editor.** The first mode will follow the original two-dimensional, rectangular Turtle Shape Editor. 
 - **Matrix editor.** The second mode will provide a scalable two-dimensional matrix ranging from 3×3 to 16×16 fields.
-- **Voxel editor.** The third mode will extend this principle into three dimensions, providing a scalable matrix of 
-  3×3×3 to 16×16×16 fields.
+- **Voxel editor.** The third mode will extend the matrix principle into three dimensions, providing a scalable 
+  three-dimensional array of 3×3×3 to 16×16×16 fields.
 - **Drawing tool.** The fourth mode will provide a conventional drawing interface for creating less geometrically 
   constrained costumes.
 
@@ -139,4 +139,5 @@ turtle's effective visual size and, where collision detection is enabled, its co
 does not merely decorate the turtle: it may also provide a representation of the spatial extent with which the turtle 
 interacts with its environment.
 
-The Turtle Tailor Shop thereby treats appearance itself as something that can be constructed, transformed, and substituted—manually and through programming, without altering the underlying turtle as a computational and geometrical object.
+The Turtle Tailor Shop thereby treats appearance itself as something that can be constructed, transformed, and substituted—by 
+hand and through programming, without altering the underlying turtle as a computational and geometrical object.

@@ -861,9 +861,9 @@ definition entails *Learning III* "as learning activity" that becomes the "objec
 > Expansive learning is understood as a circular process in which strategic actions based on contradictions drive 
 > new strategic actions and contradictions in a cyclic process. (Burner/Svendsen 2025, p. 319)
 
-This makes the ZPD *the distance between the activity system's level of actual development, in which contradictions 
-manifest as unresolved tensions and breakdowns, and that level of potential development, in which these 
-contradictions may be dissolved.*
+This makes the **ZPD of an activity system** *the distance between the system's level of actual development, 
+in which contradictions manifest as unresolved tensions and breakdowns, and that level of potential development, in which these 
+contradictions in the system may be dissolved.*
 
 The reformulation allows for a narrower assessment: While Engeström's CHAT framework was developed primarily for 
 analysing expansive learning in organisations and workplaces, its conceptual vocabulary provides valuable tools 

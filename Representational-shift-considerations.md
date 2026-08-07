@@ -61,17 +61,17 @@ Logo is generous with combinations. The former definition of ```DOUBLE``` using 
 frame is correct. However, the following alternative can also be defined without producing an
 immediate error message.
 
-![```to``` ```doeble2```](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Logo-visualisation-7.png)
+![```to``` ```double2```](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Logo-visualisation-7.png)
 
 Once called, for instance with 5, however, Logo will gently point out:
 ```
-You don't say what to do with 10  in double
+You don't say what to do with 10  in double2
 ```
 The visual-syntactic form of TO indicates this problem by *not* adapting visually to the input.
 
 By contrast, the last drawing shows how a list frame adapts to data instead of instructions.
 
-![```to``` ```doeble2```](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Logo-visualisation-8.png)
+![data list](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Logo-visualisation-8.png)
 
 The left side of the frames retains sufficient space for meta-information, such as the default
 number of inputs. 

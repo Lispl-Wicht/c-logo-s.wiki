@@ -194,7 +194,7 @@ The turtle is shown in ```splitscreen``` mode. Thus, to arrange Berkeley Logo in
 
 ![Berkeley Logo splitscreen](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Berkeley-Logo-splitscreen.png)
 
-The ```splitscreen``` mode is also implicitly toggled on once Turtle Talk begins, when the Logo REPL is still in ```textscreen``` node.
+The ```splitscreen``` mode is also implicitly toggled on once Turtle Talk begins, when the Logo REPL is still in ```textscreen``` mode.
 
 The command ```setcursor```, in turn, leaves the turtle screen untouched and manipulates the cursor position within ```textscreen``` mode.
 

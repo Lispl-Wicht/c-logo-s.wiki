@@ -97,6 +97,9 @@ cLogos will provide two alternative turtle shapes, called "Elmer" and "Elsie" in
 The first triangular shape is adopted from 
 the [Video demonstration](https://www.media.mit.edu/videos/144-lisp-logo-demonstration-henry-liberman/) of the 
 historical [A.I. Lab LISP LOGO (LLOGO) implementation](https://dspace.mit.edu/entities/publication/e872965e-f6e2-423c-885e-33163c9d3d63).
+A triangle is both a basic geometric form and an arrow. The dot enables quick recognition of the turtle's heading, and
+indicates the turtle's head at the same time.
+
 The additional dot indicating the current pen state is likewise taken from the LLOGO demonstration. Its position near the rear of the 
 *screen turtle*, or *light turtle*, could be altered: the *floor turtle* used in the A.I. Lab—that is, the physical robot controlled by the Logo environment—originally carried a mechanism for raising and lowering a pen at its center (Papert/Solomon 1971, p. 4; [Papert 1980](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf), p. 12, 56). However, this might become adjustable to concrete floor turtles used with cLogos.
 
@@ -106,7 +109,7 @@ The second circular shape is an idealised turtle.
 
 ![Elsie](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Turtle-Elsie.png)
 
-The idealised turtle deliberately retains a minimum of visual commitment. The circle is itself a basic geometric form and 
+The idealised turtle deliberately retains a minimum of visual commitment. The circle is itself also a basic geometric form, and 
 can therefore be continued consistently by the filled circles used as indicators for the turtle's head, legs, and pen. 
 In this form, the turtle is less a depiction of an animal than a spatial instrument: its shape provides an orientation 
 and a point of interaction without prescribing a particular creature.

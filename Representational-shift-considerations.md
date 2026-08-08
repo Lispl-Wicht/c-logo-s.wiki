@@ -2,7 +2,7 @@
 
 The following proposals are inspired by [Scratch](https://scratch.mit.edu/) as well as by
 [Matatalab's](https://www.matatastudio.com/) tangible materials, particularly their
-use of item connectors. The term *visual syntactic programming* is a replacement for 
+use of item connectors. The term *visual syntactic programming* is used here instead of
 "block programming" to retain a clear notion of *blocks* as *compound statements* 
 ([Heller 2026](https://doi.org/10.13140/RG.2.2.28632.46087), pp. 2-4).
 
@@ -37,8 +37,10 @@ definition with TO can be dragged and dropped onto an item that takes a variable
 The idea of adopting the shorthand ```:variable``` through a corresponding shorthand item,
 may survive the planning stage. It is equivalent to ```THING "variable```. During visual-syntactic
 programming, it could be possible to drag and drop the ```THING``` frame together with the 
-```QUOTE``` frame (shown here in green), into which a word can be entered or a variable dropped. 
-This combination would then conflate into the shorthand item (shown here in purple).
+```QUOTE``` item (shown here in green), into which a word can be entered or a variable dropped. 
+This combination would then conflate into the shorthand item (shown here in purple). The ```QUOTE``` 
+items are always atoms (= words), and never frames. Hence, the shorthand item representing ```THING "```
+appears as an atom, while concealing the frame structure of the compound expression it represents.
 
 The following three drawings show a continuing story of that procedure definition.
 

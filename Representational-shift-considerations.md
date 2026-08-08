@@ -96,8 +96,7 @@ The first triangular shape is adopted from
 the [Video demonstration](https://www.media.mit.edu/videos/144-lisp-logo-demonstration-henry-liberman/) of the 
 historical [A.I. Lab LISP LOGO (LLOGO) implementation](https://dspace.mit.edu/entities/publication/e872965e-f6e2-423c-885e-33163c9d3d63).
 The additional dot indicating the current pen state is likewise taken from the LLOGO demonstration. Its position near the rear of the 
-*screen turtle*, or *light turtle*, is probably not accidental: the *floor turtle* used in the A.I. Lab—that is, the physical robot controlled by the Logo environment—appears to have carried a mechanism at its rear for raising and lowering a 
-pen ([Papert 1980]((https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf)), p. 12, 56).
+*screen turtle*, or *light turtle*, could be altered: the *floor turtle* used in the A.I. Lab—that is, the physical robot controlled by the Logo environment—originally carried a mechanism for raising and lowering a pen at its center ([Papert/Solomon 1971](https://dspace.mit.edu/bitstream/handle/1721.1/5836/AIM-248.pdf), p. 4; [Papert 1980]((https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf)), p. 12, 56). However, this might become adjustable to concrete floor turtles used with cLogos.
 
 ![Elmar](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Turtle-Elmer.png)
 

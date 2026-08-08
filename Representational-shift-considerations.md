@@ -181,3 +181,5 @@ Also manually manipulating drawn geometrical shapes yields corresponding instruc
 A toolbar gives point and click access to the implemented Turtle Tools.
 
 ![Draw commands tool](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Turtle_Math-turtle_tools-4.png)
+
+# Screen distribution

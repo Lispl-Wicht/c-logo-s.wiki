@@ -15,7 +15,7 @@ insights into the development process and its objectives of
   connecting to the Logo research and development,
 - developing a theoretically informed educational framework on the basis of the host language,
   both for teacher education, and for use in classrooms—as an alternative to Logo as well as
-  as a progression.
+  a progression.
 
 # From the cLogos Charter
 

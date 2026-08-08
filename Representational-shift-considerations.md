@@ -173,7 +173,7 @@ Manually placing the turtle on its screen aids to find the corresponding Logo st
 
 ![Draw commands tool](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Turtle_Math-turtle_tools-2.png)
 
-Also manually manipulation drawn geometrical shapes yields corresponding instructions.
+Also manually manipulating drawn geometrical shapes yields corresponding instructions.
 
 ![Draw commands tool](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Turtle_Math-turtle_tools-3.png)
 

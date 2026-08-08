@@ -6,7 +6,8 @@ use of item connectors. The term *visual syntactic programming* is used here ins
 "block programming" to retain a clear notion of *blocks* as *compound statements* 
 ([Heller 2026](https://doi.org/10.13140/RG.2.2.28632.46087), pp. 2-4). It is understood
 as an activity rather than a paradigm, and its implementation constitutes another 
-semiotic register in Duval's sense, alongside textual Logo.
+semiotic register in [Duval's sense](https://doi.org/10.1007/s10649-006-0400-z), 
+alongside textual Logo.
 
 These inspirations are transformed into the line-based Logo design proposed here. The colours
 are not yet decided; they merely demonstrate their intended purpose of highlighting semantic

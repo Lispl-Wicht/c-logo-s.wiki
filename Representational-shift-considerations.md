@@ -100,12 +100,11 @@ historical [A.I. Lab LISP LOGO (LLOGO) implementation](https://dspace.mit.edu/en
 A triangle is both a basic geometric form and an arrow. The dot at its tip makes the turtle's heading immediately perceptible while simultaneously marking its head.
 
 The additional dot indicating the current pen state is likewise taken from the LLOGO demonstration. Its position near the rear of the 
-*screen turtle*, or *light turtle*, is historically plausible, but need not be retained in 
-cLogos ([Papert 1980](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf), p. 12). The *floor turtle* used in the A.I. 
+*screen turtle*—or *light turtle* in Papert's later terminology ([Papert 1980](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf), pp. 12, 56)—could be altered, however. The *floor turtle* used in the A.I. 
 Lab—that is, the physical robot controlled by the Logo environment—originally carried a mechanism for raising and lowering a pen 
-at its center (Papert/Solomon 1971, p. 4; Papert 1980, p. 56). The original Matatalab bot likewise provides a hole at its 
-center through which a pen can simply be inserted for drawing. The position of the pen-state indicator may therefore be made 
-configurable to accommodate the concrete floor turtles used with cLogos.
+at its center (Papert/Solomon 1971, p. 4). The original Matatalab bot likewise provides a hole at its center through which a pen can 
+simply be inserted for drawing. The position of the pen-state indicator may therefore be made configurable to accommodate the concrete 
+floor turtles used with cLogos.
 
 ![Elmar](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Turtle-Elmer.png)
 

@@ -1,6 +1,7 @@
 # Visual syntactic register
 
-The following proposals are inspired by [Scratch](https://scratch.mit.edu/)-related environments
+The following proposals are inspired by [Scratch](https://scratch.mit.edu/)-
+[related environments](https://el.media.mit.edu/logo-foundation/resources/software_hardware.html)
 as well as by [Matatalab's](https://www.matatastudio.com/) tangible materials, particularly their
 use of item connectors. The term *visual syntactic programming* is used here instead of
 "block programming" to retain a clear notion of *blocks* as *compound statements* 

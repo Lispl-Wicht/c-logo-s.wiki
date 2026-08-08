@@ -142,3 +142,26 @@ interacts with its environment.
 
 The Turtle Tailor Shop thereby treats appearance itself as something that can be constructed, transformed, and substituted—by 
 hand and through programming, without altering the underlying turtle as a computational and geometrical object.
+
+From Turtle Math, the following tools will inspire the development of the cLogos Turtle user interface to support the two design 
+principles ([Clements 1996](https://www.researchgate.net/publication/262675927_Clements_D_H_Sarama_J_1996_Turtle_Math_Redesigning_Logo_for_elementary_mathematics_Learning_and_Leading_with_Technology_237_10-15), pp. 10-12):
+- *Principle 1. Encourage building mathematics from visual and inuitive knowledge.* 
+- *Principle 2. Maintain close ties between representations.* 
+
+The *Turn rays*, and the *Turtle Turner* are visual aids to translate spatial intution from enactive actions to the screen by 
+suggesting instructions, also supporting the discovery of the "The Total Turtle Trip 
+Theorem" ([Papert 1980](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf), p. 76).
+
+![Turtle turn](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Turtle_Math-turtle_tools-1.png)
+
+Manually placing the turtle on its screen aids to find the corresponding Logo straight movement instruction.
+
+![Draw commands tool](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Turtle_Math-turtle_tools-2.png)
+
+Also manually manipulation drawn geometrical shapes yields corresponding instructions.
+
+![Draw commands tool](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Turtle_Math-turtle_tools-3.png)
+
+A toolbar gives point and click access to the implemented Turtle Tools.
+
+![Draw commands tool](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Turtle_Math-turtle_tools-4.png)

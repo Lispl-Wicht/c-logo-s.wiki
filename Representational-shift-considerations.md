@@ -163,7 +163,7 @@ principles ([Clements 1996](https://www.researchgate.net/publication/262675927_C
 - *Principle 1. Encourage building mathematics from visual and inuitive knowledge.* 
 - *Principle 2. Maintain close ties between representations.* 
 
-The *Turn rays*, and the *Turtle Turner* are visual aids to translate spatial intution from enactive actions to the screen by 
+The *Turn rays*, and the *Turtle Turner* are visual aids to translate spatial intuition from enactive actions to the screen by 
 suggesting instructions, also supporting the discovery of "The Total Turtle Trip 
 Theorem" (Papert 1980, p. 76).
 

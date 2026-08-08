@@ -212,7 +212,7 @@ Turtle Math,in turn, offered a highly integrated GUI with numerous mutually supp
 
 ![Turtle Math's GUI](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Turtle_Math.png)
 
-For several reasons, cLogos will visually separate input from output while integrating the corresponding components internally. The following animated GIF uses pencil sketches to simulate a possible cLogos look and feel.
+For several reasons, cLogos will visually separate input from output while integrating the corresponding components internally. The following animated GIF uses pencil sketches to simulate a possible cLogos, or more precise, the whole cLogos suite's look and feel.
 
 ![cLogo UI sketches](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/cLogos-UI.gif)
 

@@ -103,8 +103,8 @@ The additional dot indicating the current pen state is likewise taken from the L
 *screen turtle*—or *light turtle* in Papert's later terminology ([Papert 1980](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf), pp. 12, 56)—could be altered, however. The *floor turtle* used in the A.I. 
 Lab—that is, the physical robot controlled by the Logo environment—originally carried a mechanism for raising and lowering a pen 
 at its center (Papert/Solomon 1971, p. 4). The original Matatalab bot likewise provides a hole at its center through which a pen can 
-simply be inserted for drawing. The position of the pen-state indicator may therefore be made configurable to accommodate the concrete 
-floor turtles used with cLogos. An argument *for* placing the pen, and hence its indicator, *at the rear* of the turtle is geometric correspondence: after 50 turtle steps, *the turtle's reference point reaches the endpoint of its trace*, while a centrally 
+simply be inserted for drawing. The position of the pen-state indicator may therefore be made configurable to accommodate concrete 
+isomorphic floor turtles used with cLogos. An argument *for* placing the pen, and hence its indicator, *at the rear* of the turtle is geometric correspondence: after 50 turtle steps, *the turtle's reference point reaches the endpoint of its trace*, while a centrally 
 positioned pen causes the turtle itself to occupy part of the line it has just drawn.
 
 ![Elmar](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Turtle-Elmer.png)

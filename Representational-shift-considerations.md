@@ -126,10 +126,7 @@ So does [Logo Blocks](https://logoblocks.terrapinlogo.com/).
 
 ![Logo Blocks turtle](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Turtle-Logo_Blocks.png)
 
-cLogos will, however, separate these two representational functions. Rather than concretising the conceptual spatial tool itself, 
-the system will adopt a Scratch-like notion of selectable 
-costumes—following [Atari Logo](https://archive.org/details/AtariLOGOReferenceManual/mode/2up) in spirit. A costume can then be 
-understood as a visual representation that is virtually “plugged onto” the underlying turtle shape.
+cLogos will deliberately leave the light turtle visually underdetermined. Its unfilled geometric form does not prescribe what the turtle represents; rather, the empty space it leaves available can be occupied by something else. Therefore, rather than concretising the conceptual spatial tool itself, cLogos will separate the spatial and representational functions by adopting a Scratch-like notion of selectable costumes—following [Atari Logo](https://archive.org/details/AtariLOGOReferenceManual/mode/2up) in spirit. A costume can then be understood as a visual representation that is virtually “plugged onto” the underlying turtle shape.
 
 This distinction allows the turtle to remain conceptually stable while its appearance may change. The turtle's geometrical form 
 belongs to the spatial model; the costume belongs to its visual representation. Consequently, changing the turtle's appearance 

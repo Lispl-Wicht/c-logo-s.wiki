@@ -96,7 +96,8 @@ The first triangular shape is adopted from
 the [Video demonstration](https://www.media.mit.edu/videos/144-lisp-logo-demonstration-henry-liberman/) of the 
 historical [A.I. Lab LISP LOGO (LLOGO) implementation](https://dspace.mit.edu/entities/publication/e872965e-f6e2-423c-885e-33163c9d3d63).
 The additional dot indicating the current pen state is likewise taken from the LLOGO demonstration. Its position near the rear of the 
-*screen turtle* is probably not accidental: the *floor turtle* used in the A.I. Lab—that is, the physical robot controlled by the Logo environment—appears to have carried a mechanism at its rear for raising and lowering a pen.
+*screen turtle*, or *light turtle*, is probably not accidental: the *floor turtle* used in the A.I. Lab—that is, the physical robot controlled by the Logo environment—appears to have carried a mechanism at its rear for raising and lowering a 
+pen ([Papert 1980]((https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf)), p. 12, 56).
 
 ![Elmar](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Turtle-Elmer.png)
 
@@ -160,7 +161,7 @@ principles ([Clements 1996](https://www.researchgate.net/publication/262675927_C
 
 The *Turn rays*, and the *Turtle Turner* are visual aids to translate spatial intution from enactive actions to the screen by 
 suggesting instructions, also supporting the discovery of the "The Total Turtle Trip 
-Theorem" ([Papert 1980](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf), p. 76).
+Theorem" (Papert 1980, p. 76).
 
 ![Turtle turn](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Turtle_Math-turtle_tools-1.png)
 

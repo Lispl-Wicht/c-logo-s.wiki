@@ -2,7 +2,9 @@
 
 The following proposals are inspired by [Scratch](https://scratch.mit.edu/) as well as by
 [Matatalab's](https://www.matatastudio.com/) tangible materials, particularly their
-use of item connectors.
+use of item connectors. The term *visual syntactic programming* is a replacement for 
+"block programming" to retain a clear notion of *blocks* as *compound statements* 
+([Heller 2026](https://doi.org/10.13140/RG.2.2.28632.46087), pp. 2-4).
 
 These inspirations are transformed into the line-based Logo design proposed here. The colours
 are not yet decided; they merely demonstrate their intended purpose of highlighting semantic
@@ -18,6 +20,9 @@ names shall be typeset in small caps. The chosen name for the procedure defined 
 frame (here: ```INCREMENT```) is likewise typeset in small caps, as is the variable name ```VARIABLE```. 
 As another representation of the same underlying definition, textual input can be displayed in visual
 syntactic form, and vice versa.
+
+*The visual frame is not an execution frame; however, the correspondence becomes suggestive when recursive* 
+*evaluation exposes nested execution frames.*
 
 The differences between a command and an operation become immediately apparent: a command
 encloses operations, which are in turn linked together in a linear plug-in system of connectors.

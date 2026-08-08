@@ -184,35 +184,52 @@ A toolbar gives point and click access to the implemented Turtle Tools.
 
 # Screen distribution
 
-Berkeley Logo provides a simplified user interface to the Logo environment. It starts in a [wxWidget](https://wxwidgets.org/) 
-window in ```textscreen``` mode, i.e., no turtle space is displayed. 
+Berkeley Logo provides a simplified user interface to the Logo environment. It starts in a [wxWidgets](https://wxwidgets.org/) 
+window in ```textscreen``` mode, i.e., without displaying the turtle space.
 
 ![Berkeley Logo at startup](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Berkeley-Logo-fresh.png)
 
-The turtle is shown in ```splitscreen``` mode. Thus, to arrange Berkeley Logo for the classic layout, the *command* 
-```splitscreen```  toggles this mode on, and the command ```textscreen``` toggles it off again.
+The turtle is shown in ```splitscreen``` mode. Thus, to arrange Berkeley Logo in the classic layout, the command
+```splitscreen```  toggles this mode on while the command ```textscreen``` toggles it off again.
 
 ![Berkeley Logo splitscreen](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Berkeley-Logo-splitscreen.png)
 
-The ```splitscreen``` mode is also implicitly toggled on once Turtle Talk begins but Logo is still displayed in ```textscreen``` mode. 
+The ```splitscreen``` mode is also implicitly toggled on once Turtle Talk begins, when the Logo REPL is still in ```textscreen``` node.
 
-The command ```setcursor```, in turn, leaves the action in the turtle screen untouched, to manipulate the cursor position in ```textscreen``` mode.
+The command ```setcursor```, in turn, leaves the turtle screen untouched and manipulates the cursor position within ```textscreen``` mode.
 
 ![Berkeley Logo setcursor](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Berkeley-Logo-setcursor.png)
 
-Other Logo environments offer more static graphical user interfaces, with the same idea of integrating all aspects of Logo on one surface. Terrapin's Block Logo, for instance, offers a Scratch like look and feel experience as web browser application:
+Other Logo environments offer more static graphical user interfaces, while following the same general idea of integrating the different aspects of Logo on a single surface. Terrapin's [Block Logo](https://logoblocks.terrapinlogo.com/), for instance, provides a Scratch-like look and feel as a web-browser application:
 
 ![Terrapin's Block Logo interface](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Terrapin-Block_Logo.png)
 
-[FMSLogo](https://fmslogo.sourceforge.io/), as traditional Desktop application, prefers an overseeable user interface in which the turtle dominates the screen. The textual input is reduced to one prompt line under an instruction history window, and control buttons enable to manipulate the execution flow on mouse clicks.
+[FMSLogo](https://fmslogo.sourceforge.io/), as a traditional desktop application, favours an overviewable user interface in which the turtle dominates the screen. Textual input is reduced to a single prompt line below an instruction-history window, while control buttons allow the user to manipulate the execution flow through mouse clicks.
 
 ![FMSLogo's GUI](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/FMSLogo.png)
 
-Turtle Math again offered a highly integrated GUI with many tools geared to each other.
+Turtle Math,in turn, offered a highly integrated GUI with numerous mutually supporting tools:
 
 ![Turtle Math's GUI](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Turtle_Math.png)
 
-For several reasons, cLogos will separate input from output visually, and integrate the components internally. The following animated GIF
-uses pencil sketches to simulate cLogo's possible look and feel.
+For several reasons, cLogos will visually separate input from output while integrating the corresponding components internally. The following animated GIF uses pencil sketches to simulate a possible cLogos look and feel.
 
 ![cLogo UI sketches](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/cLogos-UI.gif)
+
+As in Berkeley Logo, Turtle Talk implicitly invokes the turtle screen when it is not already open. In cLogos, however, 
+the command ```turtlescreen```, rather than ```splitscreen```, explicitly activates the turtle space. If the turtle screen 
+is already active, another call to ```turtlescreen``` toggles it off.
+
+The command ```splitscreen```, in turn, will be reinterpreted.  Similar to [Emacs](https://www.gnu.org/software/emacs/),
+explicitly splitting the screen concerns the Logo REPL alone. The REPL window is split horizontally, with both parts 
+displaying the same content.
+
+The command ```vedi``` (spoken: "veddy") invokes the *visual editor* window for visual-syntactic programming. It 
+is related to ```tedi``` (spoken: "teddy"), which is displayed within the split REPL. ```tedi``` is the *textual editor* and 
+contains the textual representation of the visual content displayed by ```vedi```; conversely, vedi displays the content of ```tedi```
+in visual syntactic form. 
+
+If the Logo REPL is not already split, invoking ```tedi``` implicitly splits it. The same applies to ```setcursor```.
+
+All of these commands toggle their respective components on and off in cLogos. To close ```tedi```, for instance, its command is simply 
+entered again; the REPL then returns to being displayed in a single window.

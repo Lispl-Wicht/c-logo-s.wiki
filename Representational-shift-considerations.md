@@ -183,3 +183,36 @@ A toolbar gives point and click access to the implemented Turtle Tools.
 ![Draw commands tool](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Turtle_Math-turtle_tools-4.png)
 
 # Screen distribution
+
+Berkeley Logo provides a simplified user interface to the Logo environment. It starts in a [wxWidget](https://wxwidgets.org/) 
+window in ```textscreen``` mode, i.e., no turtle space is displayed. 
+
+![Berkeley Logo at startup](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Berkeley-Logo-fresh.png)
+
+The turtle is shown in ```splitscreen``` mode. Thus, to arrange Berkeley Logo for the classic layout, the *command* 
+```splitscreen```  toggles this mode on, and the command ```textscreen``` toggles it off again.
+
+![Berkeley Logo splitscreen](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Berkeley-Logo-splitscreen.png)
+
+The ```splitscreen``` mode is also implicitly toggled on once Turtle Talk begins but Logo is still displayed in ```textscreen``` mode. 
+
+The command ```setcursor```, in turn, leaves the action in the turtle screen untouched, to manipulate the cursor position in ```textscreen``` mode.
+
+![Berkeley Logo setcursor](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Berkeley-Logo-setcursor.png)
+
+Other Logo environments offer more static graphical user interfaces, with the same idea of integrating all aspects of Logo on one surface. Terrapin's Block Logo, for instance, offers a Scratch like look and feel experience as web browser application:
+
+![Terrapin's Block Logo interface](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Terrapin-Block_Logo.png)
+
+[FMSLogo](https://fmslogo.sourceforge.io/), as traditional Desktop application, prefers an overseeable user interface in which the turtle dominates the screen. The textual input is reduced to one prompt line under an instruction history window, and control buttons enable to manipulate the execution flow on mouse clicks.
+
+![FMSLogo's GUI](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/FMSLogo.png)
+
+Turtle Math again offered a highly integrated GUI with many tools geared to each other.
+
+![Turtle Math's GUI](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Turtle_Math.png)
+
+For several reasons, cLogos will separate input from output visually, and integrate the components internally. The following animated GIF
+uses pencil sketches to simulate cLogo's possible look and feel.
+
+![cLogo UI sketches](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/cLogos-UI.gif)

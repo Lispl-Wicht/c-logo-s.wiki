@@ -1,6 +1,22 @@
 > We need a theory and practice of programming environments as **conceptual instruments**,
 > where different languages and representations serve different **cognitive purposes**.
 
+# The (Lisp (Logo Workshop))
+
+This Wiki represents immediate outcomes and points of contact with the *Lisp Workshop*
+(simply "the workshop", or "die Werkstatt"), which entails the *Logo Workshop*. It provides 
+insights into the development process and its objectives of 
+- implementing a comprehensive Logo environment as mediating educational tool of tools,
+- gaining deeper insights into the targeted programming language by implementing it in
+  Common Lisp and gradually extend it,
+- gaining deeper insights into the host language, by solving the problem of implementing
+  a programming language and its environment,
+- developing a theoretically informed educational framework for the targeted environment by 
+  connecting to the Logo research and development,
+- developing a theoretically informed educational framework on the basis of the host language,
+  both for teacher education, and for use in classrooms—as an alternative to Logo as well as
+  as a progression.
+
 # From the cLogos Charter
 
 ## Mission Statement

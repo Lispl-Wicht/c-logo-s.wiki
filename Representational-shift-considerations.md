@@ -63,7 +63,8 @@ instructions.
 A frame like ```TO``` always expects complete Logo instructions as inputs thus it remains straight. 
 
 Unquoted names that are not procedure names are interpreted as variable names. Explicit variable items are provided 
-for using them in the visual-syntactic register (shown here in blue). 
+for using them in the visual-syntactic register (shown here in blue). Similar to the shorthand representation of 
+```thing "```, these items only appear atomic because they represent another value.
 
 ![```to``` ```double```](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Logo-visualisation-6.png)
 

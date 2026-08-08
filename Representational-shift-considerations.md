@@ -168,7 +168,7 @@ principles ([Clements 1996](https://www.researchgate.net/publication/262675927_C
 - *Principle 2. Maintain close ties between representations.* 
 
 The *Turn rays*, and the *Turtle Turner* are visual aids to translate spatial intution from enactive actions to the screen by 
-suggesting instructions, also supporting the discovery of the "The Total Turtle Trip 
+suggesting instructions, also supporting the discovery of "The Total Turtle Trip 
 Theorem" (Papert 1980, p. 76).
 
 ![Turtle turn](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Turtle_Math-turtle_tools-1.png)

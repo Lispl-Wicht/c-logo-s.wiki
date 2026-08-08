@@ -97,7 +97,7 @@ cLogos will provide two alternative turtle shapes, called "Elmer" and "Elsie" in
 The first triangular shape is adopted from 
 the [Video demonstration](https://www.media.mit.edu/videos/144-lisp-logo-demonstration-henry-liberman/) of the 
 historical [A.I. Lab LISP LOGO (LLOGO) implementation](https://dspace.mit.edu/entities/publication/e872965e-f6e2-423c-885e-33163c9d3d63).
-A triangle is both a basic geometric form and an arrow. The dot enables quick recognition of the turtle's heading, and
+A triangle is both a basic geometric form and an arrow. The dot at its top enables quicker recognition of the cursor's heading, and
 indicates the turtle's head at the same time.
 
 The additional dot indicating the current pen state is likewise taken from the LLOGO demonstration. Its position near the rear of the 

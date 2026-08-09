@@ -283,7 +283,8 @@ A kludge feels:
 So maybe it stems from Yiddish/German roots: *klug* = *clever* / *klotz* = *clump*
 
 A kludge is a solution that **functions correctly** but whose structure is **driven by contingency rather than understanding.**
-It is therefore not a language failure, but **a design choice under pressure.**
+It is therefore not a language failure, but **a design choice under pressure.** (For a slightly different interpretation 
+see [Harvey 1997](https://people.eecs.berkeley.edu/~bh/pdf/v1ch02.pdf), p. 29).
 
 **Important distinctions:**
 

@@ -873,6 +873,28 @@ communities—which call for complementary perspectives.
 
 ### Third Space
 
+Gutiérrez and colleagues developed an analytic framework in dialogue with CHAT for school contexts. They described 
+a "hybrid activity system" in a Californian bilingual elementary school (Gutiérrez et. al 1999, p. 288), which they 
+visualised through Engeström's diagram (p. 289), identifying potential contradictions, or "points of disruption" 
+(p. 286) on the edge of mediating artefacts and the system's object, as well as between that object and the community 
+(see also Engeström 2001, p. 144-145).
+
+![Activity system](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Gutierrez_Activity_System-education.png)
+
+Consequently, the researchers define an activity system as the "social practice(s)" constituted by the components corresponding with 
+the diagram nodes including "norms, values, division of labor, the goals of the community, and its participants' enduring disposition toward the social practice" (Gutierrez et. al. 1999, p. 287).  
+
+Furthermore, they understand "learning contexts" as  "immanently hybrid, that is polycontextual, multivoiced, and multiscripted"
+(ibid.). Hybridity within such a context is described particularly  as the collision of diverse "cultural and linguistic practices, 
+histories and epistemologies," which require negotiation of "what is known" (p. 288). The polycontextuality of a learning contexts 
+is described as being "constitutive of multiple and connected activity systems" (ibid.). Multivoicedness in Engeström's definition
+reflects the description of hybrid contexts as communities of different points of views, traditions, and interests of participants connected through one or more activity systems. Ultimately, "learning communities construct scripts [as] normative patterns of talk and 
+interaction over time" (p. 287). Therefore a hybrid learning context is conceived as constituted by various such scripts, 
+formal and informaL.
+
+
+
+
 
 
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)

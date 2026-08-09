@@ -876,8 +876,8 @@ communities—which call for complementary perspectives.
 Gutiérrez and colleagues developed an analytic framework in dialogue with CHAT for school contexts. They described 
 a "hybrid activity system" in a Californian bilingual elementary school (Gutiérrez et. al 1999, p. 288), which they 
 visualised through Engeström's diagram (p. 289), identifying potential contradictions, or "points of disruption" 
-(p. 286) on the edge of mediating artefacts and the system's object, as well as between that object and the community 
-(see also Engeström 2001, p. 144-145).
+(p. 286) on the edge of mediating artefacts and the system's object, as well as between that object and the division 
+of labour (see also Engeström 2001, p. 144-145).
 
 ![Activity system](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Gutierrez_Activity_System-education.png)
 

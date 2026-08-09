@@ -262,7 +262,7 @@ Physically separating the media of the different registers does not prevent seam
 
 The two editors—*tedi* and *vedi*—are siblings that provide different representations of the same underlying semantic and program state within an individual exploration. Their use is, however, on demand, rather than forced. In particular, maintaining a continuously active visual-syntactic representation may require more resources than the textual register. As long as *vedi* is not needed, keeping it open would therefore create unnecessary overhead, both visually and computationally.
 
-Although contemporary hardware may make the computational overhead negligible in a well-engineered implementation, maintaining continuously synchronised representations also creates opportunities for unnecessary processing, particularly where implementation compromises or temporary kludges accumulate.
+Although contemporary hardware may make the computational overhead negligible in a well-engineered implementation, maintaining continuously synchronised representations also creates opportunities for unnecessary processing, particularly where implementation compromises or temporary [kludges](A-taxonomy-of-bugs#side-note-level-3-bug-vs-kludge-klu%CB%90d%CA%92----orthogonal-concepts) accumulate.
 
 Furthermore, input and output purposes deserve separate places. Conflating them, as illustrated by ```setcursor``` in Berkeley Logo, has interesting effects. Pragmatically, however, using the display as an output surface serves different purposes from using the REPL as the line-based listener of the programming environment—or “Command Center,” as Turtle Math puts it. Through ```splitscreen``` , these demands can breathe in different places within the textual register.
 

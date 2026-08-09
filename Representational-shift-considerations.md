@@ -260,7 +260,8 @@ Physically separating the media of the different registers does not prevent seam
 - turtle geometry will be made available through a custom [CFFI bridge](https://cffi.common-lisp.dev/) 
   to [Raylib](https://www.raylib.com/).
 
-The two editors—*tedi* and *vedi*—are siblings that provide different representations of the same underlying semantic and program state within an individual exploration. Their use is, however, on demand, rather than forced. In particular, maintaining a continuously active visual-syntactic representation may require more resources than the textual register. As long as *vedi* is not needed, keeping it open would therefore create unnecessary overhead, both visually and computationally.
+The two editors—*tedi* and *vedi*—are siblings that provide different representations of a shared intermediate structure: the 
+[normalized syntactic representation (NSF)](NSF-%E2%80%90-a-pedagogical-representation) of the Logo program. *tedi* presents and edits textual Logo, which can be passed through the Logo reader to produce this internal representation. *vedi*, in turn, renders the same representation as a visual-syntactic form. Conversely, changes made through *vedi* can be transformed back into Logo source text for display and further editing in *tedi*. Neither editor therefore constitutes the privileged source of truth; the normalized syntactic representation mediates between the two.
 
 Although contemporary hardware may make the computational overhead negligible in a well-engineered implementation, maintaining continuously synchronised representations also creates opportunities for unnecessary processing, particularly where implementation compromises or temporary [kludges](A-taxonomy-of-bugs#side-note-level-3-bug-vs-kludge-klu%CB%90d%CA%92----orthogonal-concepts) accumulate.
 

@@ -882,7 +882,7 @@ of labour (see also Engeström 2001, p. 144-145).
 ![Activity system](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Gutierrez_Activity_System-education.png)
 
 Consequently, the researchers define an activity system as the "social practice(s)" constituted by the components corresponding with 
-the diagram nodes including "norms, values, division of labor, the goals of the community, and its participants' enduring disposition toward the social practice" (Gutierrez et. al. 1999, p. 287).  
+the diagram nodes, including "norms, values, division of labor, the goals of the community, and its participants' enduring disposition toward the social practice" (Gutierrez et. al. 1999, p. 287).  
 
 Furthermore, they understand "learning contexts" as  "immanently hybrid, that is polycontextual, multivoiced, and multiscripted"
 (ibid.). Hybridity within such a context is described particularly  as the collision of diverse "cultural and linguistic practices, 

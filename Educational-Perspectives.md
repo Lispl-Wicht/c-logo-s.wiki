@@ -886,7 +886,7 @@ the diagram nodes including "norms, values, division of labor, the goals of the 
 
 Furthermore, they understand "learning contexts" as  "immanently hybrid, that is polycontextual, multivoiced, and multiscripted"
 (ibid.). Hybridity within such a context is described particularly  as the collision of diverse "cultural and linguistic practices, 
-histories and epistemologies," which require negotiation of "what is known" (p. 288). The polycontextuality of a learning contexts 
+histories and epistemologies," which require negotiation of "what is known" (p. 288). The polycontextuality of a learning context 
 is described as being "constitutive of multiple and connected activity systems" (ibid.). Multivoicedness in Engeström's definition
 reflects the description of hybrid contexts as communities of different points of views, traditions, and interests of participants connected through one or more activity systems. Ultimately, "learning communities construct scripts [as] normative patterns of talk and 
 interaction over time" (p. 287). Therefore a hybrid learning context is conceived as constituted by various such scripts, 

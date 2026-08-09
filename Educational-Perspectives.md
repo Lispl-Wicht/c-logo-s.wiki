@@ -890,7 +890,8 @@ histories and epistemologies," which require negotiation of "what is known" (p. 
 is described as being "constitutive of multiple and connected activity systems" (ibid.). Multivoicedness in Engeström's definition
 reflects the description of hybrid contexts as communities of different points of views, traditions, and interests of participants connected through one or more activity systems. Ultimately, "learning communities construct scripts [as] normative patterns of talk and 
 interaction over time" (p. 287). Therefore a hybrid learning context is conceived as constituted by various such scripts, 
-formal and informaL.
+formal and informaL. Together, such contexts are characterised by diversity aspects including "racial, ethnic, socioeconomic, and 
+linguistic diversity" as well as "diversity in the mediational tools, roles, and the activity systems themselves" (p. 287).
 
 
 

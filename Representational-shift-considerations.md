@@ -233,3 +233,33 @@ If the Logo REPL is not already split, invoking ```tedi``` implicitly splits it.
 
 All of these commands toggle their respective components on and off in cLogos. To close ```tedi```, for instance, its command is simply 
 entered again; the REPL then returns to being displayed in a single window.
+
+## Reasons
+
+The [Charter's](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/clogos-charter.markdown?plain=1) 
+mission statement clearly defines:
+
+> cLogos:
+>
+> - treats **textual Logo** as a first-class medium for rigorous symbolic reasoning,
+> - treats **turtle geometry** as one concrete, spatial embodiment of those same
+>   ideas,
+> - and treats **visual-syntactic forms** as alternative representations of a
+>   shared underlying semantics.
+>
+> Text, motion, and symbol are not stages to outgrow; they are parallel ways of
+> thinking.
+
+These registers therefore need to interact and to remain equally available. They do not, however, need to remain simultaneously present throughout an exploration. When the focus is on symbolic reasoning within the textual register, the visual-syntactic register may fade into the background until it is needed. Conversely, while a problem is being explored through the visual-syntactic register, the textual register may remain in the background. The spatial embodiment of an idea is needed only when that idea is to be examined in geometric form.
+
+Physically separating the media of the different registers does not prevent seamless shifts from one to another. Rather, it makes such shifts explicit. This also reflects the different technical frameworks underlying the registers:
+
+- the textual register will be implemented with [Ncurses](https://github.com/mcdaniel/curses_tutorial), 
+  respectively [PDcurses](https://pdcurses.org/) on Windows, using [cl-charms](https://github.com/HiTECNOLOGYs/cl-charms),
+- the visual-syntactic register may be implemented as a GTK application with [cl-gtk4](https://github.com/bohonghuang/cl-gtk4),
+- turtle geometry will be made available through a custom [CFFI bridge](https://cffi.common-lisp.dev/) 
+  to [Raylib](https://www.raylib.com/).
+
+The two editors—*tedi* and *vedi*—are siblings that provide different representations of the same underlying semantic and program state within an individual exploration. Their use is, however, on demand, rather than forced. In particular, maintaining a continuously active visual-syntactic representation may require more resources than the textual register. As long as *vedi* is not needed, keeping it open would therefore create unnecessary overhead, both visually and computationally.
+
+Although contemporary hardware may make the computational overhead negligible in a well-engineered implementation, maintaining continuously synchronised representations also creates opportunities for unnecessary processing, particularly where implementation compromises or temporary kludges accumulate.

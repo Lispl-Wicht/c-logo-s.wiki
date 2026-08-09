@@ -928,9 +928,9 @@ German educational contexts.
 [3] Miettinen ([1999](https://doi.org/10.1080/10749039909524725), p. 175) uses "object-oriented" for
 German "gegenständliche" in 
 Marx's *[Theses on Feuerbach](https://www.marxists.org/deutsch/archiv/marx-engels/1845/thesen/thesfeue-or.htm)* 
-(1845), who in his first thesis states: "aber er [i.e. Feuerbach] faßt die menschliche Tätigkeit selbst nicht 
-als gegenständliche Tätigkeit" (= "but Feuerbach does not conceive the human activity in itself as 
-'*object-oriented*' activity"). Miettinen's translation is particularly relevant here because it connects 
+(1845), who in his first thesis states: "aber er [i.e. [Feuerbach](https://www.britannica.com/biography/Ludwig-Feuerbach)] 
+faßt die menschliche Tätigkeit selbst nicht als gegenständliche Tätigkeit" (= "but Feuerbach does not conceive the human 
+activity in itself as '*object-oriented*' activity"). Miettinen's translation is particularly relevant here because it connects 
 Marx's *gegenständliche Tätigkeit* to the later activity-theoretical notion of object-oriented activity. 
 The proposition forms part of Marx's critique of the philosophical tradition 
 of "[materialism](https://www.philosophos.org/metaphysics-materialism)" in his time, 

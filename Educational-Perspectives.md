@@ -943,7 +943,10 @@ The first iteration of the [Lisp workshop's](https://github.com/Lispl-Wicht/c-lo
 
 Taken together, these findings suggest design principles for the integration of Logo activities, rather than properties that can be attributed to the Logo programming environment in isolation. Logo may provide a particularly suitable mediational artefact for collaborative learning because its programming activities externalise ideas in a form that can be inspected, discussed, modified, and jointly negotiated. Whether these possibilities become educationally productive, however, depends on the surrounding activity system and its organisation of participation.
 
-In this respect, the concept of the Third Space as a bridge between Official and Unofficial Spaces appears promising for reflecting on and developing the conditions under which Logo-based learning environments may become productive mediational tools. Rather than assuming that Logo itself drives positive social-emotional development, such a perspective places the emphasis on the interaction between the artefact, the participants, the teacher's mediation, and the evolving norms of the learning community.
+In this respect, the concept of the Third Space as a bridge between Official and Unofficial Spaces appears promising for reflecting on and developing the conditions under which Logo-based learning environments may become productive mediating artefact. Mwanza's proposed CHAT-based framework for designing viable Human-Computer Interaction may provide a further point of reference for such an approach 
+([Mwanza 2001](https://www.researchgate.net/publication/42795931_Where_Theory_meets_Practice_A_Case_for_an_Activity_Theory_based_Methodology_to_guide_Computer_System_Design)). 
+Rather than assuming that Logo itself drives positive social-emotional development, such a perspective places the emphasis on the 
+interaction between the artefact, the participants, the teacher's mediation, and the evolving norms of the learning community.
 
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Jantzen/Holzkamp)
 

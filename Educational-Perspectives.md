@@ -920,8 +920,8 @@ of a great scale seeking to solve societal problems, such as poverty or the lack
 Even this theoretical attempt—that resembles [Klafki's](#approaches-to-formation-bildung-fr%C3%B6belklafki) conception of *key problem's* to be addressed in education—informs further approaches in educational research. Burner and Svendsen reference examples of
 identifying concerns of fourth generation objects to design learning opportunities in an 
 "[Inquiry Based Science Teaching (IBST)](https://www.tandfonline.com/doi/full/10.1080/03057267.2023.2207148)" framework to 
-"transform data and information into valuable knowledge" (p. 322). The outlined approach, however, necessarily takes place in school where
-the concrete educational work connects with third generation theorisation as described by Gutiérrez et. al.
+"transform data and information into valuable knowledge" (p. 322). The outlined approach, however, necessarily takes place locally in school 
+where the concrete educational work connects with third generation theorisation as described by Gutiérrez et. al.
 
 
 

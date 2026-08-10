@@ -904,8 +904,7 @@ across six weeks with parental consent by generating a specific Third Space, cha
 
 ![Third Space as bridge](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Gutierrez-Third_space.png)
 
-This analytical take of identifying a distinct activity system as bridging ZPD enabled the arrangement of the classroom activity's transcription to distinguish communication that took place in the Official Space, the Unofficial Space and the mediating Third Space 
-(pp. 294-298). This separation enabled the systematic analysis of the hybrid language practices within the ZPD (p. 301). Thus, these spaces 
+This conceptualisation of the Third Space as an expanded, hybrid activity within the ZPD enabled the arrangement of the classroom transcript to distinguish communication that took place in the Official Space, the Unofficial Space, and the mediating Third Space (pp. 294-298). This separation enabled the systematic analysis of the hybrid language practices within the ZPD (p. 301). Thus, these spaces 
 constitute through communication *within the classroom* reflecting the different aspects of the participant's lifeworlds[5](#Annotations).
 Within the ZPD as Third Space, the use of register shifts between formal and colloquial language serves the bridging function. The Official Space targets Learning I, and the Unofficial Space gives room for productively challenging "the normative scripts, practices, and participation frameworks of the" Official Space (p. 293). Thus, action from the Unofficial Space may be reframed as valuable contribution
 in such a classroom culture, instead being "considered counterscript" (p. 295). 
@@ -991,4 +990,12 @@ more fully in his later *[historical-materialist](https://doi.org/10.1007/978-98
 [4] The present analysis follows the spatial logic of the diagram as published by Engeström (1987), although 
 the placement differs from the clearer mediation relation represented in Vygotsky's original triangle.
 
-[5] 
+[5] “Lifeworld” is used here as a useful, intuitively intelligible general term, although it does not belong directly to the CHAT framework. The term has its philosophical origin in [Husserl's](https://www.britannica.com/biography/Edmund-Husserl) phenomenology, particularly his later critique of the objectivist abstraction of the sciences from the pre-scientific world of lived experience. In sociology, [Schütz](https://www.britannica.com/biography/Alfred-Schutz) appropriated phenomenological concepts in *The Phenomenology of the Social World*, 
+thereby contributing to the development of sociological approaches concerned with the constitution of everyday social reality and influencing later constructivist and communication-theoretical traditions.
+
+"Lifeworld" is used here as a useful general term although it does not belong directly to the CHAT framework. As a term used
+in German educational discourse it is often traced back to [Husserl's](https://www.britannica.com/biography/Edmund-Husserl) work
+of interacting with British Empiricists for developing a philosophical programme he termed "Phenomenology" as a critique of
+the dualism-focussed scientific discourse as well as the philosophical discourse of his time. His use of the term was seized in
+Sociology initially by [Schütz](https://www.britannica.com/biography/Alfred-Schutz) in his "The Phenomenology of the Social World", 
+inspiring as well communication theoretical as constructivist approaches.

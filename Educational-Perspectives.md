@@ -990,12 +990,5 @@ more fully in his later *[historical-materialist](https://doi.org/10.1007/978-98
 [4] The present analysis follows the spatial logic of the diagram as published by Engeström (1987), although 
 the placement differs from the clearer mediation relation represented in Vygotsky's original triangle.
 
-[5] “Lifeworld” is used here as a useful, intuitively intelligible general term, although it does not belong directly to the CHAT framework. The term has its philosophical origin in [Husserl's](https://www.britannica.com/biography/Edmund-Husserl) phenomenology, particularly his later critique of the objectivist abstraction of the sciences from the pre-scientific world of lived experience. In sociology, [Schütz](https://www.britannica.com/biography/Alfred-Schutz) appropriated phenomenological concepts in *The Phenomenology of the Social World*, 
+[5] "Lifeworld" is used here as a useful, intuitively intelligible general term, although it does not belong directly to the CHAT framework. The term has its philosophical origin in [Husserl's](https://www.britannica.com/biography/Edmund-Husserl) phenomenology, particularly his later critique of the objectivist abstraction of the sciences from the pre-scientific world of lived experience. In sociology, [Schütz](https://www.britannica.com/biography/Alfred-Schutz) appropriated phenomenological concepts in *The Phenomenology of the Social World*, 
 thereby contributing to the development of sociological approaches concerned with the constitution of everyday social reality and influencing later constructivist and communication-theoretical traditions.
-
-"Lifeworld" is used here as a useful general term although it does not belong directly to the CHAT framework. As a term used
-in German educational discourse it is often traced back to [Husserl's](https://www.britannica.com/biography/Edmund-Husserl) work
-of interacting with British Empiricists for developing a philosophical programme he termed "Phenomenology" as a critique of
-the dualism-focussed scientific discourse as well as the philosophical discourse of his time. His use of the term was seized in
-Sociology initially by [Schütz](https://www.britannica.com/biography/Alfred-Schutz) in his "The Phenomenology of the Social World", 
-inspiring as well communication theoretical as constructivist approaches.

@@ -937,9 +937,9 @@ where the concrete educational work sufficiently connects with third generation 
 
 ### Logo Microworlds as shared objects of inquiry
 
-# Heuristic inquiry (Pólya)
-
 # Basic forms of teaching (Aebli)
+
+# Heuristic inquiry (Pólya)
 
 # Representation, mediation, and meaning
 

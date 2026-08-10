@@ -935,7 +935,7 @@ where the concrete educational work sufficiently connects with third generation 
 
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)
 
-## Logo Microworlds from a CHAT view
+### Logo Microworlds as shared objects of inquiry
 
 # Heuristic inquiry (Pólya)
 

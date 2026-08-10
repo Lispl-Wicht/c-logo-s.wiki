@@ -912,7 +912,7 @@ in such a classroom culture, instead being "considered counterscript" (p. 295).
 Such a conception of the educator's participation in the activity system equally also suggests connections to Dewey's framework and, at a more abstract level, to Luhmann's notion 
 of [structural coupling of communication systems](https://www.sciencedirect.com/topics/social-sciences/structural-coupling) as well as
 [psychic systems](https://doi.org/10.1111/j.1468-2885.1993.tb00061.x) in the sense of Luhmann's systems theory. Yet essentially, the analysis 
-illustrates how expansive learning as a collective process may take place in school: Learning III creates opportunities to question and transform the normative patterns of Learning II, thereby reshaping the conditions of individual Learning I through hybrid language practices.
+illustrates how expansive learning as a collective process may take place in school: Learning III creates opportunities to question and transform the normative patterns of Learning II through hybrid language practices, thereby reshaping the conditions of individual Learning I.
 
 ### Logo environments
 

@@ -945,7 +945,9 @@ Taken together, these findings suggest design principles for the integration of 
 
 In this respect, the concept of the Third Space as a bridge between Official and Unofficial Spaces appears promising for reflecting on and developing the conditions under which Logo-based learning environments may become productive mediational tools. Rather than assuming that Logo itself drives positive social-emotional development, such a perspective places the emphasis on the interaction between the artefact, the participants, the teacher's mediation, and the evolving norms of the learning community.
 
-## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)
+## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Jantzen/Holzkamp)
+
+Sasse and Schulzeck trace the concept formation of Feuser's *shared object of inquiry* ("gemeinsamer Gegenstand) at the outset of the 1980s as outcome of a vivacious discourse from the 1970s onwards within the German critical and materialistic special education established by Jantzen, in dialogue with Klafki's critical-constructive didactic, and in opposition to the German critical psychology represented by Holzkamp (Sasse/[Schulzeck 2023](https://doi.org/10.36198/9783838567112), p. 59, page references from the 2nd edition).
 
 ### Logo Microworlds as shared objects of inquiry
 

@@ -904,7 +904,7 @@ across six weeks with parental consent by generating a specific Third Space, cha
 
 ![Third Space as bridge](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Gutierrez-Third_space.png)
 
-This conceptualisation of the Third Space as an expanded, hybrid activity within the ZPD enabled the arrangement of the classroom transcript to distinguish communication that took place in the Official Space, the Unofficial Space, and the mediating Third Space (pp. 294-298). This separation enabled the systematic analysis of the hybrid language practices within the ZPD (p. 301). Thus, these spaces 
+This conceptualisation of the Third Space as an expanded, hybrid activity within the ZPD suggested the arrangement of the classroom transcript to distinguish communication that took place in the Official Space, the Unofficial Space, and the mediating Third Space (pp. 294-298). This separation enabled the systematic analysis of the hybrid language practices within the ZPD (p. 301). Thus, these spaces 
 constitute through communication *within the classroom* reflecting the different aspects of the participant's lifeworlds[[5]](#Annotations).
 Within the ZPD as Third Space, the use of register shifts between formal and colloquial language serves the bridging function. The Official Space targets Learning I, and the Unofficial Space gives room for productively challenging "the normative scripts, practices, and participation frameworks of the" Official Space (p. 293). Thus, action from the Unofficial Space may be reframed as valuable contribution
 in such a classroom culture, instead being "considered counterscript" (p. 295). 

@@ -923,9 +923,12 @@ identifying concerns of fourth generation objects to design learning opportuniti
 "transform data and information into valuable knowledge" (p. 322). The outlined approach, however, necessarily takes place locally in school 
 where the concrete educational work sufficiently connects with third generation theorisation as illustrated by Gutiérrez et. al.
 
+...
 
+--- bridge: Educational praxis theoretically informed by CHAT may develop an awareness of the situatedness in activity systems, as well as the shifting between focusing the individual through the lens of the first generation model of Vygotsky's basic triangle, and focusing the classroom community including the educators in terms of the second generation with, a sensitivity for the interrelated activity systems within a third generation conception. The fourth generation's perspective then may enable to integrate the curricular subject matter demands, and the relevant shared objects as world's problems in a productive way. Another approach of special education from the 1980s developed within the CHAT tradition will be presented shortly which may be enrich the discussion particularly in this latter sense. Before, consequences of CHAT for Logo environments will be considered in the following subsection.
 
 ### Logo environments
+
 
 
 

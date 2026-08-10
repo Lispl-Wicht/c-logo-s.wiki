@@ -947,7 +947,9 @@ In this respect, the concept of the Third Space as a bridge between Official and
 
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Jantzen/Holzkamp)
 
-Sasse and Schulzeck trace the concept formation of Feuser's *shared object of inquiry* ("gemeinsamer Gegenstand) at the outset of the 1980s as outcome of a vivacious discourse from the 1970s onwards within the German critical and materialistic special education established by Jantzen, in dialogue with Klafki's critical-constructive didactic, and in opposition to the German critical psychology represented by Holzkamp (Sasse/[Schulzeck 2023](https://doi.org/10.36198/9783838567112), p. 59, page references from the 2nd edition).
+Sasse and Schulzeck trace the formation of Feuser's concept of the shared object of inquiry (gemeinsamer Gegenstand) to the beginning of the 1980s, as an outcome of a lively discourse that had developed within German critical and materialist special education since the 1970s, particularly around Jantzen's work, in dialogue with Klafki's critical-constructive didactics and in critical engagement with German Critical Psychology as represented by Holzkamp ([Sasse/Schulzeck 2023](https://doi.org/10.36198/9783838567112), p. 59; page references refer to the
+second edition).
+
 
 ### Logo Microworlds as shared objects of inquiry
 

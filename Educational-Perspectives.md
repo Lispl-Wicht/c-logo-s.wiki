@@ -930,10 +930,9 @@ where the concrete educational work sufficiently connects with third generation 
 
 
 
-
-
-
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)
+
+## Logo Microwworlds from a CHAT view
 
 # Heuristic inquiry (Pólya)
 

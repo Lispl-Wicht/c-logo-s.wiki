@@ -214,7 +214,8 @@ didactic processes, carefully designed tasks, and instructional scaffolding are 
 means of supporting this constructive development.
 
 A [compatible perspective](https://www.verband-sonderpaedagogik.de/wp-content/uploads/2022/04/zfh_1999_471.pdf), 
-drawing on [Luhmann's systems theory](https://doi.org/10.1093/acrefore/9780190228637.013.7)—which itself owes 
+drawing on [Luhmann's](https://www.ebsco.com/research-starters/history/niklas-luhmann) 
+[systems theory](https://doi.org/10.1093/acrefore/9780190228637.013.7)—which itself owes 
 much to cybernetics—describes the relationship between learner, content, and teacher as an *interactional field* 
 between the *structure of appropriation*, the *structure of the subject matter*, and the *structure of mediation* 
 (another description of the [didactic triangle](https://link.springer.com/content/pdf/10.1007/s11858-012-0449-3.pdf)). 
@@ -890,8 +891,32 @@ histories and epistemologies," which require negotiation of "what is known" (p. 
 is described as being "constitutive of multiple and connected activity systems" (ibid.). Multivoicedness in Engeström's definition
 reflects the description of hybrid contexts as communities of different points of views, traditions, and interests of participants connected through one or more activity systems. Ultimately, "learning communities construct scripts [as] normative patterns of talk and 
 interaction over time" (p. 287). Therefore a hybrid learning context is conceived as constituted by various such scripts, 
-formal and informaL. Together, those contexts are characterised by diversity aspects including "racial, ethnic, socioeconomic, and 
+formal and informal. Together, those contexts are characterised by diversity aspects including "racial, ethnic, socioeconomic, and 
 linguistic diversity" as well as "diversity in the mediational tools, roles, and the activity systems themselves" (p. 287).
+
+This conception is exemplified by "urban classroom settings" with their complex "networks of relations and activity systems"; it suggests 
+that the deliberate expansion of learning—that is taking advantage of tensions within and between activity systems—may be utilised within learning contexts through "diverse, and, even conflicting mediational tools" (pp. 287-288). 
+
+An educational approach in a multiaged class of second and third graders, that was theoretically informed by "cultural-historical and Freirian theories" (p. 290), was observed and analysed within the outlined framework which enabled findings about a productive expansive learning process for *literacy learning* through allowing the tensions in the system to transform the participation and discourses within, and thereby transforming the activity itself (p. 286). Hence, the activity created opportunities for Learning III: participants could question aspects of the existing context while simultaneously developing new patterns of participation and interaction. In this sense, Learning III did not simply replace Learning I or Learning II, but transformed the conditions under which both could take place.
+
+This proceeded through a classroom activity that started from a tension—a conflict between pupils that brought one pupil to call another "a 'homo'" and therefore challenged the classroom community's rule of "the expectation of mutual respect"—and gradually transformed the activity
+across six weeks with parental consent by generating a specific Third Space, characterised by providing corresponding expansive learning as ZPD bridging "the official and unofficial spaces of home and school" (pp. 291-293).
+
+![Third Space as bridge](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Gutierrez-Third_space.png)
+
+This analytical take of identifying a distinct activity system as bridging ZPD enabled the arrangement of the classroom activity's transcription to distinguish communication that took place in the Official Space, the Unofficial Space and the mediating Third Space 
+(pp. 294-298). This separation enabled the systematic analysis of the hybrid language practices within the ZPD (p. 301). Thus, these spaces 
+constitute through communication *within the classroom* reflecting the different aspects of the participant's lifeworlds[5](#Annotations).
+Within the ZPD as Third Space, the use of register shifts between formal and colloquial language serves the bridging function. The Official Space targets Learning I, and the Unofficial Space gives room for productively challenging "the normative scripts, practices, and participation frameworks of the" Official Space (p. 293). Thus, action from the Unofficial Space may be reframed as valuable contribution
+in such a classroom culture, instead being "considered counterscript" (p. 295). 
+
+Such a conception of the educator's participation in the activity system equally also also suggests connections to Dewey's framework and, at a more abstract level, to Luhmann's notion 
+of [structural coupling of communication systems](https://www.sciencedirect.com/topics/social-sciences/structural-coupling) as well as
+[psychic systems](https://doi.org/10.1111/j.1468-2885.1993.tb00061.x) in the sense of Luhmann's systems theory. Yet essentially, the analysis 
+illustrates how expansive learning as a collective process may take place in school: Learning III creates opportunities to question and transform the normative patterns of Learning II, thereby reshaping the conditions of individual Learning I through hybrid language practices.
+
+### Logo environments
+
 
 
 
@@ -965,3 +990,5 @@ more fully in his later *[historical-materialist](https://doi.org/10.1007/978-98
 
 [4] The present analysis follows the spatial logic of the diagram as published by Engeström (1987), although 
 the placement differs from the clearer mediation relation represented in Vygotsky's original triangle.
+
+[5] 

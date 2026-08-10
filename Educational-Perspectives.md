@@ -916,11 +916,11 @@ illustrates how expansive learning as a collective process may take place in sch
 
 As ongoing development of CHAT, a "fourth generation" is targeted since 2010 that aims at widening the theory's horizon once more to "objects
 of a great scale seeking to solve societal problems, such as poverty or the lack of education at a global level, which requires the creation of expansive learning alliances that provide answers to the complexity of these world's problems" (Burner/Svendsen 2025, p. 321). Even this 
-theoretical attempt—that resembles the German educationist's [Klafki](#approaches-to-formation-bildung-fr%C3%B6belklafki) conception 
-of *key problem's* to be addressed in education—inform further approaches in educational research. Burner and Svendsen reference examples of
+theoretical attempt—that resembles [Klafki's](#approaches-to-formation-bildung-fr%C3%B6belklafki) conception of *key problem's* to be addressed in education—inform further approaches in educational research. Burner and Svendsen reference examples of
 identifying concerns of fourth generation objects to design learning opportunities in an 
 "[Inquiry Based Science Teaching (IBST)](https://www.tandfonline.com/doi/full/10.1080/03057267.2023.2207148)" framework to 
-"transform data and information into valuable knowledge" (p. 322).
+"transform data and information into valuable knowledge" (p. 322). The outlined approach, however, necessarily takes place in school where
+the concrete educational work connects with third generation theorisation as described by Gutiérrez et. al.
 
 
 ### Logo environments

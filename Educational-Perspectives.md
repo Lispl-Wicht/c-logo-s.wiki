@@ -915,24 +915,24 @@ of [structural coupling of communication systems](https://www.sciencedirect.com/
 illustrates how expansive learning as a collective process may take place in school: Learning III creates opportunities to question and transform the normative patterns of Learning II through hybrid language practices, thereby reshaping the conditions of individual Learning I.
 
 As ongoing development of CHAT, a "fourth generation" is targeted since around 2010 that aims at widening the theory's horizon once more to 
-"objects of a great scale seeking to solve societal problems, such as poverty or the lack of education at a global level, which requires the creation of expansive learning alliances that provide answers to the complexity of these world's problems" (Burner/Svendsen 2025, p. 321). Thus while the second generation enriched the first by contextualising the relation of subject, mediating artefact, and object within its activity system, the third generation opened the model by focussing the sense-making processes that take place as transforming processes of interrelated activity system's connected through shared objects. On this level, the fourth generation adds depth by globalising the related activity systems.
+"objects of a great scale seeking to solve societal problems, such as poverty or the lack of education at a global level, which requires the creation of expansive learning alliances that provide answers to the complexity of these world's problems" (Burner/Svendsen 2025, p. 321). Thus while the second generation enriched the first by contextualising the relation of subject, mediating artefact, and object within its activity system, the third generation opened the analytical horizon by focusing on sense-making processes through which interrelated activity systems connected by shared objects are transformed. On this level, the fourth generation adds depth by globalising these relations.
 
-Even this theoretical attempt—that resembles [Klafki's](#approaches-to-formation-bildung-fr%C3%B6belklafki) conception of *key problem's* to be addressed in education—informs further approaches in educational research. Burner and Svendsen reference examples of
+Even this theoretical attempt—that bears a resemblance to [Klafki's](#approaches-to-formation-bildung-fr%C3%B6belklafki) conception of *key problem's* to be addressed in education—informs further approaches in educational research. Burner and Svendsen reference examples of
 identifying concerns of fourth generation objects to design learning opportunities in an 
 "[Inquiry Based Science Teaching (IBST)](https://www.tandfonline.com/doi/full/10.1080/03057267.2023.2207148)" framework to 
-"transform data and information into valuable knowledge" (p. 322). The outlined approach, however, necessarily takes place locally in school 
-where the concrete educational work sufficiently connects with third generation theorisation as illustrated by Gutiérrez et. al.
+"transform data and information into valuable knowledge" (p. 322). The outlined approach, however, must ultimately be realised locally in schools, where concrete educational work connects the global concerns of fourth-generation CHAT with the interrelated activity systems described by the third generation, as illustrated by Gutiérrez et al.
 
-...
+Focused on CHAT as research methodology, Grimalt-Álvaro and Ametller propose a modification of the activity system diagram as plane, rendering a pyramid when considering "the interaction between activity systems working on a negotiated object within the third generation of CHAT" ([Grimalt-Álvaro/Ametller 2021](https://doi.org/10.1177/16094069211060664), p. 5). Considered as a practical heuristic, this interpretation may also become a valuable contribution to educators' reflection on shared objects' relation and the own positioning within ongoing classroom action.
 
---- bridge: Educational praxis theoretically informed by CHAT may develop an awareness of the situatedness in activity systems, both through 
-the shift between focusing the individual through the lens of the first generation model of Vygotsky's basic triangle and focusing the classroom community including the educators in terms of the second generation, with a sensitivity for the interrelated activity systems from a third generation point of view. The fourth generation's perspective then may enable to integrate the curricular subject matter demands, and the relevant shared objects as world's problems in a productive way. Another approach of special education from the 1980s developed within the CHAT tradition will be presented shortly which may enrich the discussion particularly in this latter sense. Before, consequences of CHAT for Logo environments will be considered in the following subsection.
+![Activity system's as layered planes](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Grimalt-Alvaro_Amettler-activity_planes.png) 
+
+In general, educational praxis theoretically informed by CHAT may develop an awareness of the situatedness of educational action within activity systems: the individual learner may be considered through the lens of the first-generation model of Vygotsky's basic triangle; the classroom community, including educators, through the second-generation activity system; and interrelated activity systems through a 
+third-generation perspective. The fourth generation's perspective may then help integrate curricular subject-matter demands with relevant 
+shared objects understood as aspects of wider societal problems. A further approach to special education, developed within the CHAT tradition 
+in the 1980s, will be introduced shortly; it may enrich this discussion particularly with regard to the latter perspective. Before turning to 
+that approach, however, the consequences of CHAT for Logo environments will be considered in the following subsection.
 
 ### Logo environments
-
-
-
-
 
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Wocken/Holzkamp)
 

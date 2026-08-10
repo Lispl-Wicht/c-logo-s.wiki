@@ -915,12 +915,14 @@ of [structural coupling of communication systems](https://www.sciencedirect.com/
 illustrates how expansive learning as a collective process may take place in school: Learning III creates opportunities to question and transform the normative patterns of Learning II through hybrid language practices, thereby reshaping the conditions of individual Learning I.
 
 As ongoing development of CHAT, a "fourth generation" is targeted since 2010 that aims at widening the theory's horizon once more to "objects
-of a great scale seeking to solve societal problems, such as poverty or the lack of education at a global level, which requires the creation of expansive learning alliances that provide answers to the complexity of these world's problems" (Burner/Svendsen 2025, p. 321). Even this 
-theoretical attempt—that resembles [Klafki's](#approaches-to-formation-bildung-fr%C3%B6belklafki) conception of *key problem's* to be addressed in education—inform further approaches in educational research. Burner and Svendsen reference examples of
+of a great scale seeking to solve societal problems, such as poverty or the lack of education at a global level, which requires the creation of expansive learning alliances that provide answers to the complexity of these world's problems" (Burner/Svendsen 2025, p. 321). Thus while the second generation enriched the first by contextualising the relation of subject, mediating artefact, and object within its activity system, the third generation opened the model by focussing the sense-making processes that take place as transforming processes of interrelated activity system's connected through shared objects. On this level, the fourth generation adds depth by globalising the related activity systems.
+
+Even this theoretical attempt—that resembles [Klafki's](#approaches-to-formation-bildung-fr%C3%B6belklafki) conception of *key problem's* to be addressed in education—informs further approaches in educational research. Burner and Svendsen reference examples of
 identifying concerns of fourth generation objects to design learning opportunities in an 
 "[Inquiry Based Science Teaching (IBST)](https://www.tandfonline.com/doi/full/10.1080/03057267.2023.2207148)" framework to 
 "transform data and information into valuable knowledge" (p. 322). The outlined approach, however, necessarily takes place in school where
 the concrete educational work connects with third generation theorisation as described by Gutiérrez et. al.
+
 
 
 ### Logo environments

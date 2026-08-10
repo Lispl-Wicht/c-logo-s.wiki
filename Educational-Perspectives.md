@@ -926,7 +926,7 @@ Focused on CHAT as research methodology, Grimalt-Álvaro and Ametller propose a 
 
 ![Activity system's as layered planes](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Grimalt-Alvaro_Amettler-activity_planes.png) 
 
-In general, educational praxis theoretically informed by CHAT may develop an awareness of the situatedness of educational action within activity systems: the individual learner may be considered through the lens of the first-generation model of Vygotsky's basic triangle; the classroom community, including educators, through the second-generation activity system; and interrelated activity systems through a 
+In general, educational practice theoretically informed by CHAT may develop an awareness of the situatedness of educational action within activity systems: the individual learner may be considered through the lens of the first-generation model of Vygotsky's basic triangle; the classroom community, including educators, through the second-generation activity system; and interrelated activity systems through a 
 third-generation perspective. The fourth generation's perspective may then help integrate curricular subject-matter demands with relevant 
 shared objects understood as aspects of wider societal problems. A further approach to special education, developed within the CHAT tradition 
 in the 1980s, will be introduced shortly; it may enrich this discussion particularly with regard to the latter perspective. Before turning to 

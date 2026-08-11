@@ -1,5 +1,3 @@
-*under development*
-
 > cLogos intentionally distinguishes between the implementation of Logo and educational theories that help interpret its use.
 
 **Main Sections — *elaborated so far*** 

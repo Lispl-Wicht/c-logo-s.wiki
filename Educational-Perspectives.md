@@ -2,13 +2,13 @@
 
 > cLogos intentionally distinguishes between the implementation of Logo and educational theories that help interpret its use.
 
-**Main Sections — *elaborated so far***
+**Main Sections — *elaborated so far*** (an asterisk * marks an unfinished section)
 
 - [Introduction](#introduction)
 - [Papert's Constructionism](#paperts-constructionism)
 - [Cognitive Constructivism (Piaget)](#cognitive-constructivism-piaget)
 - [Experiential Learning (Dewey)](#experiential-learning-dewey)
-- [Cultural-historical (Activity) Theories (Vygotsky/Luria/Leontiev/Engeström)](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-Perspectives#cultural-historical-activity-theories-vygotskylurialeontiewengestr%C3%B6m)
+- [Cultural-historical (Activity) Theories (Vygotsky/Luria/Leontiev/Engeström)*](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-Perspectives#cultural-historical-activity-theories-vygotskylurialeontiewengestr%C3%B6m)
 
 # Introduction
 

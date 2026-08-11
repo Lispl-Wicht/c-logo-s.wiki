@@ -989,6 +989,17 @@ This possible terminological or conceptual conflation does not, however, impede 
 
 # General didactics
 
+In 1962, Gilbert introduced the term "*mathetics*" as a new word for a technology of "the systematic application of reinforcement theory to the analysis and reconstruction of those complex behavior repertories usually known as 'subject-matter mastery,' 'knowledge,' and 'skill.'" 
+([Gilbert 1962)(https://dn721603.ca.archive.org/0/items/gilbert-t.-1962a.-journal-of-mathetics-vol-1-no-1/gilbert-t.-1962a.-journal-of-mathetics-vol-1-no-1_text.pdf), p. 8). The word was derived from ancient Greek μαθεῖν (*mathein*) for *to learn* (p. 7). Papert later seized
+this proposal in Mindstorms, where he defined mathetics as "the set of principles that govern learning" (p. 52), and identified "a fundamental
+mathetic principle: Make sense of what you want to learn"—the principle that guided the introduction 
+of [Turtle Geometry](https://doi.org/10.7551/mitpress/6933.001.0001) (p. 63). Papert understood mathetic principles as "ideas that illuminate
+and facilitate the process of learning" (p. 102). Another mathetic principle applied in doing Turtle Geometry is "[make] components to favor modularity" (p. 60). More general principles are "relate what is new and to be learned to something you already know"—again a formulation of what Minsky called "Papert's principle"—and "take what is new and make it your own: Make something new with it, play with it, build with it" (p. 129).
+
+The term *mathetics*, however, is rather old. It is introduced as the *art of learning* (*ars discendi*) 
+in [Comenius](https://www.britannica.com/biography/John-Amos-Comenius)  
+[Spicilegium didacticum artium discendi ac docendi summam brevibus praeceptis exhibens](https://books.google.de/books?id=XwP2uhkAvHsC&pg=PA1&hl=de&source=gbs_toc_r&cad=2#v=onepage&q&f=false), at first posthumously published in 1680.
+
 ## Basic forms of teaching (Aebli)
 
 [[Back to top](Educational-Perspectives)]

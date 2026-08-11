@@ -2,6 +2,14 @@
 
 > cLogos intentionally distinguishes between the implementation of Logo and educational theories that help interpret its use.
 
+# Main Sections
+
+- [Introduction](#introduction)
+- [Papert's Constructionism](#paperts-constructionism)
+- [Cognitive Constructivism (Piaget)](#cognitive-constructivism-piaget)
+- [Experiential Learning (Dewey)](#experiential-learning-dewey)
+- [Cultural-historical (Activity) Theories (Vygotsky/Luria/Leontiev/Engeström)](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-Perspectives#cultural-historical-activity-theories-vygotskylurialeontiewengestr%C3%B6m)
+
 # Introduction
 
 [Papert](https://dailypapert.com/about-seymour-papert/)'s constructionism is one of the 
@@ -458,7 +466,7 @@ natural bridge towards cultural-historical theories, which investigates learning
 cognitive process but as a socially mediated activity.  The following section therefore examines how this social 
 dimension became the central object of inquiry within the cultural-historical tradition.
 
-# Cultural-historical (Activity) Theories (Vygotsky/Luria/Leontiew/Engeström)
+# Cultural-historical (Activity) Theories (Vygotsky/Luria/Leontiev/Engeström)
 
 Naturalistically oriented educators and rationalistically oriented educators agree in their extremes 
 to the extent that the child's mind initially provides no capacity for logical thinking. Their 

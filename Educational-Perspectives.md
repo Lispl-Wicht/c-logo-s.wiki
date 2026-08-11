@@ -996,9 +996,10 @@ mathetic principle: Make sense of what you want to learn"—the principle that g
 of [Turtle Geometry](https://doi.org/10.7551/mitpress/6933.001.0001) (p. 63). Papert understood mathetic principles as "ideas that illuminate
 and facilitate the process of learning" (p. 102). Another mathetic principle applied in doing Turtle Geometry is "[make] components to favor modularity" (p. 60). More general principles are "relate what is new and to be learned to something you already know"—again a formulation of what Minsky called "Papert's principle"—and "take what is new and make it your own: Make something new with it, play with it, build with it" (p. 129).
 
-The term *mathetics*, however, is rather old. It is introduced as the *art of learning* (*ars discendi*) in 
-[Spicilegium didacticum artium discendi ac docendi summam brevibus praeceptis exhibens](https://books.google.de/books?id=XwP2uhkAvHsC&pg=PA1&hl=de&source=gbs_toc_r&cad=2#v=onepage&q&f=false) 
-of [Comenius](https://www.britannica.com/biography/John-Amos-Comenius), at first posthumously published in 1680.
+The term *mathetics*, however, is rather old. It is introduced as *mathetica*, the *art of learning* (*ars discendi*) 
+([Comenius](https://www.britannica.com/biography/John-Amos-Comenius) 
+[1680](https://books.google.de/books?id=XwP2uhkAvHsC&pg=PA1&hl=de&source=gbs_toc_r&cad=2#v=onepage&q&f=false), p. 1).
+Its introduction precedes the *art of teaching* (*ars docendi*), *didactica (p. 39).
 
 ## Basic forms of teaching (Aebli)
 

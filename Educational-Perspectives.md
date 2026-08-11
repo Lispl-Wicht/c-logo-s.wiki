@@ -989,7 +989,8 @@ This possible terminological or conceptual conflation does not, however, impede 
 
 # General didactics
 
-In 1962, Gilbert introduced the term "*mathetics*" as a new word for a technology of "the systematic application of reinforcement theory to the analysis and reconstruction of those complex behavior repertories usually known as 'subject-matter mastery,' 'knowledge,' and 'skill.'" 
+In 1962, Gilbert introduced the term "*mathetics*" as a novel English word for a technology of "the systematic application of reinforcement 
+theory to the analysis and reconstruction of those complex behavior repertories usually known as 'subject-matter mastery,' 'knowledge,' and 'skill.'" 
 ([Gilbert 1962](https://dn721603.ca.archive.org/0/items/gilbert-t.-1962a.-journal-of-mathetics-vol-1-no-1/gilbert-t.-1962a.-journal-of-mathetics-vol-1-no-1_text.pdf), p. 8). The word was derived from ancient Greek μαθεῖν (*mathein*) for *to learn* (p. 7). Papert later seized
 this proposal in Mindstorms, where he defined mathetics as "the set of principles that govern learning" (p. 52), and identified "a fundamental
 mathetic principle: Make sense of what you want to learn"—the principle that guided the introduction 

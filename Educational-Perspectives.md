@@ -1040,9 +1040,11 @@ whereas progressive education uses "the past as a resource in a developing futur
 (Dewey 1922, [pp. 92-93](https://archive.org/details/democracyeducati0000john/page/92/mode/2up)). 
 
 [2] Лео́нтьев is the Cyrillic form of the researcher's name, often transliterated as *Leont'ev* in 
-literature on cultural-historical activity theory. The apostrophe represents the Cyrillic soft 
-sign ь and serves the purposes of transliteration, particularly *bibliographic identification*. 
-*Leontiev* is preferred here as an approximation of the Russian *pronunciation*. 
+literature on cultural-historical activity theory. The apostrophe represents the Cyrillic soft sign ь 
+and serves the purposes of transliteration, particularly bibliographic identification. In some 
+sans-serif fonts, it may visually suggest an “i”, but this visual correspondence is lost in many 
+serif typefaces. *Leontiev* is preferred here as an approximation of the Russian pronunciation 
+that remains independent of the typeface. 
 
 [3] A contemporary example (2026) of a predominantly CAI-oriented environment is 
 the [Anton app](https://anton.app/en_us/), which is widely used in primary schools in Berlin and other 

@@ -905,7 +905,7 @@ across six weeks with parental consent by generating a specific Third Space, cha
 ![Third Space as bridge](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Gutierrez-Third_space.png)
 
 This conceptualisation of the Third Space as an expanded, hybrid activity within the ZPD suggested the arrangement of the classroom transcript to distinguish communication that took place in the Official Space, the Unofficial Space, and the mediating Third Space (pp. 294-298). This separation enabled the systematic analysis of the hybrid language practices within the ZPD (p. 301). Thus, these spaces 
-constitute through communication *within the classroom* reflecting the different aspects of the participant's lifeworlds[[5]](#Annotations).
+constitute through communication *within the classroom* reflecting the different aspects of the participant's lifeworlds[[5](#Annotations)].
 Within the ZPD as Third Space, the use of register shifts between formal and colloquial language serves the bridging function. The Official Space targets Learning I, and the Unofficial Space gives room for productively challenging "the normative scripts, practices, and participation frameworks of the" Official Space (p. 293). Thus, action from the Unofficial Space may be reframed as valuable contribution
 in such a classroom culture, instead being "considered counterscript" (p. 295). 
 
@@ -953,7 +953,7 @@ interaction between the artefact, the participants, the teacher's mediation, and
 
 Sasse and Schulzeck trace the formation of Feuser's concept of the *shared object of inquiry* (gemeinsamer Gegenstand) to the beginning of the 1980s, as an outcome of a lively discourse that had developed within German critical and materialist "special education" since the 1970s, particularly around Jantzen's work, in dialogue with Klafki's critical-constructive didactics and in critical engagement with German 
 [Critical Psychology](https://doi.org/10.1016/B0-08-043076-7/01655-7) as represented by Holzkamp 
-([Sasse/Schulzeck 2023](https://doi.org/10.36198/9783838567112), p. 59; page references refer to the second edition).
+([Sasse/Schulzeck 2023](https://doi.org/10.36198/9783838567112), p. 59[[6](#Annotations)]).
 
 Both critical and materialist special education and Critical Psychology were theoretically informed by the cultural-historical approaches developed by [Vygotsky's circle](#vygotskys-circle). Holzkamp engaged primarily with Leontiev's work, whereas Jantzen and Feuser also drew on Vygotsky, Luria, and other representatives of the circle (p. 59). After several years of intellectual convergence, however, Jantzen and Feuser rejected further affiliation with Critical Psychology in 1985, considering its subsequent development no longer helpful for their own theoretical work (p. 60). Sasse and Schulzeck nevertheless identify Critical Psychology as fundamental to understanding Feuser's concept of the shared object of inquiry as a category of inclusive education, introduced in 1982 (pp. 60–61). Thus, although Feuser's theoretical engagement reached directly into the first-generation cultural-historical tradition—in CHAT terms—the influence of Holzkamp's Critical Psychology provides an important connection to the second-generation development, particularly through Holzkamp's engagement with Leontiev.
 
@@ -1027,3 +1027,5 @@ the placement differs from the clearer mediation relation represented in Vygotsk
 
 [5] "Lifeworld" is used here as a useful, intuitively intelligible general term, although it does not belong directly to the CHAT framework. The term has its philosophical origin in [Husserl's](https://www.britannica.com/biography/Edmund-Husserl) phenomenology, particularly his later critique of the objectivist abstraction of the sciences from the pre-scientific world of lived experience. In sociology, [Schütz](https://www.britannica.com/biography/Alfred-Schutz) appropriated phenomenological concepts in *The Phenomenology of the Social World*, 
 thereby contributing to the development of sociological approaches concerned with the constitution of everyday social reality and influencing later constructivist and communication-theoretical traditions.
+
+[6] Page references refer to the second edition published in 2023, although the link already refers to the third edition to be published in 2026.

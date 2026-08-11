@@ -999,7 +999,7 @@ and facilitate the process of learning" (p. 102). Another mathetic principle app
 The term *mathetics*, however, is rather old. It is introduced as *mathetica*, the *art of learning* (*ars discendi*) 
 ([Comenius](https://www.britannica.com/biography/John-Amos-Comenius) 
 [1680](https://books.google.de/books?id=XwP2uhkAvHsC&pg=PA1&hl=de&source=gbs_toc_r&cad=2#v=onepage&q&f=false), p. 1).
-Its introduction precedes the *art of teaching* (*ars docendi*), *didactica (p. 39).
+Its introduction precedes the *art of teaching* (*ars docendi*), *didactica* (p. 39).
 
 ## Basic forms of teaching (Aebli)
 

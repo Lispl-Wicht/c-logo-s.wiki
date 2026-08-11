@@ -975,15 +975,19 @@ Both critical and materialist special education and Critical Psychology were the
 
 [[Back to top](Educational-Perspectives)]
 
-# Basic forms of teaching (Aebli)
+# General didactics
+
+## Basic forms of teaching (Aebli)
 
 [[Back to top](Educational-Perspectives)]
 
-# Heuristic inquiry (Pólya)
+## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)
 
 [[Back to top](Educational-Perspectives)]
 
 # Representation, mediation, and meaning
+
+## Heuristic inquiry (Pólya)
 
 ## Symbolic Interactionism (Blumer)
 
@@ -1006,10 +1010,6 @@ Both critical and materialist special education and Critical Psychology were the
 [[Back to top](Educational-Perspectives)]
 
 # "Help me to help myself" (Montessori)
-
-[[Back to top](Educational-Perspectives)]
-
-# Approaches to *Formation* ("Bildung") (Fröbel/Klafki)
 
 [[Back to top](Educational-Perspectives)]
 

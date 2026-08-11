@@ -2,7 +2,7 @@
 
 > cLogos intentionally distinguishes between the implementation of Logo and educational theories that help interpret its use.
 
-# Main Sections
+# Main Sections — *elaborated so far*
 
 - [Introduction](#introduction)
 - [Papert's Constructionism](#paperts-constructionism)
@@ -92,6 +92,8 @@ should not be conflated. Therefore, throughout this page, *Papert's construction
 distinguish this *educational theory* from other meanings associated with the term.
 
 *The following is an assemblage of subjects so far—to be gradually elaborated and perhaps rearranged later.*
+
+[back to top](Educational-Perspectives)
 
 # Cognitive Constructivism (Piaget)
 

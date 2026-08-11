@@ -83,9 +83,9 @@ and social reality are constituted through communication and social practices.
 A further meaning appears in the foundations of mathematics. Mathematical constructivist traditions, 
 such as [Brouwer's intuitionism](https://link.springer.com/content/pdf/10.1007/978-3-662-72179-7_8.pdf?pdf=inline%20link) 
 (1920s/30s), understand mathematical objects not as independently existing entities to be discovered, but as constructions 
-generated through  mathematical activity. This use of *constructivism* concerns the epistemological foundations of mathematics 
-rather than theories of learning or education. Nevertheless, it forms part of a broader historical background in which ideas 
-of construction, activity, and the generation of knowledge have developed.
+generated through  mathematical activity. This use of *constructivism* immediately concerns the epistemological foundations 
+of mathematics rather than theories of learning or education. Nevertheless, it forms part of a broader historical background 
+in which ideas of construction, activity, and the generation of knowledge have developed.
 
 Although these traditions share an emphasis on construction rather than passive reception, they address different questions and 
 should not be conflated. Therefore, throughout this page, *Papert's constructionism* is used as a precise attribution to 

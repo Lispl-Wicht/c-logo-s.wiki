@@ -978,7 +978,7 @@ Following Holzkamp's characterisation of how people sustain their existence thro
 > Regarding "the human-world-context that has become historical" and the terminology of the traditional psychological discourse 
 > within the 1970s,
 > "the interaction concept of the bourgeoisie is suspended within the concept of *cooperation*"—so is "the behaviour concept of 
-> the bourgoisie suspended within the concept of *activity*", and "the concept of stimulus conditions is suspended within the 
+> the bourgoisie suspended within the concept of *activity*", and "the concept of stimulus conditions is suspended within  
 > the concept of *object meanings*.[11] (p. 62) 
 
 

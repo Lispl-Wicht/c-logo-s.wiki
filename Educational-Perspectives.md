@@ -608,7 +608,7 @@ of [the influence of the cultural material that surrounds the children](#cogniti
 
 [In contrast to Papert](#cognitive-development-bruner)—but in alignment with Bruner, who wrote the introduction to the 
 English translation of Vygotsky's *Thought and Language* in the 
-1960s, [published by MIT press](https://mitpress.mit.edu/9780262720014/thought-and-language/)—Language was central 
+1960s, [published by MIT press](https://mitpress.mit.edu/9780262720014/thought-and-language/)—language was central 
 to Vygotsky's developmental research from his position that language mediates human psychological processes 
 semiotically (p. 9). As Vasileva and Balyasnikova point out, Bruner's decision to use "*image*" for Russian знак ("*znak*")
 instead of the more obvious "*sign*" might have influenced interpretations of Vygotsky's thinking outside its original

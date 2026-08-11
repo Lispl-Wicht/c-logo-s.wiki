@@ -8,7 +8,7 @@
 - [Experiential Learning (Dewey)](#experiential-learning-dewey)
 - [Cultural-historical (Activity) Theories (Vygotsky/Luria/Leontiev/Engeström)](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-Perspectives#cultural-historical-activity-theories-vygotskylurialeontiewengestr%C3%B6m) [*](#shared-object-of-inquiry-gemeinsamer-gegenstand-of-feuserjantzenholzkamp)
 
-(The asterisk * references the current subsection under development.)
+(The asterisk * references the current [sub]section under development.)
 
 # Introduction
 

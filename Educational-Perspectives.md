@@ -965,11 +965,23 @@ interaction between the artefact, the participants, the teacher's mediation, and
 
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Jantzen/Holzkamp)
 
-Sasse and Schulzeck trace the formation of Feuser's concept of the *shared object of inquiry* (gemeinsamer Gegenstand) to the beginning of the 1980s, as an outcome of a lively discourse that had developed within German critical and materialist "special education" since the 1970s, particularly around Jantzen's work, in dialogue with Klafki's critical-constructive didactics and in critical engagement with German 
+Sasse and Schulzeck trace the formation of Feuser's concept of the *shared object of inquiry* (gemeinsamer Gegenstand) to the beginning of the 1980s, emerging from a lively discourse that had developed within German critical and materialist inclusive education[[7](#Annotations)]
+since the 1970s, particularly around Jantzen's work, in dialogue with Klafki's critical-constructive didactics and in critical engagement with German 
 [Critical Psychology](https://doi.org/10.1016/B0-08-043076-7/01655-7) as represented by Holzkamp 
-([Sasse/Schulzeck 2023](https://doi.org/10.36198/9783838567112), p. 59)[[7](#Annotations)].
+([Sasse/Schulzeck 2023](https://doi.org/10.36198/9783838567112), p. 59)[[8](#Annotations)].
 
-Both critical and materialist special education and Critical Psychology were theoretically informed by the cultural-historical approaches developed by [Vygotsky's circle](#vygotskys-circle). Holzkamp engaged primarily with Leontiev's work, whereas Jantzen and Feuser also drew on Vygotsky, Luria, and other representatives of the circle (p. 59). After several years of intellectual convergence, however, Jantzen and Feuser rejected further affiliation with Critical Psychology in 1985, considering its subsequent development no longer helpful for their own theoretical work (p. 60). Sasse and Schulzeck nevertheless identify Critical Psychology as fundamental to understanding Feuser's concept of the shared object of inquiry as a category of inclusive education, introduced in 1982 (pp. 60–61). Thus, although Feuser's theoretical engagement reached directly into the first-generation cultural-historical tradition—in CHAT terms—the influence of Holzkamp's Critical Psychology provides an important connection to the second-generation development, particularly through Holzkamp's engagement with Leontiev.
+Both critical and materialist inclusive education and Critical Psychology were theoretically informed by the cultural-historical approaches developed by [Vygotsky's circle](#vygotskys-circle). Holzkamp engaged primarily with Leontiev's work, whereas Jantzen and Feuser also drew on Vygotsky, Luria, and other representatives of the circle (p. 59). After several years of intellectual convergence, however, Jantzen and Feuser rejected further affiliation with Critical Psychology in 1985, considering its subsequent development no longer helpful for their own theoretical work (p. 60). Sasse and Schulzeck nevertheless identify Critical Psychology as fundamental to understanding Feuser's concept of the shared object of inquiry as a category of inclusive education, introduced in 1982 (pp. 60–61). Thus, although Feuser's theoretical engagement reached directly into the first-generation cultural-historical tradition—in CHAT terms—the influence of Holzkamp's Critical Psychology provides an important connection to the second-generation development, particularly through Holzkamp's engagement with Leontiev.
+
+Feuser defined *inclusion*[[9](#Annotations)] as *the shared activity (Play/Learning/Work) around the shared object of inquiry/product in cooperation of persons with and without disabilities.* (p. 61)[[10](#Annotations)] The shared object is thus not merely a common topic of activity, but a mediating structure through which different participants can engage in a common activity without requiring identical forms of participation.
+
+Following Holzkamp's characterisation of how people sustain their existence through their development within the circumstances into which they are born as "development logical", Feuser further defined disability as *a "development logical" result of a person's attempts to sustain their own existence by adapting most appropriately to those conditions which isolate the individual, rather than a pathological consequence* (ibid.). Also the concepts of *cooperation*, *activity*, and *object* are used in Holzkamp's preceding work, supporting Feuser's later conception (p. 61). Holzkamp's formulations also reveal the cultural-historical inspiration of his conceptual reconstruction, alongside the critique of dualism and the Marxian tradition underlying it:
+> Regarding "the human-world-context that has become historical" and the terminology of the traditional psychological discourse 
+> within the 1970s,
+> "the interaction concept of the bourgeoisie is suspended within the concept of *cooperation*"—so is "the behaviour concept of 
+> the bourgoisie suspended within the concept of *activity*", and "the concept of stimulus conditions is suspended within the 
+> the concept of *object meanings*.[11] (p. 62) 
+
+
 
 ### Logo Microworlds as shared objects of inquiry
 
@@ -1066,6 +1078,16 @@ the placement differs from the clearer mediation relation represented in Vygotsk
 [6] "Lifeworld" is used here as a useful, intuitively intelligible general term, although it does not belong directly to the CHAT framework. The term has its philosophical origin in [Husserl's](https://www.britannica.com/biography/Edmund-Husserl) phenomenology, particularly his later critique of the objectivist abstraction of the sciences from the pre-scientific world of lived experience. In sociology, [Schütz](https://www.britannica.com/biography/Alfred-Schutz) appropriated phenomenological concepts in *The Phenomenology of the Social World*, 
 thereby contributing to the development of sociological approaches concerned with the constitution of everyday social reality and influencing later constructivist and communication-theoretical traditions.
 
-[7] Page references refer to the second edition published in 2023; the link, however, points to the third edition, scheduled for publication in 2026.
+[7] The term in use at the time was literally “education for the disabled” (*Behindertenpädagogik*). However, the work of Jantzen and Feuser was directed towards developing a theoretical foundation for what is today understood as inclusive education.
+
+[8] Page references refer to the second edition published in 2023; the link, however, points to the third edition, scheduled for publication in 2026.
+
+[9] Originally "Integration", the synonym of *inclusion* in Germany at that time.
+
+[10] Original quote: *Integration = die gemeinsame Tätigkeit (Spielen/Lernen/Arbeit) am gemeinsamen Gegenstand/Produkt in Kooperation 
+von behinderten und nicht-behinderten Menschen.*
+
+[11] Original quotes: "... 'in Kritik an traditionell-psychologischer Begrifflichkeit' mit Blick auf den 'historisch gewordenenen 
+Mensch-Welt-Zusammenhang' [ersetzte Holzkamp] unter anderem folgende Begriffe: 'im Konzept der "Kooperation"' ist das 'bürgerliche Interaktionskonzept aufgehoben', "im Konzept der "Tätigkeit" das bürgerliche "Verhaltens"-Konzept, im Konzept der "Gegenstandsbedeutungen" das bürgerliche Konzept der "Reizgegebenheiten."'"
 
 [[Back to top](Educational-Perspectives)]

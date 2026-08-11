@@ -1005,29 +1005,23 @@ Both critical and materialist special education and Critical Psychology were the
 
 [[Back to top](Educational-Perspectives)]
 
-# Cognitive Load Theory (Sweller/Chandler)
+# Environment
+
+## Cognitive Load Theory (Sweller/Chandler)
+
+## "Help me to help myself" (Montessori)
+
+## Creating socially meaningful artefacts supported by teachers (Freinet)
 
 [[Back to top](Educational-Perspectives)]
 
-# "Help me to help myself" (Montessori)
+# Agency
 
-[[Back to top](Educational-Perspectives)]
+## Dialogue, agency, and critical literacy (Freire)
 
-# Dialogue, agency, and critical literacy (Freire)
+## Education for Self-Reliance (Nyerere)
 
-[[Back to top](Educational-Perspectives)]
-
-# Creating socially meaningful artefacts supported by teachers (Freinet)
-
-[[Back to top](Educational-Perspectives)]
-
-# Education for Self-Reliance (Nyerere)
-
-[[Back to top](Educational-Perspectives)]
-
-# Education in a language that is not one's own (Ngũgĩ wa Thiong'o)
-
-[[Back to top](Educational-Perspectives)]
+## Education in a language that is not one's own (Ngũgĩ wa Thiong'o)
 
 # Annotations
 [1] Dewey introduced "Education as Conservative and Progressive" through 

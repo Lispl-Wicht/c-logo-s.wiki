@@ -163,8 +163,8 @@ environments targeting children. See his third note from Mindstorm's introductio
 > The history of the Turtle in the LOGO project is as follows. In 1968-1969, the first
 > class of twelve "average" seventh-grade students at the Muzzy Junior High School in Lexington, 
 > Massachusetts, worked with LOGO through the whole school year in place of their
-> normal mathematics curriculum. At that time the LOGO system had no graphics. The stu-
-> dents wrote programs that could translate English to "Pig Latin," programs that could play
+> normal mathematics curriculum. At that time the LOGO system had no graphics. The 
+> students wrote programs that could translate English to "Pig Latin," programs that could play
 > games of strategy, and programs to generate concrete poetry. This was the first confirmation
 > that LOGO was a learnable language for computer "novices." However, I wanted to see the
 > demonstration extended to fifth graders, third graders, and ultimately to preschool children.
@@ -181,8 +181,8 @@ environments targeting children. See his third note from Mindstorm's introductio
 > Turtles has proven to be an engaging activity for retarded children, for autistic children, and
 > for children with a variety of "learning disorders." See for example, Paul Goldenberg, Special 
 > Technology for Special Children (Baltimore: University Park Press, 1979). Turtles have
-> been incorporated into the SMALLTALK computer system at the Xerox Palo Alto Re-
-> search Center. See Alan Kay and Adele Goldberg, "Personal Dynamic Media" (Palo Alto,
+> been incorporated into the SMALLTALK computer system at the Xerox Palo Alto 
+> Research Center. See Alan Kay and Adele Goldberg, "Personal Dynamic Media" (Palo Alto,
 > Calif.: Xerox, Palo Alto Research Center, 1976).
 
 However, Papert's pedagogical success with Turtle Graphics gradually eclipsed the broader 

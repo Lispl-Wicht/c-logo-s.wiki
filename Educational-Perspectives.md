@@ -981,7 +981,15 @@ Following Holzkamp's characterisation of how people sustain their existence thro
 > the bourgoisie suspended within the concept of *activity*", and "the concept of stimulus conditions is suspended within  
 > the concept of *object meanings*.[11] (p. 62) 
 
-
+Another unambiguous distinctive feature of Feuser's concept being a member of educational theories informed by cultural-historical 
+approaches is the utilisation of the ZPD, which Feuser explicitly adopts from Vygotsky (p. 64). The way it is introduced 
+by Sasse and Schulzeck, however, suggests a notion distinct from the co-constructive space interpreted in the sense of Radford, or
+Engeström, and Gutiérrez et. al.: "Zone der nächsten Entwicklung" as translation of зона ближайшего развития seems to be closer to
+"zone of the **next** development" rather than to "zone of the *nearest* or *closest* development." This is indicated by mentioning the 
+"*zone* of actual development" as complementary term into which the learned tasks "disappear" from the "zone of the next development"
+(p. 65). Here—as the most probable interpretation—appears that the concept of the ZPD, functioning as co-constructive bridge between 
+the *level* of actual development and the *level* of potential development, may be blended by the authors with the concept of the 
+latter level, and located within the individual learner's mind.
 
 ### Logo Microworlds as shared objects of inquiry
 

@@ -646,7 +646,7 @@ They share the developmental, non-reductionist, non-dualistic, procedural perspe
 crucial for cognitive development and "focus ... the *qualitative* changes over quantitative ones" (p. 282).
 Both approaches are considered dialectic in their common emphasis on qualitative developmental changes,
 thus Piagets concept of assimilation/accomodation is seen as closely aligned with Vygotsky's successive 
-"internalizations/externalizations" (p. 283). Also the priorly assumed difference of a 
+"internalizations/externalizations" (p. 283). Also the priorly assumed difference of an 
 "individualistic-collectivist" opposition of Piaget and Vygotsky could be refuted by Piaget's explicit emphasis on
 "inter-individual relations" in development (p. 282).
 

@@ -24,7 +24,7 @@ insights into the development process and its objectives of
 
 As one conceptual instrument, language and representation on the road to this theory 
 and practice,  **cLogos** is a faithful, living implementation 
-of **[Berkeley Logo**](https://github.com/jrincayc/ucblogo-code) 
+of **[Berkeley Logo](https://github.com/jrincayc/ucblogo-code)** 
 designed to  preserve Logo’s pedagogical depth while extending its expressive power for
 contemporary learners and systems. 
 

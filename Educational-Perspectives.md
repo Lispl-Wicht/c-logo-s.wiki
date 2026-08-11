@@ -696,8 +696,8 @@ Papert had in mind:
 
 Still, within a Vygotskyan framework, Papert's assumption may have the consequence concluded
 by Mevarech and Kremarski.  Yet it is also possible, that their interpretation of the ZPD differs slightly from
-the interpretation suggested by Radford, which focuses *the relation* between the child and the computer, as well
-as between child, adult or more competent peer, and other peers, rather than understanding the expert as the ZPD's 
+the interpretation suggested by Radford, which focuses *the co-constructive relation* between the child and the computer, 
+as well as between child, adult or more competent peer, and other peers, rather than understanding the expert as the ZPD's 
 constructor.  Furthermore, within this interpretation, the computer remains part of the socio-cultural environment 
 as *tool*, not as participant.  From this perspective, the computer may transform the conditions under which the 
 ZPD emerges without itself becoming one of the interacting subjects constituting it. Papert's vision is not necessarily 

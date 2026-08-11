@@ -1028,4 +1028,4 @@ the placement differs from the clearer mediation relation represented in Vygotsk
 [5] "Lifeworld" is used here as a useful, intuitively intelligible general term, although it does not belong directly to the CHAT framework. The term has its philosophical origin in [Husserl's](https://www.britannica.com/biography/Edmund-Husserl) phenomenology, particularly his later critique of the objectivist abstraction of the sciences from the pre-scientific world of lived experience. In sociology, [Schütz](https://www.britannica.com/biography/Alfred-Schutz) appropriated phenomenological concepts in *The Phenomenology of the Social World*, 
 thereby contributing to the development of sociological approaches concerned with the constitution of everyday social reality and influencing later constructivist and communication-theoretical traditions.
 
-[6] Page references refer to the second edition published in 2023, although the link already refers to the third edition to be published in 2026.
+[6] Page references refer to the second edition published in 2023; the link, however, points to the third edition, scheduled for publication in 2026.

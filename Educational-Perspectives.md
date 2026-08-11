@@ -2,7 +2,7 @@
 
 > cLogos intentionally distinguishes between the implementation of Logo and educational theories that help interpret its use.
 
-# Main Sections — *elaborated so far*
+**Main Sections — *elaborated so far***
 
 - [Introduction](#introduction)
 - [Papert's Constructionism](#paperts-constructionism)
@@ -93,7 +93,7 @@ distinguish this *educational theory* from other meanings associated with the te
 
 *The following is an assemblage of subjects so far—to be gradually elaborated and perhaps rearranged later.*
 
-[back to top](Educational-Perspectives)
+[[Back to top](Educational-Perspectives)]
 
 # Cognitive Constructivism (Piaget)
 
@@ -256,6 +256,8 @@ These traditions developed largely independently of Papert's work and are rarely
 Whether or not these traditions directly influenced one another, they offer complementary perspectives on Logo as implemented in cLogos, connecting its central object of inquiry with broader traditions in mathematics and science education.
 
 *This section remains open to parallel approaches from different educational traditions.*
+
+[[Back to top](Educational-Perspectives)]
 
 # Experiential learning (Dewey)
 
@@ -467,6 +469,8 @@ living ([p. 100](https://archive.org/details/democracyeducati0000john/page/100/m
 natural bridge towards cultural-historical theories, which investigates learning not merely as an individual 
 cognitive process but as a socially mediated activity.  The following section therefore examines how this social 
 dimension became the central object of inquiry within the cultural-historical tradition.
+
+[[Back to top](Educational-Perspectives)]
 
 # Cultural-historical (Activity) Theories (Vygotsky/Luria/Leontiev/Engeström)
 
@@ -969,9 +973,15 @@ Both critical and materialist special education and Critical Psychology were the
 
 ### Logo Microworlds as shared objects of inquiry
 
+[[Back to top](Educational-Perspectives)]
+
 # Basic forms of teaching (Aebli)
 
+[[Back to top](Educational-Perspectives)]
+
 # Heuristic inquiry (Pólya)
+
+[[Back to top](Educational-Perspectives)]
 
 # Representation, mediation, and meaning
 
@@ -989,19 +999,35 @@ Both critical and materialist special education and Critical Psychology were the
 
 ## Semiotic activity in social practice (Radford)
 
+[[Back to top](Educational-Perspectives)]
+
 # Cognitive Load Theory (Sweller/Chandler)
+
+[[Back to top](Educational-Perspectives)]
 
 # "Help me to help myself" (Montessori)
 
+[[Back to top](Educational-Perspectives)]
+
 # Approaches to *Formation* ("Bildung") (Fröbel/Klafki)
+
+[[Back to top](Educational-Perspectives)]
 
 # Dialogue, agency, and critical literacy (Freire)
 
+[[Back to top](Educational-Perspectives)]
+
 # Creating socially meaningful artefacts supported by teachers (Freinet)
+
+[[Back to top](Educational-Perspectives)]
 
 # Education for Self-Reliance (Nyerere)
 
+[[Back to top](Educational-Perspectives)]
+
 # Education in a language that is not one's own (Ngũgĩ wa Thiong'o)
+
+[[Back to top](Educational-Perspectives)]
 
 # Annotations
 [1] Dewey introduced "Education as Conservative and Progressive" through 
@@ -1039,3 +1065,5 @@ the placement differs from the clearer mediation relation represented in Vygotsk
 thereby contributing to the development of sociological approaches concerned with the constitution of everyday social reality and influencing later constructivist and communication-theoretical traditions.
 
 [6] Page references refer to the second edition published in 2023; the link, however, points to the third edition, scheduled for publication in 2026.
+
+[[Back to top](Educational-Perspectives)]

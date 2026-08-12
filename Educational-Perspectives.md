@@ -1001,7 +1001,7 @@ The term *mathetics*, however, is rather old. It is introduced as *mathetica*, t
 a collection of [Comenius's](https://www.britannica.com/biography/John-Amos-Comenius) notes on teaching, that was published 
 posthumously ([Comenius 1680](https://books.google.de/books?id=XwP2uhkAvHsC&pg=PA1&hl=de&source=gbs_toc_r&cad=2#v=onepage&q&f=false), p. 1).
 The term's introduction precedes the *art of teaching* (*ars docendi*), *didactica* (p. 39). The ordering is suggestive: the art of learning precedes the art of teaching. It therefore resonates strikingly with Papert's expectation that educators become anthropologists and with Dewey's conception of educators as [students of the conditions of learning](#experiential-learning-dewey) within and surrounding learners.
-Yet the distinction between the art of learning and the art of teaching is not absent from the *Great Didactic* (*Diactica Magna*). 
+Yet the distinction between the art of learning and the art of teaching is not absent from the *Great Didactic* (*Didactica Magna*). 
 Its didactic principles already repeatedly attend to the conditions under which learners can learn 
 effectively ([Comenius 1907](https://archive.org/details/cu31924031053709/page/110/mode/2up), pp. 111ff.).  
 

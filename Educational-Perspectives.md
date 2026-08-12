@@ -991,17 +991,20 @@ This possible terminological or conceptual conflation does not, however, impede 
 
 In 1962, Gilbert introduced the term "*mathetics*" as a novel English word for a technology of "the systematic application of reinforcement 
 theory to the analysis and reconstruction of those complex behavior repertories usually known as 'subject-matter mastery,' 'knowledge,' and 'skill.'" 
-([Gilbert 1962](https://dn721603.ca.archive.org/0/items/gilbert-t.-1962a.-journal-of-mathetics-vol-1-no-1/gilbert-t.-1962a.-journal-of-mathetics-vol-1-no-1_text.pdf), p. 8). The word was derived from ancient Greek μαθεῖν (*mathein*) for *to learn* (p. 7). In turn, the noun
-μάθημα (*mathema*), *that what is learned*, forms *mathematics* with τέχνη (*téchnē*), the *art of knowledge*.
+([Gilbert 1962](https://dn721603.ca.archive.org/0/items/gilbert-t.-1962a.-journal-of-mathetics-vol-1-no-1/gilbert-t.-1962a.-journal-of-mathetics-vol-1-no-1_text.pdf), p. 8). The word was derived from ancient Greek μαθεῖν (*mathein*) for *to learn* (p. 7). In turn, the nouns μάθημα (mathema), something learned, and τέχνη (téchnē)—art, craft, or skill—are associated with the formation of the term mathematics, the art of knowledge.
 
 Papert later seized this proposal in Mindstorms, where he defined mathetics as "the set of principles that govern learning" (p. 52), and identified "a fundamental mathetic principle: Make sense of what you want to learn"—the principle that guided the introduction 
 of [Turtle Geometry](https://doi.org/10.7551/mitpress/6933.001.0001) in Logo teaching (p. 63). Papert understood mathetic principles as 
 "ideas that illuminate and facilitate the process of learning" (p. 102). Another mathetic principle applied in doing Turtle Geometry is "[make] components to favor modularity" (p. 60). More general principles are "relate what is new and to be learned to something you already know"—again a formulation of what Minsky called "Papert's principle"—and "take what is new and make it your own: Make something new with it, play with it, build with it" (p. 129).
 
-The term *mathetics*, however, is rather old. It is introduced as *mathetica*, the *art of learning* (*ars discendi*) 
-([Comenius](https://www.britannica.com/biography/John-Amos-Comenius) 
-[1680](https://books.google.de/books?id=XwP2uhkAvHsC&pg=PA1&hl=de&source=gbs_toc_r&cad=2#v=onepage&q&f=false), p. 1).
-Its introduction precedes the *art of teaching* (*ars docendi*), *didactica* (p. 39).
+The term *mathetics*, however, is rather old. It is introduced as *mathetica*, the *art of learning* (*ars discendi*) in 
+a collection of [Comenius's](https://www.britannica.com/biography/John-Amos-Comenius) notes on teaching, that was published 
+posthumously  
+([Comenius 1680](https://books.google.de/books?id=XwP2uhkAvHsC&pg=PA1&hl=de&source=gbs_toc_r&cad=2#v=onepage&q&f=false), p. 1).
+The terms introduction precedes the *art of teaching* (*ars docendi*), *didactica* (p. 39). The ordering is suggestive: the art of learning precedes the art of teaching. It therefore resonates strikingly with Papert's expectation that educators become anthropologists and with Dewey's conception of educators as [students of the conditions of learning](#experiential-learning-dewey) within and surrounding learners.
+Yet the distinction between the art of learning and the art of teaching is not absent from the *Great Didactic* (*Diactica Magna*). 
+Its didactic principles already repeatedly attend to the conditions under which learners can learn effectively 
+([Comenius 1907](https://archive.org/details/cu31924031053709/page/110/mode/2up)).  
 
 ## Basic forms of teaching (Aebli)
 

@@ -992,7 +992,7 @@ This possible terminological or conceptual conflation does not, however, impede 
 In 1962, Gilbert introduced the term "*mathetics*" as a novel English word for a technology of "the systematic application of 
 [reinforcement theory](https://doi.org/10.1037/h0100529) to the analysis and reconstruction of those complex behavior repertories 
 usually known as 'subject-matter mastery,' 'knowledge,' and 'skill.'" 
-([Gilbert 1962](https://dn721603.ca.archive.org/0/items/gilbert-t.-1962a.-journal-of-mathetics-vol-1-no-1/gilbert-t.-1962a.-journal-of-mathetics-vol-1-no-1_text.pdf), p. 8). The word was derived from ancient Greek μαθεῖν (*mathein*) for *to learn* (p. 7). In turn, the nouns μάθημα (mathema), *something learned*, and τέχνη (téchnē)—*art, craft, or skill*—are associated with the formation of the term *mathematics*, the *art of knowledge*.
+([Gilbert 1962](https://dn721603.ca.archive.org/0/items/gilbert-t.-1962a.-journal-of-mathetics-vol-1-no-1/gilbert-t.-1962a.-journal-of-mathetics-vol-1-no-1_text.pdf), p. 8). The word was derived from ancient Greek μαθεῖν (*mathein*) for *to learn* (p. 7). In turn, the nouns μάθημα (*mathema*), *something learned*, and τέχνη (*téchnē*)—*art, craft, or skill*—are associated with the formation of the term *mathematics*, the *art of knowledge*.
 
 Papert later seized this proposal in Mindstorms, where he defined mathetics as "the set of principles that govern learning" (p. 52), and identified "a fundamental mathetic principle: Make sense of what you want to learn"—the principle that guided the introduction 
 of [Turtle Geometry](https://doi.org/10.7551/mitpress/6933.001.0001) in Logo teaching (p. 63). Papert understood mathetic principles as 

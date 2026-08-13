@@ -1120,9 +1120,9 @@ Mensch-Welt-Zusammenhang' [ersetzte Holzkamp] unter anderem folgende Begriffe: '
 
 [12] This resembles Hegel's notion phrased in his quote: *By thinking a physical object, I transform it into a thought and thereby remove its 
 sensual quality; I make it something essentially and immediately my own: for only in thought am I with myself; only comprehension pierces 
-through the object, which no longer opposes me, and from which I have taken the particularity that it held against me.* ("Indem ich einen 
-Gegenstand denke, mache ich ihn zum Gedanken und nehme ihm das Sinnliche; ich mache ihn zu etwas, das wesentlich und unmittelbar das Meinige 
-ist: denn erst im Denken bin ich bei mir, erst das Begreifen ist das Durchbohren des Gegenstandes, der nicht mehr mir gegenübersteht und dem 
-ich das Eigene genommen habe, das er für sich gegen mich hatte." [Hegel 1986](https://www.suhrkamp.de/buch/georg-wilhelm-friedrich-hegel-werke-in-20-baenden-mit-registerband-t-9783518282076), p. 47)
+through the object, which no longer opposes me, and from which I have taken the particularity that it held against me for itself.* 
+("Indem ich einen Gegenstand denke, mache ich ihn zum Gedanken und nehme ihm das Sinnliche; ich mache ihn zu etwas, das wesentlich und 
+unmittelbar das Meinige ist: denn erst im Denken bin ich bei mir, erst das Begreifen ist das Durchbohren des Gegenstandes, der nicht mehr mir 
+gegenübersteht und dem ich das Eigene genommen habe, das er für sich gegen mich hatte." [Hegel 1986](https://www.suhrkamp.de/buch/georg-wilhelm-friedrich-hegel-werke-in-20-baenden-mit-registerband-t-9783518282076), p. 47)
 
 [[Back to top](Educational-Perspectives)]

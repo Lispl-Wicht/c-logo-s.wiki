@@ -994,8 +994,8 @@ theory of Holzkamp and his colleagues which, in turn, builds on Leontiev. It rel
 The second-generation CHAT model, as visualised in Engeström's activity-system triangle, may also serve as an analytical tool for examining this conception of Holzkamp and Feuser, grounded in Leontiev and Vygotsky. The shared object might therefore be regarded in the light of CHAT's conception of the object as mediated through artefacts within an activity system, whose other relations connect subject and community and whose structural conditions shape the activity. The shared object of learning in this conception could therefore be understood in terms of Papert's *object-to-think-with* (Papert 1980, pp. 11, 23, 182): a mediating artefact through which the shared activity of unlocking meaning becomes possible, while the object itself is constructed differently through that activity by the community of learners and by each individual subject. The developers of the differentiation matrix call this shared object the *learning object to be jointly defined* (*Gemeinsam zu definiertender Lerngegenstand*), or *shared learning object* (*Gemeinsamer Lerngegenstand*; 
 Sasse/Schulzeck 2023b, pp. 69, 71; Kracke 2023, p. 47).  The characterisation of these interdependent processes within the activity system, however, suggests *shared object of inquiry* as a useful complementary term: while shared learning object foregrounds what may potentially be learned, shared object of inquiry foregrounds the collective activity through which its meaning is jointly opened up.
 
-This shared object of inquiry is conceptualised as a relation of the shared object's *cognitive complexity* and its 
-*thematic complexity*, which form the *differentiation matrix* together
+This shared object of inquiry is conceptualised along two dimensions, its *cognitive complexity* and its 
+*thematic complexity*, whose combination forms the *differentiation matrix* 
 ([Sasse 2023. In: Sasse/Schulzeck (ed.)](https://doi.org/10.36198/9783838567112), pp. 21-22).
 
 ![Sasse, Basic Structure of the Differentiation Matrix](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/diffmatrix_basic_structure.png)
@@ -1006,8 +1006,9 @@ that maps Piaget/Bruner informed cognitive levels of mathematical thinking onto 
 
 ![Kutzer, Learning Structure Grid](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Kutzer_Lernstrukturgitter.png)
 
-The differentiation matrix, in turn, serves as a means of organising the didactical decisions for preparing the differentiation of the shared object of inquiry—represented by the learning opportunities (p. 21), offered in a learning unit spanning several weeks, and arranged within the matrix according to the heuristic assessment of the educators participating in the planning for a specific group of learners. This is a process, where the Vygotsky/Leontiev informed discussion of the shared object's thematic complexity combines with a Piaget, and Aebly informed perspective on the shared object's cognitive complexity (Kracke 2023, p. 47-53), within Vygotsky's basic triangle—the tip of the CHAT diagram.
+The differentiation matrix, in turn, serves as a means of organising the didactical decisions for preparing the differentiation of the shared object of inquiry—represented by the learning opportunities (p. 21), offered in a learning unit spanning several weeks, and arranged within the matrix according to the heuristic assessment of the educators participating during the planning for a specific group of learners. Here, a Vygotsky/Leontiev-informed perspective on the shared object's thematic complexity is combined with a Piaget- and Aebli-informed perspective on its cognitive complexity (Kracke 2023, p. 47-53), within Vygotsky's basic triangle—the tip of the CHAT diagram.
 
+|                                            |              |              |              |              |              |
 |--------------------------------------------|--------------|--------------|--------------|--------------|--------------|
 | abstract level (meta-cognition)            |              |              |              |              |              |
 | symbolic level / representation            |              |              |              |              |              |
@@ -1015,6 +1016,11 @@ The differentiation matrix, in turn, serves as a means of organising the didacti
 | partly imagined action                     |              |              |              |              |              |
 | ostensive-practical action                 |              |              |              |              |              |
 |                                            | complexity 1 | complexity 2 | complexity 3 | complexity 4 | complexity 5 |
+
+This matrix serves both as planning tool, and as presentation of the learning environment whose fields contain the short descriptions of the respective learning tasks that enable distinct ways of dealing with the shared object of inquiry on different cognitive levels and from thematic perspectives of different complexity. This presentation guides the use of the learning material associated with the tasks. The differentiation matrix's third function is that of documenting the learning process. The pupils participate by choosing their own trajectory through the learning environment, documented on their individual copy of the matrix, and with intersections in mandatory fields (= tasks).
+([Held 2023. In: Sasse/Schulzeck (ed.)](https://doi.org/10.36198/9783838567112), p. 106).  
+
+Conceptually, the differentiation matrix can therefore be understood as the cross-product of two perspectives on the shared object of inquiry: a Vygotskyan/Piagetian- and Aebli-informed perspective on the cognitive complexity of individual learners' engagement with it, and a Vygotskyan/Leontiev-informed perspective on its thematic complexity within the activity system and its community.
 
 ### Logo Microworlds as shared objects of inquiry
 

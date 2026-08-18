@@ -1001,11 +1001,20 @@ This shared object of inquiry is conceptualised as a relation of the shared obje
 ![Sasse, Basic Structure of the Differentiation Matrix](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/diffmatrix_basic_structure.png)
 
 This relation serves as a generalisation of Kutzer's *learning structure grid* (Lernstrukturgitter) from inclusive mathematics education, 
-that maps Piaget/Bruner informed cognitive levels of mathematical thinking onto the complexity of mathematical structures 
+that maps Piaget/Bruner informed cognitive levels of mathematical thinking onto the complexity of mathematical structures to be applied for learners in primary education from first to sixth grade 
 (pp. 20-21; diagram taken from [University of Innsbruck](https://www.uibk.ac.at/de/projects/lehr-lern-labor/konzept/planen-mit-lernstrukturgittern/)).
 
 ![Kutzer, Learning Structure Grid](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Kutzer_Lernstrukturgitter.png)
 
+The differentiation matrix, in turn, serves as a means of organising the didactical decisions for preparing the differentiation of the shared object of inquiry—represented by the learning opportunities (p. 21), offered in a learning unit spanning several weeks, and arranged within the matrix according to the heuristic assessment of the educators participating in the planning for a specific group of learners. This is a process, where the Vygotsky/Leontiev informed discussion of the shared object's thematic complexity combines with a Piaget, and Aebly informed perspective on the shared object's cognitive complexity (Kracke 2023, p. 47-53), within Vygotsky's basic triangle—the tip of the CHAT diagram.
+
+|--------------------------------------------|--------------|--------------|--------------|--------------|--------------|
+| abstract level (meta-cognition)            |              |              |              |              |              |
+| symbolic level / representation            |              |              |              |              |              |
+| completely imagined action                 |              |              |              |              |              |
+| partly imagined action                     |              |              |              |              |              |
+| ostensive-practical action                 |              |              |              |              |              |
+|                                            | complexity 1 | complexity 2 | complexity 3 | complexity 4 | complexity 5 |
 
 ### Logo Microworlds as shared objects of inquiry
 

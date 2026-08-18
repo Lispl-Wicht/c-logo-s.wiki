@@ -1034,6 +1034,7 @@ applications beyond the exploration of idealised physics—for instance, in a pr
 Papert's conception of the microworld therefore provides a particularly promising point of contact with the shared object of inquiry. A microworld does not merely mediate an encounter with an externally defined subject matter; its assumptions and constraints constitute a domain within which learners can jointly investigate, modify, and construct meanings. Once such a microworld is itself made explicit and shareable, the artefact through which learning is mediated can simultaneously become an object of collective inquiry. 
 
 cLogos will utilise this idea also as a technical specification, where it will become both a means of making explorations explicit as a microworld of certain assumptions and constraints, and a means of distribution for joint development. Such declaration and use of microworlds as learning environments, and within such environments may then also be integrated in the elaboration of differention matrices, where tasks build on microworlds, or lead to the discovery and exploration of emerging microworlds as product of reflections during the learning process.
+Or a microworld constitutes the shared object of inquiry itself, that suggests diverse activities across disciplines, within various Logo environments, and also in analog settings.
 
 [[Back to top](Educational-Perspectives)]
 

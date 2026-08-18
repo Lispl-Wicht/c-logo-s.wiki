@@ -994,6 +994,16 @@ theory of Holzkamp and his colleagues which, in turn, builds on Leontiev. It rel
 The second-generation CHAT model, as visualised in Engeström's activity-system triangle, may also serve as an analytical tool for examining this conception of Holzkamp and Feuser, grounded in Leontiev and Vygotsky. The shared object might therefore be regarded in the light of CHAT's conception of the object as mediated through artefacts within an activity system, whose other relations connect subject and community and whose structural conditions shape the activity. The shared object of learning in this conception could therefore be understood in terms of Papert's *object-to-think-with* (Papert 1980, pp. 11, 23, 182): a mediating artefact through which the shared activity of unlocking meaning becomes possible, while the object itself is constructed differently through that activity by the community of learners and by each individual subject. The developers of the differentiation matrix call this shared object the *learning object to be jointly defined* (*Gemeinsam zu definiertender Lerngegenstand*), or *shared learning object* (*Gemeinsamer Lerngegenstand*; 
 Sasse/Schulzeck 2023b, pp. 69, 71; Kracke 2023, p. 47).  The characterisation of these interdependent processes within the activity system, however, suggests *shared object of inquiry* as a useful complementary term: while shared learning object foregrounds what may potentially be learned, shared object of inquiry foregrounds the collective activity through which its meaning is jointly opened up.
 
+This shared object of inquiry is conceptualised as a relation of the shared object's *cognitive complexity* and its 
+*thematic complexity*, which form the *differentiation matrix* together
+([Sasse 2023. In: Sasse/Schulzeck (ed.)](https://doi.org/10.36198/9783838567112), pp. 21-22).
+
+![Sasse, Basic Structure of the Differentiation Matrix](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/diffmatrix_basic_structure.png)
+
+This relation serves as a generalisation of Kutzer's *learning structure grid* (Lernstrukturgitter) from inclusive mathetmatics education, 
+that maps Piaget/Bruner informed cognitive levels of mathematical thinking onto the complexity of mathematical structures (pp. 20-21).
+
+![Kutzer, Learning Structure Grud](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Kutzer_Lernstrukturgitter.png)
 
 
 ### Logo Microworlds as shared objects of inquiry

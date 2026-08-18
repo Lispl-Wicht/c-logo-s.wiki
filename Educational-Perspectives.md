@@ -1024,6 +1024,8 @@ Conceptually, the differentiation matrix can therefore be understood as the cros
 
 ### Logo Microworlds as shared objects of inquiry
 
+Papert introduced the term *microworld* in *Mindstorms* for self-contained models or environments in a Logo setting, such as the Turtle environment, that constitute "self-contained worlds, in which certain questions are relevant and others are not ... 'microworlds', each with its own assumptions and constraints" (Papert 1980, p. 117). Papert saw the potential of exploring these constrained worlds through self-directed, systematic inquiry, thereby connecting learners' lifeworlds with "their personal life to the formal domain of scientific theory construction" (ibid.).
+
 [[Back to top](Educational-Perspectives)]
 
 # General didactics

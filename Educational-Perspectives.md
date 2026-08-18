@@ -1138,7 +1138,7 @@ thereby contributing to the development of sociological approaches concerned wit
 
 [7] The term in use at the time was literally “education for the disabled” (*Behindertenpädagogik*). However, the work of Jantzen and Feuser was directed towards developing a theoretical foundation for what is today understood as inclusive education.
 
-[8] Page references refer to the second edition published in 2023; the [third edition](https://doi.org/10.36198/9783838567112) is scheduled for publication in 2026.
+[8] Page references refer to the second edition published in 2023; the [third edition](https://www.utb.de/doi/book/10.36198/9783838567112) is scheduled for publication in 2026.
 
 [9] Originally "Integration", the synonym of *inclusion* in Germany at that time.
 

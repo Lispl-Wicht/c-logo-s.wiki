@@ -1115,7 +1115,7 @@ orientations by characterising conservative education as "accommodating the futu
 whereas progressive education uses "the past as a resource in a developing future"
 (Dewey 1922, [pp. 92-93](https://archive.org/details/democracyeducati0000john/page/92/mode/2up)). 
 
-[2] The terminology of Western thought is nevertheless also used by Papert, who refers to "the history of 
+[2] The terminology of *Western thought* is nevertheless also used by Papert, who refers to "the history of 
 Western thought" (Papert 1980, p. 119), as well as by Holma et al., who speak of "current Western ways of 
 thinking" and "modern Western thinking" 
 ([Holma et. al. 2023](https://doi.org/10.1007/s11618-025-01294-3), p. 269). Such usage reflects a persistent 

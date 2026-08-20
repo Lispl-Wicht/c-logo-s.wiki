@@ -1000,8 +1000,7 @@ This shared object of inquiry is conceptualised along two dimensions, its *cogni
 
 ![Sasse, Basic Structure of the Differentiation Matrix](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/diffmatrix_basic_structure.png)
 
-This relation serves as a generalisation of Kutzer's *learning structure grid* (Lernstrukturgitter) from inclusive mathematics education, 
-that maps Piaget/Bruner informed cognitive levels of mathematical thinking onto the complexity of mathematical structures to be applied for learners in primary education from first to sixth grade 
+This relation serves as a generalisation of Kutzer's *learning structure grid* (*Lernstrukturgitter*) from inclusive mathematics education (1979), that maps Piaget/Bruner informed cognitive levels of mathematical thinking onto the complexity of mathematical structures to be applied for learners in primary education from first to sixth grade 
 (pp. 20-21; diagram taken from [University of Innsbruck](https://www.uibk.ac.at/de/projects/lehr-lern-labor/konzept/planen-mit-lernstrukturgittern/)).
 
 ![Kutzer, Learning Structure Grid](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Kutzer_Lernstrukturgitter.png)

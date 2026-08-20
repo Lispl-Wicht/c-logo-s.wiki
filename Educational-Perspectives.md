@@ -1107,77 +1107,91 @@ effectively ([Comenius 1907](https://archive.org/details/cu31924031053709/page/1
 
 # Annotations
 [1] Dewey introduced "Education as Conservative and Progressive" through 
-his [sixth chapter](https://archive.org/details/democracyeducati0000john/page/80/mode/2up) 
-of "Democracy *and* Education." The conservative model of education discussed by Dewey is 
-largely directed at the [Herbartian](https://www.britannica.com/topic/Herbartianism) tradition that 
-had become influential by the late nineteenth century, which he opposed. Dewey contrasts these 
-orientations by characterising conservative education as "accommodating the future to the past," 
-whereas progressive education uses "the past as a resource in a developing future"
-(Dewey 1922, [pp. 92-93](https://archive.org/details/democracyeducati0000john/page/92/mode/2up)). 
+    his [sixth chapter](https://archive.org/details/democracyeducati0000john/page/80/mode/2up) 
+    of "Democracy *and* Education." The conservative model of education discussed by Dewey is 
+    largely directed at the [Herbartian](https://www.britannica.com/topic/Herbartianism) tradition that 
+    had become influential by the late nineteenth century, which he opposed. Dewey contrasts these 
+    orientations by characterising conservative education as "accommodating the future to the past," 
+    whereas progressive education uses "the past as a resource in a developing future"
+    (Dewey 1922, [pp. 92-93](https://archive.org/details/democracyeducati0000john/page/92/mode/2up)). 
 
 [2] The terminology of *Western thought* is nevertheless also used by Papert, who refers to "the history of 
-Western thought" (Papert 1980, p. 119), as well as by Holma et al., who speak of "current Western ways of 
-thinking" and "modern Western thinking" 
-([Holma et. al. 2023](https://doi.org/10.1007/s11618-025-01294-3), p. 269). Such usage reflects a persistent 
-geographical and ideological dichotomy whose modern political form was strongly shaped by the 
-[Cold War](https://www.britannica.com/event/Cold-War) division between the capitalist "West" and the communist 
-"East" after 1945, a distinction that acquires its apparent absoluteness only when the globe is represented as a 
-two-dimensional map centred on a particular standpoint. This opposition itself has deeper historical antecedents 
-in the shifting distinction between "Occident" and "Orient", although these categories have never denoted stable 
-or homogeneous cultural entities. The subsequent globalisation of intellectual, economic, and political exchange 
-has made *Western thought* increasingly difficult to sustain as a coherent category. Yet the categorisation was 
-already problematic during the Cold War: communist societies remained deeply entangled with scientific and 
-philosophical traditions that had developed in Europe since the seventeenth century, while those traditions 
-themselves crossed political and cultural boundaries.
+    Western thought" (Papert 1980, p. 119), as well as by Holma et al., who speak of "current Western ways of 
+    thinking" and "modern Western thinking" 
+    ([Holma et. al. 2023](https://doi.org/10.1007/s11618-025-01294-3), p. 269). Such usage reflects a persistent 
+    geographical and ideological dichotomy whose modern political form was strongly shaped by the 
+    [Cold War](https://www.britannica.com/event/Cold-War) division between the capitalist "West" and the communist 
+    "East" after 1945, a distinction that acquires its apparent absoluteness only when the globe is represented as a 
+    two-dimensional map centred on a particular standpoint. This opposition itself has deeper historical antecedents 
+    in the shifting distinction between "Occident" and "Orient", although these categories have never denoted stable 
+    or homogeneous cultural entities. The subsequent globalisation of intellectual, economic, and political exchange 
+    has made *Western thought* increasingly difficult to sustain as a coherent category. Yet the categorisation was 
+    already problematic during the Cold War: communist societies remained deeply entangled with scientific and 
+    philosophical traditions that had developed in Europe since the seventeenth century, while those traditions 
+    themselves crossed political and cultural boundaries.
 
 [3] Лео́нтьев is the Cyrillic form of the researcher's name, often transliterated as *Leont'ev* in 
-literature on cultural-historical activity theory. The apostrophe represents the Cyrillic soft sign ь 
-and serves the purposes of transliteration, particularly *bibliographic identification*. In some 
-sans-serif fonts, it may visually suggest an "i", while in some serif typefaces it may instead 
-resemble a "j", suggesting a y-like sound to readers familiar with languages using that value for 
-*j*. *Leontiev*, however, is preferred here as one possible approximation of the Russian *pronunciation* 
-that remains independent of the typeface.
+    literature on cultural-historical activity theory. The apostrophe represents the Cyrillic soft sign ь 
+    and serves the purposes of transliteration, particularly *bibliographic identification*. In some 
+    sans-serif fonts, it may visually suggest an "i", while in some serif typefaces it may instead 
+    resemble a "j", suggesting a y-like sound to readers familiar with languages using that value for 
+    *j*. *Leontiev*, however, is preferred here as one possible approximation of the Russian *pronunciation* 
+    that remains independent of the typeface.
 
 [4] A contemporary example (2026) of a predominantly CAI-oriented environment is 
-the [Anton app](https://anton.app/en_us/), which is widely used in primary schools in Berlin and other 
-German educational contexts.
+    the [Anton app](https://anton.app/en_us/), which is widely used in primary schools in Berlin and other 
+    German educational contexts.
 
 [5] Miettinen ([1999](https://doi.org/10.1080/10749039909524725), p. 175) uses "object-oriented" for
-German "gegenständliche" in 
-Marx's *[Theses on Feuerbach](https://www.marxists.org/deutsch/archiv/marx-engels/1845/thesen/thesfeue-or.htm)* 
-(1845), who in his first thesis states: "aber er [i.e. [Feuerbach](https://www.britannica.com/biography/Ludwig-Feuerbach)] 
-faßt die menschliche Tätigkeit selbst nicht als gegenständliche Tätigkeit" (= "but Feuerbach does not conceive the human 
-activity in itself as '*object-oriented*' activity"). Miettinen's translation is particularly relevant here because it connects 
-Marx's *gegenständliche Tätigkeit* to the later activity-theoretical notion of object-oriented activity. 
-The proposition forms part of Marx's critique of the philosophical tradition 
-of "[materialism](https://www.philosophos.org/metaphysics-materialism)" in his time, 
-which he characterises as "der anschauende Materialismus" ("contemplative materialism") in the ninth thesis. 
-This materialism is described in the first thesis as merely conceiving the object, the reality, the sensuality 
-as *objects of contemplation* ("nur unter der Form des *Objekts oder der Anschauung gefaßt*"). Marx opposes this 
-contemplative materialism with a conception of reality grounded in practical, social human activity, developed 
-more fully in his later *[historical-materialist](https://doi.org/10.1007/978-981-95-7401-8_1)* work.
+    German "gegenständliche" in 
+    Marx's *[Theses on Feuerbach](https://www.marxists.org/deutsch/archiv/marx-engels/1845/thesen/thesfeue-or.htm)* 
+    (1845), who in his first thesis states: "aber er [i.e. [Feuerbach](https://www.britannica.com/biography/Ludwig-Feuerbach)] 
+    faßt die menschliche Tätigkeit selbst nicht als gegenständliche Tätigkeit" (= "but Feuerbach does not conceive the human 
+    activity in itself as '*object-oriented*' activity"). Miettinen's translation is particularly relevant here because it connects 
+    Marx's *gegenständliche Tätigkeit* to the later activity-theoretical notion of object-oriented activity. 
+    The proposition forms part of Marx's critique of the philosophical tradition 
+    of "[materialism](https://www.philosophos.org/metaphysics-materialism)" in his time, 
+    which he characterises as "der anschauende Materialismus" ("contemplative materialism") in the ninth thesis. 
+    This materialism is described in the first thesis as merely conceiving the object, the reality, the sensuality 
+    as *objects of contemplation* ("nur unter der Form des *Objekts oder der Anschauung gefaßt*"). Marx opposes this 
+    contemplative materialism with a conception of reality grounded in practical, social human activity, developed 
+    more fully in his later *[historical-materialist](https://doi.org/10.1007/978-981-95-7401-8_1)* work.
 
 [6] The present analysis follows the spatial logic of the diagram as published by Engeström (1987), although 
-the placement differs from the clearer mediation relation represented in Vygotsky's original triangle.
+    the placement differs from the clearer mediation relation represented in Vygotsky's original triangle.
 
-[7] "Lifeworld" is used here as a useful, intuitively intelligible general term, although it does not belong directly to the CHAT framework. The term has its philosophical origin in [Husserl's](https://www.britannica.com/biography/Edmund-Husserl) phenomenology, particularly his later critique of the objectivist abstraction of the sciences from the pre-scientific world of lived experience. In sociology, [Schütz](https://www.britannica.com/biography/Alfred-Schutz) appropriated phenomenological concepts in *The Phenomenology of the Social World*, 
-thereby contributing to the development of sociological approaches concerned with the constitution of everyday social reality and influencing later constructivist and communication-theoretical traditions.
+[7] "Lifeworld" is used here as a useful, intuitively intelligible general term, although it does not belong directly to the CHAT framework.         
+    The term has its philosophical origin in [Husserl's](https://www.britannica.com/biography/Edmund-Husserl) phenomenology, particularly his 
+    later critique of the objectivist abstraction of the sciences from the pre-scientific world of lived experience. In sociology, [Schütz]
+    (https://www.britannica.com/biography/Alfred-Schutz) appropriated phenomenological concepts in *The Phenomenology of the Social World*, 
+    thereby contributing to the development of sociological approaches concerned with the constitution of everyday social reality and 
+    influencing later constructivist and communication-theoretical traditions.
 
-[8] The term in use at the time was literally “education for the disabled” (*Behindertenpädagogik*). However, the work of Jantzen and Feuser was directed towards developing a theoretical foundation for what is today understood as inclusive education.
+[8] The term in use at the time was literally “education for the disabled” (*Behindertenpädagogik*). However, the work of Jantzen and Feuser 
+    was directed towards developing a theoretical foundation for what is today understood as inclusive education.
 
 [9] Page references refer to the second edition published in 2023; the revised 
-[third edition](https://www.utb.de/doi/book/10.36198/9783838567112) is scheduled for publication in 2026.
+    [third edition](https://www.utb.de/doi/book/10.36198/9783838567112) is scheduled for publication in 2026.
 
 [10] Originally "Integration", the synonym of *inclusion* in Germany at that time.
 
 [11] Original quote: *Integration = die gemeinsame Tätigkeit (Spielen/Lernen/Arbeit) am gemeinsamen Gegenstand/Produkt in Kooperation 
-von behinderten und nicht-behinderten Menschen.*
+    von behinderten und nicht-behinderten Menschen.*
 
 [12] Original quotes: "... 'in Kritik an traditionell-psychologischer Begrifflichkeit' mit Blick auf den 'historisch gewordenenen 
-Mensch-Welt-Zusammenhang' [ersetzte Holzkamp] unter anderem folgende Begriffe: 'im Konzept der "Kooperation"' ist das 'bürgerliche Interaktionskonzept aufgehoben', "im Konzept der "Tätigkeit" das bürgerliche "Verhaltens"-Konzept, im Konzept der "Gegenstandsbedeutungen" das bürgerliche Konzept der "Reizgegebenheiten."'"
+    Mensch-Welt-Zusammenhang' [ersetzte Holzkamp] unter anderem folgende Begriffe: 'im Konzept der "Kooperation"' ist das 'bürgerliche 
+    Interaktionskonzept aufgehoben', "im Konzept der "Tätigkeit" das bürgerliche "Verhaltens"-Konzept, im Konzept der "Gegenstandsbedeutungen" 
+    das bürgerliche Konzept der "Reizgegebenheiten."'"
 
 [13] This resembles Hegel's notion phrased in his quote: *By thinking a physical object, I transform it into a thought and thereby remove its 
-sensual quality; I make it something essentially and immediately my own: for only in thought am I with myself; only comprehension—conceptual grasping—pierces through the object, which no longer opposes me, and from which I have taken the particularity that it held against me for itself.* ("Indem ich einen Gegenstand denke, mache ich ihn zum Gedanken und nehme ihm das Sinnliche; ich mache ihn zu etwas, das wesentlich und unmittelbar das Meinige ist: denn erst im Denken bin ich bei mir, erst das Begreifen ist das Durchbohren des Gegenstandes, der nicht mehr mir gegenübersteht und dem ich das Eigene genommen habe, das er für sich gegen mich hatte." [Hegel 1986](https://www.suhrkamp.de/buch/georg-wilhelm-friedrich-hegel-werke-in-20-baenden-mit-registerband-t-9783518282076), p. 47) — Here, *Begreifen* carries the double sense of intellectual comprehension and literal grasping (greifen), which is difficult to preserve in English. And although 
-*I am with myself in my thought* echoes Descartes, the dialectical movement does not reduce the relation to a split between subject and object, but relates the thinking subject to perceivable objects.
+    sensual quality; I make it something essentially and immediately my own: for only in thought am I with myself; only comprehension—
+    conceptual grasping—pierces through the object, which no longer opposes me, and from which I have taken the particularity that it held 
+    against me for itself.* ("Indem ich einen Gegenstand denke, mache ich ihn zum Gedanken und nehme ihm das Sinnliche; ich mache ihn zu
+    etwas, das wesentlich und unmittelbar das Meinige ist: denn erst im Denken bin ich bei mir, erst das Begreifen ist das Durchbohren des 
+    Gegenstandes, der nicht mehr mir gegenübersteht und dem ich das Eigene genommen habe, das er für sich gegen mich hatte." [Hegel 1986]
+    (https://www.suhrkamp.de/buch/georg-wilhelm-friedrich-hegel-werke-in-20-baenden-mit-registerband-t-9783518282076), p. 47) — Here, 
+    *Begreifen* carries the double sense of intellectual comprehension and literal grasping (greifen), which is difficult to preserve in 
+    English. And although *I am with myself in my thought* echoes Descartes, the dialectical movement does not reduce the relation to a split 
+    between subject and object, but relates the thinking subject to perceivable objects.
 
 [[Back to top](Educational-Perspectives)]

@@ -498,7 +498,7 @@ is sometimes termed as
 "Western ways of knowing" ([Gutiérrez et. al 2024, p. 759](https://doi.org/10.1007/s10857-024-09627-5)).
 
 However, this -Ism is not undisputed also in European—and European-derived thinking, and the "West" is a 
-brittle category on the terrestrial globe.  Considered in the light of the Cartesian coordinate 
+brittle category on the terrestrial globe.[[2](#Annotations)]  Considered in the light of the Cartesian coordinate 
 system—another instrument that was advertised by Descartes as a mathematician—this separation can already 
 be dissolved tangibly, with the body and the mind understood as its orthogonal axes: examining the body 
 alone takes place on one axis, investigating the mind occurs on the other. The holistic consideraration of
@@ -515,7 +515,7 @@ Within this current of developmental psychology, the social aspect of learning w
 on the interactional effects of learners instead of circling around the individual. In the following, Vygotsky's
 work is considered through informed sources, which contextualise his work, also in relation to Piaget. 
 Subsequently, [Engeström's](https://researchportal.helsinki.fi/en/persons/yrj%C3%B6-engestr%C3%B6m/) expansion 
-of [Leontiev's](https://study.sagepub.com/sites/default/files/Aleksei%20N.%20Leontiev.pdf)[[2](#Annotations)] Activity 
+of [Leontiev's](https://study.sagepub.com/sites/default/files/Aleksei%20N.%20Leontiev.pdf)[[3](#Annotations)] Activity 
 Theory—in itself "a departure from Vygotsky's own 
 ideas" ([Vasileva/Balyasnikova 2019, p. 5](https://doi.org/10.3389/fpsyg.2019.01515))—is addressed, 
 as well as the influence of the "cultural-historical approach" on German special education. The discussion 
@@ -708,7 +708,7 @@ design for comparing cooperative and individual Logo-based *computer-aided **lea
 environments with non-CAL control conditions within the ordinary context of schooling—90 minutes per week over the 
 course of an academic year.  Here, CAL denotes open learning environments that support exploration and problem solving, 
 in contrast to *computer-aided **instruction*** (CAI), where the computer primarily presents predefined tasks together with 
-evaluative feedback ([Clements/Nastasi 1985](https://doi.org/10.1300/J025v02n02_04), p. 17).[[3]](#Annotations)
+evaluative feedback ([Clements/Nastasi 1985](https://doi.org/10.1300/J025v02n02_04), p. 17).[[4](#Annotations)]
 
 Together with a parallel study designed to examine possible effects on participants' creativity and interpersonal 
 relationships in a problem-solving-oriented Logo learning environment, an instructive Logo programming class termed 
@@ -745,7 +745,7 @@ that of the *operation* (Burner/Svendsen 2025, p. 317). These analytic distincti
 Focusing "the object and motive", as Leontiev suggested (p. 317), clarifies that the term "object" does not primarily denote 
 the opposite of "subject" in this framework. Instead, the "*object* is the goal of the activity" (p. 318), which is the "response" in Vygotsky's "basic triangle" on which the subject cannot act directly (p. 316). In this sense, "object-oriented theory" (p. 314) 
 refers to the shared object toward which an activity is directed, rather than to the philosophical subject-object distinction 
-or the programming paradigm of object-oriented programming.[[4]](#Annotations) Engeström characterises this shift in the 
+or the programming paradigm of object-oriented programming.[[5](#Annotations)] Engeström characterises this shift in the 
 understanding of objects between Piagetian and cultural-historical perspectives as follows:
 > This meant that objects ceased to be just raw material for the formation of logical operations in the subject as they were 
 > for Piaget. Objects became cultural entities and the object-orientedness of action became the key to understanding human psyche.
@@ -796,7 +796,7 @@ system", hence applying Leontiev's framework (p. 134-135):
 
 ![Engeström's activity system](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Engestr%C3%B6ms_activity_system.png)
 
-The placement of "Mediating artifacts" in the expanded activity system diagram appears somewhat ambiguous, as artefacts function not as an independent element comparable to object, rules, or community, but as mediational means through which subjects orient themselves toward objects.[[5]](#Annotations) Yet apart from that, this extended graph enables several observations. The oval depicting the object is supposed to indicate, that "object-oriented actions are always, explicitly or implicitly, characterized by ambiguity, surprise, interpretation, sense making, and potential for change" (p. 134). Beyond that, the *subject*, the *community*, and the *object* are mutually related with all nodes of the system. Therefore, each represents a point of intersection among five relations within the whole system, whereas *mediating artefacts* (or *tools and signs*), *rules*, and *division of labour* appear as structural conditions of the activity system, connecting three edges. So this advanced triangle communicates: the activity system is not merely a collection of external constraints around an individual; subject, object, and community are mutually constituted within a shared activity.
+The placement of "Mediating artifacts" in the expanded activity system diagram appears somewhat ambiguous, as artefacts function not as an independent element comparable to object, rules, or community, but as mediational means through which subjects orient themselves toward objects.[[6](#Annotations)] Yet apart from that, this extended graph enables several observations. The oval depicting the object is supposed to indicate, that "object-oriented actions are always, explicitly or implicitly, characterized by ambiguity, surprise, interpretation, sense making, and potential for change" (p. 134). Beyond that, the *subject*, the *community*, and the *object* are mutually related with all nodes of the system. Therefore, each represents a point of intersection among five relations within the whole system, whereas *mediating artefacts* (or *tools and signs*), *rules*, and *division of labour* appear as structural conditions of the activity system, connecting three edges. So this advanced triangle communicates: the activity system is not merely a collection of external constraints around an individual; subject, object, and community are mutually constituted within a shared activity.
 
 This regular triangular visualisation enables certain forms of modelling interacting activity systems. However, an alternative visualisation—created with [Graphviz](https://www.graphviz.org/) from 
 [this](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/AT-system.dot) source—that recalls Vygotsky's emphasis on mediation may instead highlight the activity system as a network of relations, or even as a *relational space*, thereby opening different analytical perspectives.
@@ -919,7 +919,7 @@ across six weeks with parental consent by generating a specific Third Space, cha
 ![Third Space as bridge](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Gutierrez-Third_space.png)
 
 This conceptualisation of the Third Space as an expanded, hybrid activity within the ZPD suggested the arrangement of the classroom transcript to distinguish communication that took place in the Official Space, the Unofficial Space, and the mediating Third Space (pp. 294-298). This separation enabled the systematic analysis of the hybrid language practices within the ZPD (p. 301). Thus, these spaces 
-constitute through communication *within the classroom* reflecting the different aspects of the participant's lifeworlds[[6](#Annotations)].
+constitute through communication *within the classroom* reflecting the different aspects of the participant's lifeworlds[[7](#Annotations)].
 Within the ZPD as Third Space, the use of register shifts between formal and colloquial language serves the bridging function. The Official Space targets Learning I, and the Unofficial Space gives room for productively challenging "the normative scripts, practices, and participation frameworks of the" Official Space (p. 293). Thus, action from the Unofficial Space may be reframed as valuable contribution
 in such a classroom culture, instead being "considered counterscript" (p. 295). 
 
@@ -965,14 +965,14 @@ interaction between the artefact, the participants, the teacher's mediation, and
 
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Jantzen/Holzkamp)
 
-Sasse and Schulzeck trace the formation of Feuser's concept of the *shared object of inquiry* (gemeinsamer Gegenstand) to the beginning of the 1980s, emerging from a lively discourse that had developed within German critical and materialist inclusive education[[7](#Annotations)]
+Sasse and Schulzeck trace the formation of Feuser's concept of the *shared object of inquiry* (gemeinsamer Gegenstand) to the beginning of the 1980s, emerging from a lively discourse that had developed within German critical and materialist inclusive education[[8](#Annotations)]
 since the 1970s, particularly around Jantzen's work, in dialogue with Klafki's critical-constructive didactics and in critical engagement with German 
 [Critical Psychology](https://doi.org/10.1016/B0-08-043076-7/01655-7) as represented by Holzkamp 
-([Sasse/Schulzeck 2023b. In: Sasse/Schulzeck (ed.)](https://klinkhardt.de/inklusiven-unterricht-planen-gestalten-und-reflektieren_2577), p. 59)[[8](#Annotations)].
+([Sasse/Schulzeck 2023b. In: Sasse/Schulzeck (ed.)](https://klinkhardt.de/inklusiven-unterricht-planen-gestalten-und-reflektieren_2577), p. 59)[[9](#Annotations)].
 
 Both critical and materialist inclusive education and Critical Psychology were theoretically informed by the cultural-historical approaches developed by [Vygotsky's circle](#vygotskys-circle). Holzkamp engaged primarily with Leontiev's work, whereas Jantzen and Feuser also drew on Vygotsky, Luria, and other representatives of the circle (p. 59). After several years of intellectual convergence, however, Jantzen and Feuser rejected further affiliation with Critical Psychology in 1985, considering its subsequent development no longer helpful for their own theoretical work (p. 60). Sasse and Schulzeck nevertheless identify Critical Psychology as fundamental to understanding Feuser's concept of the shared object of inquiry as a category of inclusive education, introduced in 1982 (pp. 60–61). Thus, although Feuser's theoretical engagement reached directly into the first-generation cultural-historical tradition—in CHAT terms—the influence of Holzkamp's Critical Psychology provides an important connection to the second-generation development, particularly through Holzkamp's engagement with Leontiev.
 
-Feuser defined *inclusion*[[9](#Annotations)] as *the shared activity (Play/Learning/Work) around the shared object of inquiry/product in cooperation of persons with and without disabilities.* (p. 61)[[10](#Annotations)] The shared object is thus not merely a common topic of activity, but a mediating structure through which different participants can engage in a common activity without requiring identical forms of participation.
+Feuser defined *inclusion*[[10](#Annotations)] as *the shared activity (Play/Learning/Work) around the shared object of inquiry/product in cooperation of persons with and without disabilities.* (p. 61)[[11](#Annotations)] The shared object is thus not merely a common topic of activity, but a mediating structure through which different participants can engage in a common activity without requiring identical forms of participation.
 
 Following Holzkamp's characterisation of how people sustain their existence through their development within the circumstances into which they are born as "development-logical", Feuser further defined disability as *a "development-logical" result of a person's attempts to sustain their own existence by adapting most appropriately to those conditions which isolate the individual, rather than a pathological consequence* (ibid.). Also the concepts of *cooperation*, *activity*, and *object* are used in Holzkamp's preceding work, supporting Feuser's later conception (p. 61). Holzkamp's formulations further reveal the cultural-historical inspiration of his conceptual reconstruction, alongside the critique of dualism and the Marxian tradition underlying it:
 > Regarding "the human-world-context that has become historical" and the terminology of the traditional psychological discourse 
@@ -1115,7 +1115,9 @@ orientations by characterising conservative education as "accommodating the futu
 whereas progressive education uses "the past as a resource in a developing future"
 (Dewey 1922, [pp. 92-93](https://archive.org/details/democracyeducati0000john/page/92/mode/2up)). 
 
-[2] Лео́нтьев is the Cyrillic form of the researcher's name, often transliterated as *Leont'ev* in 
+[2] 
+
+[3] Лео́нтьев is the Cyrillic form of the researcher's name, often transliterated as *Leont'ev* in 
 literature on cultural-historical activity theory. The apostrophe represents the Cyrillic soft sign ь 
 and serves the purposes of transliteration, particularly *bibliographic identification*. In some 
 sans-serif fonts, it may visually suggest an "i", while in some serif typefaces it may instead 
@@ -1123,11 +1125,11 @@ resemble a "j", suggesting a y-like sound to readers familiar with languages usi
 *j*. *Leontiev*, however, is preferred here as one possible approximation of the Russian *pronunciation* 
 that remains independent of the typeface.
 
-[3] A contemporary example (2026) of a predominantly CAI-oriented environment is 
+[4] A contemporary example (2026) of a predominantly CAI-oriented environment is 
 the [Anton app](https://anton.app/en_us/), which is widely used in primary schools in Berlin and other 
 German educational contexts.
 
-[4] Miettinen ([1999](https://doi.org/10.1080/10749039909524725), p. 175) uses "object-oriented" for
+[5] Miettinen ([1999](https://doi.org/10.1080/10749039909524725), p. 175) uses "object-oriented" for
 German "gegenständliche" in 
 Marx's *[Theses on Feuerbach](https://www.marxists.org/deutsch/archiv/marx-engels/1845/thesen/thesfeue-or.htm)* 
 (1845), who in his first thesis states: "aber er [i.e. [Feuerbach](https://www.britannica.com/biography/Ludwig-Feuerbach)] 
@@ -1142,26 +1144,26 @@ as *objects of contemplation* ("nur unter der Form des *Objekts oder der Anschau
 contemplative materialism with a conception of reality grounded in practical, social human activity, developed 
 more fully in his later *[historical-materialist](https://doi.org/10.1007/978-981-95-7401-8_1)* work.
 
-[5] The present analysis follows the spatial logic of the diagram as published by Engeström (1987), although 
+[6] The present analysis follows the spatial logic of the diagram as published by Engeström (1987), although 
 the placement differs from the clearer mediation relation represented in Vygotsky's original triangle.
 
-[6] "Lifeworld" is used here as a useful, intuitively intelligible general term, although it does not belong directly to the CHAT framework. The term has its philosophical origin in [Husserl's](https://www.britannica.com/biography/Edmund-Husserl) phenomenology, particularly his later critique of the objectivist abstraction of the sciences from the pre-scientific world of lived experience. In sociology, [Schütz](https://www.britannica.com/biography/Alfred-Schutz) appropriated phenomenological concepts in *The Phenomenology of the Social World*, 
+[7] "Lifeworld" is used here as a useful, intuitively intelligible general term, although it does not belong directly to the CHAT framework. The term has its philosophical origin in [Husserl's](https://www.britannica.com/biography/Edmund-Husserl) phenomenology, particularly his later critique of the objectivist abstraction of the sciences from the pre-scientific world of lived experience. In sociology, [Schütz](https://www.britannica.com/biography/Alfred-Schutz) appropriated phenomenological concepts in *The Phenomenology of the Social World*, 
 thereby contributing to the development of sociological approaches concerned with the constitution of everyday social reality and influencing later constructivist and communication-theoretical traditions.
 
-[7] The term in use at the time was literally “education for the disabled” (*Behindertenpädagogik*). However, the work of Jantzen and Feuser was directed towards developing a theoretical foundation for what is today understood as inclusive education.
+[8] The term in use at the time was literally “education for the disabled” (*Behindertenpädagogik*). However, the work of Jantzen and Feuser was directed towards developing a theoretical foundation for what is today understood as inclusive education.
 
-[8] Page references refer to the second edition published in 2023; the revised 
+[9] Page references refer to the second edition published in 2023; the revised 
 [third edition](https://www.utb.de/doi/book/10.36198/9783838567112) is scheduled for publication in 2026.
 
-[9] Originally "Integration", the synonym of *inclusion* in Germany at that time.
+[10] Originally "Integration", the synonym of *inclusion* in Germany at that time.
 
-[10] Original quote: *Integration = die gemeinsame Tätigkeit (Spielen/Lernen/Arbeit) am gemeinsamen Gegenstand/Produkt in Kooperation 
+[11] Original quote: *Integration = die gemeinsame Tätigkeit (Spielen/Lernen/Arbeit) am gemeinsamen Gegenstand/Produkt in Kooperation 
 von behinderten und nicht-behinderten Menschen.*
 
-[11] Original quotes: "... 'in Kritik an traditionell-psychologischer Begrifflichkeit' mit Blick auf den 'historisch gewordenenen 
+[12] Original quotes: "... 'in Kritik an traditionell-psychologischer Begrifflichkeit' mit Blick auf den 'historisch gewordenenen 
 Mensch-Welt-Zusammenhang' [ersetzte Holzkamp] unter anderem folgende Begriffe: 'im Konzept der "Kooperation"' ist das 'bürgerliche Interaktionskonzept aufgehoben', "im Konzept der "Tätigkeit" das bürgerliche "Verhaltens"-Konzept, im Konzept der "Gegenstandsbedeutungen" das bürgerliche Konzept der "Reizgegebenheiten."'"
 
-[12] This resembles Hegel's notion phrased in his quote: *By thinking a physical object, I transform it into a thought and thereby remove its 
+[13] This resembles Hegel's notion phrased in his quote: *By thinking a physical object, I transform it into a thought and thereby remove its 
 sensual quality; I make it something essentially and immediately my own: for only in thought am I with myself; only comprehension—conceptual grasping—pierces through the object, which no longer opposes me, and from which I have taken the particularity that it held against me for itself.* ("Indem ich einen Gegenstand denke, mache ich ihn zum Gedanken und nehme ihm das Sinnliche; ich mache ihn zu etwas, das wesentlich und unmittelbar das Meinige ist: denn erst im Denken bin ich bei mir, erst das Begreifen ist das Durchbohren des Gegenstandes, der nicht mehr mir gegenübersteht und dem ich das Eigene genommen habe, das er für sich gegen mich hatte." [Hegel 1986](https://www.suhrkamp.de/buch/georg-wilhelm-friedrich-hegel-werke-in-20-baenden-mit-registerband-t-9783518282076), p. 47) — Here, *Begreifen* carries the double sense of intellectual comprehension and literal grasping (greifen), which is difficult to preserve in English. And although 
 *I am with myself in my thought* echoes Descartes, the dialectical movement does not reduce the relation to a split between subject and object, but relates the thinking subject to perceivable objects.
 

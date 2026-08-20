@@ -1115,7 +1115,20 @@ orientations by characterising conservative education as "accommodating the futu
 whereas progressive education uses "the past as a resource in a developing future"
 (Dewey 1922, [pp. 92-93](https://archive.org/details/democracyeducati0000john/page/92/mode/2up)). 
 
-[2] 
+[2] The terminology of Western thought is nevertheless also used by Papert, who refers to "the history of 
+Western thought" (Papert 1980, p. 119), as well as by Holma et al., who speak of "current Western ways of 
+thinking" and "modern Western thinking" 
+([Holma et. al. 2023](https://doi.org/10.1007/s11618-025-01294-3), p. 269). Such usage reflects a persistent 
+geographical and ideological dichotomy whose modern political form was strongly shaped by the 
+[Cold War](https://www.britannica.com/event/Cold-War) division between the capitalist "West" and the communist 
+"East" after 1945, a distinction that acquires its apparent absoluteness only when the globe is represented as a 
+two-dimensional map centred on a particular standpoint. This opposition itself has deeper historical antecedents 
+in the shifting distinction between "Occident" and "Orient", although these categories have never denoted stable 
+or homogeneous cultural entities. The subsequent globalisation of intellectual, economic, and political exchange 
+has made *Western thought* increasingly difficult to sustain as a coherent category. Yet the categorisation was 
+already problematic during the Cold War: communist societies remained deeply entangled with scientific and 
+philosophical traditions that had developed in Europe since the seventeenth century, while those traditions 
+themselves crossed political and cultural boundaries.
 
 [3] Лео́нтьев is the Cyrillic form of the researcher's name, often transliterated as *Leont'ev* in 
 literature on cultural-historical activity theory. The apostrophe represents the Cyrillic soft sign ь 

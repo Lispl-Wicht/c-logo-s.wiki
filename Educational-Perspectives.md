@@ -1065,7 +1065,7 @@ It is this latter movement in which three perspectives on education became promi
 
 Two perspectives are already mentioned as the rationalistic and naturalistic orientations in teaching. The former orientation aims at the emancipation of the individual mind from custom and preconceived oppinions through transmissive training of logic reasoning. The latter targets the freedom of natural development—in Rousseau's conception within carefully designed learning environments, that train the freedom of reasoning through the affordances of the environments. 
 
-The third perspective is concerned with the freedom to participate. In Gutierrez et. al's study about the *Third Space* in the classroom, the involved teacher represented an ambitious objective:
+The third perspective is concerned with the freedom to participate. In Gutierrez et. al's study about the *Third Space* in the classroom, the involved teacher represented an ambitious objective (Gutierrez et. al. 1999, p. 290):
 
 > ... My teaching is informed by my beliefs about learning, and I believe that learning is a social process. Therefore, I try to set up
 > everything that happens in the classroom to occur socially. ... One of my goals is to give voice to the children, but not only voice,
@@ -1077,9 +1077,10 @@ This belief informing the teaching is not an inspiration alone, it is a promise 
 
 > The content of education is ... to prepare young people to live in and to serve the society, and to transmit the knowledge, skills, and 
 > values and attitudes of the society. Wherever education fails in one of these fields, then the society falters in its progress, or there 
-> is social unrest as people find that their education has prepared them for a future which is not open to them.
+> is social unrest as people find that their education has prepared them for a future which is not open to them. 
+> ([Nyerere 1967](https://www.juliusnyerere.org/uploads/education_for_self_reliance_1967.pdf), p. 2)
 
-These considerations already informed the so-called *philanthropist* perspective during the Enlightenment era: freedom of reason and freedom of development needed to be situated in a society within the tension field of reproducing society and innovating it—with an emphasis on acknowledging the estates-based society at the time.
+These considerations already informed the so-called *philanthropist* perspective during the Enlightenment era: freedom of reason and freedom of development needed to be situated in a society within the tension field of reproducing society and innovating it—with an emphasis on acknowledging the estates-based society at the time ([Basedow 1785](https://archive.org/details/11301377bsb/page/62/mode/2up), p. 62ff.).
 
 ## Basic forms of teaching (Aebli)
 

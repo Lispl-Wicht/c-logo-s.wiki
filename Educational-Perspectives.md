@@ -1058,7 +1058,28 @@ The term's introduction precedes the corresponding *art or craft of teaching* (*
 Its didactic principles already repeatedly attend to the conditions under which learners can learn 
 effectively ([Comenius 1907](https://archive.org/details/cu31924031053709/page/110/mode/2up), pp. 111ff.).  
 
+The work of Comenius himself can be considered as a bridge from Renaissance thinking to the upcoming 
+[*Age of Enlightenment*](https://www.britannica.com/event/Enlightenment-European-history)
+([Jergus 2018. In: Peters (ed.), *Encyclopedia of Educational Philosophy and Theory*](https://doi.org/10.1007/978-981-287-588-4_201), p. 198). 
+It is this latter movement in which three perspectives on education became prominent that were likewise concerned with the social function of the craft of teaching as with the potential individual development through the art of learning.
 
+Two perspectives are already mentioned as the rationalistic and naturalistic orientations in teaching. The former orientation aims at the emancipation of the individual mind from custom and preconceived oppinions through transmissive training of logic reasoning. The latter targets the freedom of natural development—in Rousseau's conception within carefully designed learning environments, that train the freedom of reasoning through the affordances of the environments. 
+
+The third perspective is concerned with the freedom to participate. In Gutierrez et. al's study about the *Third Space* in the classroom, the involved teacher represented an ambitious objective:
+
+> ... My teaching is informed by my beliefs about learning, and I believe that learning is a social process. Therefore, I try to set up
+> everything that happens in the classroom to occur socially. ... One of my goals is to give voice to the children, but not only voice,
+> but to break the power structures of society, not to reproduce them; but to create a brand new structure in which they have the power
+> so that not only does it create independence and self-esteem, but that they feel that they have what it takes to succeed in life, not only
+> academically but in every area of their life. (A. Rivera, personal communication, February 1995)
+
+This belief informing the teaching is not an inspiration alone, it is a promise that demands verification, as Nyerere pointed out thirty years before, in the context of the then young state of Tanzania, overcoming colonial suppression and heteronomy:
+
+> The content of education is ... to prepare young people to live in and to serve the society, and to transmit the knowledge, skills, and 
+> values and attitudes of the society. Wherever education fails in one of these fields, then the society falters in its progress, or there 
+> is social unrest as people find that their education has prepared them for a future which is not open to them.
+
+These considerations already informed the so-called *philanthropist* perspective during the Enlightenment era: freedom of reason and freedom of development needed to be situated in a society within the tension field of reproducing society and innovating it—with an emphasis on acknowledging the estates-based society at the time.
 
 ## Basic forms of teaching (Aebli)
 

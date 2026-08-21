@@ -1080,7 +1080,7 @@ This belief informing the teaching is not an inspiration alone, it is a promise 
 > is social unrest as people find that their education has prepared them for a future which is not open to them. 
 > ([Nyerere 1967](https://www.juliusnyerere.org/uploads/education_for_self_reliance_1967.pdf), p. 2)
 
-These considerations already informed the so-called *philanthropist* perspective during the Enlightenment era: freedom of reason and freedom of development needed to be situated in a society within the tension field of reproducing society and innovating it—with an emphasis on acknowledging the estates-based society at the time ([Basedow 1785](https://archive.org/details/11301377bsb/page/62/mode/2up), p. 62ff.).
+These considerations already informed the so-called *philanthropist* perspective during the Enlightenment era: freedom of reason and freedom of development needed to be situated in a society within the tension field of reproducing society and innovating it—with an emphasis on acknowledging the estates-based society at the time ([Basedow 1785](https://archive.org/details/11301377bsb/page/62/mode/2up), p. 62ff.). The craft of teaching became part of a pedagogy, or discipline of education, which is concerned with preparing the environment in which learning may take place to become a member of a society which provides a place for the skilled individual within the own societal subdivision.
 
 ## Basic forms of teaching (Aebli)
 

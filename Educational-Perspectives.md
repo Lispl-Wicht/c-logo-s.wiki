@@ -1086,7 +1086,7 @@ Philanthropists aimed at reforming the school system and lesson planning. With a
 subsequently [Pestalozzi](https://www.britannica.com/biography/Johann-Heinrich-Pestalozzi) developed and promoted a 
 learner-oriented pedagogical method that became influential during the 19th century and beyond 
 ([Schmitt 1996](https://www.pedocs.de/volltexte/2018/15831/pdf/Jahrbuch_fuer_Historische_Bildungsforschung_Band_03.pdf), p. 56-59). 
-Among others also Herbart was directly inspired by him ([Rein 1927](https://www.jstor.org/stable/1488273), p. 3) and added a general pedagogy to the tradition of a methodologically developed craft of teaching which includes general didactics as *education through classroom work* (*Erziehung durch Unterricht*; [Herbarth 1806](https://archive.org/details/10926689bsb/page/22/mode/2up), p. 25).
+Among others also Herbart was directly inspired by him ([Rein 1927](https://www.jstor.org/stable/1488273), p. 3) and added a general pedagogy to the tradition of a methodologically developed craft of teaching which includes general didactics as *education through classroom work* (*Erziehung durch Unterricht*; [Herbart 1806](https://archive.org/details/10926689bsb/page/22/mode/2up), p. 25).
 
 Such approaches targeting the educators to become aware of and utilise their pupils' learning processes in systematic ways for even larger learning groups became the foundation of the academic discipline of *didactics* as part of pedagogy which entails mathetics as the object of lesson planning. 
 

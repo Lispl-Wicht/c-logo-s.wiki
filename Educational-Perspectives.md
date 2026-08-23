@@ -1082,8 +1082,13 @@ This belief informing the teaching is not an inspiration alone, it is a promise 
 
 These considerations already informed the so-called *philanthropist* perspective during the Enlightenment era: freedom of reason and freedom of development needed to be situated in a society within the tension field of reproducing society and innovating it—with an emphasis on acknowledging the estates-based society at the time ([Basedow 1785](https://archive.org/details/11301377bsb/page/62/mode/2up), p. 62ff.). The craft of teaching became part of a pedagogy, or discipline of education, which is concerned with preparing the environment in which learning may take place to become a member of a society which provides a place for the skilled individual within the own societal subdivision. 
 
-Herbarth added to the tradition of a methodologically developed craft of teaching a general pedagogy which includes general didactics as *education through classroom work* (Erziehung durch Unterricht; [Herbarth 1806](https://archive.org/details/10926689bsb/page/22/mode/2up), 
-p. 25).
+Philanthropists aimed at reforming the school system and lesson planning. With a different direction but similar approaches, 
+subsequently [Pestalozzi](https://www.britannica.com/biography/Johann-Heinrich-Pestalozzi) developed and promoted a 
+learner-oriented pedagogical method that became influential during the 19th century and beyond 
+([Schmitt 1996](https://www.pedocs.de/volltexte/2018/15831/pdf/Jahrbuch_fuer_Historische_Bildungsforschung_Band_03.pdf), p. 56-59). 
+Among others also Herbart was directly inspired by him ([Rein 1927](https://www.jstor.org/stable/1488273), p. 3) and added a general pedagogy to the tradition of a methodologically developed craft of teaching which includes general didactics as *education through classroom work* (*Erziehung durch Unterricht*; [Herbarth 1806](https://archive.org/details/10926689bsb/page/22/mode/2up), p. 25).
+
+Such approaches targeting the educators to become aware of and utilise their pupils' learning processes in systematic ways for even larger learning groups became the foundation of the academic discipline of *didactics* as part of pedagogy which entails mathetics as the object of lesson planning. 
 
 ## Basic forms of teaching (Aebli)
 

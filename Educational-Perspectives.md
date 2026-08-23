@@ -1084,11 +1084,16 @@ These considerations already informed the so-called *philanthropist* perspective
 
 Philanthropists aimed at reforming the school system and lesson planning. With a different direction but similar approaches, 
 subsequently [Pestalozzi](https://www.britannica.com/biography/Johann-Heinrich-Pestalozzi) developed and promoted a 
-learner-oriented pedagogical method that became influential during the 19th century and beyond 
+learner-oriented pedagogical method for people living in poverty, which became influential during the 19th century and beyond 
 ([Schmitt 1996](https://doi.org/10.25656/01:15831), p. 56-59). 
 Among others also Herbart was directly inspired by him ([Rein 1927](https://www.jstor.org/stable/1488273), p. 3) and added a general pedagogy to the tradition of a methodologically developed craft of teaching which includes general didactics as *education through classroom work* (*Erziehung durch Unterricht*; [Herbart 1806](https://archive.org/details/10926689bsb/page/22/mode/2up), p. 25).
 
-Such approaches targeting the educators to become aware of and utilise their pupils' learning processes in systematic ways for even larger learning groups became the foundation of the academic discipline of *didactics* as part of pedagogy which entails mathetics as the object of lesson planning. 
+Another attempt was a rather drill-oriented method, represented in 
+[*Monitorial systems*](https://www.britannica.com/topic/monitorial-system), where the instruction of even larger groups of learners was organised within a setting, where adult teachers meticulously instructed more advanced students to teach the less advanced pupils. This system of mentorship was independently developed by [Lancaster](https://www.britannica.com/biography/Joseph-Lancaster), 
+[Bell](https://www.britannica.com/biography/Andrew-Bell-Scottish-educator), and [Raikes](https://www.britannica.com/biography/Robert-Raikes)—the latter himself identified as a philanthropist. The system's purpose was efficient mass teaching despite teacher shortage, granting practical education to the poor. A developed version with a ...
+
+Such approaches targeting the educators to become aware of and utilise their pupils' learning processes in systematic ways for learning groups formed the tradition of the academic discipline of *didactics* in continental Europe, particularly in German speaking countries, as part of general pedagogy which entails mathetics as the object of lesson planning. 
+
 
 ## Basic forms of teaching (Aebli)
 

@@ -1098,7 +1098,7 @@ between general and specialised didactics is characteristic of several continent
 
 ## Basic forms of teaching (Aebli)
 
-The combination of Piaget's insights about the learner's development and didactical rationals was firstly approached by Aebli, a former school teacher, who became a doctoral candidate in the field of psychology, with Piaget as his doctoral supervisor—first outlining later refining *psychological didactics* in 1951. In the foreword of the thesis, Piaget commends Aebli's extraordinary achievements in both fields, education and empirical psychology, and suggests that Aebli was predestined to initiate this integration of Piaget's work with the professional knowledge of school educators (Aebli 1976, *Didaktische Psychologie*, pp. 8-9). 
+The combination of Piaget's insights about the learner's development and didactical rationals was firstly approached by Aebli, a former school teacher, who became a doctoral candidate in the field of psychology, with Piaget as his doctoral supervisor—first outlining *psychological didactics* with his thesis from 1951. In the foreword of the thesis, Piaget commends Aebli's extraordinary achievements in both fields, education and empirical psychology, and suggests that Aebli was predestined to initiate this integration of Piaget's work with the professional knowledge of school educators (Aebli 1976, *Didaktische Psychologie*, pp. 8-9). 
 
 [[Back to top](Educational-Perspectives)]
 

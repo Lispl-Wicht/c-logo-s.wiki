@@ -1053,7 +1053,7 @@ that govern learning" (p. 52), and identified "a fundamental mathetic principle:
 The term *mathetics*, however, is rather old. It is introduced as *mathetica*, the *art of learning* (*ars discendi*) in 
 a collection of [Comenius's](https://www.britannica.com/biography/John-Amos-Comenius) notes on teaching, that was published 
 posthumously ([Comenius 1680](https://books.google.de/books?id=XwP2uhkAvHsC&pg=PA1&hl=de&source=gbs_toc_r&cad=2#v=onepage&q&f=false), p. 1).
-The term's introduction precedes the corresponding *art or craft of teaching* (*ars docendi*), *didactica* (p. 39). The ordering is suggestive: the art of learning precedes the craft of teaching. It therefore resonates strikingly with Papert's expectation that educators become anthropologists and with Dewey's conception of educators as [students of the conditions of learning](#experiential-learning-dewey) within and surrounding learners. Yet the distinction between the art of learning and the craft of teaching is not absent from the 
+The term is introduced before the corresponding art or *craft* of teaching (*ars docendi*), *didactica* (p. 39). The ordering is suggestive: the art of learning precedes the craft of teaching. It therefore resonates strikingly with Papert's expectation that educators become anthropologists and with Dewey's conception of educators as [students of the conditions of learning](#experiential-learning-dewey) within and surrounding learners. Yet the distinction between the art of learning and the craft of teaching is not absent from the 
 *Great Didactic* (*Didactica Magna*). 
 Its didactic principles already repeatedly attend to the conditions under which learners can learn 
 effectively ([Comenius 1907](https://archive.org/details/cu31924031053709/page/110/mode/2up), pp. 111ff.).  
@@ -1061,9 +1061,7 @@ effectively ([Comenius 1907](https://archive.org/details/cu31924031053709/page/1
 The work of Comenius himself can be considered as a bridge from Renaissance thinking to the upcoming 
 [*Age of Enlightenment*](https://www.britannica.com/event/Enlightenment-European-history)
 ([Jergus 2018. In: Peters (ed.), *Encyclopedia of Educational Philosophy and Theory*](https://doi.org/10.1007/978-981-287-588-4_201), p. 198). 
-It is this latter movement in which three perspectives on education became prominent that were likewise concerned with the social function of the craft of teaching as with the potential individual development through the art of learning.
-
-Two perspectives are already mentioned as the rationalistic and naturalistic orientations in teaching. The former orientation aims at the emancipation of the individual mind from custom and preconceived oppinions through transmissive training of logic reasoning. The latter targets the freedom of natural development—in Rousseau's conception within carefully designed learning environments, that train the freedom of reasoning through the affordances of the environments. 
+Within this emerging modern discourse, three perspectives on education can be distinguished, each concerned both with the social function of teaching and with the possibilities of individual development through learning. The first two can be characterised as rationalistic and naturalistic orientations as seen above in the discussion of Dewey and Vygotsky. The former orientation aims at the emancipation of the individual mind from custom and preconceived oppinions through transmissive training of logic reasoning. The latter targets the freedom of natural development—in Rousseau's conception within carefully designed learning environments, that train the freedom of reasoning through the affordances of the environments. 
 
 The third perspective is concerned with the freedom to participate. In Gutierrez et. al's study about the *Third Space* in the classroom, the involved teacher represented an ambitious objective (Gutierrez et. al. 1999, p. 290):
 
@@ -1073,7 +1071,7 @@ The third perspective is concerned with the freedom to participate. In Gutierrez
 > so that not only does it create independence and self-esteem, but that they feel that they have what it takes to succeed in life, not only
 > academically but in every area of their life. (A. Rivera, personal communication, February 1995)
 
-This belief informing the teaching is not an inspiration alone, it is a promise that demands verification, as Nyerere pointed out thirty years before, in the context of the then young state of Tanzania, overcoming colonial suppression and heteronomy:
+This belief informing the teaching is not merely an inspiration; it is a promise that demands verification, as Nyerere pointed out thirty years before, in the context of the then young state of Tanzania, overcoming colonial suppression and heteronomy:
 
 > The content of education is ... to prepare young people to live in and to serve the society, and to transmit the knowledge, skills, and 
 > values and attitudes of the society. Wherever education fails in one of these fields, then the society falters in its progress, or there 
@@ -1093,8 +1091,12 @@ Another attempt was a rather drill-oriented method, represented in
 [Bell](https://www.britannica.com/biography/Andrew-Bell-Scottish-educator), and [Raikes](https://www.britannica.com/biography/Robert-Raikes)—the latter himself identified as a philanthropist. The system's purpose was efficient mass teaching despite teacher shortage, granting practical education to the poor. A more scaffolded version with greater emphasis on professional supervision of the mentors and more responsibility of the professional teachers was developed as the *Elementary School Institution of Eckernförde* 
 ([Baumfelder 1838](https://archive.org/details/ueberdieeckernf00baumgoog/page/n12/mode/2up)).
 
-Such approaches targeting the educators to become aware of and utilise their pupils' learning processes in systematic ways for learning groups formed the tradition of the academic discipline of *didactics* in continental Europe, particularly in German speaking countries, as part of general pedagogy which entails mathetics as the object of lesson planning. The discipline is concerned with the tension field of teaching large amount of peoples with scarce ressources, especially shortage of teachers, to leave school as a potentially successful member of the society, and however meeting the pupils' needs. Thus didactics is the professional discipline of educators, which differentiates in *specialised didactics* concerning viable teaching methods and strategies within certain subjects, and *general didactics* concerned with overarching principles. Ultimately, also focusing on the art of learning alone leads inevitably towards didactics as soon as the mathetic insights are utilised to foster learning processes of others.
+Together, such approaches contributed to the formation of *didactics* as an academic discipline concerned with enabling educators to attend systematically to pupils' learning processes within learning groups—particularly in German speaking countries, as part of general pedagogy which entails "mathetics" as the object of lesson planning. 
 
+The discipline addresses a persistent tension: education must be organised for groups of learners with limited institutional resources, while 
+at the same time attending to the differing needs and developmental conditions of individual pupils and preparing them for participation in 
+society. In this sense, didactics is the professional discipline of educators: specialised didactics addresses viable methods and strategies within particular subjects, whereas general didactics concerns principles that transcend individual subjects. Ultimately, even an exclusive 
+focus on the art of learning leads towards didactics as soon as mathetic insights are used to foster the learning processes of others.
 
 ## Basic forms of teaching (Aebli)
 

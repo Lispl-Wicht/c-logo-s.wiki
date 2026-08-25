@@ -1103,7 +1103,7 @@ psychology at Piaget's institute under Piaget's mentorship and completed his doc
 integration of Piaget's work with the professional knowledge of a school educator 
 (Piaget 1951. In: [Aebli 1976](https://katalog.slub-dresden.de/id/0-020937377), pp. 8-9). In the foreword to the 1963 German translation of his original work ([Aebli 1951](https://openlibrary.org/books/OL18651656M/Didactique_psychologique)), Aebli himself acknowledged that his 
 subsequent research had led him to depart from some essential aspects of Piaget's conceptions. Nevertheless, he continued to regard those 
-parts of his mentor's theory that informed his original study as among the most viable and well-founded elements of his theoretical work 
+parts of his mentor's theory that informed his original study as among the most viable and well-founded elements of Piaget's theoretical work 
 (Aebli 1976, p. 12).
 
 [[Back to top](Educational-Perspectives)]

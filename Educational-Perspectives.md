@@ -1098,9 +1098,8 @@ between general and specialised didactics is characteristic of several continent
 
 ## Basic forms of teaching (Aebli)
 
-Piaget's developmental-psychological insights were first applied to general didactics by Aebli (1951), a former schoolteacher who studied
-psychology at Piaget's institute under Piaget's mentorship and completed his doctoral work under his supervision. Piaget commended Aebli's extraordinary achievements in both education and empirical psychology, suggesting that he was particularly well placed to initiate an 
-integration of Piaget's work with the professional knowledge of a school educator 
+Piaget's developmental-psychological insights were first applied to general didactics by Aebli (1951), a former primary- and secondary-school
+teacher who studied psychology at Piaget's institute under Piaget's mentorship and completed his doctoral work under his supervision. Piaget commended Aebli's extraordinary achievements in both education and empirical psychology, suggesting that he was particularly well placed to initiate an integration of Piaget's work with the professional knowledge of a school educator 
 (Piaget 1951. In: [Aebli 1976](https://katalog.slub-dresden.de/id/0-020937377), pp. 8-9). In the foreword to the 1963 German translation of his original work ([Aebli 1951](https://openlibrary.org/books/OL18651656M/Didactique_psychologique)), Aebli himself acknowledged that his 
 subsequent research had led him to depart from some essential aspects of Piaget's conceptions. Nevertheless, he continued to regard the aspects of his mentor's theory that had informed his original study as among the most viable and well-founded elements of Piaget's work.
 

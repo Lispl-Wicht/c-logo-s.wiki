@@ -37,8 +37,8 @@ cLogos:
 - treats **textual Logo** as a first-class medium for rigorous symbolic reasoning,
 - treats **turtle geometry** as one concrete, spatial embodiment of those same
   ideas,
-- and treats **visual-syntactic forms** as alternative representations of a
-  shared underlying semantics.
+- and treats [**visual-syntactic forms**](Representational-shift-considerations#visual-syntactic-register) as 
+  alternative representations of a shared underlying semantics.
   
 Text, motion, and symbol are not stages to outgrow; they are parallel ways of
 thinking.

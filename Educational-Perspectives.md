@@ -1114,7 +1114,9 @@ The core assumptions of this positivistic foundation of the "didactics of visual
 
 Aebli acknowledges that this didactic position, represented among others by [Diesterweg](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Diesterweg,_Friedrich_Adolf_Wilhelm), identifies a *necessary condition* for the development of 
 concepts and operations. At the same time, he argues that visual instruction requires a transition towards meaningful activity if learners are 
-to develop a notion of the respective learning object: coloured-chalk illustrations cannot simply be received passively; their meaningful context must be actively reconstructed by the learner (pp. 21–23).
+to develop a notion of the respective learning object: coloured-chalk illustrations cannot simply be received passively; their meaningful context must be actively reconstructed by the learner (pp. 21–23). Whereas Papert speaks of dissociated learning, Aebli had already argued, on the basis of his own teaching experience and research, that "the common way of teaching ... isolates artificially what should be related to each other, therefore prevents the child from understanding and forces her to seek refuge in rote learning and formulas" (p. 25).
+
+
 
 
 ## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)

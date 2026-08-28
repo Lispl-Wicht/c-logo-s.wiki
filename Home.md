@@ -34,7 +34,8 @@ construct a visual form:
 
 cLogos:
 
-- treats **textual Logo** as a first-class medium for rigorous symbolic reasoning,
+- treats [**textual Logo**](Insights-about-the-target-language#insight-1-logo-has-three-orthogonal-composition-systems) 
+  as a first-class medium for rigorous symbolic reasoning,
 - treats [**turtle geometry**](Representational-shift-considerations#turtle-space) as one concrete, spatial 
   embodiment of those same ideas,
 - and treats [**visual-syntactic forms**](Representational-shift-considerations#visual-syntactic-register) as 

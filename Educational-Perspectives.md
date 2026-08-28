@@ -1106,6 +1106,15 @@ teacher who studied psychology at Piaget's institute under Piaget's mentorship a
 subsequent research had led him to depart from some essential aspects of Piaget's conceptions. Nevertheless, he continued to regard the aspects of his mentor's theory that had informed his original study as among the most viable and well-founded elements of Piaget's work 
 (p. 12).
 
+As a starting point, Aebli outlines the roots of what Papert later called the "*dissociated model* [of rote learning]" (Papert 1980, p. 47). He traces this didactic model to the tradition of visual instruction, or object-lesson, whose roots reach from Comenius through Rousseau and the philanthropists to Pestalozzi, but which was subsequently reconceptualised from the perspective of a *sensualist-empirical* psychology and epistemology (Aebli 1976, p. 17). In Aebli's account, this perspective reflects the positivistic orientation that became characteristic of much nineteenth-century academic discourse beyond educational theory. He traces its philosophical lineage further to 
+[Taine](https://www.britannica.com/biography/Hippolyte-Taine), [Mill](https://www.britannica.com/biography/John-Stuart-Mill), and ultimately 
+[Hume](https://www.britannica.com/biography/David-Hume) (p. 19).
+
+The core assumptions of this positivistic foundation of the "didactics of visual instruction," or "didactics of coloured chalk," are those of children as tabula rasa, differing primarily in their degrees of sensory receptivity: they record sensory impressions in the mind, from which particularities are gradually "stripped away" through abstraction. The resulting didactic model, with effects that have persisted into twentieth-century and partly contemporary schooling, privileges the presentation of shapes, diagrams, and illustrations, often with regions differentiated by colour, by a teacher addressing the class as an audience (pp. 18–23).
+
+Aebli acknowledges that this didactic position, represented among others by [Diesterweg](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Diesterweg,_Friedrich_Adolf_Wilhelm), identifies a *necessary condition* for the development of 
+concepts and operations. At the same time, he argues that visual instruction requires a transition towards meaningful activity if learners are 
+to develop a notion of the respective learning object: coloured-chalk illustrations cannot simply be received passively; their meaningful context must be actively reconstructed by the learner (pp. 21–23).
 
 
 ## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)

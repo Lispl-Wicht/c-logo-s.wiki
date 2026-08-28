@@ -1106,7 +1106,7 @@ teacher who studied psychology at Piaget's institute under Piaget's mentorship a
 subsequent research had led him to depart from some essential aspects of Piaget's conceptions. Nevertheless, he continued to regard the aspects of his mentor's theory that had informed his original study as among the most viable and well-founded elements of Piaget's work 
 (p. 12).
 
-[[Back to top](Educational-Perspectives)]
+
 
 ## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)
 

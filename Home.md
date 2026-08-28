@@ -12,11 +12,11 @@ insights into the development process and its objectives of
   [Common Lisp](https://lisp-lang.org/) and gradually extend it,
 - gaining deeper insights into the host language, by solving the problem of implementing
   a programming language and its environment,
-- developing a theoretically informed educational framework for the targeted environment by 
-  connecting to the Logo research and development,
-- developing a theoretically informed educational framework on the basis of the host language,
-  both for teacher education, and for use in classrooms—as an alternative to Logo as well as
-  a progression.
+- developing a [theoretically informed](Educational-Perspectives) educational framework 
+  for the targeted environment by connecting to the Logo research and development,
+- developing a [theoretically informed](Educational-Perspectives) educational framework on the 
+  basis of the host language, both for teacher education, and for use in classrooms—as an 
+  alternative to Logo as well as a progression.
 
 # From the cLogos Charter
 

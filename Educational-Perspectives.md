@@ -1120,7 +1120,8 @@ to develop a notion of the respective learning object: coloured-chalk illustrati
 human knowledge" (Papert 1980, p. 39), Aebli had already argued, on the basis of his own teaching experience and research, that *the common 
 way of teaching ... isolates artificially what should be related to each other, therefore prevents the child from understanding and forces her to seek refuge in rote learning and formulas* (Aebli 1976, p. 25).
 
-A movement towards such a holistic approach can be seen in the *didactics of the activity school* (*école active*), a broad designation for the several progressive and reform-oriented pedagogical movements of the late nineteenth and early twentieth centuries, including the German *work-school tradition* (*Arbeitsschule*). Drawing on the works of four educational theorists and practitioners associated with activity school frameworks, Aebli illustrates how such attempts moved beyond sensualist-empirical and associationist approaches, yet remained unsatisfying from his Piaget-informed perspective (pp. 26-27).
+A movement towards such a holistic approach can be seen in the *didactics of the activity school* (*école active*), a broad designation for the several progressive and reform-oriented pedagogical movements of the late nineteenth and early twentieth centuries, including the German *work-school tradition* (*Arbeitsschule*). Drawing on the works of four educational theorists and practitioners associated with activity school frameworks, Aebli illustrates how such attempts moved beyond sensualist-empirical and associationist approaches, yet remained unsatisfying from his Piaget-informed perspective (pp. 26-27). While [Lay](https://doi.org/10.1007/978-3-663-09944-4_3) utilised the 
+psychological concepts of *reflex arc* and *kinaesthetic sensation* in material-based learning arrangements, he ultimately cleaved to the sensualist-empirical mindset. 
 
 ## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)
 

@@ -1124,7 +1124,8 @@ A movement towards such a holistic approach can be seen in the *didactics of the
 psychological concepts of *reflex arc* and *kinaesthetic sensation* in material-based learning arrangements, he ultimately cleaved to the sensualist-empirical mindset (pp. 27-34). Dewey in turn—and similarly 
 [Claparède](https://www.britannica.com/biography/Edouard-Claparede)—develops an *instrumentalist interpretation* of thinking that opposes 
 the didactics of visual instruction: *the subject uses its own mental functions as tools meant to support its actions* (pp. 35-39). On this account, Deweyan teaching is characterised by influencing the child's learning processes through mediating activities and materials within an 
-environment which provides the necessary tools and tasks for gradually systematising and advancing the individual learning processes (p. 39). 
+environment which provides the necessary tools and tasks for gradually systematising and advancing the individual learning processes 
+(pp. 39-40). 
 
 ## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)
 

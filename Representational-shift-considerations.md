@@ -196,7 +196,8 @@ The turtle is shown in ```splitscreen``` mode. Thus, to arrange Berkeley Logo in
 
 The ```splitscreen``` mode is also implicitly toggled on once Turtle Talk begins, when the Logo REPL is still in ```textscreen``` mode.
 
-The command ```setcursor```, in turn, leaves the turtle screen untouched and manipulates the cursor position within ```textscreen``` mode.
+The command ```setcursor```, in turn, leaves the turtle screen untouched and manipulates the cursor position within ```textscreen``` mode. (Notice: [Berkeley Logo does not support non-US keyboards](https://github.com/jrincayc/ucblogo-code/discussions/236), thus it can only 
+be properly used with a US keyboard layout.)
 
 ![Berkeley Logo setcursor](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Berkeley-Logo-setcursor.png)
 

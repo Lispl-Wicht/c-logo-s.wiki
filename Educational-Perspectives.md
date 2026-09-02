@@ -1122,10 +1122,10 @@ way of teaching ... isolates artificially what should be related to each other, 
 
 A movement towards such a holistic approach can be seen in the *didactics of the activity school* (*école active*), a broad designation for the several progressive and reform-oriented pedagogical movements of the late nineteenth and early twentieth centuries, including the German *work-school tradition* (*Arbeitsschule*). Drawing on the works of four educational theorists and practitioners associated with activity school frameworks, Aebli illustrates how such attempts moved beyond sensualist-empirical and associationist approaches, yet remained unsatisfying from his Piaget-informed perspective (pp. 26-27). While [Lay](https://doi.org/10.1007/978-3-663-09944-4_3) utilised the 
 psychological concepts of *reflex arc* and *kinaesthetic sensation* in material-based learning arrangements, he ultimately cleaved to the sensualist-empirical mindset (pp. 27-34). Dewey in turn—and similarly 
-[Claparède](https://www.britannica.com/biography/Edouard-Claparede)—develops an *instrumentalist interpretation* of thinking that opposes 
-the didactics of visual instruction: *the subject uses its own mental functions as tools meant to support its actions* (pp. 35-39). On this account, Deweyan teaching is characterised by influencing the child's learning processes through mediating activities and materials within an 
-environment which provides the necessary tools and tasks for gradually systematising and advancing the individual learning processes 
-(pp. 39-40). 
+[Claparède](https://doi.org/10.1007/s00415-023-11717-y)—develops an *instrumentalist interpretation* of thinking that opposes 
+the didactics of visual instruction: *the subject uses its own mental functions as tools meant to support its actions* (pp. 35-39). On this account, Deweyan teaching is characterised by influencing the child's learning trajectory through mediating activities and materials within an 
+environment which provides the necessary tools and tasks for gradually systematising and advancing the individual and social learning 
+processes (pp. 39-40). 
 
 ## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)
 

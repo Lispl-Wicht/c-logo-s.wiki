@@ -519,7 +519,7 @@ Subsequently, [Engeström's](https://researchportal.helsinki.fi/en/persons/yrj%C
 of [Leontiev's](https://study.sagepub.com/sites/default/files/Aleksei%20N.%20Leontiev.pdf)[[3](#Annotations)] Activity 
 Theory—in itself "a departure from Vygotsky's own 
 ideas" ([Vasileva/Balyasnikova 2019, p. 5](https://doi.org/10.3389/fpsyg.2019.01515))—is addressed, 
-as well as the influence of the "cultural-historical approach" on German special education. The discussion 
+as well as the influence of the "cultural-historical approach" on German inclusive education. The discussion 
 adds a further layer to the conversation with Papert's constructionism and to the design reasoning of cLogos.
 
 ## Vygotsky's circle

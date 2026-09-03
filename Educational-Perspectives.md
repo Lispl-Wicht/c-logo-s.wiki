@@ -48,10 +48,7 @@ U.S. National Science Foundation "[Constructionism: A New Opportunity For Elemen
 > functioning machine, a research report or a computer program.)
 
 Papert's constructionism started as a *theory of science education* grounded in Piaget-inspired developmental constructivism 
-and informed by a pragmatist perspective emerging from educational practice.
-
-Papert's constructionism started as a *theory of science education* based on Piaget-inspired developmental constructivism 
-and, in its practical orientation, informed by pragmatist ideas. From the proposal's Section 1.2.4:
+and informed by a pragmatist perspective emerging from educational practice. From the proposal's Section 1.2.4:
 
 > Constructionism is a synthesis of the constructivist theory of developmental
 > psychology [ See Bibliography, "Constructivism and Piaget, 1964, 1970, 1972, 1978 ]

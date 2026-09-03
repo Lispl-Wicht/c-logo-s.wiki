@@ -1135,8 +1135,8 @@ acts—the emphasis is on self-control over one's own results within
 a [Kantian duty-based ethical framework](https://doi.org/10.1007/978-3-030-66252-3_2759) fostering a 
 dispassionate mindset. Aebli opposes this underlying moral claim from his psychological-didactical position grounded in Piaget's work (pp. 44-52).
 
-The purpose of such foundations is to develop viable concepts of learning processes that enable distinctions of the 
-psychological nature of the targeted knowledge acquisition from undesired acquisition—to direct and maintain educators' 
+The purpose of such foundations is to develop viable concepts of learning processes *that enable distinctions of the 
+psychological nature of the targeted knowledge acquisition from undesired acquisition*—to direct and maintain educators' 
 skillful didactic strategies (p. 47). This pertains to any attempt, as well the predominant and still observable didactics of the 
 nineteenth century, as contemporary action-oriented approaches tracing back to the activity-school tradition and their precursors. Also Papert's constructionism can be understood as a member of this tradition, closely related with Aebli's general didactics rooted in the dialogue of activity-school approaches and Piaget's psychodevelopmental work.
 

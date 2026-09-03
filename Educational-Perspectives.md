@@ -1138,7 +1138,7 @@ dispassionate mindset. Aebli opposes this underlying moral claim from his psycho
 The purpose of such foundations is to develop viable concepts of learning processes *that enable distinctions of the 
 psychological nature of the targeted knowledge acquisition from undesired acquisition*—to direct and maintain educators' 
 skillful didactic strategies (p. 47). This pertains to any attempt, as well the still observable didactics predominant in the 
-nineteenth and twentieth century, as contemporary action-oriented approaches tracing back to the activity-school tradition and their precursors. Also Papert's later constructionism can be understood as a member of this tradition—although probably developed unaware of Aeblis study of 1951 still necessarily closely related with the latter's general didactics rooted in the dialogue of activity-school approaches and their both mentor Piaget's psychodevelopmental findings.
+nineteenth and twentieth century, as contemporary action-oriented approaches tracing back to the activity-school tradition and their precursors. Also, Papert's later constructionism can be understood as a member of this tradition—although probably developed without awareness of Aebli's 1951 study, it remains closely related to the latter's general didactics, rooted in a dialogue between the activity-school approaches and the psychodevelopmental findings of their common mentor, Piaget.
 
 ## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)
 

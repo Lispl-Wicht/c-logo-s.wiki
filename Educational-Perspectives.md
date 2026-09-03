@@ -1127,8 +1127,12 @@ While [Lay](https://doi.org/10.1007/978-3-663-09944-4_3) utilised the psychologi
 the didactics of visual instruction: *the subject uses its own mental functions as tools meant to support its actions* (pp. 35-39). On this account, Deweyan teaching is characterised by influencing the child's learning trajectory through mediating activities and materials within an 
 environment which provides the necessary tools and tasks for gradually systematising and advancing the individual and social learning 
 processes (pp. 39-40). However, Aebli posits that both Dewey and Claparède retained associatist elements in their concepts. Despite initially 
-characterising psychological development as an active process of adaptation to the environment, the process of thought is essentially defined as inferences associating observational data with their meanings as well as interrelating the contents of mind, risking a static notion of the intrinsic nature of thought. Dewey's later philosphical work thus marked a turn towards an operational understanding of thought, yet remained 
-underdeveloped on the psychological side (pp. 42-43).
+characterising psychological development as an active process of adaptation to the environment, the process of thought is essentially defined as inferences associating observational data with their meanings as well as interrelating the contents of mind, risking a static conception 
+of the intrinsic nature of thought. Dewey's later philosophical work thus marked a turn towards an operational understanding of thought, 
+yet remained underdeveloped on the psychological side (pp. 42-43). 
+[Kerschensteiner](https://www.britannica.com/biography/Georg-Kerschensteiner) in turn, an important and Dewey-influenced proponent of the work-school tradition, emphasised the operational aspect of concept formation in such a way that activity is thereby reduced to an external means for intensive mental operations in his system. Although the pupils' own activities are crucial for their learning processes—such as observing and studying exemplary cases to develop concepts and operations as constructive acts—the emphasis is on self-control over one's own 
+results within a [Kantian duty-based ethical framework](https://doi.org/10.1007/978-3-030-66252-3_2759) fostering a 
+dispassionate mindset. Aebli opposes this underlying moral claim from his psychological-didactical position grounded in Piaget's work (pp. 44-52).
 
 ## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)
 

@@ -1120,12 +1120,14 @@ to develop a notion of the respective learning object: coloured-chalk illustrati
 human knowledge" (Papert 1980, p. 39), Aebli had already argued, on the basis of his own teaching experience and research, that *the common 
 way of teaching ... isolates artificially what should be related to each other, therefore prevents the child from understanding and forces her to seek refuge in rote learning and formulas* (Aebli 1976, p. 25).
 
-A movement towards such a holistic approach can be seen in the *didactics of the activity school* (*école active*), a broad designation for the several progressive and reform-oriented pedagogical movements of the late nineteenth and early twentieth centuries, including the German *work-school tradition* (*Arbeitsschule*). Drawing on the works of four educational theorists and practitioners associated with activity school frameworks, Aebli illustrates how such attempts moved beyond sensualist-empirical and associationist approaches, yet remained unsatisfying from his Piaget-informed perspective (pp. 26-27). While [Lay](https://doi.org/10.1007/978-3-663-09944-4_3) utilised the 
-psychological concepts of *reflex arc* and *kinaesthetic sensation* in material-based learning arrangements, he ultimately cleaved to the sensualist-empirical mindset (pp. 27-34). Dewey in turn—and similarly 
+A movement towards such a holistic approach can be seen in the *didactics of the activity school* (*école active*), a broad designation for the several progressive and reform-oriented pedagogical movements of the late nineteenth and early twentieth centuries, including the German *work-school tradition* (*Arbeitsschule*). Drawing on the works of four educational theorists and practitioners associated with activity school frameworks, Aebli illustrates how such attempts moved beyond sensualist-empirical and associationist approaches, yet remained unsatisfying from his Piaget-informed perspective (pp. 26-27). 
+
+While [Lay](https://doi.org/10.1007/978-3-663-09944-4_3) utilised the psychological concepts of *reflex arc* and *kinaesthetic sensation* in material-based learning arrangements, he ultimately cleaved to the sensualist-empirical mindset (pp. 27-34). Dewey in turn—and similarly 
 [Claparède](https://doi.org/10.1007/s00415-023-11717-y)—develops an *instrumentalist interpretation* of thinking that opposes 
 the didactics of visual instruction: *the subject uses its own mental functions as tools meant to support its actions* (pp. 35-39). On this account, Deweyan teaching is characterised by influencing the child's learning trajectory through mediating activities and materials within an 
 environment which provides the necessary tools and tasks for gradually systematising and advancing the individual and social learning 
-processes (pp. 39-40). 
+processes (pp. 39-40). However, Aebli posits that both Dewey and Claparède retained associatist elements in their concepts.  
+Despite initially characterising psychological development as an active process of adaptation to the environment, the process of thought is essentially defined as inferences associating observational data with their meanings as well as interrelating the contents of mind, risking a static notion of the intrinsic nature of thought. Dewey's later philosphical work thus marked a turn a turn towards an operational understanding of thought, yet remained underdeveloped on the psychological side (pp. 42-43).
 
 ## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)
 

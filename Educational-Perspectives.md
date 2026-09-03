@@ -47,8 +47,11 @@ U.S. National Science Foundation "[Constructionism: A New Opportunity For Elemen
 > experiences as **constructing a meaningful product** (for example, a work of art, a
 > functioning machine, a research report or a computer program.)
 
+Papert's constructionism started as a *theory of science education* grounded in Piaget-inspired developmental constructivism 
+and informed by a pragmatist perspective emerging from educational practice.
+
 Papert's constructionism started as a *theory of science education* based on Piaget-inspired developmental constructivism 
-and developed through a *pragmatist perspective* gained in educational practice. From the proposal's Section 1.2.4:
+and, in its practical orientation, informed by pragmatist ideas. From the proposal's Section 1.2.4:
 
 > Constructionism is a synthesis of the constructivist theory of developmental
 > psychology [ See Bibliography, "Constructivism and Piaget, 1964, 1970, 1972, 1978 ]
@@ -90,7 +93,8 @@ in which ideas of construction, activity, and the generation of knowledge have d
 
 Although these traditions share an emphasis on construction rather than passive reception, they address different questions and 
 should not be conflated. Therefore, throughout this page, *Papert's constructionism* is used as a precise attribution to 
-distinguish this *educational theory* from other meanings associated with the term.
+distinguish this *educational theory* from other meanings associated with the term. An oft-repeated anecdotal attribution to Piaget, apparently traceable to Thornburg 
+([2013](https://www.wiley.com/en-us/shop/general-introductory-education/from-the-campfire-to-the-holodeck-creating-engaging-and-powerful-21st-century-learning-environments-p-9781118633939), p. 78), but without an identified primary source, portrays Papert as an exceptionally insightful interpreter and continuation of Piaget's work.
 
 *The following is an assemblage of subjects so far—to be gradually elaborated and perhaps rearranged later.*
 
@@ -160,7 +164,7 @@ mediation [was seen as one](https://www.sciencedirect.com/science/article/pii/S0
 of the central points of divergence between Piagetian 
 and [cultural-historical approaches](#cultural-historical-activity-theories-leontievvygotskyengestr%C3%B6m).
 
-But before these approaches are considered, Piagets influence beyond Papert should be contextualised a bit further.
+But before these approaches are considered, Piagets influence beyond Papert should be contextualised a bit further. 
 
 ## Cognitive development (Bruner)
 

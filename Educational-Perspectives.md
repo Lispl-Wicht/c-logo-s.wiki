@@ -1137,7 +1137,8 @@ dispassionate mindset. Aebli opposes this underlying moral claim from his psycho
 
 The purpose of such foundations is to develop viable concepts of learning processes that enable distinctions of the 
 psychological nature of the targeted knowledge acquisition from undesired acquisition—to direct and maintain educators' 
-skillful didactic strategies (p. 47). This pertains to any attempt, as well the predominant didactics of the nineteenth century as action-oriented approaches tracing back to the activity-school tradition and their precursors.
+skillful didactic strategies (p. 47). This pertains to any attempt, as well the predominant and still observable didactics of the 
+nineteenth century as action-oriented approaches, tracing back to the activity-school tradition and their precursors.
 
 ## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)
 

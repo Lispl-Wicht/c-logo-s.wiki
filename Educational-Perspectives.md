@@ -1130,13 +1130,14 @@ processes (pp. 39-40). However, Aebli posits that both Dewey and Claparède reta
 characterising psychological development as an active process of adaptation to the environment, the process of thought is essentially defined as inferences associating observational data with their meanings as well as interrelating the contents of mind, risking a static conception 
 of the intrinsic nature of thought. Dewey's later philosophical work thus marked a turn towards an operational understanding of thought, 
 yet remained underdeveloped on the psychological side (pp. 42-43). 
-[Kerschensteiner](https://www.britannica.com/biography/Georg-Kerschensteiner) in turn, an important and Dewey-influenced proponent of the work-school tradition, emphasised the operational aspect of concept formation in such a way that activity is thereby reduced to an external means for intensive mental operations in his system. Although the pupils' own activities are crucial for their learning processes—such as observing and studying exemplary cases to develop concepts and operations as constructive acts—the emphasis is on self-control over one's own 
-results within a [Kantian duty-based ethical framework](https://doi.org/10.1007/978-3-030-66252-3_2759) fostering a 
+[Kerschensteiner](https://www.britannica.com/biography/Georg-Kerschensteiner) in turn, an important and Dewey-influenced proponent of the work-school tradition, emphasised the operational aspect of concept formation in such a way that activity is thereby reduced to an external means for intensive mental operations in his system. Although the pupils' own activities are crucial for their learning processes—such as observing and studying *exemplary* cases instead of a comprehensive collection of facts, to develop concepts and operations as constructive 
+acts—the emphasis is on self-control over one's own results within 
+a [Kantian duty-based ethical framework](https://doi.org/10.1007/978-3-030-66252-3_2759) fostering a 
 dispassionate mindset. Aebli opposes this underlying moral claim from his psychological-didactical position grounded in Piaget's work (pp. 44-52).
 
 The purpose of such foundations is to develop viable concepts of learning processes that enable distinctions of the 
-psychological nature of the targeted knowledge acquisition from undesired acquisition, maintaining and directing teachers' 
-skillful didactic strategies (p. 47).
+psychological nature of the targeted knowledge acquisition from undesired acquisition, directing and maintaining teachers' 
+skillful didactic strategies (p. 47)—which pertains to any attempt, as well the predominant didactics of the nineteenth century as action-oriented approaches tracing back to the activity-school tradition and their precursors.
 
 ## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)
 

@@ -1136,7 +1136,7 @@ a [Kantian duty-based ethical framework](https://doi.org/10.1007/978-3-030-66252
 dispassionate mindset. Aebli opposes this underlying moral claim from his psychological-didactical position grounded in Piaget's work (pp. 44-52).
 
 The purpose of such foundations is to develop viable concepts of learning processes that enable distinctions of the 
-psychological nature of the targeted knowledge acquisition from undesired acquisition, directing and maintaining teachers' 
+psychological nature of the targeted knowledge acquisition from undesired acquisition, directing and maintaining educators' 
 skillful didactic strategies (p. 47)—which pertains to any attempt, as well the predominant didactics of the nineteenth century as action-oriented approaches tracing back to the activity-school tradition and their precursors.
 
 ## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)

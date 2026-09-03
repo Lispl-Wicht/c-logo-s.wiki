@@ -1138,7 +1138,8 @@ dispassionate mindset. Aebli opposes this underlying moral claim from his psycho
 The purpose of such foundations is to develop viable concepts of processes *that enable distinctions between the psychologically intended process of learning from unintended processes of acquisition*—to direct and maintain educators' skillful didactic strategies (p. 47). 
 This pertains to any such attempt, whether in the still observable didactics predominant in the nineteenth and twentieth centuries or in 
 contemporary action-oriented approaches tracing back to the activity-school tradition and its precursors. Also, Papert's later constructionism 
-can be understood as a member of this tradition—although probably developed without awareness of Aebli's 1951 study, it remains closely 
+can be understood as a member of this tradition—although probably developed without awareness of Aebli's 1951 
+study,[[14](#Annotations)] it remains closely 
 related to the latter's general didactics, rooted in a dialogue between the activity-school approaches and the psychodevelopmental findings of their common mentor, Piaget.
 
 ## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)
@@ -1257,19 +1258,21 @@ related to the latter's general didactics, rooted in a dialogue between the acti
     von behinderten und nicht-behinderten Menschen.*
 
 [12] Original quotes: "... 'in Kritik an traditionell-psychologischer Begrifflichkeit' mit Blick auf den 'historisch gewordenenen 
-    Mensch-Welt-Zusammenhang' [ersetzte Holzkamp] unter anderem folgende Begriffe: 'im Konzept der "Kooperation"' ist das 'bürgerliche 
-    Interaktionskonzept aufgehoben', "im Konzept der "Tätigkeit" das bürgerliche "Verhaltens"-Konzept, im Konzept der "Gegenstandsbedeutungen" 
-    das bürgerliche Konzept der "Reizgegebenheiten."'"
+     Mensch-Welt-Zusammenhang' [ersetzte Holzkamp] unter anderem folgende Begriffe: 'im Konzept der "Kooperation"' ist das 'bürgerliche 
+     Interaktionskonzept aufgehoben', "im Konzept der "Tätigkeit" das bürgerliche "Verhaltens"-Konzept, im Konzept der 
+     "Gegenstandsbedeutungen" das bürgerliche Konzept der "Reizgegebenheiten."'"
 
 [13] This resembles Hegel's notion phrased in his quote: *By thinking a physical object, I transform it into a thought and thereby remove its 
-    sensual quality; I make it something essentially and immediately my own: for only in thought am I with myself; only comprehension—
-    conceptual grasping—pierces through the object, which no longer opposes me, and from which I have taken the particularity that it held 
-    against me for itself.* ("Indem ich einen Gegenstand denke, mache ich ihn zum Gedanken und nehme ihm das Sinnliche; ich mache ihn zu
-    etwas, das wesentlich und unmittelbar das Meinige ist: denn erst im Denken bin ich bei mir, erst das Begreifen ist das Durchbohren des 
-    Gegenstandes, der nicht mehr mir gegenübersteht und dem ich das Eigene genommen habe, das er für sich gegen mich hatte." [Hegel 1986]
-    (https://www.suhrkamp.de/buch/georg-wilhelm-friedrich-hegel-werke-in-20-baenden-mit-registerband-t-9783518282076), p. 47) — Here, 
-    *Begreifen* carries the double sense of intellectual comprehension and literal grasping (greifen), which is difficult to preserve in 
-    English. And although *I am with myself in my thought* echoes Descartes, the dialectical movement does not reduce the relation to a split 
-    between subject and object, but relates the thinking subject to perceivable objects.
+     sensual quality; I make it something essentially and immediately my own: for only in thought am I with myself; only comprehension—
+     conceptual grasping—pierces through the object, which no longer opposes me, and from which I have taken the particularity that it held 
+     against me for itself.* ("Indem ich einen Gegenstand denke, mache ich ihn zum Gedanken und nehme ihm das Sinnliche; ich mache ihn zu
+     etwas, das wesentlich und unmittelbar das Meinige ist: denn erst im Denken bin ich bei mir, erst das Begreifen ist das Durchbohren des 
+     Gegenstandes, der nicht mehr mir gegenübersteht und dem ich das Eigene genommen habe, das er für sich gegen mich hatte." [Hegel 1986]
+     (https://www.suhrkamp.de/buch/georg-wilhelm-friedrich-hegel-werke-in-20-baenden-mit-registerband-t-9783518282076), p. 47) — Here, 
+     *Begreifen* carries the double sense of intellectual comprehension and literal grasping (greifen), which is difficult to preserve in 
+     English. And although *I am with myself in my thought* echoes Descartes, the dialectical movement does not reduce the relation to a split 
+     between subject and object, but relates the thinking subject to perceivable objects.
+
+[14] Aebli completed his doctoral degree at Piaget's institute in 1951. Papert worked there from 1958 to 1963.
 
 [[Back to top](Educational-Perspectives)]

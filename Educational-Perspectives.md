@@ -1242,10 +1242,10 @@ related to the latter's general didactics, rooted in a dialogue between the acti
 
 [7] "Lifeworld" is used here as a useful, intuitively intelligible general term, although it does not belong directly to the CHAT framework. 
      The term has its philosophical origin in [Husserl's](https://www.britannica.com/biography/Edmund-Husserl) phenomenology, particularly his 
-     later critique of the objectivist abstraction of the sciences from the pre-scientific world of lived experience. In sociology, [Schütz]
-     (https://www.britannica.com/biography/Alfred-Schutz) appropriated phenomenological concepts in *The Phenomenology of the Social World*, 
-     thereby contributing to the development of sociological approaches concerned with the constitution of everyday social reality and 
-     influencing later constructivist and communication-theoretical traditions.
+     later critique of the objectivist abstraction of the sciences from the pre-scientific world of lived experience. In sociology, 
+     [Schütz](https://www.britannica.com/biography/Alfred-Schutz) appropriated phenomenological concepts in *The Phenomenology of the 
+     Social World*, thereby contributing to the development of sociological approaches concerned with the constitution of everyday social 
+     reality and influencing later constructivist and communication-theoretical traditions.
 
 [8] The term in use at the time was literally “education for the disabled” (*Behindertenpädagogik*). However, the work of Jantzen and Feuser 
     was directed towards developing a theoretical foundation for what is today understood as inclusive education.

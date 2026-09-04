@@ -101,7 +101,7 @@ aiming to co-determine how the project of [artificial intelligence](http://jmc.s
 
 # Cognitive Constructivism (Piaget)
 
-Central to Piaget's theory from the 1930s—since 1932 developed in close collaboration with the former teacher and Piaget's later successor [Bärbel Inhelder](https://psycnet.apa.org/doiLanding?doi=10.1037%2F0003-066X.53.11.1221)—is that learning involves the active construction of 
+Central to Piaget's theory from the 1930s—since 1932 developed in close collaboration with the former teacher and Piaget's later successor [Inhelder](https://psycnet.apa.org/doiLanding?doi=10.1037%2F0003-066X.53.11.1221)—is that learning involves the active construction of 
 knowledge structures by the individual through interaction with the environment.
 
 In "[Mindstorms](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf)" 

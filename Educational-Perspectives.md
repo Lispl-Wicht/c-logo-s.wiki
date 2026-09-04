@@ -1153,7 +1153,7 @@ environments that similarly make operations externally manipulable.
 
 The observation of children ranging across several ages revealed that actions need to be conducted explicitly as long as their result 
 cannot be imagined in a concrete case: *the concrete action is not yet transformed into the idea of the action* (Aebli 1976, p. 57). 
-At a very early age, Piaget could study a sixteen month old infant's behaviour while dealing with the problem that a watch chain in a box which was opened only a gap could not be reached. After fingering, the child narrowly attentively looked at the box and started shutting and opening her mouth, gradually open it wider. This was interpreted as an engagement with the problem of a hollow space, externalising the 
+At a very early age, Piaget could study a sixteen month old infant's behaviour while dealing with the problem that a watch chain in a box which was opened only a gap could not be reached. After fingering, the child attentively looked at the box and started shutting and opening her mouth, gradually open it wider. This was interpreted as an engagement with the problem of a hollow space, externalising the 
 thought process for problem solving in the analogue movement of the mouth as the desired action to take place, still without an idea of how to 
 reproduce the corresponding action on the box. First indications of imagined operations were then observed starting around the age of two 
 (pp. 57-58).

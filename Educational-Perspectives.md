@@ -91,7 +91,9 @@ in which ideas of construction, activity, and the generation of knowledge have d
 Although these traditions share an emphasis on construction rather than passive reception, they address different questions and 
 should not be conflated. Therefore, throughout this page, *Papert's constructionism* is used as a precise attribution to 
 distinguish this *educational theory* from other meanings associated with the term. An oft-repeated anecdotal attribution to Piaget, apparently traceable to Thornburg 
-([2013](https://www.wiley.com/en-us/shop/general-introductory-education/from-the-campfire-to-the-holodeck-creating-engaging-and-powerful-21st-century-learning-environments-p-9781118633939), p. 78), but without an identified primary source, portrays Papert as an exceptionally insightful interpreter and continuation of Piaget's work. However, Papert's own inspiring writing suggests a rather selective lens through which he considered the landscape of psychological and educational discourse of his time and before, as a mathematician at the 
+([2013](https://www.wiley.com/en-us/shop/general-introductory-education/from-the-campfire-to-the-holodeck-creating-engaging-and-powerful-21st-century-learning-environments-p-9781118633939), p. 78), but without an identified primary source, portrays Papert as an exceptionally insightful interpreter and continuation of Piaget's work. 
+
+However, Papert's own inspiring writing suggests a rather selective lens through which he considered the landscape of psychological and educational discourse of his time and before, as a mathematician at the 
 [MIT](https://www.media.mit.edu/posts/in-memory-seymour-papert/) 
 aiming to co-determine how the project of [artificial intelligence](http://jmc.stanford.edu/articles/dartmouth.html) would reshape the culture of learning and transform the institutions of education. The following therefore intends to highlight certain regions of this landscape, providing additional perspectives that may enrich the set of analytic tools and make certain blind spots of observation visible.
 
@@ -99,7 +101,7 @@ aiming to co-determine how the project of [artificial intelligence](http://jmc.s
 
 # Cognitive Constructivism (Piaget)
 
-Central to Piaget's theory from the 1930s is that learning involves the active construction of 
+Central to Piaget's theory from the 1930s—since 1932 developed in close collaboration with the former teacher and Piaget's later successor [Bärbel Inhelder](https://psycnet.apa.org/doiLanding?doi=10.1037%2F0003-066X.53.11.1221)—is that learning involves the active construction of 
 knowledge structures by the individual through interaction with the environment.
 
 In "[Mindstorms](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf)" 

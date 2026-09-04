@@ -1183,7 +1183,7 @@ In the contemporary context of CAI software, gamification, and “artificially i
 
 * **Essentially: Does the activity allow the learner to develop and apply activity schemata, or does the software perform the relevant activity on the learner’s behalf?**
 
-If the answer points to the children as mainly passive users of the software, the application risks restaging the associativist “coloured chalk” didactics in a digital form, with its emphasis on the reception of representations rather than on the productive assimilation of experience.
+If the answer points to the children as mainly passive users of the software, the application restages the associativist "coloured chalk" didactics in a digital form, with its emphasis on the reception of representations rather than on the productive assimilation of experience.
 
 
 ## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)

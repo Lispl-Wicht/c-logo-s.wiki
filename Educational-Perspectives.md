@@ -1167,7 +1167,9 @@ connections to Papert's suggested concept of "*syntonic learning*," as "*body sy
 as mediative artefacts (Aebli 1976, p. 62)—particularly where children are expected to remain still and silently attentive while the action 
 is demonstrated to them.
 
-This engagement with objects by the subject *develops activity schemata such as grasping, sucking, cutting, exploring, ordering, counting, and adding, which are in turn applied to objects in concrete or internalised form, enabling experiences to be assimilated through processes of internalisation. The absence of such schemata renders the subject mentally blind to the corresponding properties of the things* (pp. 85-86).
+This engagement with objects by the subject *develops activity schemata such as grasping, sucking, cutting, exploring, ordering, counting, and adding, which are in turn applied to objects in concrete or internalised form, enabling experiences to be assimilated through further 
+processes of internalisation. The absence of such schemata renders the subject mentally blind to the corresponding properties of the things* 
+(pp. 85-86).
 
 ## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)
 

@@ -1161,7 +1161,7 @@ reproduce the corresponding action on the box. First indications of imagined ope
 The images emerging in the mind during these processes are then considered as *active reproductions* which are newly created in the mind 
 each time. Thus images are *imitations of the object no "photographies of the mind."* It could empirically be shown that *an image is an intrinsic rendition of the movements during the perceiving exploration of an object*. This characterises mental images and operations as 
 serving two different tasks of thinking but *sharing their origin in the same sensomotorical activity* (pp. 58-60).  This again may provide 
-connections to Papert's suggested concept of "*syntonic learning*," as "*body syntonic*" where the activity is "firmly related to children's sense and knowledge about their own bodies" (Papert 1980, p. 63).
+connections to Papert's suggested concept of "*syntonic learning*," as "*body syntonic*" where the activity is "firmly related to children's sense and knowledge about their own bodies" (Papert 1980, p. 63). Internalisation requires action, and the reproduction of demonstrated actions in turn requires the learner's own prior experience; thus, ready-made diagrams as well as staged activities are likely to fail as mediative artefacts (Aebli 1976, p. 62).
 
 ## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)
 

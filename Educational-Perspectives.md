@@ -1143,7 +1143,7 @@ can be understood as a member of this tradition—although probably developed wi
 study,[[14](#Annotations)] it remains closely 
 related to the latter's general didactics, rooted in a dialogue between the activity-school approaches and the psychodevelopmental findings of their common mentor, Piaget.
 
-Aebli dissolves the tension between associativist and operationalist thinking by pointing out Piaget's empirical findings on 
+Aebli dissolves the tension between associativist and operationalist thinking by pointing out Piaget's findings on 
 *mental image*, *action*, and *operation* and giving examples of his empirical method. An image is characterised as a snapshot 
 of reversible operational transformations. Such an image can only recall facts already experienced through the child's own activity rather than transmit experiences originating outside her. This conclusion was indicated in experimental settings such as the following: children were asked to put down the same amount of small plates below a row of six. Within a certain age range they had no difficulties to multiply the original row once and to be convinced of the equal amount of plates. However, if one row was transformed into a heap, their certainty decreased. By exploring the plates and restoring the rows, the experience could be gained to develop their own concept of cardinality 
 (pp. 55-56). Papert describes his personal anecdote of such processes as the gears of his childhood (Papert 1980, pp. vi-vii). This insight 

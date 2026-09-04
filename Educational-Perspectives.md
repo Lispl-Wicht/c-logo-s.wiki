@@ -1171,7 +1171,7 @@ This engagement with objects by the subject *develops activity schemata such as 
 processes of internalisation. The absence of such schemata renders the subject mentally blind to the corresponding properties of the things* 
 (pp. 85-86).
 
-In the contemporary context of CAI software, gamification, and “artificially intelligent” machine-learning applications, these findings already reveal critical questions about their potential effects on cognitive development:
+In the contemporary context of CAI software, gamification, and "artificially intelligent" machine-learning applications, these findings already reveal critical questions about their potential effects on cognitive development:
 
 * **What can the children actually do here that they could not do before?**
 

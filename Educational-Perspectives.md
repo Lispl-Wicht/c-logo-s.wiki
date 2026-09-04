@@ -1240,7 +1240,7 @@ related to the latter's general didactics, rooted in a dialogue between the acti
 [6] The present analysis follows the spatial logic of the diagram as published by Engeström (1987), although 
     the placement differs from the clearer mediation relation represented in Vygotsky's original triangle.
 
-[7] "Lifeworld" is used here as a useful, intuitively intelligible general term, although it does not belong directly to the CHAT framework.         
+[7] "Lifeworld" is used here as a useful, intuitively intelligible general term, although it does not belong directly to the CHAT framework.        
     The term has its philosophical origin in [Husserl's](https://www.britannica.com/biography/Edmund-Husserl) phenomenology, particularly his 
     later critique of the objectivist abstraction of the sciences from the pre-scientific world of lived experience. In sociology, [Schütz]
     (https://www.britannica.com/biography/Alfred-Schutz) appropriated phenomenological concepts in *The Phenomenology of the Social World*, 

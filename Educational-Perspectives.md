@@ -1148,8 +1148,8 @@ related to the latter's general didactics, rooted in a dialogue between the acti
 Aebli dissolves the tension between associativist and operationalist thinking by pointing out Piaget's findings on 
 *mental image*, *action*, and *operation* and giving examples of his empirical method. An image is characterised as a snapshot 
 of reversible operational transformations. Such an image can only recall facts already experienced through the child's own activity rather than transmit experiences originating outside her. This conclusion was indicated in experimental settings such as the following: children were asked to put down the same amount of small plates below a row of six. Within a certain age range they had no difficulties to multiply the original row once and to be convinced of the equal amount of plates. However, if one row was transformed into a heap, their certainty decreased. By exploring the plates and restoring the rows, the experience could be gained to develop their own concept of cardinality 
-(pp. 55-56). Papert describes his personal anecdote of such processes as the gears of his childhood, becoming his first object-to-think-with
-(Papert 1980, pp. vi-vii). This insight suggests the didactic potential of Logo's 
+(pp. 55-56). Papert describes his personal anecdote of such processes as the gears of his childhood, becoming his first 
+personal object-to-think-with (Papert 1980, pp. vi-vii). This insight suggests the didactic potential of Logo's 
 [Turtle environment](Representational-shift-considerations#turtle-space), as well as of interactive mechanical and computer-aided geometric 
 environments that similarly make operations externally manipulable.
 

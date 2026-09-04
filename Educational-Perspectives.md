@@ -1143,6 +1143,26 @@ can be understood as a member of this tradition—although probably developed wi
 study,[[14](#Annotations)] it remains closely 
 related to the latter's general didactics, rooted in a dialogue between the activity-school approaches and the psychodevelopmental findings of their common mentor, Piaget.
 
+Aebli dissolves the tension between associativist and operationalist thinking by pointing out Piaget's empirical findings on 
+*mental image*, *action*, and *operation* and giving examples of his empirical method. An image is characterised as a snapshot 
+of reversible operational transformations. Such an image can only recall facts already experienced through the child's own activity rather than transmit experiences originating outside her. This conclusion was indicated in experimental settings such as the following: children were asked to put down the same amount of small plates below a row of six. Within a certain age range they had no difficulties to multiply the original row once and to be convinced of the equal amount of plates. However, if one row was transformed into a heap, their certainty decreased. By exploring the plates and restoring the rows, the experience could be gained to develop their own concept of cardinality 
+(pp. 55-56). Papert describes his personal anecdote of such processes as the gears of his childhood (Papert 1980, pp. vi-vii). This insight 
+suggests the didactic potential of Logo's
+[Turtle environment](Representational-shift-considerations#turtle-space), as well as of interactive mechanical and computer-aided geometric 
+environments that similarly make operations externally manipulable.
+
+The observation of children ranging across several ages revealed that actions need to be conducted explicitly as long as their result 
+cannot be imagined in a concrete case: *the concrete action is not yet transformed into the idea of the action* (Aebli 1976, p. 57). 
+At a very early age, Piaget could study a sixteen month old infant's behaviour while dealing with the problem that a watch chain in a box which was opened only a gap could not be reached. After fingering, the child narrowly attentively looked at the box and started shutting and opening her mouth, gradually open it wider. This was interpreted as an engagement with the problem of a hollow space, externalising the 
+thought process for problem solving in the analogue movement of the mouth as the desired action to take place, still without an idea of how to 
+reproduce the corresponding action on the box. First indications of imagined operations were then observed starting around the age of two 
+(pp. 57-58).
+
+The images emerging in the mind during these processes are then considered as *active reproductions* which are newly created in the mind 
+each time. Thus images are *imitations of the object no "photographies of the mind."* It could be empirically shown that *an image is an intrinsic rendition of the movements during the perceiving exploration of an object*. This characterises images and operations as 
+serving two different tasks of thinking but *sharing their origin in the same sensomotorical activity* (pp. 58-60).  This again may provide 
+connections to Papert's suggested concept of "*syntonic learning*," as "*body syntonic*" where the activity is "firmly related to children's sense and knowledge about their own bodies" (Papert 1980, p. 63).
+
 ## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)
 
 [[Back to top](Educational-Perspectives)]

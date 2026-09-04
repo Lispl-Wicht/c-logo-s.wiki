@@ -1171,6 +1171,21 @@ This engagement with objects by the subject *develops activity schemata such as 
 processes of internalisation. The absence of such schemata renders the subject mentally blind to the corresponding properties of the things* 
 (pp. 85-86).
 
+In the contemporary context of CAI software, gamification, and “artificially intelligent” machine-learning applications, these findings already reveal critical questions about their potential effects on cognitive development:
+
+* **What can the children actually do here that they could not do before?**
+
+* **Which activity belongs to the child, which activity has been delegated to the system, and which activity schemata can emerge from the relationship between the two?**
+
+* **Which operations are made available for manipulation?**
+
+* **How much control do the children have over the operations underlying the applications through which they produce something?**
+
+* **Essentially: Does the activity allow the learner to develop and apply activity schemata, or does the software perform the relevant activity on the learner’s behalf?**
+
+If the answer points to the children as mainly passive users of the software, the application risks restaging the associativist “coloured chalk” didactics in a digital form, with its emphasis on the reception of representations rather than on the productive assimilation of experience.
+
+
 ## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)
 
 [[Back to top](Educational-Perspectives)]

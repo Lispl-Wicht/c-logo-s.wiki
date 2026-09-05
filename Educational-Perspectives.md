@@ -168,10 +168,11 @@ But before these approaches are considered, Piagets influence beyond Papert shou
 
 ## Cognitive development (Bruner)
 
-Another influential approach, developed from the 1960s onwards in dialogue with Piaget's work, is Jerome Bruner's theory 
-of [three modes of representation](https://www.simplypsychology.org/bruner.html). Bruner proposed that human knowledge can 
-be represented in complementary ways that become available successively during development while continuing to coexist 
-throughout later learning.
+Another influential approach, developed from the 1960s onwards 
+[in dialogue with Piaget's work](https://bpspsychub.onlinelibrary.wiley.com/doi/abs/10.1111/j.2044-8295.1959.tb00716.x), 
+is Jerome Bruner's theory of [three modes of representation](https://www.simplypsychology.org/bruner.html). Bruner proposed 
+that human knowledge can be represented in complementary ways that become available successively during development while 
+continuing to coexist throughout later learning.
 | **Typical Age** | **Mode** | **Primary representation**                             |
 |-----------------|----------|--------------------------------------------------------|
 | 0-1             | Enactive | Knowledge through physical action                      |

@@ -101,19 +101,19 @@ aiming to co-determine how the project of [artificial intelligence](http://jmc.s
 
 # Cognitive Constructivism (Piaget)
 
-Central to Piaget's theory from the 1930s—since 1932 developed in close collaboration with Piaget's later 
-successor [Inhelder](https://psycnet.apa.org/doiLanding?doi=10.1037%2F0003-066X.53.11.1221)—is that learning involves 
-the active construction of knowledge structures by the individual through interaction with the environment.
+Piaget developed his theory in close collaboration with colleagues and students, such as his later successor 
+[Inhelder](https://psycnet.apa.org/doiLanding?doi=10.1037%2F0003-066X.53.11.1221), and 
+[Szemińska](https://www.fondationjeanpiaget.ch/fjp/site/presentation/index.php?DOCID=1270) who conducted the experiment of the 
+[conservation of liquids](https://dorsch.hogrefe.com/stichwort/szeminska-alina) Papert refers to in 
+"[Mindstorms](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf)" (Papert 1980, pp. 40-41).
 
-In "[Mindstorms](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf)" 
-Papert describes Piaget's position as recognising "children as builders of their own 
-intellectual structures" which they acquire by "'Piagetian learning' or 
-'learning without being taught'" (Papert 1980, p. 7). Papert posits that development of knowledge 
-structures is dependant from the cultural material that surrounds the children (ibid.). 
-He identifies them as "'objects-to-think-with', objects in which there is an 
-intersection of cultural presence, embedded knowledge, and the possibility for
-personal identification", and asks how computational environments could provide 
-new *objects-to-think-with* that reshape what kinds of reasoning become accessible (p. 11).
+Central to Piaget's theory from the 1930s is that learning involves the active construction of knowledge structures by the individual 
+through interaction with the environment. Papert describes Piaget's position as recognising "children as builders of their own 
+intellectual structures" which they acquire by "'Piagetian learning' or 'learning without being taught'" (p. 7). 
+Papert posits that development of knowledge structures is dependant from the cultural material that surrounds the children (ibid.). 
+He identifies them as "'objects-to-think-with', objects in which there is an intersection of cultural presence, embedded knowledge, and the 
+possibility for personal identification", and asks how computational environments could provide new *objects-to-think-with* that reshape what 
+kinds of reasoning become accessible (p. 11).
 
 Piaget in turn investigated the development of cognitive structures and the conditions 
 under which certain forms of reasoning emerge, and identified distinguishable

@@ -556,7 +556,7 @@ Effects may include:
 - elimination of runtime type checks
 - unsafe but faster arithmetic
 - aggressive inlining
-- potential undefined behavior if assumptions are violated
+- potential undefined behaviour if assumptions are violated
 
 This is **comparable** to ```-O3 -DNDEBUG``` in C, but explicitly controlled in the source.
 
@@ -596,7 +596,7 @@ Now the compiler can:
 - remove overflow checks
 - generate highly optimised code
 
-If assumptions are violated, behavior becomes undefined -- **by design**.
+If assumptions are violated, behaviour becomes undefined -- **by design**.
 
 ---
 

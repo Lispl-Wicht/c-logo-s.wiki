@@ -155,7 +155,9 @@ The system can reveal:
 # Utilising the concept of *Microworld* (July 2026)
 
 Papert introduces [*Microworld*](Educational-Perspectives#logo-microworlds-as-shared-objects-of-inquiry) as a term for "self-contained worlds [each with its own assumptions and constraints], in which certain questions are relevant and others are not" 
-([Papert 1980](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf), p. 117). 
+([Papert 1980](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf), p. 117). These microworlds also enable deliberate 
+restrictions to encourage the construction of safe cognitive spaces in which operations can be examined and internalised before new operations 
+become open for inquiry by extending the world (p. 118-119).
 
 Starting from this, in cLogos a microworld is not necessarily a formal system that happens to be explored. It is rather a domain of meaningful activity *defined* for inquiry, in which certain actions, questions, and distinctions *become possible* and worthwhile. 
 

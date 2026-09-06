@@ -151,3 +151,30 @@ The system can reveal:
 - when learners think "functionally"
 - when they think "imperatively"
 - when they confuse sequencing with nesting
+
+# Utilising the concept of *Microworld* (July 2026)
+
+Papert introduces [*Microworld*](Educational-Perspectives#logo-microworlds-as-shared-objects-of-inquiry) as a term for "self-contained worlds [each with its own assumptions and constraints], in which certain questions are relevant and others are not" 
+([Papert 1980](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf), p. 117). 
+
+Starting from this, in cLogos a microworld is not necessarily a formal system that happens to be explored. It is rather a domain of meaningful activity *defined* for inquiry, in which certain actions, questions, and distinctions *become possible* and worthwhile. 
+
+As an opposite concept, a [*system* in Common Lisp](Insights-about-the-host-language#insight-2-systems-are-not-packages) is primarily 
+*stipulative*: it begins from design, it has specifications, it provides a set of functions through which enact the intended interdependent 
+rules and distinguishes what belongs.
+
+By contrast, a microworld is *explicative*. It is recognised retrospectively. One explores. One builds. One notices recurring 
+structures. One begins to say: "Ah...what I have actually been exploring is..." The microworld is therefore not simply given. It emerges as an 
+intelligible domain. So: 
+
+> **Systems are defined, microworlds are discovered. A system may be specified, but a microworld is recognised through inhabiting it.**
+
+In general, this describes the bottom-up approach of programming which is likewise characteristic for programming in Lisp. As soon as a system is defined in Common Lisp, the interaction with the REPL takes shape as source text in the editor, and such explorations lead to the maturing
+system definition which can be [compiled](Insights-about-the-host-language#insight-1-code-that-merely-loads-is-still-a-draft) as production 
+code.
+
+
+
+
+
+

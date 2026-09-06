@@ -476,7 +476,8 @@ unicom:reset.universe
 ```
 These procedures may also accept inputs to distinguish different universe servers.
 
-This facility will be defined in a workspace ```universe``` related with the microworld ```communication```:
+This facility will be defined in a workspace ```universe``` related with the microworld ```communication``` which relates further workspaces 
+and primitives that provide the necessary infrastructure:
 ```Logo
 prepare "universe
 declare.microworld "communication

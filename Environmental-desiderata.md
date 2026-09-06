@@ -160,8 +160,8 @@ Papert introduces [*Microworld*](Educational-Perspectives#logo-microworlds-as-sh
 Starting from this, in cLogos a microworld is not necessarily a formal system that happens to be explored. It is rather a domain of meaningful activity *defined* for inquiry, in which certain actions, questions, and distinctions *become possible* and worthwhile. 
 
 As an opposite concept, a [*system* in Common Lisp](Insights-about-the-host-language#insight-2-systems-are-not-packages) is primarily 
-*stipulative*: it begins from design, it has specifications, it provides a set of functions through which enact the intended interdependent 
-rules and distinguishes what belongs.
+*stipulative*: it begins from design, it has specifications, it provides a set of functions through which the intended interdependent 
+rules are enacted and what belongs becomes distinguishable.
 
 By contrast, a microworld is *explicative*. It is recognised retrospectively. One explores. One builds. One notices recurring 
 structures. One begins to say: "Ah...what I have actually been exploring is..." The microworld is therefore not simply given. It emerges as an 
@@ -169,9 +169,10 @@ intelligible domain. So:
 
 > **Systems are defined, microworlds are discovered. A system may be specified, but a microworld is recognised through inhabiting it.**
 
-In general, this describes the bottom-up approach of programming which is likewise characteristic for programming in Lisp. As soon as a system is defined in Common Lisp, the interaction with the REPL takes shape as source text in the editor, and such explorations lead to the maturing
-system definition which can be [compiled](Insights-about-the-host-language#insight-1-code-that-merely-loads-is-still-a-draft) as production 
-code.
+In general, this cLogos concept of microworlds describes the bottom-up approach of programming which is likewise characteristic for 
+programming in Lisp. As soon as a system is defined in Common Lisp, the interaction with the REPL takes shape as source text in the editor, 
+and such explorations lead to the maturing system definition which can be 
+[compiled](Insights-about-the-host-language#insight-1-code-that-merely-loads-is-still-a-draft) as production code.
 
 
 

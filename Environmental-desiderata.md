@@ -6,7 +6,7 @@ Papert introduces [*Microworld*](Educational-Perspectives#logo-microworlds-as-sh
 restrictions to encourage the construction of safe cognitive spaces in which operations can be examined and internalised before new operations 
 become open for inquiry by extending the world (p. 118-119).
 
-Starting from this, in cLogos a microworld is not necessarily a formal system that happens to be explored. It is rather a domain of meaningful activity *defined* for inquiry, in which certain actions, questions, and distinctions *become possible* and worthwhile. 
+Starting from this, in cLogos a microworld is not necessarily a *formal* system that *happens* to be explored. It is rather a domain of meaningful activity *defined* for inquiry, in which certain actions, questions, and distinctions *become possible* and worthwhile. 
 
 As an opposite concept, a [*system* in Common Lisp](Insights-about-the-host-language#insight-2-systems-are-not-packages) is primarily 
 *stipulative*: it begins from design, it has specifications, it provides a set of functions through which the intended interdependent 

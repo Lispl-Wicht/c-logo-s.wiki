@@ -139,7 +139,7 @@ So contaminating semantics can be avoided.
 
 ---
 
-## Ratio
+## Rationale
 
 Logo is about:
 
@@ -153,74 +153,3 @@ The system can reveal:
 - when they think "imperatively"
 - when they confuse sequencing with nesting
 
-# Utilising the concept of *Microworld* (July 2026)
-
-Papert introduces [*Microworld*](Educational-Perspectives#logo-microworlds-as-shared-objects-of-inquiry) as a term for "self-contained worlds [each with its own assumptions and constraints], in which certain questions are relevant and others are not" 
-([Papert 1980](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf), p. 117). These microworlds also enable deliberate 
-restrictions to encourage the construction of safe cognitive spaces in which operations can be examined and internalised before new operations 
-become open for inquiry by extending the world (p. 118-119).
-
-Starting from this, in cLogos a microworld is not necessarily a *formal* system that *happens* to be explored. It is rather a domain of meaningful activity *defined* for inquiry, in which certain actions, questions, and distinctions *become possible* and worthwhile. 
-
-As an opposite concept, a [*system* in Common Lisp](Insights-about-the-host-language#insight-2-systems-are-not-packages) is primarily 
-*stipulative*: it begins from design, it has specifications, it provides a set of functions through which the intended interdependent 
-rules are enacted and what belongs becomes distinguishable.
-
-By contrast, a microworld is *explicative*. It is recognised retrospectively. One explores. One builds. One notices recurring 
-structures. One begins to say: "Ah...what I have actually been exploring is..." The microworld is therefore not simply given. It emerges as an 
-intelligible domain. So: 
-
-> **Systems are defined, microworlds are discovered. A system may be specified, but a microworld is recognised through inhabiting it.**
-
-In general however, this cLogos concept of microworlds describes the actual bottom-up approach of programming which is likewise characteristic 
-for programming in Lisp. As soon as a system is defined in Common Lisp with ```asdf:defsystem```, the interaction with the REPL takes shape as 
-source text in the editor, and such explorations lead to the maturing system definition which can be 
-[compiled](Insights-about-the-host-language#insight-1-code-that-merely-loads-is-still-a-draft) as production code. Thus in this respect, *microworld* denotes a mindset underlying the cLogos way of conflating parts of source text into a coherent body—at the same time it is its 
-complement of a Common Lisp system, yet with its special cLogos characteristics.
-
-A microworld is declared as
-```clogos
-declare.microworld cloud-cuckoo-land ~
-  "workspaces [foo bar.lala-land]
-  "procedures [baz.fun-isle:qux]
-  "microworlds [over-the-rainbow]
-```
-where ```cloud-cuckoo-land``` is a sample name for the microworld to explore, and the optional arguments may integrate existing *workspaces*, 
-*procedures*, or microworlds into the new world, which comes into existence through the instruction:
-```clogos
-load.world "cloud-cuckoo-land
-```
-If a microworld has come into existence it can likewise be *extended*:
-```cLogos
-extend.microworld "cloud-cuckoo-land
-  "workspaces [quux]
-  "microworlds [mechanics]
-```
-This is recording the history of understanding during programming: once a decision is made while tinkering in the current workspace to declare the microworld emerging in the mind, a documentation process begins. The microworld becomes gradually extended with borrowed workspaces. Once
-the relation with another microworld is recognised, that one becomes included as well. Also just single procedures may become part of the own
-world under consideration.
-
-If names of workspaces and procedures in cLogos consist of several words these parts are separated by dots, such as
-```Logo
-do.something ; procedure
-jos.second.workspace ; workspace
-```
-If names of microworlds consist of several words those parts are separated by hyphens:
-```cLogos
-cloud-cuckoo-land
-```
-
-In *fully-qualified names* the procedure name is the last constituent separated by a colon from the preceding parts. The name of the 
-microworld is left from the colon and separated with a dot from the preceding workspace name. Thus:
-```cLogos
-second.bar.lala-land:poof
-```
-denotes procedure ```poof``` from workspace ```second.bar``` in the microworld ```lala-land```.
-
-When microworlds are extended by other microworlds, the fully-qualified names prevent name conflicts. However, to treat microworlds as one namespace they can be *merged*:
-```cLogos
-merge.microworlds "cloud-cuckoo-land ~
-  "lala-land
-```
-Here, the names in ```lala-land``` are used within the namespace of ```cloud-cuckoo-land``` where then a call to 
-```second.bar.lala-land:poof``` can simply be ```poof```.

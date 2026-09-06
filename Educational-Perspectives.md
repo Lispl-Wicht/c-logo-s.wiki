@@ -1040,7 +1040,11 @@ applications beyond the exploration of idealised physics—for instance, in a pr
 
 Papert's conception of the microworld therefore provides a particularly promising point of contact with the shared object of inquiry. A microworld does not merely mediate an encounter with an externally defined subject matter; its assumptions and constraints constitute a domain within which learners can jointly investigate, modify, and construct meanings. Once such a microworld is itself made explicit and shareable, the artefact through which learning is mediated can simultaneously become an object of collective inquiry. 
 
-cLogos will utilise this idea also as a technical specification, where it will become both a means of making explorations explicit as microworlds with particular assumptions and constraints, and a means of distributing them for joint development. The declaration and use of microworlds as learning environments may then also be integrated into the elaboration of differentiation matrices: tasks may build on existing microworlds, or lead to the discovery and exploration of emerging microworlds as products of reflection during the learning process.
+[cLogos will utilise this idea](Experimental-extension-ideas#utilising-the-concept-of-microworld-as-meaning-july-2026) also as a technical 
+specification, where it will become both a means of making explorations explicit as microworlds with particular assumptions and constraints, 
+and a means of distributing them for joint development. The declaration and use of microworlds as learning environments may then also be 
+integrated into the elaboration of differentiation matrices: tasks may build on existing microworlds, or lead to the discovery and exploration 
+of emerging microworlds as products of reflection during the learning process.
 Eventually a microworld may constitute the shared object of inquiry itself or proves to be a productive representation of the overarching object, that suggests diverse activities across disciplines, within various Logo-based learning environments as well as in analogue settings.
 
 [[Back to top](Educational-Perspectives)]

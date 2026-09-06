@@ -18,9 +18,9 @@ intelligible domain. So:
 
 > **Systems are defined, microworlds are discovered. A system may be specified, but a microworld is recognised through inhabiting it.**
 
-In general, this cLogos concept of microworlds describes the bottom-up approach of programming which is likewise characteristic for 
-programming in Lisp. As soon as a system is defined in Common Lisp, the interaction with the REPL takes shape as source text in the editor, 
-and such explorations lead to the maturing system definition which can be 
+In general however, this cLogos concept of microworlds describes the actual bottom-up approach of programming which is likewise characteristic 
+for programming in Lisp. As soon as a system is defined in Common Lisp, the interaction with the REPL takes shape as source text in the 
+editor, and such explorations lead to the maturing system definition which can be 
 [compiled](Insights-about-the-host-language#insight-1-code-that-merely-loads-is-still-a-draft) as production code.
 
 # Integrating Logo Activity and Educational Research (June 2026)

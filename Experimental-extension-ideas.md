@@ -319,7 +319,7 @@ world under consideration.
 If names of workspaces and procedures in cLogos consist of several words these parts are separated by dots, such as
 ```Logo
 do.something ; procedure
-jos.second.workspace ; workspace
+elsies.second.workspace ; workspace
 ```
 If names of microworlds consist of several words those parts are separated by hyphens:
 ```cLogos

@@ -351,7 +351,7 @@ exception for good reasons. It is necessary to be certain that there will be no 
 fully-qualified names is also recommended in cLogos. 
 
 Nonetheless: name spaces protect meanings; microworlds reveal relationships. The possibility to point to the same procedure within a 
-workspace from different microworlds allows different views on the same object in different contexts. The extensibility of a microworld reflects *a model as an overseeable world*. A microworld is no miniature copy or reality. It is a declared world that has become sufficiently coherent to be surveyed. 
+workspace from different microworlds allows different views on the same object in different contexts. The extensibility of a microworld reflects *a model as an overseeable world*. A microworld is no miniature copy of reality. It is a declared world that has become sufficiently coherent to be surveyed. 
 
 In principle, when a child first encounters cLogos, perhaps
 ```

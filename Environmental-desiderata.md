@@ -217,4 +217,9 @@ second.bar.lala-land:poof
 ```
 denotes procedure ```poof``` from workspace ```second.bar``` in the microworld ```lala-land```.
 
-When microworlds are extended by other microworlds, the fully-qualified names prevent name conflicts.
+When microworlds are extended by other microworlds, the fully-qualified names prevent name conflicts. However, to treat microworlds as one namespace they can be *merged*:
+```cLogos
+merge.microworlds "cloud-cuckoo-land ~
+ "lala-land
+```
+Here, the procedures of ```lala-land``` are integrated into the namespace of ```cloud-cuckoo-land```.

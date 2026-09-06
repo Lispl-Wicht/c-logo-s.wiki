@@ -380,8 +380,8 @@ shorthands. It requires clarity about the adopted concepts as situated experienc
 one workspace within this conceptual frame, and another does the same in another context, this may enable the learner to recognise 
 the relation.
 
-A microworld is a *contextual graph* of recognised relations over existing objects. The underlying *primary objects*—the *workspaces*—remain 
-untouched; what changes is the relational context in which they are understood.
+A microworld is a *contextual graph* of recognised relations over existing objects. They serve as *overlays*, so the underlying 
+*primary objects*—the *workspaces*—remain untouched; what changes is the relational context in which they are understood.
 
 # Workspace as storage and locally bound cognitive space
 
@@ -451,7 +451,9 @@ servers, microworlds can be *searched*:
 ```cLogos
 unicom:search.world "foobar
 ```
-They can be *added* to the universe:
+Within this distribution facility, a microworld effectively serves as the envelope that brings together the workspaces related under its name.
+
+Microworlds can be *added* to the universe:
 ```cLogos
 unicom:add.to.universe "foobar
 ```

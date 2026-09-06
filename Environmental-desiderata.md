@@ -179,8 +179,14 @@ source text in the editor, and such explorations lead to the maturing system def
 complement of a Common Lisp system, yet with its special cLogos characteristics.
 
 A microworld is declared as
-```logo
-declare.microworld cloud-cuckoo-land [foo bar baz]
+```clogos
+declare.microworld cloud-cuckoo-land ~
+  "workspaces [foo bar.lala-land]
+  "procedures [baz.fun-isle:qux]
+  "microworlds [over-the-rainbow]
 ```
-where ```cloud-cuckoo-land``` is a sample name for the microworld to explore, and the list with its elements ```foo```, ```bar```,
-and  ```baz``` denotes named *workspaces* as the world's constituents.
+where ```cloud-cuckoo-land``` is a sample name for the microworld to explore, and the optional arguments may integrate existing *workspaces*, 
+*procedures*, or microworlds into the new world, which comes into existence through the instruction:
+```clogos
+load.world "cloud-cuckoo-land
+```

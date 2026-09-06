@@ -183,4 +183,4 @@ A microworld is declared as
 declare.microworld cloud-cuckoo-land [foo bar baz]
 ```
 where ```cloud-cuckoo-land``` is a sample name for the microworld to explore, and the list with its elements ```foo```, ```bar```,
-and  ```baz´´´ denotes named *workspaces* as the world's constituents.
+and  ```baz``` denotes named *workspaces* as the world's constituents.

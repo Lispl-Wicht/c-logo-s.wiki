@@ -222,4 +222,5 @@ When microworlds are extended by other microworlds, the fully-qualified names pr
 merge.microworlds "cloud-cuckoo-land ~
   "lala-land
 ```
-Here, the names in ```lala-land``` are used within the namespace of ```cloud-cuckoo-land``` so that a call to ```second.bar.lala-land:poof``` can simply be ```poof```.
+Here, the names in ```lala-land``` are used within the namespace of ```cloud-cuckoo-land``` where then a call to 
+```second.bar.lala-land:poof``` can simply be ```poof```.

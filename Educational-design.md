@@ -1,4 +1,4 @@
-> **Design heuristic:**  
+> **Design heuristic (6 September 2026):**  
 > Don't begin by deciding which mathematical content cLogos should teach. Begin by asking 
 > what *relations* are present in the mathematical activity, how those *relations* can become 
 > objects of attention, and what the representational environment enables learners to do 

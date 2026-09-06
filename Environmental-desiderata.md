@@ -202,3 +202,19 @@ world under consideration.
 
 ## Naming conventions
 
+If names of workspaces and procedures in cLogos consist of several words these parts are separated by dots, such as
+```Logo
+do.something ; procedure
+jos.second.workspace ; workspace
+```
+If names of microworlds consist of several words those parts are separated by hyphens:
+```cLogos
+cloud-cuckoo-land
+```
+
+In *fully-qualified names* the procedure name is the last constituent separated by a colon from the preceding parts. The name of the 
+microworld is left from the colon and separated with a dot from the preceding workspace name. Thus:
+```cLogos
+second.bar.lala-land:poof
+```
+denotes procedure ```poof``` from workspace ```second.bar``` in the microworld ```lala-land```.

@@ -1,4 +1,4 @@
-# Visual syntactic register
+# Visual syntactic register (August 2026)
 
 The following proposals are inspired by [Scratch](https://scratch.mit.edu/)-
 [related environments](https://el.media.mit.edu/logo-foundation/resources/software_hardware.html)

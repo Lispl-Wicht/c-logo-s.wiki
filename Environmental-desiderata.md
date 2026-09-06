@@ -190,3 +190,19 @@ where ```cloud-cuckoo-land``` is a sample name for the microworld to explore, an
 ```clogos
 load.world "cloud-cuckoo-land
 ```
+If a microworld has come into existence it can likewise be *extended*:
+```cLogos
+extend.microworld "cloud-cuckoo-land
+  "workspaces [quux]
+  "microworlds [mechanics]
+```
+This is recording the history of understanding during programming: once a decision is made while tinkering in the current workspace to declare the microworld emerging in the mind, a documentation process begins. The microworld becomes gradually extended with borrowed workspaces. Once
+the relation with another microworld is recognised, that one becomes included as well etc.
+
+
+
+If a microworld has come into existence and shall integrate another one, these worlds can be *merged*:
+```cLogos
+merge.microworlds "cloud-cuckoo-land ~
+  "playing-ground
+```

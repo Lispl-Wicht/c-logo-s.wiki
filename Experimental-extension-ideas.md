@@ -266,7 +266,7 @@ to
 outputs the square root of the input, which can also be negative."
 ```
 
-# Utilising the concept of *Microworld* (July 2026)
+# Utilising the concept of *Microworld* as meaning (July 2026)
 
 Papert introduces [*Microworld*](Educational-Perspectives#logo-microworlds-as-shared-objects-of-inquiry) as a term for "self-contained worlds [each with its own assumptions and constraints], in which certain questions are relevant and others are not" 
 ([Papert 1980](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf), p. 117). These microworlds also enable deliberate 
@@ -324,14 +324,19 @@ If names of microworlds consist of several words those parts are separated by hy
 cloud-cuckoo-land
 ```
 
-In *fully-qualified names* the procedure name is the last constituent separated by a colon from the preceding parts. The name of the 
-microworld is left from the colon and separated with a dot from the preceding workspace name. Thus:
+In *fully-qualified names* as *lookup paths*, the procedure name is the last constituent separated by a colon from the preceding parts. The 
+name of the microworld is left from the colon and separated with a dot from the preceding workspace name. Thus:
 ```cLogos
 second.bar.lala-land:poof
 ```
 denotes procedure ```poof``` from workspace ```second.bar``` in the microworld ```lala-land```.
 
-When microworlds are extended by other microworlds, the fully-qualified names prevent name conflicts. However, to treat microworlds as one namespace they can be *merged*:
+Internally that procedure may be something addressable by various lookup paths like:
+```
+procedure-object-id: #<procedure 4711>
+```
+
+When microworlds are extended by other microworlds, the fully-qualified names foster naming hygiene. However, to treat microworlds as one namespace they can be *merged*:
 ```cLogos
 merge.microworlds "cloud-cuckoo-land ~
   "lala-land
@@ -339,10 +344,12 @@ merge.microworlds "cloud-cuckoo-land ~
 Here, the names in ```lala-land``` are used within the namespace of ```cloud-cuckoo-land``` where then a call to 
 ```second.bar.lala-land:poof``` can simply become ```poof```.
 
-As it is good practice as well in Common Lisp, as in C++, and in other programming languages, such merging should not be the rule but the exception for good reasons. It is necessary to be certain that there will be no name conflicts, thus extending microworlds and using 
-fully-qualified names is also recommended in cLogos.
+As it is good practice both in Common Lisp and in C++, as well as in other programming languages, such merging should not be the rule but the 
+exception for good reasons. It is necessary to be certain that there will be no name conflicts, thus extending microworlds and using 
+fully-qualified names is also recommended in cLogos. 
 
-The extensibility of a microworld reflects *a model as an overseeable world*. A microworld is no miniature copy or reality. It is a declared world that has become sufficiently coherent to be surveyed. 
+Nonetheless: name spaces protect meanings; microworlds reveal relationships. The possibility to point to the same procedure within a 
+workspace from different microworlds allows different views on the same object in different contexts. The extensibility of a microworld reflects *a model as an overseeable world*. A microworld is no miniature copy or reality. It is a declared world that has become sufficiently coherent to be surveyed. 
 
 In principle, when a child first encounters cLogos, perhaps
 ```
@@ -367,7 +374,33 @@ World
     Other worlds
 ```
 None of these invalidate the previous one. They simply redefine what counts as "the world." This integration does not require convenient 
-shorthands. It requires clarity about the adopted concepts as situated experiences.
+shorthands. It requires clarity about the adopted concepts as situated experiences. Furthermore, if one microworld integrates a concept from 
+one workspace within this conceptual frame, and another does the same in that context, this may enable the learner to recognise the relation.
 
 Microworlds in cLogos are therefore *open-ended graphs* which represent declared conceptual relations serving as *overlays*. Therefore the 
 underlying *primary objects*—the *workspaces*—remain untouched. Merely the interpretation of the relationships between them changes.
+
+# Workspace as storage
+
+The *workspace* in Logo is the *top level* in which the interactions with the environment are stored. In cLogos this concept is generalised 
+towards the concept of Common Lisp packages.
+
+A workspace is the thing that exists. Therefore at startup, cLogos initially *prepares* a workspace for the current user and let the user 
+*enter* it:
+```cLogos
+prepare "elsies.workspace
+enter "elsies.workspace
+```
+Only now it is possible to declare a microworld as relational space, because existence precedes interpretation. So, cLogos continues:
+```cLogos
+declare.microworld "playing.ground ~
+  "workspaces [elsies.workspace]
+```
+Right now, the set of Logo primitives alone is known in this world. To become fully compatible with Berkeley Logo, the ```playing-ground``` must be extended with the ```core-library```:
+```cLogos
+extend.microworld "playing.ground ~
+  "microworlds [core-library]
+```
+Ultimately, for full alignment with Harvey's Logo textbooks, these worlds are merged automatically, so that the core library procedures 
+can be called like primitives.
+microworld

@@ -304,6 +304,8 @@ where ```cloud-cuckoo-land``` is a sample name for the microworld to explore, an
 ```clogos
 load.world "cloud-cuckoo-land
 ```
+The declaration does not create the conceptual microworld; it records a currently recognised coherence among existing objects and relations.
+
 If a microworld has come into existence it can likewise be *extended*:
 ```cLogos
 extend.microworld "cloud-cuckoo-land
@@ -377,10 +379,10 @@ None of these invalidate the previous one. They simply redefine what counts as "
 shorthands. It requires clarity about the adopted concepts as situated experiences. Furthermore, if one microworld integrates a concept from 
 one workspace within this conceptual frame, and another does the same in that context, this may enable the learner to recognise the relation.
 
-Microworlds in cLogos are therefore *open-ended graphs* which represent declared conceptual relations serving as *overlays*. Therefore the 
-underlying *primary objects*—the *workspaces*—remain untouched. Merely the interpretation of the relationships between them changes.
+A microworld is a *contextual graph* of recognised relations over existing objects. The underlying *primary objects*—the *workspaces*—remain 
+untouched; what changes is the relational context in which they are understood.
 
-# Workspace as storage
+# Workspace as storage and locally bound cognitive space
 
 The *workspace* in Logo is the *top level* in which the interactions with the environment are stored. In cLogos this concept is generalised 
 towards the concept of Common Lisp packages.
@@ -396,15 +398,16 @@ Only now it is possible to declare a microworld as relational space, because exi
 declare.microworld "playing.ground ~
   "workspaces [elsies.workspace]
 ```
-Right now, the set of Logo primitives alone is known in this world. To become fully compatible with Berkeley Logo, the ```playing-ground``` must be extended with the ```core-library```:
+Right now, the set of Logo primitives alone is known in this world. To become fully compatible with Berkeley Logo, the ```core-library``` must 
+be extended with the ```playing-ground```:
 ```cLogos
-extend.microworld "playing.ground ~
-  "microworlds [core-library]
+extend.microworld "core-library ~
+  "microworlds [playing-ground]
 ```
 For full alignment with Harvey's Logo textbooks, these worlds are merged automatically, so that the core library procedures 
 can be called like primitives.
 ```cLogos
-merge.microworld "playing.ground ~
+merge.microworld "playing-ground ~
   "core-library
 ```
 Now, the microworld is *loaded* to enact the relations:
@@ -425,8 +428,61 @@ The procedure ```foo``` is now accessible in ```elsies.workspace``` with the *qu
 is called without a procedure list, all names from the borrowed workspace become callable by their qualified names.
 
 As a convenience, the qualified name can be altered through borrowing the workspace under a different name:
-``cLogos
+```cLogos
+;; one procedure:
 borrow.from.as "elmars.workspace [foo] "elmar
 ;; or completely:
 borrow.from.as "elmars.workspace "elmar
+```
+
+# The UNICOM facility
+
+cLogos will have networking capabilities. Particularly, it will provide the exchange of microworlds among users. While
+```cLogos
+load.world "cloud-cuckoo-land
+```
+loads a microworld in the local system,
+```cLogos
+unicom:fetch.world "cloud-cuckoo-land 
+```
+supplies that microworld with all its dependencies from a remote ```universe``` server (in the local network or on the internet). On such 
+servers, microworlds can be *searched*:
+```cLogos
+unicom:search.world "foobar
+```
+They can be *added* to the universe:
+```cLogos
+unicom:add.to.universe "foobar
+```
+This process may have a forerun initialised with:
+```cLogos
+unicom:offer.world "foobar
+```
+This might provoke:
+```Logo
+unicom:recognise.world "foobar ~
+  "suggest "review ; or "adopt
+  ;; "vote "graft ; or "archive
+```
+A process of coordination of planning may be installed to maintain the extension of the used universe server.
+
+Further procedures may be:
+```cLogos
+unicom:update.universe
+unicom:reset.universe
+```
+These procedures may also accept inputs to distinguish different universe servers.
+
+This facility will be defined in a workspace ```universe``` related with the microworld ```communication```:
+```Logo
+prepare "universe
+declare.microworld "communication
+;; ...
+extend.microworld "communication
+  "workspaces [universe]
+load.microworld "communication
+```
+The standard way to use the ```universe``` workspace is then
+```cLogos
+borrow.from.as "universe.communication "unicom
 ```

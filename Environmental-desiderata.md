@@ -176,4 +176,11 @@ In general however, this cLogos concept of microworlds describes the actual bott
 for programming in Lisp. As soon as a system is defined in Common Lisp with ```asdf:defsystem```, the interaction with the REPL takes shape as 
 source text in the editor, and such explorations lead to the maturing system definition which can be 
 [compiled](Insights-about-the-host-language#insight-1-code-that-merely-loads-is-still-a-draft) as production code. Thus in this respect, *microworld* denotes a mindset underlying the cLogos way of conflating parts of source text into a coherent body—at the same time it is its 
-complement of a Common Lisp system.
+complement of a Common Lisp system, yet with its special cLogos characteristics.
+
+A microworld is declared as
+```logo
+declare.microworld cloud-cuckoo-land [foo bar baz]
+```
+where ```cloud-cuckoo-land``` is a sample name for the microworld to explore, and the list with its elements ```foo```, ```bar```,
+and  ```baz´´´ denotes named *workspaces* as the world's constituents.

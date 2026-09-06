@@ -197,12 +197,8 @@ extend.microworld "cloud-cuckoo-land
   "microworlds [mechanics]
 ```
 This is recording the history of understanding during programming: once a decision is made while tinkering in the current workspace to declare the microworld emerging in the mind, a documentation process begins. The microworld becomes gradually extended with borrowed workspaces. Once
-the relation with another microworld is recognised, that one becomes included as well etc.
+the relation with another microworld is recognised, that one becomes included as well. Also just single procedures may become part of the own
+world under consideration.
 
+## Naming conventions
 
-
-If a microworld has come into existence and shall integrate another one, these worlds can be *merged*:
-```cLogos
-merge.microworlds "cloud-cuckoo-land ~
-  "playing-ground
-```

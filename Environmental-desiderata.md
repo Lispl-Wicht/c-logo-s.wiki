@@ -200,8 +200,6 @@ This is recording the history of understanding during programming: once a decisi
 the relation with another microworld is recognised, that one becomes included as well. Also just single procedures may become part of the own
 world under consideration.
 
-## Naming conventions
-
 If names of workspaces and procedures in cLogos consist of several words these parts are separated by dots, such as
 ```Logo
 do.something ; procedure
@@ -218,3 +216,5 @@ microworld is left from the colon and separated with a dot from the preceding wo
 second.bar.lala-land:poof
 ```
 denotes procedure ```poof``` from workspace ```second.bar``` in the microworld ```lala-land```.
+
+When microworlds are extended by other microworlds, the fully-qualified names prevent name conflicts.

@@ -401,6 +401,32 @@ Right now, the set of Logo primitives alone is known in this world. To become fu
 extend.microworld "playing.ground ~
   "microworlds [core-library]
 ```
-Ultimately, for full alignment with Harvey's Logo textbooks, these worlds are merged automatically, so that the core library procedures 
+For full alignment with Harvey's Logo textbooks, these worlds are merged automatically, so that the core library procedures 
 can be called like primitives.
-microworld
+```cLogos
+merge.microworld "playing.ground ~
+  "core-library
+```
+Now, the microworld is *loaded* to enact the relations:
+```cLogos
+load.microworld "playing.ground
+```
+
+New workspaces can be explicitly brought to existence through another call to:
+```cLogos
+prepare "another.workspace
+```
+If a workspace already exists, it can be either loaded with a microworld to situate it in a context. Or parts of them can be *borrowed* in 
+another workspace:
+```cLogos
+borrow.from "elmars.workspace [foo]
+```
+The procedure ```foo``` is now accessible in ```elsies.workspace``` with the *qualified name* ```elmars.workspace:foo```. If ```borrow.from```
+is called without a procedure list, all names from the borrowed workspace become callable by their qualified names.
+
+As a convenience, the qualified name can be altered through borrowing the workspace under a different name:
+``cLogos
+borrow.from.as "elmars.workspace [foo] "elmar
+;; or completely:
+borrow.from.as "elmars.workspace "elmar
+```

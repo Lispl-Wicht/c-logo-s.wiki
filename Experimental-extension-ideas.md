@@ -386,7 +386,7 @@ untouched; what changes is the relational context in which they are understood.
 # Workspace as storage and locally bound cognitive space
 
 The *workspace* in Logo is the *top level* in which the interactions with the environment are stored. In cLogos this concept is generalised 
-towards the concept of Common Lisp packages.
+towards the concept of Common Lisp [*packages*](Insights-about-the-host-language#insight-2-systems-are-not-packages).
 
 A workspace is the thing that exists. Therefore at startup, cLogos initially *prepares* a workspace for the current user and let the user 
 *enter* it:

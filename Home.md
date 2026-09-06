@@ -1,5 +1,6 @@
 > We need a theory and practice of programming environments as **conceptual instruments**,
 > where different languages and representations serve different **cognitive purposes**.
+> (August 2026)
 
 # The (Lisp (Logo Workshop))
 

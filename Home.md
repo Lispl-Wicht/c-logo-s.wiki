@@ -1,12 +1,6 @@
 > We need a theory and practice of programming environments as **conceptual instruments**,
 > where different languages and representations serve different **cognitive purposes**.
 
-> **Foundational design heuristic:**  
-> Don't begin by deciding which mathematical content cLogos should teach. Begin by asking 
-> what *relations* are present in the mathematical activity, how those *relations* can become 
-> objects of attention, and what the representational environment enables learners to do 
-> with them.
-
 # The (Lisp (Logo Workshop))
 
 This Wiki represents immediate outcomes and points of contact with the *Lisp Workshop*

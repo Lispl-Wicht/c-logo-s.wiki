@@ -21,11 +21,12 @@ intelligible domain. So:
 In general however, this cLogos concept of microworlds describes the actual bottom-up approach of programming which is likewise characteristic 
 for programming in Lisp. As soon as a system is defined in Common Lisp, the interaction with the REPL takes shape as source text in the 
 editor, and such explorations lead to the maturing system definition which can be 
-[compiled](Insights-about-the-host-language#insight-1-code-that-merely-loads-is-still-a-draft) as production code.
+[compiled](Insights-about-the-host-language#insight-1-code-that-merely-loads-is-still-a-draft) as production code. Thus in this respect, *microworld* denotes a mindset underlying the cLogos way of conflating parts of source text into a coherent body—at the same time it is its 
+complement of a Common Lisp system.
 
 # Integrating Logo Activity and Educational Research (June 2026)
 
-The [Normalized Syntactic Form (NSF)](NSF-%E2%80%90-a-pedagogical-representation) may serve as learners' *activity data*. These data can be anonymised and analysed within the environment, based on [Lisp-Stat](https://lisp-stat.dev/docs/) -- a domain specific language (DSL) of Common Lisp for statistical analysis and machine learning.
+The [Normalized Syntactic Form (NSF)](NSF-%E2%80%90-a-pedagogical-representation) may serve as learners' *activity data*. These data can be anonymised and analysed within the environment, based on [Lisp-Stat](https://lisp-stat.dev/docs/) -- a domain specific language (DSL) of Common Lisp for statistical analysis and machine learning. 
 
 ---
 

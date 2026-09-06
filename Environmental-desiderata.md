@@ -220,6 +220,6 @@ denotes procedure ```poof``` from workspace ```second.bar``` in the microworld `
 When microworlds are extended by other microworlds, the fully-qualified names prevent name conflicts. However, to treat microworlds as one namespace they can be *merged*:
 ```cLogos
 merge.microworlds "cloud-cuckoo-land ~
- "lala-land
+  "lala-land
 ```
-Here, the procedures of ```lala-land``` are used within the namespace of ```cloud-cuckoo-land```.
+Here, the names in ```lala-land``` are used within the namespace of ```cloud-cuckoo-land``` so that a call to ```second.bar.lala-land:poof``` can simply be ```poof```.

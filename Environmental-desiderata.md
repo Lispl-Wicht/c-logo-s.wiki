@@ -222,4 +222,4 @@ When microworlds are extended by other microworlds, the fully-qualified names pr
 merge.microworlds "cloud-cuckoo-land ~
  "lala-land
 ```
-Here, the procedures of ```lala-land``` are integrated into the namespace of ```cloud-cuckoo-land```.
+Here, the procedures of ```lala-land``` are used within the namespace of ```cloud-cuckoo-land```.

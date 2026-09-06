@@ -377,7 +377,8 @@ World
 ```
 None of these invalidate the previous one. They simply redefine what counts as "the world." This integration does not require convenient 
 shorthands. It requires clarity about the adopted concepts as situated experiences. Furthermore, if one microworld integrates a concept from 
-one workspace within this conceptual frame, and another does the same in that context, this may enable the learner to recognise the relation.
+one workspace within this conceptual frame, and another does the same in another context, this may enable the learner to recognise 
+the relation.
 
 A microworld is a *contextual graph* of recognised relations over existing objects. The underlying *primary objects*—the *workspaces*—remain 
 untouched; what changes is the relational context in which they are understood.

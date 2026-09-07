@@ -1224,6 +1224,15 @@ the teacher to analyse and reflect how the didactic configuration changes over t
 
 ![Aebli's body of basic forms](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Aebli-body.png)
 
+As Aebli puts it: 
+
+> A socio-scientific theory reveals a weakness if it cannot be formulated in terms that are close to 
+> everyday thinking, at least emerge from it and feed back into it. Of course, every theory—even didactic theory—aims to 
+> formulate its concepts and knowledge systematically and to link them in a transparent way; this requires abstraction 
+> and a purified, economical vocabulary. However, this vocabulary must be constituted in such a way that it constantly 
+> reminds learners of their non-scientific prior experience, while enabling them to work through this prior experience 
+> in the light of new insights and to organise it more appropriately (p. 20).
+
 ## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)
 
 [[Back to top](Educational-Perspectives)]

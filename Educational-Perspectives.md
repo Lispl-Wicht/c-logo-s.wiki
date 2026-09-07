@@ -1212,8 +1212,8 @@ forms (S), and the third four functions of learning processes (L). Their combina
   - L3: Practising and repeating,
   - L4: Applying.
 
-Considering these twelve forms individually provides a basis for reflecting on their possible combinations when 
-planning and analysing teaching interventions. They enable analytical questions such as:
+Rather considering these twelve forms individually provides a basis for reflecting on their possible combinations 
+when planning and analysing teaching interventions. They enable analytical questions such as:
 - What is the medial form through which the content is encountered?
 - What kind of structure is being developed—an action schema, an operation, or a concept?
 - What learning-process function is currently dominant—construction, working-through, practising, or application?

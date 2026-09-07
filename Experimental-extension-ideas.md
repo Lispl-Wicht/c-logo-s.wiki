@@ -435,9 +435,9 @@ As a convenience, the qualified name can be altered through borrowing the worksp
 ```Logo
 ;; one procedure:
 borrow.from.as "elmars.workspace [foo] "elmar
+borrow.from.as "second.bar.lala-land:poof "lala:poof
 ;; or completely:
 borrow.from.as "elmars.workspace "elmar
-borrow.from.as "second.bar.lala-land:poof "lala:poof
 ```
 
 A workspace also allows to alter its *public interface*. While names in a package of Common Lisp are internal as long as they are not 

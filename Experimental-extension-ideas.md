@@ -277,7 +277,7 @@ become open for inquiry by extending the world (p. 118-119).
 
 Starting from this, in cLogos a microworld is not necessarily a *formal* system that *happens* to be explored. It is rather a domain of meaningful activity *defined* for inquiry, in which certain actions, questions, and distinctions *become possible* and worthwhile. 
 
-As an opposite concept, a [*system* in Common Lisp](Insights-about-the-host-language#insight-2-systems-are-not-packages) is primarily 
+As a complementary concept, a [*system* in Common Lisp](Insights-about-the-host-language#insight-2-systems-are-not-packages) is primarily 
 *stipulative*: it begins from design, it has specifications, it provides a set of functions through which the intended interdependent 
 rules are enacted and what belongs becomes distinguishable.
 
@@ -290,8 +290,8 @@ intelligible domain. So:
 In general however, this cLogos concept of microworlds describes the actual bottom-up approach of programming which is likewise characteristic 
 for programming in Lisp. As soon as a system is defined in Common Lisp with ```asdf:defsystem```, the interaction with the REPL takes shape as 
 source text in the editor, and such explorations lead to the maturing system definition which can be 
-[compiled](Insights-about-the-host-language#insight-1-code-that-merely-loads-is-still-a-draft) as production code. Thus in this respect, *microworld* denotes a mindset underlying the cLogos way of conflating parts of source text into a coherent body—at the same time it is its 
-complement of a Common Lisp system, yet with its special cLogos characteristics.
+[compiled](Insights-about-the-host-language#insight-1-code-that-merely-loads-is-still-a-draft) as production code. Thus in this respect, *microworld* denotes a mindset underlying the cLogos way of bringing parts of source text together into a coherent body—at the same time it is 
+its complement of a Common Lisp system, yet with its special cLogos characteristics.
 
 A microworld is declared as
 ```clogos
@@ -306,7 +306,7 @@ where ```cloud-cuckoo-land``` is a sample name for the microworld to explore, an
 ```clogos
 load.world "cloud-cuckoo-land
 ```
-The declaration does not create the conceptual microworld; it records a currently recognised coherence among existing objects and relations. Thus, the microworld itself is the declaration of deliberately chosen conceptual relationships.
+The declaration does not create the conceptual microworld; it records a currently recognised coherence among existing objects and relations. 
 
 If a microworld has come into existence it can likewise be *extended*:
 ```cLogos
@@ -353,7 +353,7 @@ exception for good reasons. It is necessary to be certain that there will be no 
 fully-qualified names is also recommended in cLogos. 
 
 Nonetheless: name spaces protect meanings; microworlds reveal relationships. The possibility to point to the same procedure within a 
-workspace from different microworlds allows different views on the same object in different contexts. The extensibility of a microworld reflects *a model as an overseeable world*. A microworld is no miniature copy of reality. It is a declared world that has become sufficiently coherent to be surveyed. 
+workspace from different microworlds allows different views on the same object in different contexts. The extensibility of a microworld reflects a model as a world that can become sufficiently coherent to be surveyed.
 
 In principle, when a child first encounters cLogos, perhaps
 ```
@@ -383,7 +383,8 @@ one workspace within this conceptual frame, and another does the same in another
 the relation.
 
 A microworld is a *contextual graph* of recognised relations over existing objects. They serve as *overlays*, so the underlying 
-*primary objects*—the *workspaces*—remain untouched; what changes is the relational context in which they are understood.
+*primary objects*—the *workspaces*—remain untouched; what changes is the relational context in which they are understood. In this way, 
+a microworld does not add objects; it makes relations among existing objects meaningful as a domain of inquiry.
 
 ## Workspace as storage and locally bound cognitive space
 
@@ -540,17 +541,15 @@ object = {
 Thus, programming in the large might take place in four layers:
 
 ```
-Universe
-│
-├── Workspaces
-│     └── procedures / variables
-│
-├── BLOS
-│     └── object relations / message lookup
-│
-├── Namespace layer
-│     └── qualified names, borrowing, merging
-│
-└── Microworld layer
-      └── conceptual relations between all of the above
+Workspaces
+ └── existence / local objects
+
+BLOS
+ └── behaviour / object relations
+
+Namespace layer
+ └── location / qualified identity
+
+Microworld layer
+ └── meaning / conceptual relations
 ```

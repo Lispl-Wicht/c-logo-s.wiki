@@ -306,7 +306,7 @@ where ```cloud-cuckoo-land``` is a sample name for the microworld to explore, an
 ```clogos
 load.world "cloud-cuckoo-land
 ```
-The declaration does not create the conceptual microworld; it records a currently recognised coherence among existing objects and relations.
+The declaration does not create the conceptual microworld; it records a currently recognised coherence among existing objects and relations. Thus, the microworld itself is the declaration of deliberately chosen conceptual relationships.
 
 If a microworld has come into existence it can likewise be *extended*:
 ```cLogos
@@ -387,8 +387,8 @@ A microworld is a *contextual graph* of recognised relations over existing objec
 
 ## Workspace as storage and locally bound cognitive space
 
-The *workspace* in Logo is the *top level* in which the interactions with the environment are stored. In cLogos this concept is generalised 
-towards the concept of Common Lisp [*packages*](Insights-about-the-host-language#insight-2-systems-are-not-packages).
+The *workspace* in Logo is the *primary cultivation space* in which the interactions with the environment are stored. In cLogos this concept 
+is generalised towards the concept of Common Lisp [*packages*](Insights-about-the-host-language#insight-2-systems-are-not-packages).
 
 A workspace is the thing that exists. Therefore at startup, cLogos initially *prepares* a workspace for the current user and let the user 
 *enter* it:
@@ -422,8 +422,8 @@ New workspaces can be explicitly brought to existence through another call to:
 ```cLogos
 prepare "another.workspace
 ```
-If a workspace already exists, it can be either loaded with a microworld to situate it in a context. Or parts of them can be *borrowed* in 
-another workspace:
+If a workspace already exists, it can be either loaded with a microworld to situate it in a context. It can also be *entered* to be the 
+active cultivation space. Or parts of it can be *borrowed* in another workspace:
 ```cLogos
 borrow.from "elmars.workspace [foo]
 ```
@@ -438,7 +438,7 @@ borrow.from.as "elmars.workspace [foo] "elmar
 borrow.from.as "elmars.workspace "elmar
 ```
 
-A workspace also let alter its *public interface*. While names in a package of Common Lisp are internal as long as they are not 
+A workspace also allows to alter its *public interface*. While names in a package of Common Lisp are internal as long as they are not 
 explicitly declared as external symbols, cLogos follows the conversed strategy: everything is public unless it is *buried*. 
 
 In Berkeley Logo, burying is a tool for workspace management—from the manual:

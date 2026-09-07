@@ -438,6 +438,32 @@ borrow.from.as "elmars.workspace [foo] "elmar
 borrow.from.as "elmars.workspace "elmar
 ```
 
+A workspace also let alter its *public interface*. While names in a package of Common Lisp are internal as long as they are not 
+explicitly declared as external symbols, cLogos follows the conversed strategy: everything is public unless it is *buried*. 
+
+In Berkeley Logo, burying is a tool for workspace management—from the manual:
+> **bury**
+> ```BURY contentslist```
+>
+> command. Buries the procedures, variables, and property lists named in the input. A
+> buried item is not included in the lists output by CONTENTS, PROCEDURES, VARIABLES, and
+> PLISTS, but is included in the list output by BURIED. By implication, buried things are not
+> printed by POALL or saved by SAVE.
+
+This is reinterpreted in cLogos as *the public interface being the default*.  Logo assumes openness which continues across workspaces 
+loaded in parallel.
+```
+Workspace
+    everything is public
+        unless
+            deliberately buried
+```
+Thus, during tinkering, it becomes part of the exploration to distinguish the auxiliary procedures constituting the implementation from those which constitute the public conceptual interface. The auxiliaries then can be buried and are only accessible from outside with the fully-qualified name containing two colons:
+```cLogos
+geometric.shapes.euclidean-perspective::polygon.helper
+```
+
+
 ## The UNICOM facility
 
 cLogos will have networking capabilities. Particularly, it will provide the exchange of microworlds among users. While

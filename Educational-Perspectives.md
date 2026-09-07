@@ -1193,7 +1193,7 @@ If the answer points to the children as mainly passive users of the software, th
 chalk" didactics in a digital form, with its emphasis on the reception of representations rather than on the productive assimilation of 
 experience.
 
-Aebli dedicated his professional life to teacher training for which he developed his general didactics starting from the psychologic didactics he presented with his 1951 thesis. In his mature conception, developed between 1963 and 1982, Aebli eventually organises twelve basic forms of 
+Aebli dedicated his professional life to teacher training for which he developed his general didactics starting from the psychologic didactics he presented with his 1951 thesis. In his mature conception, developed between 1959 and 1982, Aebli eventually organises twelve basic forms of 
 teaching within a three-dimensional didactic configuration space, or *body*. The first dimension concerns five media of didactic communication (M), the second three structural forms (S), and the third four functions of learning processes (L). Their combination yields 60 possible cells, corresponding to different configurations of media, structures, and learning-process functions; Aebli does not attempt to describe all of these combinations individually (Aebli 2019, pp. 24–26).
 
 - *Media of didactic communication*

@@ -1233,6 +1233,9 @@ As Aebli puts it:
 > reminds learners of their non-scientific prior experience, while enabling them to work through this prior experience 
 > in the light of new insights and to organise it more appropriately (p. 20).
 
+In this spirit, he exposes the basic forms of teaching in three parts and and twelve chapters subdivided in a 
+psychological and a didactic section.
+
 ## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)
 
 [[Back to top](Educational-Perspectives)]

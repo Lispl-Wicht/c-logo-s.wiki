@@ -442,7 +442,7 @@ A workspace also let alter its *public interface*. While names in a package of C
 explicitly declared as external symbols, cLogos follows the conversed strategy: everything is public unless it is *buried*. 
 
 In Berkeley Logo, burying is a tool for workspace management—from the manual:
-> **bury**
+> **bury**  
 > ```BURY contentslist```
 >
 > command. Buries the procedures, variables, and property lists named in the input. A

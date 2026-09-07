@@ -493,14 +493,23 @@ The standard way to use the ```universe``` workspace is then
 borrow.from.as "universe.communication "unicom
 ```
 
-## Separated layers concerned with only one task
+## Very provisional: Separated layers concerned with only one task (?)
 
 A microworld answers: "Given these artefacts and relations, what conceptual landscape do they form?" or 
 "Why are these things considered together?"  
-By contrast, [BLOS](https://github.com/Lispl-Wicht/c-logo-s/wiki/BLOS-%E2%80%90-Prototype-OOP) answers: 
-"Given this object and this message, which behaviour should be found?" or "Once I have this thing, how does it behave?"
 
-> A separate *namespace layer* answers, in turn: **"How do I find this thing?"**
+Does the prototype-based [BLOS](BLOS-%E2%80%90-Prototype-OOP) answer, by contrast: 
+"Given this object and this message, which behaviour should be found?" or "Once I have this thing, how does it behave?"  
+Here, procedures are looked up relative to an object which is conceptionally:
+```
+object = {
+  variables: {name -> value},
+  procedures: {name -> procedure},
+  parents: [object...]
+}
+```
+
+> A separate *namespace layer* may answer, in turn: **"How do I find this thing?"**
 
 Thus, programming in the large takes place in four layers:
 

@@ -435,7 +435,7 @@ As a convenience, the qualified name can be altered through borrowing the worksp
 ```Logo
 ;; one procedure:
 borrow.from.as "elmars.workspace [foo] "elmar
-borrow.from.as "second.bar.lala-land:poof "lala:poof
+borrow.from.as "second.bar.lala-land [poof] "lala:poof
 ;; or completely:
 borrow.from.as "elmars.workspace "elmar
 ```

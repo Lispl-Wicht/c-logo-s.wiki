@@ -434,7 +434,7 @@ is called without a list, all names from the borrowed workspace become callable 
 As a convenience, the qualified name can be altered through borrowing the workspace under a different name:
 ```Logo
 ;; one procedure:
-borrow.from.as "elmars.workspace [foo] "elmar
+borrow.from.as "elmars.workspace [foo] "elmars:foo
 borrow.from.as "second.bar.lala-land [poof] "lala:poof
 ;; or completely:
 borrow.from.as "elmars.workspace "elmar

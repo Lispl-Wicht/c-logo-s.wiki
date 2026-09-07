@@ -1213,7 +1213,7 @@ teaching within a three-dimensional didactic configuration space, or *body*. The
   - L3: Practising and repeating,
   - L4: Applying.
 
-Rather considering these twelve forms individually provides a basis for reflecting on their possible combinations 
+Considering these twelve forms individually provides a basis for reflecting on their possible combinations 
 when planning and analysing teaching interventions. They enable analytical questions such as:
 - What is the medial form through which the content is encountered?
 - What kind of structure is being developed—an action schema, an operation, or a concept?

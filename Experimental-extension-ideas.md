@@ -429,7 +429,7 @@ active cultivation space. Or parts of it can be *borrowed* in another workspace:
 borrow.from "elmars.workspace [foo]
 ```
 The procedure ```foo``` is now accessible in ```elsies.workspace``` with the *qualified name* ```elmars.workspace:foo```. If ```borrow.from```
-is called without a procedure list, all names from the borrowed workspace become callable by their qualified names.
+is called without a list, all names from the borrowed workspace become callable by their qualified names.
 
 As a convenience, the qualified name can be altered through borrowing the workspace under a different name:
 ```cLogos

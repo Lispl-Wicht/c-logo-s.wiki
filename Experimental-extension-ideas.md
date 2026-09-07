@@ -266,7 +266,9 @@ to
 outputs the square root of the input, which can also be negative."
 ```
 
-# Utilising the concept of *Microworld* as meaning (July 2026)
+# Programming in the Large
+
+## Utilising the concept of *Microworld* as meaning (July 2026)
 
 Papert introduces [*Microworld*](Educational-Perspectives#logo-microworlds-as-shared-objects-of-inquiry) as a term for "self-contained worlds [each with its own assumptions and constraints], in which certain questions are relevant and others are not" 
 ([Papert 1980](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf), p. 117). These microworlds also enable deliberate 
@@ -383,7 +385,7 @@ the relation.
 A microworld is a *contextual graph* of recognised relations over existing objects. They serve as *overlays*, so the underlying 
 *primary objects*—the *workspaces*—remain untouched; what changes is the relational context in which they are understood.
 
-# Workspace as storage and locally bound cognitive space
+## Workspace as storage and locally bound cognitive space
 
 The *workspace* in Logo is the *top level* in which the interactions with the environment are stored. In cLogos this concept is generalised 
 towards the concept of Common Lisp [*packages*](Insights-about-the-host-language#insight-2-systems-are-not-packages).
@@ -489,4 +491,31 @@ load.microworld "communication
 The standard way to use the ```universe``` workspace is then
 ```cLogos
 borrow.from.as "universe.communication "unicom
+```
+
+## Separated layers concerned with only one task
+
+A microworld answers: "Given these artefacts and relations, what conceptual landscape do they form?" or 
+"Why are these things considered together?" 
+By contrast, [BLOS](https://github.com/Lispl-Wicht/c-logo-s/wiki/BLOS-%E2%80%90-Prototype-OOP) answers: 
+"Given this object and this message, which behaviour should be found?" or "Once I have this thing, how does it behave?"
+
+> A separate *namespace layer* answers, in turn: **"How do I find this thing?"**
+
+Thus, programming in the large takes place in four layers:
+
+```
+Universe
+│
+├── Workspaces
+│     └── procedures / variables
+│
+├── BLOS
+│     └── object relations / message lookup
+│
+├── Namespace layer
+│     └── qualified names, borrowing, merging
+│
+└── Microworld layer
+      └── conceptual relations between all of the above
 ```

@@ -438,7 +438,7 @@ borrow.from.as "elmars.workspace [foo] "elmar
 borrow.from.as "elmars.workspace "elmar
 ```
 
-# The UNICOM facility
+## The UNICOM facility
 
 cLogos will have networking capabilities. Particularly, it will provide the exchange of microworlds among users. While
 ```cLogos

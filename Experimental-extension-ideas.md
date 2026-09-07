@@ -496,7 +496,7 @@ borrow.from.as "universe.communication "unicom
 ## Separated layers concerned with only one task
 
 A microworld answers: "Given these artefacts and relations, what conceptual landscape do they form?" or 
-"Why are these things considered together?" 
+"Why are these things considered together?"  
 By contrast, [BLOS](https://github.com/Lispl-Wicht/c-logo-s/wiki/BLOS-%E2%80%90-Prototype-OOP) answers: 
 "Given this object and this message, which behaviour should be found?" or "Once I have this thing, how does it behave?"
 

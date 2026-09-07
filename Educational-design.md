@@ -6,6 +6,8 @@
 
 # Introduction
 
+*Logo is a programming language that invites to ask: "What kind of thinking do we want this feature to cultivate?"*
+
 This page is intended as a place for proposals of educational activities, both on and off the computer, within a cLogos framework constituted by the above principle.
 
 It rests on the insight that mathematics may be understood as a discipline that playfully yet systematically explores and examines the relations that constitute tangible and intangible patterns and structures by making sets of parts distinguishable from other sets: numbers are related; operations relate quantities; equations express relations; functions organise dependencies; geometrical structures express relations; algebra transforms relations while preserving others; proof establishes relations among propositions.

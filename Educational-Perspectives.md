@@ -1235,7 +1235,9 @@ As Aebli puts it:
 > in the light of new insights and to organise it more appropriately (p. 20).
 
 In this spirit, he presents the basic forms of teaching in three parts and twelve chapters, each subdivided into a 
-psychological and a didactic section.
+psychological and a didactic section. Aebli particularly integrates reading and writing within this framework, admitting 
+that these cultural techniques were long unattended: *Piaget's psychology, from which I come, struggled for a long time 
+to gain access to reading and writing. Hence, it took me so long to address the subject myself* (p. 12).
 
 ## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)
 

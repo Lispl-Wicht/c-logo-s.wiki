@@ -1204,7 +1204,7 @@ third identifies four *functions of the learning process* (L) in class
   - M4: Reading with pupils,
   - M5: Writing and text composition.
 - *Structure*
-  - S1: Developing an action sequence,
+  - S1: Developing an action schema,
   - S2: Building an operation,
   - S3: Concept formation.
 - *Learning processes*

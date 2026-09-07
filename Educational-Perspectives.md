@@ -1218,7 +1218,7 @@ planning and analysing teaching interventions. They enable analytical questions 
 - What kind of structure is being developed—an action schema, an operation, or a concept?
 - What learning-process function is currently dominant—construction, working-through, practising, or application?
 
-Therefore a teaching intervention may occupy a cell in the body, identifiable as a specific *(M*x*,S*y*,L*z*)*. 
+Therefore a teaching intervention may occupy a cell in the body, identifiable as a specific *(M**x**,S**y**,L**z**)*. 
 Over the course of an intervention, or across a series of interventions, different cells may be foregrounded, allowing 
 the teacher to analyse how the didactic configuration changes over time.
 

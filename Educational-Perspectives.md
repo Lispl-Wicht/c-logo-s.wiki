@@ -1220,8 +1220,9 @@ planning and analysing teaching interventions. They enable analytical questions 
 
 Therefore a teaching intervention may occupy a cell in the body, identifiable as a specific *(M**x**,S**y**,L**z**)*. 
 Over the course of an intervention, or across a series of interventions, different cells may be foregrounded, allowing 
-the teacher to analyse how the didactic configuration changes over time.
+the teacher to analyse and reflect how the didactic configuration changes over time.
 
+![Aebli's body of basic forms](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Aebli-body.png)
 
 ## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)
 

@@ -1193,9 +1193,8 @@ If the answer points to the children as mainly passive users of the software, th
 chalk" didactics in a digital form, with its emphasis on the reception of representations rather than on the productive assimilation of 
 experience.
 
-Aebli dedicated his professional life to teacher training for which he developed his general didactics starting from the psychologic didactics he presented with his 1951 thesis. In his mature conception, Aebli organises twelve basic forms of teaching within a three-dimensional system. The first dimension concerns five *media of didactic communication* (M); the second distinguishes three *forms of structure* (S); and the 
-third identifies four *functions of the learning process* (L) in class
-([Aebly 2019](https://www.klett-cotta.de/produkt/hans-aebli-zwoelf-grundformen-des-lehrens-9783608930443-t-3444#), pp. 24-26).
+Aebli dedicated his professional life to teacher training for which he developed his general didactics starting from the psychologic didactics he presented with his 1951 thesis. In his mature conception, Aebli organises twelve basic forms of teaching within a three-dimensional didactic configuration space, or *body*. The first dimension concerns five media of didactic communication (M), the second three structural 
+forms (S), and the third four functions of learning processes (L). Their combination yields 60 possible cells, corresponding to different configurations of media, structures, and learning-process functions; Aebli does not attempt to describe all of these combinations individually (Aebli 2019, pp. 24–26).
 
 - *Media of didactic communication*
   - M1: Storytelling and lecturing,
@@ -1212,6 +1211,15 @@ third identifies four *functions of the learning process* (L) in class
   - L2: Working through,
   - L3: Practising and repeating,
   - L4: Applying.
+
+Considering these twelve forms individually provides a basis for reflecting on their possible combinations when 
+planning and analysing teaching interventions. They enable analytical questions such as:
+- What is the medial form through which the content is encountered?
+- What kind of structure is being developed—an action schema, an operation, or a concept?
+- What learning-process function is currently dominant—construction, working-through, practising, or application?
+Therefore a teaching intervention may occupy a cell in the body, identifiable as a specific *(M*x*,S*y*,L*z*)*. 
+Over the course of an intervention, or across a series of interventions, different cells may be foregrounded, allowing 
+the teacher to analyse how the didactic configuration changes over time.
 
 
 ## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)

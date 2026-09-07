@@ -509,7 +509,7 @@ object = {
 }
 ```
 
-> A separate *namespace layer* may answer, in turn: **"How do I find this thing?"**
+> A separate *namespace layer* may answer, in turn: "How do I find this thing?" or "Where does this thing belong?"
 
 Thus, programming in the large takes place in four layers:
 

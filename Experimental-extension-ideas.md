@@ -432,7 +432,7 @@ The procedure ```foo``` is now accessible in ```elsies.workspace``` with the *qu
 is called without a list, all names from the borrowed workspace become callable by their qualified names.
 
 As a convenience, the qualified name can be altered through borrowing the workspace under a different name:
-```cLogos
+```Logo
 ;; one procedure:
 borrow.from.as "elmars.workspace [foo] "elmar
 ;; or completely:

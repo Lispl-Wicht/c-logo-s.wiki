@@ -1193,6 +1193,27 @@ If the answer points to the children as mainly passive users of the software, th
 chalk" didactics in a digital form, with its emphasis on the reception of representations rather than on the productive assimilation of 
 experience.
 
+Aebli dedicated his professional life the teacher training for which he developed his general didactics starting from the psychologic didactics he presented with his 1951 thesis. In his refined conception, he identifies a three-dimensional relation between 
+*twelve basic forms of teaching*. Five forms are defined according to the *medium of communication* (M) applied for teaching; three forms
+follow from the *structural perspective* (S; four forms reflect the four functions of *learning processes* (L) in the classroom 
+([Aebly 2019](https://www.klett-cotta.de/produkt/hans-aebli-zwoelf-grundformen-des-lehrens-9783608930443-t-3444#), pp. 24-26).
+
+- *Medium of teaching/learning*
+  - M1: Storytelling and lecturing,
+  - M2: Demonstrating,
+  - M3: Viewing and observing,
+  - M4: Reading,
+  - M5: Writing.
+- *Structure*
+  - S1: Developing a course of action,
+  - S2: Operation building,
+  - S3: Concept building.
+- *Learning processes*
+  - L1: Problem-solving development,
+  - L2: Working through,
+  - L3: Exercising,
+  - L4: Applying.
+
 
 ## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)
 

@@ -1193,9 +1193,8 @@ If the answer points to the children as mainly passive users of the software, th
 chalk" didactics in a digital form, with its emphasis on the reception of representations rather than on the productive assimilation of 
 experience.
 
-Aebli dedicated his professional life to educational psychology, and to teacher training for which he developed his general didactics starting 
-from the psychologic didactics he presented with his 1951 thesis. In his mature conception Aebli eventually organises twelve basic forms of 
-teaching within a three-dimensional didactic configuration space, or *body*. The first dimension concerns five media of didactic communication (M), the second three structural forms (S), and the third four functions of learning processes (L). Their combination yields 60 possible cells, corresponding to different configurations of media, structures, and learning-process functions; Aebli does not attempt to describe all of these combinations individually (Aebli 2019, pp. 24–26).
+Aebli dedicated his professional life to educational psychology and teacher training, developing his general didactics from the psychological didactics presented in his 1951 thesis. In his mature conception, Aebli eventually organises twelve basic forms of teaching within a 
+three-dimensional didactic configuration space, or *body*. The first dimension concerns five media of didactic communication (M), the second three structural forms (S), and the third four functions of learning processes (L). Their combination yields 60 possible cells, corresponding to different configurations of media, structures, and learning-process functions; Aebli does not attempt to describe all of these combinations individually (Aebli 2019, pp. 24–26).
 
 - *Media of didactic communication*
   - M1: Storytelling and lecturing,
@@ -1204,7 +1203,7 @@ teaching within a three-dimensional didactic configuration space, or *body*. The
   - M4: Reading with pupils,
   - M5: Writing and text composition.
 - *Structure*
-  - S1: Developing an action schema,
+  - S1: Developing an action sequence,
   - S2: Building an operation,
   - S3: Concept formation.
 - *Learning processes*
@@ -1215,13 +1214,13 @@ teaching within a three-dimensional didactic configuration space, or *body*. The
 
 Considering these twelve forms individually provides a basis for reflecting on their possible combinations 
 when planning and analysing teaching interventions. They enable analytical questions such as:
-- What is the medial form through which the content is encountered?
+- What is the medium through which the content is encountered?
 - What kind of structure is being developed—an action schema, an operation, or a concept?
-- What learning-process function is currently dominant—construction, working-through, practising, or application?
+- What learning-process function is currently foregrounded—construction, working-through, practising, or application?
 
-Therefore a teaching intervention may occupy a cell in the body, identifiable as a specific *(M**x**,S**y**,L**z**)*. 
-Over the course of an intervention, or across a series of interventions, different cells may be foregrounded, allowing 
-the teacher to analyse and reflect how the didactic configuration changes over time.
+A teaching intervention may thus be located analytically within a cell of the body, identifiable as a specific 
+*(M**x**,S**y**,L**z**)*. Over the course of an intervention, or across a series of interventions, different cells 
+may be foregrounded, allowing the teacher to analyse and reflect on how the didactic configuration changes over time.
 
 ![Aebli's body of basic forms](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Aebli-body.png)
 
@@ -1235,9 +1234,34 @@ As Aebli puts it:
 > in the light of new insights and to organise it more appropriately (p. 20).
 
 In this spirit, he presents the basic forms of teaching in three parts and twelve chapters, each subdivided into a 
-psychological and a didactic section. Aebli particularly integrates reading and writing within this framework, admitting 
-that these cultural techniques were long unattended: *Piaget's psychology, from which I come, struggled for a long time 
-to gain access to [reading and writing]. Hence, it took me so long to address [the subject] myself* (p. 12).
+psychological and a didactic section. Aebli gives particular attention to reading and writing within this framework, 
+acknowledging that these cultural techniques had long remained neglected: *Piaget's psychology, from which I come, 
+struggled for a long time to gain access to [reading and writing]. Hence, it took me so long to address [the subject] 
+myself* (p. 12).
+
+With [Bruner](#cognitive-development-bruner), Aebli states that knowledge is stored in three psychological 
+media—the symbolic, enactive, and iconic. At the beginning of teacher training, three basic forms of teaching—*storytelling* (M1), 
+*demonstrating* (M2), and *jointly viewing* (M3)—are practised which correspond with these three media. In turn, those three basic 
+forms are closely associated with three media of communication: verbal presentation, practical demonstration through action, and 
+verbal commentary. Yet these media are already intertwined in perception, as can be observed when pupils (re-)enact elements of 
+a story while listening to it—their movements indicate aspects of the protagonist’s actions. Thus, not only the symbolic medium 
+of language but also visually ostensive elements and experienced actions concurrently resonate within the pupils’ minds. These 
+three basic forms constitute the basis of teaching through spoken language, action, and image. They are complemented by the two 
+further basic forms of *reading with pupils*, and *writing and text composition*. Despite the emphasis on written language, the 
+distinct mental processes involved in perceiving and producing spoken and written language—and the differences between reading 
+and writing—must be taken closely into account when fostering these skills. (pp. 31-32)
+
+Aebli further posits that didactic expertise is characterised by structured content knowledge that continues to expand throughout 
+professional life and forms the basis of media competence: no literacy without something to say, no practical skill without technical knowledge, and no cognitive ability without subject knowledge related to the objects under consideration. Educators also need 
+pedagogical knowledge that enables them to speak *about* how people act; but they must likewise be able to act themselves and 
+demonstrate what they are teaching. They cannot be suspended from content knowledge without being degraded to merely 
+presenting "instructive media." By contrast, the term *media competence* refers to the psychological media that serve as 
+*media of experience formation*. This formation begins with the development of action schemata, which are gradually systematised 
+through abstraction into operational knowledge and ultimately into conceptual knowledge. This process of knowledge development 
+requires an awareness of the structures inherent in the objects of learning addressed through the three structural forms, S1 to S3. 
+This constitutes the closest link to specialised didactics, which focuses general didactic principles on the subject matter of 
+particular disciplines. Finally, the third dimension mirrors the learning process itself as the psychologically and didactically 
+informed fostering of construction (L1), working through (L2), practising (L3), and applying (L4) knowledge. (pp. 26-27)
 
 ## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)
 

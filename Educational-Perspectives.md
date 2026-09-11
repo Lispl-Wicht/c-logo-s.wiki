@@ -1263,6 +1263,24 @@ This constitutes the closest link to specialised didactics, which focuses genera
 particular disciplines. Finally, the third dimension mirrors the learning process itself as the psychologically and didactically 
 informed fostering of construction (L1), working through (L2), practising (L3), and applying (L4) knowledge. (pp. 26-27)
 
+### Aebli's general didactics and Papert's constructionism
+
+Aebli’s trajectory illustrates that working within a Piaget-informed framework need not mean preserving Piagetian psychology as 
+a completed body of knowledge and applying it to new educational contexts. His work demonstrates another possibility: developmental 
+psychology can serve as a starting point for further empirical, theoretical, and didactic development from within the disciplines 
+concerned. This makes Aebli particularly relevant here, since he worked directly at the intersection of developmental psychology, 
+general didactics, and teacher education.
+
+Papert’s constructionism can be understood as another development from within a Piaget-informed framework, though one that 
+places greater emphasis on technologically mediated activity and the construction of meaningful public objects. The difference 
+need not be understood as a conflict between incompatible theories. Rather, Aebli and Papert may illuminate different aspects 
+of the same educational object.
+
+Deborah’s engagement with the Turtle microworld, already considered as 
+[a shared object of inquiry](#logo-microworlds-as-shared-objects-of-inquiry) within a framework informed by Feuser/Holzkamp et. al., provides an opportunity to consider this distinction at the level of activity. Her initial appropriation of the microworld involved constraining its possibilities before gradually widening the field of action (Papert 1980, pp. 118-119). From a constructionist perspective, this need not be interpreted primarily in terms of openness, freedom, or unlimited possibility; rather, it can be understood as the learner’s active construction of a sufficiently bounded, personally meaningful microworld within the larger environment. Read through Aebli’s framework, the 
+same process invites questions about the action schemata, operations, and conceptual structures that become available through this progressive 
+engagement. These questions, in turn, can help the educator accompany and support the learner’s engagement with the chosen medium.
+
 ## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)
 
 [[Back to top](Educational-Perspectives)]

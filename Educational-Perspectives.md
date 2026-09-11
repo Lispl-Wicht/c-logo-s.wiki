@@ -7,7 +7,8 @@
 - [Cognitive Constructivism (Piaget)](#cognitive-constructivism-piaget)
 - [Experiential Learning (Dewey)](#experiential-learning-dewey)
 - [Cultural-historical (Activity) Theories (Vygotsky/Luria/Leontiev/Engeström)](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-Perspectives#cultural-historical-activity-theories-vygotskylurialeontievengestr%C3%B6m) 
-- [General didactics](#general-didactics) [*](#basic-forms-of-teaching-aebli) (September 2026)
+- [General didactics](#general-didactics) [*](#[basic-forms-of-teaching-aebli](#approaches-to-formation-bildung-fr%C3%B6belklafki) 
+  (September 2026)
 
 (The asterisk * references the current [sub]section under development.)
 
@@ -1281,7 +1282,14 @@ Deborah’s engagement with the Turtle microworld, already considered as
 same process invites questions about the action schemata, operations, and conceptual structures that become available through this progressive 
 engagement. These questions, in turn, can help the educator accompany and support the learner’s engagement with the chosen medium.
 
-## Approaches to *Formation* ("Bildung") (Fröbel/Klafki)
+## Approaches to *(Self-)Formation* (Bildung) (Fröbel/Klafki)
+
+Usually, *Bildung* is translated as *education*, or it is deemed to be not easily translatable to English. Considering *Bildung* as education 
+may focus the direct or indirect fostering processes leading back to the Latin word *ēdūcō* as well as the ancient Greek *παιδαγωγία* (paidagōgía). The latter immediately refers to *leading a boy* while the former more generally associates with external forming of behaviour 
+in terms of a plant's growth, or an animal's bearings as well as the demeanour of a child (Matthes 2024. In: 
+[Götz et. al. (ed.)](https://doi.org/10.36198/9783838588360), p. 274). However, *Bildung* as a concept developed during late Enlightenment and Idealism in the German speaking countries actually refers to notions of *παιδεία* (paideía) and *hūmānitas* 
+([Klafki 1986](https://doi.org/10.25656/01:14397), pp. 456-457).
+
 
 [[Back to top](Educational-Perspectives)]
 

@@ -1247,9 +1247,9 @@ verbal commentary. Yet these media are already intertwined in perception, as can
 a story while listening to it—their movements indicate aspects of the protagonist’s actions. Thus, not only the symbolic medium 
 of language but also visually ostensive elements and experienced actions concurrently resonate within the pupils’ minds. These 
 three basic forms constitute the basis of teaching through spoken language, action, and image. They are complemented by the two 
-further basic forms of *reading with pupils*, and *writing and text composition*. Despite the emphasis on written language, the 
-distinct mental processes involved in perceiving and producing spoken and written language—and the differences between reading 
-and writing—must be taken closely into account when fostering these skills. (pp. 31-32)
+further basic forms of *reading with pupils* (M4), and *writing and text composition* (M5). Despite the emphasis on written 
+language, the distinct mental processes involved in perceiving and producing spoken and written language—and the differences 
+between reading and writing—must be taken closely into account when fostering these skills. (pp. 31-32)
 
 Aebli further posits that didactic expertise is characterised by structured content knowledge that continues to expand throughout 
 professional life and forms the basis of media competence: no literacy without something to say, no practical skill without technical knowledge, and no cognitive ability without subject knowledge related to the objects under consideration. Educators also need 

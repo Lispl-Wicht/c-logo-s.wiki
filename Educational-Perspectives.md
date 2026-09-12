@@ -1291,6 +1291,11 @@ in terms of a plant's growth, or an animal's bearings as well as the demeanour o
 of *παιδεία* (paideía) together with *φιλανθρωπία* (philanthrōpía), or *hūmānitas* ([Klafki 1986](https://doi.org/10.25656/01:14397), 
 pp. 456-457).
 
+The term itself is mainly associated with [W. von Humboldt](https://www.britannica.com/biography/Wilhelm-von-Humboldt) for his influence on the educational policy in Prussia. However, it reflects an ongoing discourse building on the constitution of the civil society in German speaking countries at the beginning of the 19th century. Various thinkers contributed to the concept formation alongside Humboldt, such as Lessing and Wieland, Herder and Fichte, Schiller, Goethe, Hegel, as well as Kant, Pestalozzi, Herbart, Schleiermacher, Fröbel and Diesterweg 
+(p. 455).
+
+This discourse was less concerned with conceptions of an educational system then with developing a coherent identity in times of dramatic societal change, the dissolution of the aristocratic order, the ascending bourgeois society, and the formation of the proletarian workforce in the beginning industrialisation, competing in numbers with the bourgeoisie. 
+
 
 [[Back to top](Educational-Perspectives)]
 

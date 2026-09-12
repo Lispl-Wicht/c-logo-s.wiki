@@ -1287,7 +1287,7 @@ engagement. These questions, in turn, can help the educator accompany and suppor
 Usually, *Bildung* is translated as *education*, or it is deemed to be not easily translatable to English. Considering *Bildung* as education 
 may focus the direct or indirect fostering processes leading back to the Latin word *ēdūcō* as well as the ancient Greek *παιδαγωγία* (paidagōgía). The latter immediately refers to *leading a boy* while the former more generally associates with external forming of behaviour 
 in terms of a plant's growth, or an animal's bearings as well as the demeanour of a child (Matthes 2024. In: 
-[Götz et. al. (ed.)](https://doi.org/10.36198/9783838588360), p. 274)—with the connotation of force 
+[Götz et. al. (ed.)](https://doi.org/10.36198/9783838588360), p. 274)—with a connotation of force.
 
 However, the term of *Bildung* developed during late Enlightenment and [German Idealism](https://www.philosophos.org/modern-philosophical-schools-german-idealism) actually refers to idealised interpretations of *παιδεία* (paideía) together with *φιλανθρωπία* (philanthrōpía), or 
 *hūmānitas* ([Klafki 1986](https://doi.org/10.25656/01:14397), 

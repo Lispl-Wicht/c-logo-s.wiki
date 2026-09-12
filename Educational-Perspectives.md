@@ -1284,18 +1284,11 @@ engagement. These questions, in turn, can help the educator accompany and suppor
 
 ## Approaches to *(Self-)Formation* (Bildung) (Fröbel/Klafki)
 
-Usually, *Bildung* is translated as *education*, or it is deemed to be not easily translatable to English. Considering *Bildung* as education 
-may focus the direct or indirect fostering processes leading back to the Latin word *ēdūcō* as well as the ancient Greek *παιδαγωγία* (paidagōgía). The latter immediately refers to *leading a boy* while the former more generally associates with external forming of behaviour 
-in terms of a plant's growth, or an animal's bearings as well as the demeanour of a child (Matthes 2024. In: 
-[Götz et. al. (ed.)](https://doi.org/10.36198/9783838588360), p. 274)—with a connotation of force.
+Usually, *Bildung* is translated as *education*, or it is deemed not easily translatable into English. Understanding *Bildung* as education may foreground the direct or indirect processes of fostering and guidance associated with the Latin *ēdūcō* and the ancient Greek *παιδαγωγία* (*paidagōgía*). The latter evokes the image of leading a child, while the former is commonly associated with bringing forth or guiding development, including the growth of a plant, the bearing of an animal, or the demeanour of a child (Matthes 2024. In: [[Götz et al. (eds.)](https://doi.org/10.36198/9783838588360)](https://doi.org/10.36198/9783838588360), p. 274)—with possible connotations of externally imposed form.
 
-However, the term of *Bildung* developed during late Enlightenment and [German Idealism](https://www.philosophos.org/modern-philosophical-schools-german-idealism) actually refers to idealised interpretations of *παιδεία* (paideía) together with *φιλανθρωπία* (philanthrōpía), or 
-*hūmānitas* ([Klafki 1986](https://doi.org/10.25656/01:14397), 
-pp. 456-457). It is mainly associated with [W. von Humboldt](https://www.britannica.com/biography/Wilhelm-von-Humboldt) for his influence on 
-the educational policy in Prussia. Yet it reflects an ongoing discourse building on the constitution of the civil society in German speaking countries at the beginning of the 19th century. Various thinkers contributed to the concept formation alongside Humboldt, such as Lessing and Wieland, Herder and Fichte, Schiller, Goethe, Hegel, as well as Kant, Pestalozzi, Herbart, Schleiermacher, Fröbel and Diesterweg 
-(p. 455). This discourse was not entirely concerned with conceptions of an educational system. Primarily, it addressed the development of a
-coherent identity in times of dramatic societal change, the dissolution of the aristocratic order, the ascending bourgeois society, and the 
-formation of the proletarian workforce during the beginning industrialisation—competing with the bourgeoisie in numbers. 
+However, the term *Bildung* developed during the late Enlightenment and [[German Idealism](https://www.philosophos.org/modern-philosophical-schools-german-idealism)](https://www.philosophos.org/modern-philosophical-schools-german-idealism) through idealising reinterpretations of *παιδεία* (*paideía*) together with *φιλανθρωπία* (*philanthrōpía*), or *hūmānitas* ([[Klafki 1986](https://doi.org/10.25656/01:14397)](https://doi.org/10.25656/01:14397), pp. 456–457). It is mainly associated with [[W. von Humboldt](https://www.britannica.com/biography/Wilhelm-von-Humboldt)](https://www.britannica.com/biography/Wilhelm-von-Humboldt), owing to his influence on educational policy in Prussia. Yet the concept reflects an ongoing discourse that developed alongside the constitution of civil society in German-speaking countries at the beginning of the nineteenth century. Various thinkers contributed to its formation, including Lessing and Wieland, Herder and Fichte, Schiller, Goethe, Hegel, as well as Kant, Pestalozzi, Herbart, Schleiermacher, Fröbel, and Diesterweg (p. 455).
+
+This discourse was not concerned exclusively with the design of an educational system. More fundamentally, it addressed the development of a coherent personal and social identity amid dramatic societal change: the dissolution of the aristocratic order, the ascendancy of bourgeois society, and the emergence of the proletarian workforce during early industrialisation. *Bildung* thus became associated not merely with the transmission of knowledge or the organisation of instruction, but with the formation of persons capable of understanding and participating in a changing society.
 
 
 [[Back to top](Educational-Perspectives)]

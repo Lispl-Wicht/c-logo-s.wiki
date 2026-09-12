@@ -1298,6 +1298,14 @@ In this context, Humboldt proposed a comparatively democratic conception of *Bil
 
 However, *Bildung* was also reinterpreted as a marker of class distinction: those who could afford primarily self-directed learning for the cultivation of their own character were contrasted with those who had to acquire a profession for their livelihood. This distinction continues to inform a hierarchical understanding of *Bildung* as a superior body of knowledge and *Ausbildung* as a subordinate form of vocational training—one associated with extrinsic motivation and externally directed learning. The term’s history as a politically contested concept, repeatedly reinterpreted across generations, may itself have contributed to the perception of its untranslatability.
 
+Buckingham suggests *literacy* in its broader sense of a "means of *cultural understanding*" as a term that at least overlaps with *Bildung*
+([Buckingham 2010](https://doi.org/10.1007/978-3-531-92133-4_4). In: Bachmair (ed.), pp. 59-60). Nevertheless, here the literal translation 
+*formation*, or more precisely *self-formation*, is considered appropriate for capturing the essence of the term  
+(see [Dietrich et. al. 2013](https://beltz.de/fachmedien/erziehungswissenschaft/einfuehrung-in-die-aesthetische-bildung/BEL444329), 
+pp. 22-25). This should be distinguished from Dewey’s understanding of "education as formation." In his criticism of the Herbartian tradition, which was shaped in part by his experience of its successors, Dewey associates this approach with the external shaping of learners according to prescribed didactic principles 
+(Dewey 1922, [pp. 81-84](https://archive.org/details/democracyeducati0000john/page/80/mode/2up)).[15](#Annotations) 
+The emphasis on self-determination brings the concept closer to approaches associated with the activity school, insofar as *formation* is pursued by fostering independent learning processes that inspire self-formation within society (Matthes 2024, pp. 276, 279–280; Dietrich et. al. 2013, pp. 22–23).
+
 [[Back to top](Educational-Perspectives)]
 
 # Representation, mediation, and meaning
@@ -1428,5 +1436,8 @@ However, *Bildung* was also reinterpreted as a marker of class distinction: thos
      between subject and object, but relates the thinking subject to perceivable objects.
 
 [14] Aebli completed his doctoral degree at Piaget's institute in 1951. Papert worked there from 1958 to 1963.
+
+[15] This criticism should not, however, be taken as an exhaustive assessment of Herbart’s own work or of its possible contribution to a more 
+     systematic understanding of teaching and learning.
 
 [[Back to top](Educational-Perspectives)]

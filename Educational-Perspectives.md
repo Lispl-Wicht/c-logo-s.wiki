@@ -1287,14 +1287,16 @@ engagement. These questions, in turn, can help the educator accompany and suppor
 Usually, *Bildung* is translated as *education*, or it is deemed to be not easily translatable to English. Considering *Bildung* as education 
 may focus the direct or indirect fostering processes leading back to the Latin word *ēdūcō* as well as the ancient Greek *παιδαγωγία* (paidagōgía). The latter immediately refers to *leading a boy* while the former more generally associates with external forming of behaviour 
 in terms of a plant's growth, or an animal's bearings as well as the demeanour of a child (Matthes 2024. In: 
-[Götz et. al. (ed.)](https://doi.org/10.36198/9783838588360), p. 274). However, *Bildung* as a concept developed during late Enlightenment and [German Idealism](https://www.philosophos.org/modern-philosophical-schools-german-idealism) actually refers to idealised interpretations 
-of *παιδεία* (paideía) together with *φιλανθρωπία* (philanthrōpía), or *hūmānitas* ([Klafki 1986](https://doi.org/10.25656/01:14397), 
+[Götz et. al. (ed.)](https://doi.org/10.36198/9783838588360), p. 274)—with the connotation of force 
+
+However, the term of *Bildung* developed during late Enlightenment and [German Idealism](https://www.philosophos.org/modern-philosophical-schools-german-idealism) actually refers to idealised interpretations of *παιδεία* (paideía) together with *φιλανθρωπία* (philanthrōpía), or 
+*hūmānitas* ([Klafki 1986](https://doi.org/10.25656/01:14397), 
 pp. 456-457).
 
 The term itself is mainly associated with [W. von Humboldt](https://www.britannica.com/biography/Wilhelm-von-Humboldt) for his influence on the educational policy in Prussia. However, it reflects an ongoing discourse building on the constitution of the civil society in German speaking countries at the beginning of the 19th century. Various thinkers contributed to the concept formation alongside Humboldt, such as Lessing and Wieland, Herder and Fichte, Schiller, Goethe, Hegel, as well as Kant, Pestalozzi, Herbart, Schleiermacher, Fröbel and Diesterweg 
-(p. 455).
-
-This discourse was less concerned with conceptions of an educational system then with developing a coherent identity in times of dramatic societal change, the dissolution of the aristocratic order, the ascending bourgeois society, and the formation of the proletarian workforce in the beginning industrialisation, competing in numbers with the bourgeoisie. 
+(p. 455). This discourse was not entirely concerned with conceptions of an educational system. Primarily, it addressed the development of a
+coherent identity in times of dramatic societal change, the dissolution of the aristocratic order, the ascending bourgeois society, and the 
+formation of the proletarian workforce during the beginning industrialisation—competing with the bourgeoisie in numbers. 
 
 
 [[Back to top](Educational-Perspectives)]

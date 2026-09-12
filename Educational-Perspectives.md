@@ -1284,7 +1284,7 @@ engagement. These questions, in turn, can help the educator accompany and suppor
 
 ## Approaches to *(Self-)Formation* (Bildung) (Fröbel/Klafki)
 
-Usually, *Bildung* is translated as *education*, or it is deemed not easily translatable into English. Understanding *Bildung* as education may foreground the direct or indirect processes of fostering and guidance associated with the Latin *ēdūcō* and the ancient Greek *παιδαγωγία* (*paidagōgía*). The latter evokes the image of leading a child, while the former is commonly associated with bringing forth or guiding development, including the growth of a plant, the bearing of an animal, or the demeanour of a child (Matthes 2024. In: 
+Usually, *Bildung* (/ˈbɪldʊŋ/) is translated as *education*, or it is deemed not easily translatable into English. Understanding *Bildung* as education may foreground the direct or indirect processes of fostering and guidance associated with the Latin *ēdūcō* and the ancient Greek *παιδαγωγία* (*paidagōgía*). The latter evokes the image of leading a child, while the former is commonly associated with bringing forth or guiding development, including the growth of a plant, the bearing of an animal, or the demeanour of a child (Matthes 2024. In: 
 [Götz et al. (eds.)](https://doi.org/10.36198/9783838588360), p. 274)—with possible connotations of externally imposed form.
 
 However, the term *Bildung* developed during the late Enlightenment and 

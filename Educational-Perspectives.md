@@ -1308,6 +1308,11 @@ The emphasis on self-determination certainly brings the concept closer to approa
 *formation* is pursued by fostering independent learning processes that inspire *self-formation* within society 
 (Matthes 2024, pp. 276, 279–280; Dietrich et. al. 2013, pp. 22–23).
 
+### Fröbel
+
+Coming from modest circumstances, [Fröbel](https://www.britannica.com/biography/Friedrich-Froebel) developed his vocation as an educator through a lifelong process of self-formation, continually extending his knowledge and abilities through experience, study, and work 
+(Seidel 1883. In: [Fröbel](https://archive.org/details/friedrichfrbels00frgoog/page/n15/mode/2up) pp. VII-XII).
+
 [[Back to top](Educational-Perspectives)]
 
 # Representation, mediation, and meaning

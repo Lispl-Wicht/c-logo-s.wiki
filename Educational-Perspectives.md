@@ -1311,7 +1311,7 @@ The emphasis on self-determination certainly brings the concept closer to approa
 ### Fröbel
 
 Coming from modest circumstances, [Fröbel](https://www.britannica.com/biography/Friedrich-Froebel) developed his vocation as an educator through a lifelong process of self-formation, continually extending his knowledge and abilities through experience, study, and work 
-(Seidel 1883. In: [Fröbel](https://archive.org/details/friedrichfrbels00frgoog/page/n15/mode/2up) pp. VII-XII).
+(Seidel 1883. In: Fröbel, [pp. VII-XII](https://archive.org/details/friedrichfrbels00frgoog/page/n15/mode/2up)).
 
 ### Klafki
 

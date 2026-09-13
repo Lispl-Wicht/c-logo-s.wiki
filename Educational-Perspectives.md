@@ -7,7 +7,7 @@
 - [Cognitive Constructivism (Piaget)](#cognitive-constructivism-piaget)
 - [Experiential Learning (Dewey)](#experiential-learning-dewey)
 - [Cultural-historical (Activity) Theories (Vygotsky/Luria/Leontiev/Engeström)](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-Perspectives#cultural-historical-activity-theories-vygotskylurialeontievengestr%C3%B6m) 
-- [General didactics](#general-didactics) [*](#approaches-to-self-formation-bildung-fr%C3%B6belklafki) 
+- [General didactics](#general-didactics) [*](#fr%C3%B6bel) 
   (September 2026)
 
 (The asterisk * references the current [sub]section under development.)
@@ -1312,6 +1312,8 @@ The emphasis on self-determination certainly brings the concept closer to approa
 
 Coming from modest circumstances, [Fröbel](https://www.britannica.com/biography/Friedrich-Froebel) developed his vocation as an educator through a lifelong process of self-formation, continually extending his knowledge and abilities through experience, study, and work 
 (Seidel 1883. In: [Fröbel](https://archive.org/details/friedrichfrbels00frgoog/page/n15/mode/2up) pp. VII-XII).
+
+### Klafki
 
 [[Back to top](Educational-Perspectives)]
 

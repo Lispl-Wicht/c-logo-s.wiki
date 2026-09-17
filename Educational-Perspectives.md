@@ -1310,10 +1310,7 @@ The emphasis on self-determination certainly brings the concept closer to approa
 
 ### Fröbel
 
-Coming from modest circumstances, [Fröbel](https://www.britannica.com/biography/Friedrich-Froebel) developed his vocation as 
-an educator from 1805 onwards at the age of 23 through a lifelong process of self-formation, continually extending his knowledge 
-and abilities through experience, study, and work (Seidel 1883. 
-In: Fröbel, [pp. VII-XII](https://archive.org/details/friedrichfrbels00frgoog/page/n15/mode/2up)).
+Coming from modest circumstances, [[Fröbel](https://www.britannica.com/biography/Friedrich-Froebel)](https://www.britannica.com/biography/Friedrich-Froebel) developed his vocation as an educator beginning in 1805, at the age of 23, through a lifelong process of self-formation, continually extending his knowledge and abilities through experience, study, and work (Seidel 1883. In: Fröbel, [[pp. VII–XII](https://archive.org/details/friedrichfrbels00frgoog/page/n15/mode/2up)](https://archive.org/details/friedrichfrbels00frgoog/page/n15/mode/2up)). This included two years of working with Pestalozzi and critically engaging with his pedagogical conception, followed by studies in the natural sciences, with a particular emphasis on crystallography as a foundation for his own pedagogical vision ([[pp. X–XII](https://archive.org/details/friedrichfrbels00frgoog/page/n19/mode/2up)](https://archive.org/details/friedrichfrbels00frgoog/page/n19/mode/2up)).
 
 ### Klafki
 

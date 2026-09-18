@@ -1311,7 +1311,14 @@ The emphasis on self-determination certainly brings the concept closer to approa
 ### Fröbel
 
 Coming from modest circumstances, [Fröbel](https://www.britannica.com/biography/Friedrich-Froebel) developed his vocation as an educator beginning in 1805, at the age of 23, through a lifelong process of self-formation, continually extending his knowledge and abilities through experience, study, and work (Seidel 1883. In: Fröbel, [pp. VII–XII](https://archive.org/details/friedrichfrbels00frgoog/page/n15/mode/2up)). This included working with Pestalozzi for two years and critically engaging with the pedagogical conception he encountered there; subsequently
-Fröbel studied natural sciences, with a particular emphasis on crystallography as a foundation for his own pedagogical vision ([pp. X–XII](https://archive.org/details/friedrichfrbels00frgoog/page/n19/mode/2up)).
+Fröbel studied natural sciences, with a particular emphasis on crystallography as a foundation for his own pedagogical vision, which he continued to develop through his practice as an educator ([pp. X–XII](https://archive.org/details/friedrichfrbels00frgoog/page/n19/mode/2up)).
+
+In his writings, he argues for fostering development through processes of self-formation starting in the earliest childhood within the family 
+to be continued in school—two interconnected contexts of development in his model 
+([p. 161](https://archive.org/details/friedrichfrbels00frgoog/page/n201/mode/2up)). He opposes pedagogical approaches centred on the transmission of knowledge, instead insisting on supporting the developmental potential inherent in children 
+([p. 162-164](https://archive.org/details/friedrichfrbels00frgoog/page/n203/mode/2up)). For this purpose, he suggests various 
+*common means of self-formation* (*gemeinsame Bildungsmittel*) intended for those involved in family and (pre-)school life to 
+nurture children's learning ([pp.164-245](https://archive.org/details/friedrichfrbels00frgoog/page/n205/mode/2up)). These practices provide the foundation for school education, which is continued through what he calls *more school-based means of self-formation* (*mehr schulische Bildungsmittel*) [pp. 245-281](https://archive.org/details/friedrichfrbels00frgoog/page/n285/mode/2up).
 
 ### Klafki
 

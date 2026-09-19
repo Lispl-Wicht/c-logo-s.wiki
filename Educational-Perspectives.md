@@ -1319,7 +1319,7 @@ He understood the educator's work as a *human garden* (*Menschengarten*), *"reac
 
 In his writings, he argues for fostering development through processes of self-formation starting in the earliest childhood within the family 
 to be continued in school—two interconnected contexts of development in his model 
-([p. 161](https://archive.org/details/friedrichfrbels00frgoog/page/n201/mode/2up)). He opposes pedagogical approaches centred on the transmission of knowledge, instead insisting on supporting the developmental potential inherent in children 
+(Fröbel 1883, [p. 161](https://archive.org/details/friedrichfrbels00frgoog/page/n201/mode/2up)). He opposes pedagogical approaches centred on the transmission of knowledge, instead insisting on supporting the developmental potential inherent in children 
 ([p. 162-164](https://archive.org/details/friedrichfrbels00frgoog/page/n203/mode/2up)). For this purpose, he suggests various 
 *common means of self-formation* (*gemeinsame Bildungsmittel*) intended for those involved in family and (pre-)school life to 
 nurture children's learning ([pp.164-245](https://archive.org/details/friedrichfrbels00frgoog/page/n205/mode/2up)). These practices provide the foundation for school education, which is continued through what he calls *more school-based means of self-formation* (*mehr schulische Bildungsmittel*) [pp. 245-281](https://archive.org/details/friedrichfrbels00frgoog/page/n285/mode/2up).

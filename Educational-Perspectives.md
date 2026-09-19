@@ -1311,7 +1311,11 @@ The emphasis on self-determination certainly brings the concept closer to approa
 ### Fröbel
 
 Coming from modest circumstances, [Fröbel](https://www.britannica.com/biography/Friedrich-Froebel) developed his vocation as an educator beginning in 1805, at the age of 23, through a lifelong process of self-formation, continually extending his knowledge and abilities through experience, study, and work (Seidel 1883. In: Fröbel, [pp. VII–XII](https://archive.org/details/friedrichfrbels00frgoog/page/n15/mode/2up)). This included working with Pestalozzi for two years and critically engaging with the pedagogical conception he encountered there; subsequently
-Fröbel studied natural sciences, with a particular emphasis on crystallography as a foundation for his own pedagogical vision, which he continued to develop through his practice as an educator ([pp. X–XII](https://archive.org/details/friedrichfrbels00frgoog/page/n19/mode/2up)).
+Fröbel studied natural sciences, with a particular emphasis on crystallography as a foundation for his own pedagogical vision, which he continued to develop through his practice as an educator ([pp. X–XII](https://archive.org/details/friedrichfrbels00frgoog/page/n19/mode/2up)). 
+He understood the educator's work as a *human garden* (*Menschengarten*), *"reaching out" for a nurturer's careful eye* 
+([Fröbel 1827](https://editionen.bbf.dipf.de/exist/apps/briefedition-friedrich-froebel/briefe/fb1827-11-05-01.xml). In: Heiland/BBF (ed.), p. 32R). The garden metaphor subsequently evolved into his conception of a *children's garden* (*Kindergarten*) as 
+*a paradise to return to the children* 
+([Fröbel 1848](https://editionen.bbf.dipf.de/exist/apps/briefedition-friedrich-froebel/briefe/fb1848-11-11-01.xml). In: Heiland/BBF (ed.), p. 50).[[16](#Annotations)]
 
 In his writings, he argues for fostering development through processes of self-formation starting in the earliest childhood within the family 
 to be continued in school—two interconnected contexts of development in his model 
@@ -1455,5 +1459,9 @@ nurture children's learning ([pp.164-245](https://archive.org/details/friedrichf
 
 [15] This criticism should not, however, be taken as an exhaustive assessment of Herbart’s own work or of its possible contribution to a more 
      systematic understanding of teaching and learning.
+
+[16] Coincidentally, the garden metaphor reappears in the cLogos project, emerging from the description of [forking a GitHub tree](https://github.com/Lispl-Wicht/c-logo-s/blob/development/CONTRIBUTING.md#what-is-a-pull-request) and leading to a 
+[Taxonomy of care and stewardship](A-taxonomy-of-care-and-stewardship), complementing a prior [Taxonomy of bugs](A-taxonomy-of-bugs). 
+Thus, this garden, too, requires the gardeners' careful eyes; yet these stewards, in turn, do not manufacture the garden's growth but cultivate and nurture it.
 
 [[Back to top](Educational-Perspectives)]

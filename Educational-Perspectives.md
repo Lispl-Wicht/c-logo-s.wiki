@@ -1462,6 +1462,6 @@ nurture children's learning ([pp.164-245](https://archive.org/details/friedrichf
 
 [16] Coincidentally, the garden metaphor reappears in the cLogos project, emerging from the description of [forking a GitHub tree](https://github.com/Lispl-Wicht/c-logo-s/blob/development/CONTRIBUTING.md#what-is-a-pull-request) and leading to a 
 [Taxonomy of care and stewardship](A-taxonomy-of-care-and-stewardship), complementing a prior [Taxonomy of bugs](A-taxonomy-of-bugs). 
-Thus, this garden, too, requires the gardeners' careful eyes; yet these stewards, in turn, do not manufacture the garden's growth but cultivate and nurture it.
+Thus, this garden, too, requires the gardeners' careful eyes. These gardeners are stewards who do not manufacture the garden's growth but cultivate and nurture it.
 
 [[Back to top](Educational-Perspectives)]

@@ -1314,7 +1314,7 @@ Coming from modest circumstances, [Fröbel](https://www.britannica.com/biography
 Fröbel studied natural sciences, with a particular emphasis on crystallography as a foundation for his own pedagogical vision, which he continued to develop through his practice as an educator ([pp. X–XII](https://archive.org/details/friedrichfrbels00frgoog/page/n19/mode/2up)). 
 He understood the educator's work as a *human garden* (*Menschengarten*), *"reaching out" for a nurturer's careful eye* 
 ([Fröbel 1827](https://editionen.bbf.dipf.de/exist/apps/briefedition-friedrich-froebel/briefe/fb1827-11-05-01.xml). In: Heiland/BBF (ed.), p. 32R). The garden metaphor subsequently evolved into his conception of a *children's garden* (*Kindergarten*) as 
-*a paradise to return to the children* 
+*a paradise of development to return to the children* 
 ([Fröbel 1848](https://editionen.bbf.dipf.de/exist/apps/briefedition-friedrich-froebel/briefe/fb1848-11-11-01.xml). In: Heiland/BBF (ed.), p. 50).[[16](#Annotations)]
 
 In his writings, he argues for fostering development through processes of self-formation starting in the earliest childhood within the family 

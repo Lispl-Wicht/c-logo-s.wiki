@@ -1347,8 +1347,7 @@ pedagogical approaches centred on the transmission of knowledge, instead insisti
 nurture children's learning ([pp.164-245](https://archive.org/details/friedrichfrbels00frgoog/page/n205/mode/2up)). These practices provide the foundation for school education, which is continued through what he calls *more school-based means of self-formation* (*mehr schulische Bildungsmittel*) [pp. 245-281](https://archive.org/details/friedrichfrbels00frgoog/page/n285/mode/2up).
 
 Fröbel distinguishes three phases of child development, the *suckling*, the *infant*, and the *pupil*.[[18](#Annotations)] The first phase is characterised by the baby's non-verbal encountering of the world through the senses and activities such as sucking and grabbing—crucially requiring frequent opportunities to get in contact with the world through tools 
-([pp. 27-30](https://archive.org/details/friedrichfrbels00frgoog/page/n67/mode/2up)). The second phase is characterised by increasingly developed bodily control and the emergence of speech—fostered within the family and an emphasis on play as the characteristic activity of 
-childhood combined with careful language education ([pp. 31-56](https://archive.org/details/friedrichfrbels00frgoog/page/n71/mode/2up)). 
+([pp. 27-30](https://archive.org/details/friedrichfrbels00frgoog/page/n67/mode/2up)). The second phase is characterised by increasingly developed bodily control and the emergence of speech—fostered within the family through play as the characteristic activity of childhood, alongside careful language education as the educating persons' primary concern ([pp. 31-56](https://archive.org/details/friedrichfrbels00frgoog/page/n71/mode/2up)). 
 Across these phases, development is therefore not conceived as a process occurring independently of activity and education, but as one that 
 unfolds through the child's progressively changing ways of engaging with the world.
 

@@ -1347,9 +1347,14 @@ pedagogical approaches centred on the transmission of knowledge, instead insisti
 nurture children's learning ([pp.164-245](https://archive.org/details/friedrichfrbels00frgoog/page/n205/mode/2up)). These practices provide the foundation for school education, which is continued through what he calls *more school-based means of self-formation* (*mehr schulische Bildungsmittel*) [pp. 245-281](https://archive.org/details/friedrichfrbels00frgoog/page/n285/mode/2up).
 
 Fröbel distinguishes three phases of child development, the *suckling*, the *infant*, and the *pupil*.[[18](#Annotations)] The first phase is characterised by the baby's non-verbal encountering of the world through the senses and activities such as sucking and grabbing—crucially requiring frequent opportunities to get in contact with the world through tools 
-([pp. 27-30](https://archive.org/details/friedrichfrbels00frgoog/page/n67/mode/2up)). The second phase is characterised by increasingly developed bodily control and the emergence of speech—fostered within the family through play as the characteristic activity of childhood, alongside careful language education as the educating persons' primary concern ([pp. 31-56](https://archive.org/details/friedrichfrbels00frgoog/page/n71/mode/2up)). 
-Across these phases, development is therefore not conceived as a process occurring independently of activity and education, but as one that 
-unfolds through the child's progressively changing ways of engaging with the world.
+([pp. 27-30](https://archive.org/details/friedrichfrbels00frgoog/page/n67/mode/2up)). The second phase is characterised by increasingly developed bodily control and the emergence of speech—fostered within the family through play as the characteristic activity of childhood, alongside careful language education as the educating persons' primary concern ([pp. 31-56](https://archive.org/details/friedrichfrbels00frgoog/page/n71/mode/2up)). Across these phases, development is therefore not conceived as a process occurring independently of activity and education, but as one that unfolds through the child's progressively changing ways of engaging with the world. 
+
+Contrary to Rousseau—who, while considering mothers preferable as educators, imagined a single tutor selected for the child before birth and responsible for the education of that individual throughout his life  
+([Rousseau 1918](https://archive.org/details/rousseausemileor00rousiala/page/18/mode/2up))—Fröbel explicitly identified women as the more 
+suitable educators with his *Draft of a Plan for the Establishment and Implementation of a Children’s Garden, a General Institution for Promoting Comprehensive Attention to Children’s Lives, Particularly through the Cultivation of their Impulse to Act*[[19](#Annotations)]; he attributed their particular competence in childcare to their traditional social position 
+([Fröbel 1840](https://archive.org/details/bub_gb_SwUZBYgEJnMC/page/n5/mode/2up), pp. 5-7). These educators were intended to professionally support the families in childcare during the infant phase. 
+
+Ultimately, the realisation of language as distinct from the denoted things, as a thing in itself marks the transition to the third phase; 
 
 ### Klafki
 
@@ -1503,5 +1508,8 @@ unfolds through the child's progressively changing ways of engaging with the wor
      describes a child already able to walk during language development, which in contemporary German would be called a *Kleinkind* 
      (= infant). The use of *Knabe* also reflects the gendered educational vocabulary of his time; here it is therefore interpreted 
      functionally as *Schulkind* (= pupil).
+
+[19] *Entwurf eines Planes zur Begründung und Ausführung eines Kinder–Gartens, einer allgemeinen Anstalt zur Verbreitung allseitiger Beachtung 
+     des Lebens der Kinder, besonders durch Pflege ihres Thätigkeitstriebes"*
 
 [[Back to top](Educational-Perspectives)]

@@ -1326,10 +1326,11 @@ Fröbel presented the conception he developed with colleagues as the *Common Ger
 
 He observes a common uneasiness with the circumstances of his time, which are experienced as contradictions to healthy human development, from which the demand for necessary change emerges. Fröbel and his allies are concerned with the concrete development of disposition and mind within an educational environment that responds to the individual course of development within the individual, the family, and the larger community. This development, however, is not to be shaped according to arbitrary external principles, but according to the necessary and enduring laws inherent in human disposition and mind, which Fröbel regards as underlying and conditioning other phenomena of human life.
 
-In Fröbel's didactic writings, he argues for fostering development through processes of self-formation starting in the earliest childhood 
-within the family to be continued in school—two interconnected contexts of development in his model 
-(Fröbel 1883, [p. 161](https://archive.org/details/friedrichfrbels00frgoog/page/n201/mode/2up)). He opposes pedagogical approaches centred on the transmission of knowledge, instead insisting on supporting the developmental potential inherent in children 
-([p. 162-164](https://archive.org/details/friedrichfrbels00frgoog/page/n203/mode/2up)). For this purpose, he suggests various 
+In his didactics laid out in *Human Education* (*Menschenerziehung*, first published in 1826; Seidel 1883, 
+[p. I](https://archive.org/details/friedrichfrbels00frgoog/page/n9/mode/2up)), Fröbel argues for fostering development through 
+processes of self-formation starting in the earliest childhood within the family to be continued in school—two interconnected contexts of 
+development in his model (Fröbel 1883, [p. 161](https://archive.org/details/friedrichfrbels00frgoog/page/n201/mode/2up)). He opposes 
+pedagogical approaches centred on the transmission of knowledge, instead insisting on supporting the developmental potential inherent in children ([p. 162-164](https://archive.org/details/friedrichfrbels00frgoog/page/n203/mode/2up)). For this purpose, he suggests various 
 *common means of self-formation* (*gemeinsame Bildungsmittel*) intended for those involved in family and (pre-)school life to 
 nurture children's learning ([pp.164-245](https://archive.org/details/friedrichfrbels00frgoog/page/n205/mode/2up)). These practices provide the foundation for school education, which is continued through what he calls *more school-based means of self-formation* (*mehr schulische Bildungsmittel*) [pp. 245-281](https://archive.org/details/friedrichfrbels00frgoog/page/n285/mode/2up).
 

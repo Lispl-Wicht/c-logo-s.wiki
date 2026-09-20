@@ -1512,7 +1512,7 @@ and identifies school lessons as the means and path towards the purpose of schoo
      (= infant). The use of *Knabe* also reflects the gendered educational vocabulary of his time; here it is therefore interpreted 
      functionally as *Schulkind* (= pupil).
 
-[19] *Entwurf eines Planes zur Begründung und Ausführung eines Kinder–Gartens, einer allgemeinen Anstalt zur Verbreitung allseitiger Beachtung 
-     des Lebens der Kinder, besonders durch Pflege ihres Thätigkeitstriebes"*
+[19] *"Entwurf eines Planes zur Begründung und Ausführung eines Kinder–Gartens, einer allgemeinen Anstalt zur Verbreitung allseitiger 
+     Beachtung des Lebens der Kinder, besonders durch Pflege ihres Thätigkeitstriebes"*
 
 [[Back to top](Educational-Perspectives)]

@@ -1290,7 +1290,18 @@ Usually, *Bildung* (/ˈbɪldʊŋ/) is translated as *education*, or it is deemed
 However, the term *Bildung* developed during the late Enlightenment and 
 [German Idealism](https://www.philosophos.org/modern-philosophical-schools-german-idealism) through idealising reinterpretations of *παιδεία* (*paideía*) together with *φιλανθρωπία* (*philanthrōpía*), or *hūmānitas* 
 ([Klafki 1986](https://doi.org/10.25656/01:14397), pp. 456–457). It is mainly associated with 
-[W. von Humboldt](https://www.britannica.com/biography/Wilhelm-von-Humboldt), owing to his influence on educational policy in Prussia. Yet the concept reflects an ongoing discourse that developed alongside the constitution of civil society in German-speaking countries at the beginning of the nineteenth century. Various thinkers contributed to its formation, including Lessing and Wieland, Herder and Fichte, Schiller, Goethe, Hegel, as well as Kant, Pestalozzi, Herbart, Schleiermacher, Fröbel, and Diesterweg (p. 455).
+[W. von Humboldt](https://www.britannica.com/biography/Wilhelm-von-Humboldt), owing to his influence on educational policy in Prussia. Yet the concept reflects an ongoing discourse that developed alongside the constitution of civil society in German-speaking countries at the beginning of the nineteenth century. Various thinkers contributed to its formation, including 
+[Lessing](https://www.britannica.com/biography/Gotthold-Ephraim-Lessing) and 
+[Wieland](https://www.britannica.com/biography/Christoph-Martin-Wieland), 
+[Herder](https://www.britannica.com/biography/Johann-Gottfried-von-Herder) and 
+[Fichte](https://www.britannica.com/biography/Johann-Gottlieb-Fichte), 
+[Schiller](https://www.britannica.com/biography/Friedrich-Schiller), 
+[Goethe](https://www.britannica.com/biography/Johann-Wolfgang-von-Goethe), 
+[Hegel](https://www.britannica.com/biography/Georg-Wilhelm-Friedrich-Hegel), as well as 
+[Kant](https://www.britannica.com/biography/Immanuel-Kant), 
+Pestalozzi, 
+Herbart[https://www.britannica.com/biography/Johann-Friedrich-Herbart], 
+[Schleiermacher](https://www.britannica.com/biography/Friedrich-Schleiermacher), Fröbel, and Diesterweg (p. 455).
 
 This discourse was not concerned exclusively with the design of an educational system. More fundamentally, it addressed the development of a coherent personal and social identity amid dramatic societal change: the dissolution of the aristocratic order, the ascendancy of bourgeois society, and the emergence of the proletarian workforce during early industrialisation. *Bildung* thus became associated not merely with the transmission of knowledge or the organisation of instruction, but with the formation of persons capable of understanding and participating in a changing society. (pp. 457-458)
 

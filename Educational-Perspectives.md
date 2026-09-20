@@ -1499,9 +1499,9 @@ unfolds through the child's progressively changing ways of engaging with the wor
       so daß also auch die widersprechenden, überhaupt fehlerhaften Erscheinungen des Lebens in widersprechender, fehlerhafter Entwickelung 
       und Ausbildung des Gemüthes und Geistes derselben ihre einzige Quelle haben."*
 
-[18] Fröbel's original distinction is *Säugling* (= suckling/baby), *Kind* (= child), *Knabe* (= boy child). However, as a *Kind* he describes   
-     a child already able to walk during language development, which in contemporary German would be called a *Kleinkind* (= infant). The use 
-     of *Knabe* also reflects the gendered educational vocabulary of his time; here it is therefore interpreted functionally as 
-     *Schulkind* (= pupil).
+[18] Fröbel's original distinction is *Säugling* (= suckling/baby), *Kind* (= child), *Knabe* (= boy child). However, as a *Kind* he 
+     describes a child already able to walk during language development, which in contemporary German would be called a *Kleinkind* 
+     (= infant). The use of *Knabe* also reflects the gendered educational vocabulary of his time; here it is therefore interpreted 
+     functionally as *Schulkind* (= pupil).
 
 [[Back to top](Educational-Perspectives)]

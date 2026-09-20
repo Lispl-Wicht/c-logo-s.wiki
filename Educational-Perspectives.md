@@ -1317,8 +1317,17 @@ He understood the educator's work as a *human garden* (*Menschengarten*), *"reac
 *a paradise of development to return to the children* 
 ([Fröbel 1848](https://editionen.bbf.dipf.de/exist/apps/briefedition-friedrich-froebel/briefe/fb1848-11-11-01.xml). In: Heiland/BBF (ed.), p. 50).[[16](#Annotations)]
 
-In his writings, he argues for fostering development through processes of self-formation starting in the earliest childhood within the family 
-to be continued in school—two interconnected contexts of development in his model 
+Fröbel presented the conception he developed with colleagues as the *Common German Educational Institution in Keilhau near Rudolstadt*
+([Fröbel 1822](https://de.wikisource.org/wiki/Die_allgemeine_deutsche_Erziehungsanstalt_in_Keilhau_bey_Rudolstadt_betreffend)). There he states:
+> All phenomena and events of human life, together with their effects, as they affect the individual or a community, have their basis in the 
+> course and stage of development of the disposition and mind of that individual and community; thus, even contradictory and, more generally, 
+> defective manifestations of life have their sole source in a contradictory and defective development and formation of that disposition and 
+> mind.[[17](#Annotations)]
+
+He observes a common uneasiness with the circumstances of his time, which are experienced as contradictions to healthy human development, from which the demand for necessary change emerges. Fröbel and his allies are concerned with the concrete development of disposition and mind within an educational environment that responds to the individual course of development within the individual, the family, and the larger community. This development, however, is not to be shaped according to arbitrary external principles, but according to the necessary and enduring laws inherent in human disposition and mind, which Fröbel regards as underlying and conditioning other phenomena of human life.
+
+In Fröbel's didactic writings, he argues for fostering development through processes of self-formation starting in the earliest childhood 
+within the family to be continued in school—two interconnected contexts of development in his model 
 (Fröbel 1883, [p. 161](https://archive.org/details/friedrichfrbels00frgoog/page/n201/mode/2up)). He opposes pedagogical approaches centred on the transmission of knowledge, instead insisting on supporting the developmental potential inherent in children 
 ([p. 162-164](https://archive.org/details/friedrichfrbels00frgoog/page/n203/mode/2up)). For this purpose, he suggests various 
 *common means of self-formation* (*gemeinsame Bildungsmittel*) intended for those involved in family and (pre-)school life to 
@@ -1460,9 +1469,16 @@ nurture children's learning ([pp.164-245](https://archive.org/details/friedrichf
 [15] This criticism should not, however, be taken as an exhaustive assessment of Herbart’s own work or of its possible contribution to a more 
      systematic understanding of teaching and learning.
 
-[16] Coincidentally, the garden metaphor reappears in the cLogos project, emerging from the description of [forking a GitHub tree](https://github.com/Lispl-Wicht/c-logo-s/blob/development/CONTRIBUTING.md#what-is-a-pull-request) and leading to a 
-[Taxonomy of care and stewardship](A-taxonomy-of-care-and-stewardship), complementing a prior [Taxonomy of bugs](A-taxonomy-of-bugs). 
-Thus, this garden, too, requires the gardeners' careful eyes. These gardeners are stewards who do not *manufacture* the garden's growth but cultivate and nurture it through 
-[caring for *responsible* growth](https://github.com/Lispl-Wicht/c-logo-s/blob/development/CONTRIBUTING.md#relationship-between-the-charter-and-contribution-guidelines).
+[16] Coincidentally, the garden metaphor reappears in the cLogos project, emerging from the description of 
+     [forking a GitHub tree](https://github.com/Lispl-Wicht/c-logo-s/blob/development/CONTRIBUTING.md#what-is-a-pull-request) and leading to a 
+     [Taxonomy of care and stewardship](A-taxonomy-of-care-and-stewardship), complementing a prior [Taxonomy of bugs](A-taxonomy-of-bugs). 
+     Thus, this garden, too, requires the gardeners' careful eyes. These gardeners are stewards who do not *manufacture* the garden's growth 
+     but cultivate and nurture it through 
+     [caring for *responsible* growth](https://github.com/Lispl-Wicht/c-logo-s/blob/development/CONTRIBUTING.md#relationship-between-the-charter-and-contribution-guidelines).
+
+[17] *"Alle Erscheinungen und Begegnisse des menschlichen Lebens mit ihren Wirkungen, so wie sie den Einzelnen oder eine Gesammtheit treffen, 
+      haben ihren Grund in dem Entwickelungsgange und der Entwickelungsstufe des Gemüthes und Geistes dieses Einzelnen, dieser Gesammtheit; 
+      so daß also auch die widersprechenden, überhaupt fehlerhaften Erscheinungen des Lebens in widersprechender, fehlerhafter Entwickelung 
+      und Ausbildung des Gemüthes und Geistes derselben ihre einzige Quelle haben."*
 
 [[Back to top](Educational-Perspectives)]

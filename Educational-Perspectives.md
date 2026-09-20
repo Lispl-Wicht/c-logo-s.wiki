@@ -1352,9 +1352,11 @@ Fröbel distinguishes three phases of child development, the *suckling*, the *in
 Contrary to Rousseau—who, while considering mothers preferable as educators, imagined a single tutor selected for the child before birth and responsible for the education of that individual throughout his life  
 ([Rousseau 1918](https://archive.org/details/rousseausemileor00rousiala/page/18/mode/2up))—Fröbel explicitly identified women as the more 
 suitable educators with his *Draft of a Plan for the Establishment and Implementation of a Children’s Garden, a General Institution for Promoting Comprehensive Attention to Children’s Lives, Particularly through the Cultivation of their Impulse to Act*[[19](#Annotations)]; he attributed their particular competence in childcare to their traditional social position 
-([Fröbel 1840](https://archive.org/details/bub_gb_SwUZBYgEJnMC/page/n5/mode/2up), pp. 5-7). These educators were intended to professionally support the families in childcare during the infant phase. 
+([Fröbel 1840](https://archive.org/details/bub_gb_SwUZBYgEJnMC/page/n5/mode/2up), pp. 5-7). These educators were intended to professionally support the families in childcare during the infant phase and before entering school (p. 9). 
 
-Ultimately, the realisation of language as distinct from the denoted things, as a thing in itself marks the transition to the third phase; 
+Ultimately, the recognition of language as distinct from the things it denotes—as a thing in itself—marks the transition to the third phase: 
+the children's educational environment is extended through schooling, and the former infants develop into pupils (Fröbel 1883, pp. 58–59). Fröbel defines school as *the pursuit of bringing the nature and life inherent in things and in the individual's self to the pupil's mind*,
+and identifies school lessons as the means and path towards the purpose of schooling: *fostering insights into the unity of things and utilising this unity for everyday life's activity* (pp. 80–81).
 
 ### Klafki
 

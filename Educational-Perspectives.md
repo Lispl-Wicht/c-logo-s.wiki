@@ -1302,8 +1302,8 @@ However, the term *Bildung* developed during the late Enlightenment and
 [Kant](https://www.britannica.com/biography/Immanuel-Kant), 
 Pestalozzi, 
 [Herbart](https://www.britannica.com/biography/Johann-Friedrich-Herbart), 
-[Schleiermacher](https://www.britannica.com/biography/Friedrich-Schleiermacher), Fröbel, and Diesterweg (Klafki 1986, p. 455). 
-Scandinavian contributors included [Grundtvig](https://www.britannica.com/biography/N-F-S-Grundtvig), and
+[Schleiermacher](https://www.britannica.com/biography/Friedrich-Schleiermacher), Fröbel, and Diesterweg (Klafki 1986, p. 455), 
+also Scandinavian contributors such as [Grundtvig](https://www.britannica.com/biography/N-F-S-Grundtvig), and
 [Agardh](https://www.svenskaakademien.se/svenska-akademien/ledamotsregister/carl-adolph-agardh) (Sjoström/Eilks 2020, p. 56).
 
 This discourse was not concerned exclusively with the design of an educational system. More fundamentally, it addressed the development of a coherent personal and social identity amid dramatic societal change: the dissolution of the aristocratic order, the ascendancy of bourgeois society, and the emergence of the proletarian workforce during early industrialisation. *Bildung* thus became associated not merely with the transmission of knowledge or the organisation of instruction, but with the formation of persons capable of understanding and participating in a changing society. (pp. 457-458)

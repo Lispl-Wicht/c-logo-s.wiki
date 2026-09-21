@@ -1346,19 +1346,20 @@ pedagogical approaches centred on the transmission of knowledge, instead insisti
 *common means of self-formation* (*gemeinsame Bildungsmittel*) intended for those involved in family and (pre-)school life to 
 nurture children's learning ([pp.164-245](https://archive.org/details/friedrichfrbels00frgoog/page/n205/mode/2up)). These practices provide the foundation for school education, which is continued through what he calls *more school-based means of self-formation* (*mehr schulische Bildungsmittel*) [pp. 245-281](https://archive.org/details/friedrichfrbels00frgoog/page/n285/mode/2up).
 
-Fröbel distinguishes three phases of child development, the *suckling*, the *infant*, and the *pupil*.[[18](#Annotations)] The first phase is characterised by the baby's non-verbal encountering of the world through the senses and activities such as sucking and grabbing—crucially requiring frequent opportunities to get in contact with the world through tools 
+Fröbel distinguishes three phases of child development, the *suckling*, the *infant*, and the *pupil*.[[18](#Annotations)] The first phase is characterised by the baby's non-verbal encountering of the world through the senses and activities such as sucking and grasping—crucially requiring frequent opportunities to get in contact with the world through tools 
 ([pp. 27-30](https://archive.org/details/friedrichfrbels00frgoog/page/n67/mode/2up)). The second phase is characterised by increasingly developed bodily control and the emergence of speech—fostered within the family through play as the characteristic activity of childhood, alongside careful language education as the educating persons' primary concern ([pp. 31-56](https://archive.org/details/friedrichfrbels00frgoog/page/n71/mode/2up)). Across these phases, development is therefore not conceived as a process occurring independently of activity and education, but as one that unfolds through the child's progressively changing ways of engaging with the world. 
 
-Contrary to Rousseau—who imagined a single male tutor selected for the male child before birth and responsible for the education of that 
-individual throughout his life ([Rousseau 1918](https://archive.org/details/rousseausemileor00rousiala/page/18/mode/2up), p. 19)—Fröbel 
-explicitly identified women as the more suitable educators for groups of children with his *Draft of a Plan for the Establishment and Implementation of a 
-Children’s Garden, a General Institution for Promoting Comprehensive Attention to Children’s Lives, Particularly through the Cultivation of their Impulse to Act*[[19](#Annotations)]; he attributed their particular educative competence to their traditional social position 
-([Fröbel 1840](https://archive.org/details/bub_gb_SwUZBYgEJnMC/page/n5/mode/2up), pp. 5-7). These educators were intended to professionally support the families in developmentally appropriate childcare during the infant phase and before entering school (p. 9). 
+Contrary to Rousseau—who imagined a single male tutor selected for the male child "of rank" before birth and responsible for the 
+education of that individual throughout his life to remain unaffected by wealthy people's socialisation 
+([Rousseau 1918](https://archive.org/details/rousseausemileor00rousiala/page/18/mode/2up), pp. 19-21)—Fröbel 
+explicitly identified women as the more suitable educators children generally with his *Draft of a Plan for the Establishment and 
+Implementation of a Children’s Garden (Kindergarten), a General Institution for Promoting Comprehensive Attention to Children’s Lives, Particularly through the Cultivation of their Impulse to Act*[[19](#Annotations)]; he attributed women's particular educative competence to 
+their traditional social position ([Fröbel 1840](https://archive.org/details/bub_gb_SwUZBYgEJnMC/page/n5/mode/2up), pp. 5-7). These educators were intended to professionally support the families in developmentally appropriate childcare during the infant phase, prior to schooling; Fröbel calls the children entrusted to the Kindergarten *Bildlinge*—a neologism that might be rendered as *formationlings*, designating them not merely as children under care but as persons in the process *Bildung*, including their own activity and development beyond this phase (p. 9).
 
-Ultimately, the recognition of language as distinct from the things it denotes—as a thing in itself—marks the transition to the third phase: 
-the former infants develop into pupils, and their educational environment is extended through schooling 
-(Fröbel 1883, [pp. 58–59](https://archive.org/details/friedrichfrbels00frgoog/page/n99/mode/2up)). Fröbel defines school as *the pursuit of bringing the nature and life inherent in things and in the individual's self to the pupil's mind*,
-and identifies school lessons as the means and path towards the purpose of schooling: *fostering insights into the unity of things and utilising this unity for everyday life's activity* ([pp. 80–81](https://archive.org/details/friedrichfrbels00frgoog/page/n121/mode/2up)).
+Ultimately, the recognition of language as distinct from the things it denotes—as a thing in itself—marks the transition to the third phase
+of childhood: the former infants develop into pupils, and their educational environment is extended through schooling 
+(Fröbel 1883, [pp. 58–59](https://archive.org/details/friedrichfrbels00frgoog/page/n99/mode/2up)). Fröbel defines school as *the pursuit of bringing the nature and life inherent in things and in the individual's self to the pupil's mind*, and identifies school lessons as the means and path towards the purpose of schooling: *fostering insights into the unity of things and utilising this unity for everyday life's activity* 
+([pp. 80–81](https://archive.org/details/friedrichfrbels00frgoog/page/n121/mode/2up)).
 
 ### Klafki
 

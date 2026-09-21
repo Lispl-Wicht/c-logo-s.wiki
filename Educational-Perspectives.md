@@ -1356,8 +1356,9 @@ Children’s Garden, a General Institution for Promoting Comprehensive Attention
 ([Fröbel 1840](https://archive.org/details/bub_gb_SwUZBYgEJnMC/page/n5/mode/2up), pp. 5-7). These educators were intended to professionally support the families in developmentally appropriate childcare during the infant phase and before entering school (p. 9). 
 
 Ultimately, the recognition of language as distinct from the things it denotes—as a thing in itself—marks the transition to the third phase: 
-the former infants develop into pupils, and their educational environment is extended through schooling  (Fröbel 1883, pp. 58–59). Fröbel defines school as *the pursuit of bringing the nature and life inherent in things and in the individual's self to the pupil's mind*,
-and identifies school lessons as the means and path towards the purpose of schooling: *fostering insights into the unity of things and utilising this unity for everyday life's activity* (pp. 80–81).
+the former infants develop into pupils, and their educational environment is extended through schooling 
+(Fröbel 1883, [pp. 58–59](https://archive.org/details/friedrichfrbels00frgoog/page/n99/mode/2up)). Fröbel defines school as *the pursuit of bringing the nature and life inherent in things and in the individual's self to the pupil's mind*,
+and identifies school lessons as the means and path towards the purpose of schooling: *fostering insights into the unity of things and utilising this unity for everyday life's activity* ([pp. 80–81](https://archive.org/details/friedrichfrbels00frgoog/page/n121/mode/2up)).
 
 ### Klafki
 

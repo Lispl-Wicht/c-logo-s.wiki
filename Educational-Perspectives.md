@@ -1352,7 +1352,7 @@ Fröbel distinguishes three phases of child development, the *suckling*, the *in
 In contrast with Rousseau—who imagined a single male tutor selected for the male child "of rank" before birth and responsible for the 
 education of that individual throughout his life to remain unaffected by wealthy people's socialisation 
 ([Rousseau 1918](https://archive.org/details/rousseausemileor00rousiala/page/18/mode/2up), pp. 19-21)—Fröbel 
-explicitly identified women as the more suitable educators children generally with his *Draft of a Plan for the Establishment and 
+explicitly identified women as the more suitable educators for children generally with his *Draft of a Plan for the Establishment and 
 Implementation of a Children’s Garden (Kindergarten), a General Institution for Promoting Comprehensive Attention to Children’s Lives, Particularly through the Cultivation of their Impulse to Act*[[19](#Annotations)]; he attributed women's particular educative competence to 
 their traditional social position ([Fröbel 1840](https://archive.org/details/bub_gb_SwUZBYgEJnMC/page/n5/mode/2up), pp. 5-7). These educators were intended to professionally support the families in developmentally appropriate childcare during the infant phase, prior to schooling; Fröbel calls the children entrusted to the Kindergarten *Bildlinge*—a neologism that might be rendered as *formationlings*, designating them not merely as children under care but as persons in the process *Bildung*, including their own activity and development beyond this phase (p. 9).
 

@@ -1349,7 +1349,7 @@ nurture children's learning ([pp.164-245](https://archive.org/details/friedrichf
 Fröbel distinguishes three phases of child development, the *suckling*, the *infant*, and the *pupil*.[[18](#Annotations)] The first phase is characterised by the baby's non-verbal encountering of the world through the senses and activities such as sucking and grasping—crucially requiring frequent opportunities to get in contact with the world through tools 
 ([pp. 27-30](https://archive.org/details/friedrichfrbels00frgoog/page/n67/mode/2up)). The second phase is characterised by increasingly developed bodily control and the emergence of speech—fostered within the family through play as the characteristic activity of childhood, alongside careful language education as the educating persons' primary concern ([pp. 31-56](https://archive.org/details/friedrichfrbels00frgoog/page/n71/mode/2up)). Across these phases, development is therefore not conceived as a process occurring independently of activity and education, but as one that unfolds through the child's progressively changing ways of engaging with the world. 
 
-Contrary to Rousseau—who imagined a single male tutor selected for the male child "of rank" before birth and responsible for the 
+In contrast with Rousseau—who imagined a single male tutor selected for the male child "of rank" before birth and responsible for the 
 education of that individual throughout his life to remain unaffected by wealthy people's socialisation 
 ([Rousseau 1918](https://archive.org/details/rousseausemileor00rousiala/page/18/mode/2up), pp. 19-21)—Fröbel 
 explicitly identified women as the more suitable educators children generally with his *Draft of a Plan for the Establishment and 

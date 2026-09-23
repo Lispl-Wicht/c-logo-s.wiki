@@ -596,7 +596,7 @@ framework. The term implies two further concepts: the *Actual Level of Developme
 *Potential Level of Development (PLD)*. The ALD designates the current state of matured problem-solving skills in a young 
 learner's mind, *assessed* "with the help of independently solved tasks" (Lantolf 2020 cited in: 
 [Qin 2022](https://doi.org/10.1515/cjal-2022-0110), p. 139). The PLD, in turn, denotes the level of performance that becomes 
-accessible through "tasks solved by the child under adult guidance" or "collaboration with more capable peers"; the ZPD is constituted by the distance between this potential level and the ALD (ibid.; 
+accessible through "tasks solved by the child under adult guidance" or collaboration "with more capable peers"; the ZPD is constituted by the distance between this potential level and the ALD (ibid.; 
 [Podolskiy 2012 in: Seel (Ed.), Encyclopedia of the Sciences of Learning ](https://doi.org/10.1007/978-1-4419-1428-6), p. 3485).
 
 It has therefore been argued that the ZPD is more convincingly interpreted as a relational concept, which concerns 

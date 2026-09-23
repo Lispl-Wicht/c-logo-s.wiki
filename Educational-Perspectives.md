@@ -595,8 +595,8 @@ spoken: "zona blizhaysheva razvitiya" = zone of the *nearest* development), perh
 framework. The term implies two further concepts: the *Actual Level of Development (ALD)* and the 
 *Potential Level of Development (PLD)*. The ALD designates the current state of matured problem-solving skills in a young 
 learner's mind, *assessed* "with the help of independently solved tasks" (Lantolf 2020 cited in: 
-[Qin 2022](https://doi.org/10.1515/cjal-2022-0110), p. 139). The PLD, in turn, signifies the individual capacity 
-that becomes accessible, or is "defined with the help of tasks solved by the child under adult guidance" or "in collaboration with more capable peers"; the gap between these two levels determines the ZPD (ibid.; 
+[Qin 2022](https://doi.org/10.1515/cjal-2022-0110), p. 139). The PLD, in turn, denotes the level of performance that becomes 
+accessible through "tasks solved by the child under adult guidance" or "collaboration with more capable peers"; the ZPD is constituted by the distance between this potential level and the ALD (ibid.; 
 [Podolskiy 2012 in: Seel (Ed.), Encyclopedia of the Sciences of Learning ](https://doi.org/10.1007/978-1-4419-1428-6), p. 3485).
 
 It has therefore been argued that the ZPD is more convincingly interpreted as a relational concept, which concerns 
@@ -607,7 +607,7 @@ environment" where the "role of the teacher ... is to sustain this interaction a
 decontextualized knowledge" (Vasileva/Balyasnikova 2019, p. 10)—a position remarkably consistent with Dewey's 
 view that the educator's task is to organise conditions under which reflective inquiry can emerge. However, another 
 interpretation of the ZPD is being an individual learner's set of "functions that are not yet mature but are already in 
-the process of maturation" (Qin 2022, p. 140).
+the process of maturation" (Qin 2022, p. 140)—an interpretation which overlaps with the concept of the PLD.
 
 Vygotsky's empirical research deliberately took place within the cultural-developmental context of the learners, their
 "*socio-cultural semiotic environment*" (p. 9)—which, in turn, "should be studied not in absolute terms as is, but in 

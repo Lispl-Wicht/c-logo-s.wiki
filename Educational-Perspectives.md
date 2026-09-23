@@ -605,7 +605,7 @@ within an individual learner's mind ([Radford 2010](https://www.jstor.org/stable
 Vygotsky's thinking which "highlights the agency of various learners and the ... child's interaction with the 
 environment" where the "role of the teacher ... is to sustain this interaction and not simply relay 
 decontextualized knowledge" (Vasileva/Balyasnikova 2019, p. 10)—a position remarkably consistent with Dewey's 
-view that the educator's task is to organise conditions under which reflective inquiry can emerge. However, another  
+view that the educator's task is to organise conditions under which reflective inquiry can emerge. However, another 
 interpretation of the ZPD is being an individual learner's set of "functions that are not yet mature but are already in 
 the process of maturation" (Qin 2022, p. 140).
 

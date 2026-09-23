@@ -607,7 +607,8 @@ environment" where the "role of the teacher ... is to sustain this interaction a
 decontextualized knowledge" (Vasileva/Balyasnikova 2019, p. 10)—a position remarkably consistent with Dewey's 
 view that the educator's task is to organise conditions under which reflective inquiry can emerge. However, another 
 interpretation of the ZPD is being an individual learner's set of "functions that are not yet mature but are already in 
-the process of maturation" (Qin 2022, p. 140)—an interpretation which overlaps with the concept of the PLD.
+the process of maturation" (Qin 2022, p. 140)—an interpretation which overlaps with the concept of the PLD (see also 
+[Allal/Pelgrims Ducrey 2000](https://doi.org/10.1016/S0959-4752(99)00025-0)).
 
 Vygotsky's empirical research deliberately took place within the cultural-developmental context of the learners, their
 "*socio-cultural semiotic environment*" (p. 9)—which, in turn, "should be studied not in absolute terms as is, but in 

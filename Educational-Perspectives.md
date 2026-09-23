@@ -594,10 +594,10 @@ Here, the concept of the *Zone of Proximal Development (ZPD)* becomes  relevant 
 spoken: "zona blizhaysheva razvitiya" = zone of the *nearest* development), perhaps the most prominent term from Vygotsky's 
 framework. The term implies two further concepts: the *Actual Level of Development (ALD)* and the 
 *Potential Level of Development (PLD)*. The ALD designates the current state of matured problem-solving skills in a young 
-learner's mind, and the PLD signifies the individual capacity that becomes accessible "under adult guidance or in collaboration with 
-more capable peers"; the gap between these two levels determines the 
-ZPD ([Podolskiy 2012 in: Seel (Ed.), Encyclopedia of the Sciences of Learning ](https://doi.org/10.1007/978-1-4419-1428-6), 
-p. 3485).
+learner's mind, *assessed* "with the help of independently solved tasks" (Lantolf 2020 cited in: 
+[Qin 2022](https://doi.org/10.1515/cjal-2022-0110), p. 139). And the PLD signifies the individual capacity 
+that becomes accessible, or is "defined with the help of tasks solved by the child under adult guidance" or "in collaboration with more capable peers"; the gap between these two levels determines the ZPD (ibid.; 
+[Podolskiy 2012 in: Seel (Ed.), Encyclopedia of the Sciences of Learning ](https://doi.org/10.1007/978-1-4419-1428-6), p. 3485).
 
 It has therefore been argued that the ZPD is more convincingly interpreted as a relational concept, which concerns 
 "the interaction between students, and between the students and their teacher" rather then an absolute state located
@@ -605,7 +605,9 @@ within an individual learner's mind ([Radford 2010](https://www.jstor.org/stable
 Vygotsky's thinking which "highlights the agency of various learners and the ... child's interaction with the 
 environment" where the "role of the teacher ... is to sustain this interaction and not simply relay 
 decontextualized knowledge" (Vasileva/Balyasnikova 2019, p. 10)—a position remarkably consistent with Dewey's 
-view that the educator's task is to organise conditions under which reflective inquiry can emerge.
+view that the educator's task is to organise conditions under which reflective inquiry can emerge. However, another  
+interpretation of the ZPD is being an individual learner's set of "functions that are not yet mature but are already in 
+the process of maturation" (Qin 2022, p. 140).
 
 Vygotsky's empirical research deliberately took place within the cultural-developmental context of the learners, their
 "*socio-cultural semiotic environment*" (p. 9)—which, in turn, "should be studied not in absolute terms as is, but in 

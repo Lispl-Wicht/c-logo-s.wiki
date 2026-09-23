@@ -595,7 +595,7 @@ spoken: "zona blizhaysheva razvitiya" = zone of the *nearest* development), perh
 framework. The term implies two further concepts: the *Actual Level of Development (ALD)* and the 
 *Potential Level of Development (PLD)*. The ALD designates the current state of matured problem-solving skills in a young 
 learner's mind, *assessed* "with the help of independently solved tasks" (Lantolf 2020 cited in: 
-[Qin 2022](https://doi.org/10.1515/cjal-2022-0110), p. 139). And the PLD signifies the individual capacity 
+[Qin 2022](https://doi.org/10.1515/cjal-2022-0110), p. 139). The PLD, in turn, signifies the individual capacity 
 that becomes accessible, or is "defined with the help of tasks solved by the child under adult guidance" or "in collaboration with more capable peers"; the gap between these two levels determines the ZPD (ibid.; 
 [Podolskiy 2012 in: Seel (Ed.), Encyclopedia of the Sciences of Learning ](https://doi.org/10.1007/978-1-4419-1428-6), p. 3485).
 

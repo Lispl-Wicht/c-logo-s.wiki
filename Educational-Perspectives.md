@@ -592,7 +592,7 @@ X change as they enter other functional systems, to what extend do they change, 
 
 Here, the concept of the *Zone of Proximal Development (ZPD)* becomes  relevant (originally: зона ближайшего развития, 
 spoken: "zona blizhaysheva razvitiya" = zone of the *nearest* development), perhaps the most prominent term from Vygotsky's 
-framework. The term implies two further concepts: the *Actual Level of Development (ALD)* and the 
+framework. The conventional formulation introduces two further levels: the *Actual Level of Development (ALD)* and the 
 *Potential Level of Development (PLD)*. The ALD designates the current state of matured problem-solving skills in a young 
 learner's mind, *assessed* "with the help of independently solved tasks" (Lantolf 2020 cited in: 
 [Qin 2022](https://doi.org/10.1515/cjal-2022-0110), p. 139). The PLD, in turn, denotes the level of performance that becomes 

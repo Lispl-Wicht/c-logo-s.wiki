@@ -594,7 +594,7 @@ Here, the concept of the *Zone of Proximal Development (ZPD)* becomes  relevant 
 spoken: "zona blizhaysheva razvitiya" = zone of the *nearest* development), perhaps the most prominent term from Vygotsky's 
 framework. The term implies two further concepts: the *Actual Level of Development (ALD)* and the 
 *Potential Level of Development (PLD)*. The ALD designates the current state of matured problem-solving skills in a young 
-learner's mind, and the PLD signifies the capacity that becomes accessible "under adult guidance or in collaboration with 
+learner's mind, and the PLD signifies the individual capacity that becomes accessible "under adult guidance or in collaboration with 
 more capable peers"; the gap between these two levels determines the 
 ZPD ([Podolskiy 2012 in: Seel (Ed.), Encyclopedia of the Sciences of Learning ](https://doi.org/10.1007/978-1-4419-1428-6), 
 p. 3485).

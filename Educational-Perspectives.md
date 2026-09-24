@@ -1413,6 +1413,10 @@ The gifts therefore provide a particularly tangible example of Fröbel's broader
 
 ## Creating socially meaningful artefacts supported by teachers (Freinet)
 
+## Scaffolding (Wood/Bruner/Ross)
+
+## Staged learning aids (Gestufte Lernhilfen)
+
 [[Back to top](Educational-Perspectives)]
 
 # Agency

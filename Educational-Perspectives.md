@@ -7,7 +7,7 @@
 - [Cognitive Constructivism (Piaget)](#cognitive-constructivism-piaget)
 - [Experiential Learning (Dewey)](#experiential-learning-dewey)
 - [Cultural-historical (Activity) Theories (Vygotsky/Luria/Leontiev/Engeström)](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-Perspectives#cultural-historical-activity-theories-vygotskylurialeontievengestr%C3%B6m) 
-- [General didactics](#general-didactics) [*](#logo-as-another-bildungsmittel) 
+- [General didactics (Aebli/Fröbel/Klafki)](#general-didactics) [*](#logo-as-another-bildungsmittel) 
   (September 2026)
 
 (The asterisk * references the current [sub]section under development.)
@@ -1053,7 +1053,7 @@ Eventually a microworld may constitute the shared object of inquiry itself or pr
 
 [[Back to top](Educational-Perspectives)]
 
-# General didactics
+# General didactics (Aebli/Fröbel/Klafki)
 
 In 1962, Gilbert introduced the term "*mathetics*" as a novel English word for a technology of "the systematic application of 
 [reinforcement theory](https://doi.org/10.1037/h0100529) to the analysis and reconstruction of those complex behavior repertories 

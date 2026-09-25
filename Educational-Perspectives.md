@@ -1373,8 +1373,7 @@ Across these phases and adapted to them, Fröbel proposes the common means of su
 
 The more school-based means supporting self-formation build upon these common means established within the early working bond of family and educators. They include arithmetic and geometry, as well as focused practices for refining spoken language and fostering writing and reading skills.
 
-Among these *Bildungsmittel*, Fröbel's [*gifts*](https://froebelgifts.com/) (*Gaben*) occupy a particularly systematic place. Drawing on 
-observations of children's play and of the objects and tools with which they engaged, he developed a coherent series of materials and explored the formative possibilities afforded by their use
+Within these *Bildungsmittel*, Fröbel's [*gifts*](https://froebelgifts.com/) (*Gaben*) occupy a particularly systematic place as material means of their enactment. Drawing on observations of children's play and of the objects and tools with which they engaged, he developed a coherent series of materials and explored the formative possibilities afforded by their use
 (see [Fröbel 1839](https://editionen.bbf.dipf.de/exist/apps/briefedition-friedrich-froebel/briefe/fb1839-01-28-01.xml#WF4), In: Heilandt/BBF (ed.), pp. 249-250, 254-255, 257). The gifts were arranged in a progression of increasing complexity and offered to children in ways adapted 
 to their development. Their purpose was therefore not simply to provide objects for play, but to furnish an environment in which children's activity could become increasingly differentiated and through which relations, forms and patterns could be experienced and explored.
 The gifts therefore provide a particularly tangible example of Fröbel's broader conception of education: rather than supplying knowledge for passive acquisition, educational means are to support the child's own activity and thereby mediate processes of self-formation.

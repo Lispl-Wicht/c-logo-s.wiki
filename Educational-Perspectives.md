@@ -1369,7 +1369,11 @@ of childhood: the former infants develop into pupils, and their educational envi
 (Fröbel 1883, [pp. 58–59](https://archive.org/details/friedrichfrbels00frgoog/page/n99/mode/2up)). Fröbel defines school as *the pursuit of bringing the nature and life inherent in things and in the individual's self to the pupil's mind*, and identifies school lessons as the means and path towards the purpose of schooling: *fostering insights into the unity of things and utilising this unity for everyday life's activity* 
 ([pp. 80–81](https://archive.org/details/friedrichfrbels00frgoog/page/n121/mode/2up)).
 
-Across these phases and adapted to them, Fröbel proposes the common means of supporting self-formation. These include physical exercises; observation and exploration of the surrounding natural environment, providing opportunities for language development through exercises and lyrics; the development of spatial perception through meaningful handicraft work and geometrical drawing exercises; engagement with colours through painting; self-directed learning through free play; as well as storytelling and excursions ([pp. 164–166](https://archive.org/details/friedrichfrbels00frgoog/page/n207/mode/2up)]). The unifying principle of these activities is a religious conception of the world, through which the various forms of learning are understood as connected to one another.
+Across these phases and adapted to them, Fröbel proposes the common means of supporting self-formation. These include physical exercises; observation and exploration of the surrounding natural environment, providing opportunities for language development through exercises and lyrics; the development of spatial perception through meaningful handicraft work and geometrical drawing exercises; engagement with colours through painting; self-directed learning through free play;[20](#Annotations) as well as storytelling and excursions 
+([pp. 164–166](https://archive.org/details/friedrichfrbels00frgoog/page/n207/mode/2up)]). A *Bildungsmittel* therefore is not necessarily a 
+single activity. It is an organised means through which a plurality of formative activities can become possible. For Fröbel, the unifying 
+principle of these activities is a religious conception of the world, through which the various forms of learning are understood as connected 
+to one another.
 
 The more school-based means supporting self-formation build upon these common means established within the early working bond of family and educators. They include arithmetic and geometry, as well as focused practices for refining spoken language and fostering writing and reading skills.
 
@@ -1546,5 +1550,10 @@ and actions.
 
 [19] *"Entwurf eines Planes zur Begründung und Ausführung eines Kinder–Gartens, einer allgemeinen Anstalt zur Verbreitung allseitiger 
      Beachtung des Lebens der Kinder, besonders durch Pflege ihres Thätigkeitstriebes"*
+
+[20] What later appears as "self-directed learning through free play" can thus be recognised as only one element within Fröbel's considerably 
+     broader conception of *Bildungsmittel*. Possible selective receptions that elevated free play into a general pedagogical principle,
+     framed here as "[one-eyed naturalistic orientations](#experiential-learning-dewey)" arguably detached it from the wider system of 
+     activities through which Fröbel conceived development.
 
 [[Back to top](Educational-Perspectives)]

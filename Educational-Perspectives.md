@@ -1383,7 +1383,9 @@ The gifts therefore provide a particularly tangible example of Fröbel's broader
 Papert's claim that "we had to wait for Piaget to tell us how children think" finds another counterexample in Fröbel, whose systematic pedagogical and didactic work—like Dewey's—was deeply concerned with children's thinking processes and the ways in which they engage with and 
 make sense of the world surrounding them. Moreover, Fröbel's development of tools for learning through play, based on observations of 
 children's activities and considerations of the learning possibilities afforded by such tools in relation to particular learning contents, 
-and situated within a progressively extending social context, may provide fruitful connections to Logo. From a Fröbelian perspective, the educational programming environment itself might therefore be regarded as an organised mediating environment—a further Bildungsmittel supporting processes of self-formation through facilities for interacting with the environment, such as Logo's programming facilities, and through microworlds that structure and constrain the space of possible problems and actions.
+and situated within a progressively extending social context, may provide fruitful connections to Logo. From a Fröbelian perspective, the educational programming environment itself might therefore be regarded as an organised mediating environment—a further *Bildungsmittel* supporting processes of self-formation through facilities for interacting with the environment, such as Logo's programming facilities and 
+through microworlds, whose constraints are deliberately established by the learner or educator to structure the space of possible problems 
+and actions.
 
 ### Klafki
 

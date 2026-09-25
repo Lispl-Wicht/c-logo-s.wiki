@@ -7,7 +7,7 @@
 - [Cognitive Constructivism (Piaget)](#cognitive-constructivism-piaget)
 - [Experiential Learning (Dewey)](#experiential-learning-dewey)
 - [Cultural-historical (Activity) Theories (Vygotsky/Luria/Leontiev/Engeström)](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-Perspectives#cultural-historical-activity-theories-vygotskylurialeontievengestr%C3%B6m) 
-- [General didactics (Aebli/Fröbel/Klafki)](#general-didactics-aeblifr%C3%B6belklafki) [*](#logo-as-another-bildungsmittel) 
+- [General didactics (Aebli/Fröbel/Klafki)](#general-didactics-aeblifr%C3%B6belklafki) [*](#klafki) 
   (September 2026)
 
 (The asterisk * references the current [sub]section under development.)
@@ -1392,6 +1392,12 @@ through microworlds, whose constraints are deliberately established by the learn
 and actions.
 
 ### Klafki
+
+Klafki introduced the distinction of *Bildungsinhalt* and *Bildungsgehalt* into the discourse of general didactics. A possible translation of the former is *educational content* or *content to be taught*, while the latter may be understood as *educational substance* or *content with educational substance* ([Meyer/Rakhkochkine 2017](https://doi.org/10.1177/1474904117718757), p. 21-22). As alternatives, the terms 
+*formative content* and *self-formational substance* are used here, emphasising the distinction between the content selected for education and 
+the formative substance it can make accessible to the learner.
+
+
 
 [[Back to top](Educational-Perspectives)]
 

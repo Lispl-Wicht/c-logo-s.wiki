@@ -1413,6 +1413,8 @@ and actions.
 
 ## Semiotic activity in social practice (Radford)
 
+## Bootstrap (Schanzer et. al.)
+
 [[Back to top](Educational-Perspectives)]
 
 # Environment

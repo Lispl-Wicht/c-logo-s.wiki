@@ -1414,6 +1414,18 @@ self-determination acquires substance must be understood under late twentieth-ce
 binding orientation for *Bildung* must be what centrally concerns us and, foreseeably, succeeding generations: 
 *the key problems of our societal and individual existence*. (p. 466)
 
+Ultimately, Klafki identifies a third fundamental determination of *Allgemeinbildung* in the classical conception: alongside self-formation 
+(1) for everyone and (2) in relation to a universal, *Bildung* is also conceived as (3) *comprehensive human formation*. This entails the 
+development of multidimensional possibilities for human beings to relate to nature and to human-historical reality, at least across moral, 
+epistemic, and aesthetic dimensions, while remaining bound to the unity of the responsible person (pp. 466-467). The resulting conception is 
+therefore not one of accumulating competencies or perspectives, but of developing the capacity to relate to reality in its different 
+dimensions while retaining responsibility for their integration within one's own person.
+
+
+[...]
+Eine weitere Grundbestimmung des klassischen Bildungsverständnisses klang im Vorangehenden bereits mehrfach an: Bildung ist im Verständnis der klassischen Bildungstheorie auch insofern allgemeine Bildung, als sie Entfaltung aller menschlichen „Kräfte" (so drückt es z.B. Humboldt aus), umfassende Menschenbildung oder Bildung von „Kopf, Herz und Hand" (- um die berühmte Formel Pestalozzis zu zitieren -) oder Bildung der "Vielseitigkeit des Interesses" (wie Herbart formuliert) sein soll, so freilich, daß die damit angesprochene Mehrdimensionalität
+menschlicher Beziehungsmöglichkeiten zur natürlichen und zur menschlichgeschichtlichen Wirklichkeit an die Einheit der verantwortlichen Person zurückgebunden bleiben muß. [...] Übereinstimmend trifft man auf mindestens drei Hauptdimensionen: die moralische, die Dimension des Erkennens bzw. des Denkens und die ästhetische Dimension. Dabei ist der Einfluß der Hauptgliederung der Philosophie Kants in die Theorie bzw. Kritik der praktischen Vernunft, der theoretischen Vernunft und der ästhetischen Vernunft oder der ästhetischen Urteilskraft unverkennbar.
+
 [[Back to top](Educational-Perspectives)]
 
 # Representation, mediation, and meaning

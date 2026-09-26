@@ -1402,7 +1402,7 @@ through which the subject comes to itself, while critically appropriating this r
 *absolute Spirit* as the ultimate ground of the historical process. For Klafki, the self-formation of the individual towards the capacity for 
 self-determination is possible only through the medium of a *universal* (*Allgemeines*): engagement with historical objectivations of humanity 
 and the conditions underlying them, not in retrospective historicisation but in orientation towards possibilities and tasks of further human 
-development. (Klafki 1986, p. 462-463). 
+development. (Klafki 1986, pp. 462-463). 
 
 This renders *individuality* and *sociality* central concepts within the classical conception of *Bildung*. *Human formation* is understood as necessarily developing a substantial individuality, which is always constituted in relation to the social context rather than directed towards isolated individuality. The constitution of the individual does not restrict or diminish the validity of the universal; rather, individualisation is understood as a condition for unfolding the potential richness of the universal. (p. 463)
 

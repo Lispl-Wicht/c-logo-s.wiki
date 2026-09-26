@@ -1309,7 +1309,9 @@ Pestalozzi,
 also Scandinavian contributors such as [Grundtvig](https://www.britannica.com/biography/N-F-S-Grundtvig), and
 [Agardh](https://www.svenskaakademien.se/svenska-akademien/ledamotsregister/carl-adolph-agardh) (Sjöström/Eilks 2020, p. 56).
 
-This discourse was not concerned exclusively with the design of an educational system. More fundamentally, it addressed the development of a coherent personal and social identity amid dramatic societal change: the dissolution of the aristocratic order, the ascendancy of bourgeois society, and the emergence of the proletarian workforce during early industrialisation. *Bildung* thus became associated not merely with the transmission of knowledge or the organisation of instruction, but with the formation of persons capable of understanding and participating in a changing society. (pp. 457-458)
+This discourse was not concerned exclusively with the design of an educational system. More fundamentally, it addressed the development of a coherent personal and social identity amid dramatic societal change: the dissolution of the aristocratic order, the ascendancy of bourgeois society, and the emergence of the proletarian workforce during early industrialisation (pp. 465-466). *Bildung* thus became associated not 
+merely with the transmission of knowledge or the organisation of instruction, but with the formation of persons capable of understanding and 
+participating in a changing society. (pp. 457-458)
 
 In this context, Humboldt proposed a comparatively democratic conception of *Bildung* as a project intended for everyone, grounded in self-determination, self-direction, and self-activity across societal classes (p. 460). This idea also informed his conception of a comprehensive school as a societal institution intended to foster such processes of self-guided learning (pp. 458–460). This commitment to self-determination is characterised by the relation between individuality and generality in the works of Pestalozzi, Herder, Humboldt, and Schleiermacher (pp. 463–464).
 

@@ -1409,7 +1409,10 @@ development. (Klafki 1986, pp. 462-463).
 
 This renders *individuality* and *sociality* central concepts within the classical conception of *Bildung*. *Human formation* is understood as necessarily developing a substantial individuality, which is always constituted in relation to the social context rather than directed towards isolated individuality. The constitution of the individual does not restrict or diminish the validity of the universal; rather, individualisation is understood as a condition for unfolding the potential richness of the universal. (p. 463)
 
-
+Klafki resists drawing directly on the concrete answers of German Classicism. Instead, he asks how the universal through which human 
+self-determination acquires substance must be understood under late twentieth-century conditions. For him, what can provide a pedagogically 
+binding orientation for *Bildung* must be what centrally concerns us and, foreseeably, succeeding generations: 
+*the key problems of our societal and individual existence* (p. 466).
 
 [[Back to top](Educational-Perspectives)]
 

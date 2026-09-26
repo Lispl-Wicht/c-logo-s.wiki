@@ -1311,7 +1311,7 @@ also Scandinavian contributors such as [Grundtvig](https://www.britannica.com/bi
 
 This discourse was not concerned exclusively with the design of an educational system. More fundamentally, it addressed the development of a coherent personal and social identity amid dramatic societal change: the dissolution of the aristocratic order, the ascendancy of bourgeois society, and the emergence of the proletarian workforce during early industrialisation. *Bildung* thus became associated not merely with the transmission of knowledge or the organisation of instruction, but with the formation of persons capable of understanding and participating in a changing society. (pp. 457-458)
 
-In this context, Humboldt proposed a comparatively democratic conception of *Bildung* as a project intended for everyone, grounded in self-determination, self-direction, and self-activity across societal classes. This idea also informed his conception of a comprehensive school as a societal institution intended to foster such processes of self-guided learning (pp. 458–460). This commitment to self-determination is characterised by the relation between individuality and generality in the works of Pestalozzi, Herder, Humboldt, and Schleiermacher (pp. 463–464).
+In this context, Humboldt proposed a comparatively democratic conception of *Bildung* as a project intended for everyone, grounded in self-determination, self-direction, and self-activity across societal classes (p. 460). This idea also informed his conception of a comprehensive school as a societal institution intended to foster such processes of self-guided learning (pp. 458–460). This commitment to self-determination is characterised by the relation between individuality and generality in the works of Pestalozzi, Herder, Humboldt, and Schleiermacher (pp. 463–464).
 
 However, *Bildung* was also reinterpreted as a marker of class distinction: those who could afford primarily self-directed learning for the cultivation of their own character—members of the educated classes (*Bildungsbürger*)—were contrasted with those who had to acquire a profession for their livelihood. This distinction continues to inform a hierarchical understanding of *Bildung* as a superior body of knowledge and *Ausbildung* as a subordinate form of vocational training—one associated with extrinsic motivation and externally directed learning. The term’s history as a politically contested concept, repeatedly reinterpreted across generations, may itself have contributed to the perception of its untranslatability.
 
@@ -1395,7 +1395,9 @@ and actions.
 
 Klafki introduced the distinction of *Bildungsinhalt* and *Bildungsgehalt* into the discourse of general didactics. A possible translation of the former is *educational content* or *content to be taught*, while the latter may be understood as *educational substance* or *content with educational substance* ([Meyer/Rakhkochkine 2017](https://doi.org/10.1177/1474904117718757), p. 21-22). As alternatives, the terms 
 *formative content* and *self-formational substance* are used here, emphasising the distinction between the content selected for education and 
-the formative substance it can make accessible to the learner.
+the formative substance it can make accessible to the learner. 
+
+This distinction opens the selection of educational content within the established educational system to critical examination. It thereby raises a further question: what should education mean when self-formation is conceived as a possibility addressed to everyone—as *general education* or *general formation*, *Allgemeinbildung*?
 
 
 

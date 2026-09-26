@@ -1397,7 +1397,7 @@ Klafki introduced the distinction of *Bildungsinhalt* and *Bildungsgehalt* into 
 *formative content* and *self-formational substance* are used here, emphasising the distinction between the content selected for education and 
 the formative substance it can make accessible to the learner. 
 
-This distinction opens the selection of educational content within the established educational system to critical examination. It thereby raises a further question: what should education mean when self-formation is conceived as a possibility addressed to everyone—as *general education* or *general formation*, *Allgemeinbildung*? Klafki takes up from Hegel's dialectics the reciprocal mediation of subject and world 
+This distinction opens the selection of formative content within the established educational system to critical examination. It thereby raises a further question: what should education mean when self-formation is conceived as a possibility addressed to everyone—as *general education* or *general formation*, *Allgemeinbildung*? Klafki takes up from Hegel's dialectics the reciprocal mediation of subject and world 
 through which the subject comes to itself, while critically appropriating this relation without Hegel's metaphysical conception of an 
 *absolute Spirit* as the ultimate ground of the historical process. For Klafki, the self-formation of the individual towards the capacity for 
 self-determination is possible only through the medium of a *universal* (*Allgemeines*): engagement with historical objectivations of humanity 

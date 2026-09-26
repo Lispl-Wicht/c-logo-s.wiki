@@ -1422,9 +1422,6 @@ therefore not one of accumulating competencies or perspectives, but of developin
 dimensions while retaining responsibility for their integration within one's own person.
 
 
-[...]
-Eine weitere Grundbestimmung des klassischen Bildungsverständnisses klang im Vorangehenden bereits mehrfach an: Bildung ist im Verständnis der klassischen Bildungstheorie auch insofern allgemeine Bildung, als sie Entfaltung aller menschlichen „Kräfte" (so drückt es z.B. Humboldt aus), umfassende Menschenbildung oder Bildung von „Kopf, Herz und Hand" (- um die berühmte Formel Pestalozzis zu zitieren -) oder Bildung der "Vielseitigkeit des Interesses" (wie Herbart formuliert) sein soll, so freilich, daß die damit angesprochene Mehrdimensionalität
-menschlicher Beziehungsmöglichkeiten zur natürlichen und zur menschlichgeschichtlichen Wirklichkeit an die Einheit der verantwortlichen Person zurückgebunden bleiben muß. [...] Übereinstimmend trifft man auf mindestens drei Hauptdimensionen: die moralische, die Dimension des Erkennens bzw. des Denkens und die ästhetische Dimension. Dabei ist der Einfluß der Hauptgliederung der Philosophie Kants in die Theorie bzw. Kritik der praktischen Vernunft, der theoretischen Vernunft und der ästhetischen Vernunft oder der ästhetischen Urteilskraft unverkennbar.
 
 [[Back to top](Educational-Perspectives)]
 

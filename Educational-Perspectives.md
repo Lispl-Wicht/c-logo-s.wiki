@@ -1412,7 +1412,7 @@ This renders *individuality* and *sociality* central concepts within the classic
 Klafki resists drawing directly on the concrete answers of German Classicism. Instead, he asks how the universal through which human 
 self-determination acquires substance must be understood under late twentieth-century conditions. For him, what can provide a pedagogically 
 binding orientation for *Bildung* must be what centrally concerns us and, foreseeably, succeeding generations: 
-*the key problems of our societal and individual existence* (p. 466).
+*the key problems of our societal and individual existence*. (p. 466)
 
 [[Back to top](Educational-Perspectives)]
 

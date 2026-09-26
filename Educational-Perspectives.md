@@ -1419,8 +1419,9 @@ Ultimately, Klafki identifies a third fundamental determination of *Allgemeinbil
 development of multidimensional possibilities for human beings to relate to nature and to human-historical reality, at least across moral, 
 epistemic, and aesthetic dimensions, while remaining bound to the unity of the responsible person (pp. 466-467). The resulting conception is 
 therefore not one of accumulating competencies or perspectives, but of developing the capacity to relate to reality in its different 
-dimensions while retaining responsibility for their integration within one's own person.
+dimensions while retaining responsibility for their integration within one's own person. 
 
+Thus, the individual's self-formation aims at becoming and remaining capable of a reflective, meaning-seeking reason within an increasingly complex world, in which human beings participate in ever more differentiated forms of labour that may become opaque and beyond their individual influence. Klafki therefore expects pedagogically responsible education to foster a critical understanding of science and technology and of their effects on nature, society, and the individual. (pp. 467-468)
 
 
 [[Back to top](Educational-Perspectives)]

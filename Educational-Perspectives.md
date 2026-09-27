@@ -1419,7 +1419,7 @@ binding orientation for *Bildung* must be what centrally concerns us and, forese
 
 Ultimately, Klafki identifies a third fundamental determination of *Allgemeinbildung* in the classical conception: alongside self-formation 
 (1) for everyone and (2) in relation to a universal, *Bildung* is also conceived as (3) *comprehensive human formation*. This entails the 
-development of multidimensional possibilities for human beings to relate to nature and to human-historical reality, at least across moral, 
+*development of multidimensional possibilities for human beings* to relate to nature and to human-historical reality, at least across moral, 
 epistemic, aesthetic—including play—and vocational dimensions, while remaining bound to the unity of the responsible person (pp. 466-472). 
 The resulting conception is therefore not one of accumulating competencies or perspectives, but of developing the capacity to relate to 
 reality in its different dimensions while retaining responsibility for their integration within one's own person. 
@@ -1428,10 +1428,13 @@ Thus, the individual's self-formation aims at becoming and remaining capable of 
 
 Klafki therefore concludes that, for the present, *Allgemeinbildung* means self-formation for everyone towards the capacities for 
 self-determination, co-determination, and solidarity. It entails a critical engagement with a continually reconsidered structure of the 
-universal, beginning from what concerns us all, as well as the formation of all human dimensions of ability recognisable in the present. Since 
-the task of democratisation can never be regarded as finally accomplished, Klafki argues that *Allgemeinbildung* must also oppose emerging 
-tendencies towards depoliticisation and be understood as political formation towards the active participation in an ongoing process of 
-democratisation (pp. 474–475).
+universal, beginning from what concerns us all, as well as the formation of all *human dimensions of ability* recognisable in the present. 
+Since the task of democratisation can never be regarded as finally accomplished, Klafki argues that *Allgemeinbildung* must also oppose 
+emerging tendencies towards depoliticisation and be understood as political formation towards the active participation in an ongoing process 
+of democratisation (pp. 474–475).
+
+He acknowledges the different conditions of childhood and adulthood in the late 20th century, characterising them as strongly influenced by traffic, mass media, consumption incentives, and a simultaneous shortage of spaces suitable for children's free play and experience. These conditions shape, without determining, the socialisation of pupils and educators both outside and within school, and shape the lifeworld from which meaningful learning processes must take their bearings. For Klafki, the classical reform-pedagogical image of the primary-school child no longer corresponds to these circumstances. He instead observes a growing tension between different dimensions of the child's personality, reflecting contradictions and inconsistencies experienced within society. As an example, he notes that contemporary primary-school children may be capable of discussing aggression at a remarkably differentiated level without yet being equally capable of practically regulating their own aggression. He interprets this discrepancy as indicating two things: contemporary children may be capable of being challenged cognitively to a greater extent than was previously assumed, while their experiences of contradiction can provide opportunities for critical reflection when processed through appropriate concrete examples and forms of expression; at the same time, it has become more difficult to support children in bringing the possibilities and needs associated with their different dimensions of ability into a balance that is satisfying to themselves. (Klafki 1992. 
+In: [Lauterbach et. al. (ed.)](https://gdsu.de/sites/default/files/gdsu-info/files/JB3_Brennpunkte_des_Sachunterrichts.pdf), p. 17)
 
 [[Back to top](Educational-Perspectives)]
 

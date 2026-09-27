@@ -1294,7 +1294,8 @@ However, the term *Bildung* developed during the late Enlightenment and
 [German Idealism](https://www.philosophos.org/modern-philosophical-schools-german-idealism) through idealising reinterpretations of *παιδεία* (*paideía*) together with *φιλανθρωπία* (*philanthrōpía*), or *hūmānitas* 
 ([Klafki 1986](https://doi.org/10.25656/01:14397), pp. 456–457). It is mainly associated with 
 [W. von Humboldt](https://www.britannica.com/biography/Wilhelm-von-Humboldt)
-([Sjöström/Eilks 2020](https://doi.org/10.1007/978-3-030-43620-9_5), p. 55), owing to his influence on educational policy in Prussia. Yet the concept reflects an ongoing discourse that developed alongside the constitution of civil society in German-speaking countries at the beginning of the nineteenth century. Various thinkers contributed to its formation, including 
+([Sjöström/Eilks 2020](https://doi.org/10.1007/978-3-030-43620-9_5), p. 55), owing to his influence on educational policy in Prussia 
+(Klafki 1986, pp. 460-461). Yet the concept reflects an ongoing discourse that developed alongside the constitution of civil society in German-speaking countries at the beginning of the nineteenth century. Various thinkers contributed to its formation, including 
 [Lessing](https://www.britannica.com/biography/Gotthold-Ephraim-Lessing) and 
 [Wieland](https://www.britannica.com/biography/Christoph-Martin-Wieland), 
 [Herder](https://www.britannica.com/biography/Johann-Gottfried-von-Herder) and 

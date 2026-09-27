@@ -1429,7 +1429,7 @@ Thus, the individual's self-formation aims at becoming and remaining capable of 
 Klafki therefore concludes that, for the present, *Allgemeinbildung* means self-formation for everyone towards the capacities for 
 self-determination, co-determination, and solidarity. It entails a critical engagement with a continually reconsidered structure of the 
 universal, beginning from what concerns us all, as well as the formation of all human dimensions of ability recognisable in the present. Since 
-the task of democratisation can never be regarded as finally accomplished, Klafki argues that Allgemeinbildung must also oppose emerging 
+the task of democratisation can never be regarded as finally accomplished, Klafki argues that *Allgemeinbildung* must also oppose emerging 
 tendencies towards depoliticisation and be understood as political formation towards the active participation in an ongoing process of 
 democratisation (pp. 474–475).
 

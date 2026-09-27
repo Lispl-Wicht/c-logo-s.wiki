@@ -1306,7 +1306,7 @@ However, the term *Bildung* developed during the late Enlightenment and
 [Kant](https://www.britannica.com/biography/Immanuel-Kant), 
 Pestalozzi, 
 [Herbart](https://www.britannica.com/biography/Johann-Friedrich-Herbart), 
-[Schleiermacher](https://www.britannica.com/biography/Friedrich-Schleiermacher), Fröbel, and Diesterweg (Klafki 1986, p. 455), 
+[Schleiermacher](https://www.britannica.com/biography/Friedrich-Schleiermacher), Fröbel, and Diesterweg (p. 455), 
 also Scandinavian contributors such as [Grundtvig](https://www.britannica.com/biography/N-F-S-Grundtvig), and
 [Agardh](https://www.svenskaakademien.se/svenska-akademien/ledamotsregister/carl-adolph-agardh) (Sjöström/Eilks 2020, p. 56).
 

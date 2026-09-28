@@ -1440,7 +1440,7 @@ In: [Lauterbach et. al. (ed.)](https://gdsu.de/sites/default/files/gdsu-info/fil
 
 However, it is the duty of school, particularly primary school, to provide a child-appropriate space of experience in which children can process experiences they bring with them, gain and reflect on new experiences, and progressively develop their comprehensive self-formation (p. 18). Within this space, Klafki proposes curriculum-theoretical considerations of *Bildungsinhalt* and *Bildungsgehalt*, particularly for General Studies, oriented towards interconnected key problems characteristic of the present epoch (*epochaltypische Schlüsselprobleme*). These include the question of war and peace; the ecological question; the growth of the world population and the associated problem of limited resources; socially produced inequalities; the need for a critical engagement with contemporary technological, information, and communication media, including their possibilities and risks, their effects on the division of labour, employment, and interpersonal communication; and the relationship between individual claims to happiness, interpersonal responsibility, and recognition of others (pp. 19–21).
 
-Klafki introduced a *critical-constructive didactical framework* for analysing the self-formational substance of curricula and larger lesson series in the light of *epochal-typical key problems* and the continuing development of *Allgemeinbildung*.
+Klafki introduced a *critical-constructive didactical framework* for analysing the *self-formational substance* of curricula and larger lesson series in the light of *epochal-typical key problems* and the continuing development of *Allgemeinbildung*.
 
 [[Back to top](Educational-Perspectives)]
 

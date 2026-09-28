@@ -1460,7 +1460,7 @@ This critical-constructive perspective also revises the *didactic analysis* that
    This question complements the first and involves the same reflective movements.
 
 3. *What is the selected thematic context's exemplary significance?*  
-   The potential topic needs to provide opportunities to elaborate more general contexts, relations, regularities, structures, contradictions, 
+   The potential topic needs to provide opportunities to explore more general relationships, regularities, structures, contradictions, 
    and possibilities for action.
 
 The first three questions constitute what Klafki calls the *Begründungszusammenhang* (*context of justification*), concerning the pedagogical grounds for selecting the content.

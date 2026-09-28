@@ -1440,7 +1440,12 @@ In: [Lauterbach et. al. (ed.)](https://gdsu.de/sites/default/files/gdsu-info/fil
 
 However, it is the duty of school, particularly primary school, to provide a child-appropriate space of experience in which children can process experiences they bring with them, gain and reflect on new experiences, and progressively develop their comprehensive self-formation (p. 18). Within this space, Klafki proposes curriculum-theoretical considerations of *Bildungsinhalt* and *Bildungsgehalt*, particularly for General Studies, oriented towards interconnected key problems characteristic of the present epoch (*epochaltypische Schlüsselprobleme*). These include the question of war and peace; the ecological question; the growth of the world population and the associated problem of limited resources; socially produced inequalities; the need for a critical engagement with contemporary technological, information, and communication media, including their possibilities and risks, their effects on the division of labour, employment, and interpersonal communication; and the relationship between individual claims to happiness, interpersonal responsibility, and recognition of others (pp. 19–21).
 
-Klafki introduced a *critical-constructive didactical framework* for analysing the *self-formational substance* of curricula and larger lesson series in the light of *epochal-typical key problems* and the continuing development of *Allgemeinbildung*.
+Klafki introduced a *critical-constructive didactical framework* for analysing the self-formational substance of curricula and larger lesson 
+series in the light of epochal-typical key problems and the continuing development of *Allgemeinbildung*. He presents this framework as a 
+critical transformation of *humanistic didactics* (*Geisteswissenschaftliche Didaktik*), the dominant approach in German educational thought during the [Weimar Republic](https://www.britannica.com/place/Weimar-Republic) until 1933 and in West Germany between 1945 and around 1960 ([Klafki 2007](https://beltz.de/fachmedien/paedagogik/neue-studien-zur-bildungstheorie-und-didaktik/BEL29149), pp. 84–86). The *critical* 
+aspect of this transformed approach lies in analysing the conditions and impediments that prevent teaching and learning from contributing to the development of self-determination, co-determination, and solidarity; its *constructive* aspect lies in the practical orientation of this analysis towards developing, designing, and testing possible ways of overcoming such impediments (pp. 89–90).
+
+
 
 [[Back to top](Educational-Perspectives)]
 

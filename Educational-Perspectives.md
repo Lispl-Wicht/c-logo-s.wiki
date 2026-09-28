@@ -1446,16 +1446,18 @@ critical transformation of *humanistic didactics* (*Geisteswissenschaftliche Did
 aspect of this transformed approach lies in analysing the conditions and impediments that prevent teaching and learning from contributing to the development of self-determination, co-determination, and solidarity; its *constructive* aspect lies in the practical orientation of this analysis towards developing, designing, and testing possible ways of overcoming such impediments (pp. 89–90).
 
 This critical-constructive perspective also revises the *didactic analysis* that Klafki first introduced in his 
-[1959 thesis](https://elibrary.utb.de/doi/abs/10.36198/9783838584645-261-263). The analysis is guided by seven interdependent questions, addressed to educators as prompts for critically and self-reflexively examining their lesson planning
+[1959 thesis](https://elibrary.utb.de/doi/abs/10.36198/9783838584645-261-263). The analysis is guided by seven interdependent questions, addressed to educators as prompts for critically and self-reflexively examining their lesson planning, including potential difficulties arising for and within a particular group of learners 
 (Klafki 1997. In: [Gudjons/Winkel (ed.)](https://www.fachportal-paedagogik.de/literatur/vollanzeige.html?FId=2358741), pp. 17-31):
 
 1. *What significance does the selected thematic context and intended learning objective have for the concrete learners' and educators' 
    present?*  
-   This includes both general conditions of socialisation and more specific conditions, such as living in a particular region or belonging to 
-   a particular social or cultural group.
+   This includes both general conditions of socialisation and more specific conditions, such as living in a particular region or belonging 
+   to a particular social or cultural group. It also requires educators to reflect on their own preconceptions, prejudices, and interests as 
+   constitutive perspectives that may themselves become subject to questioning during the learning process. These considerations may prepare 
+   educators for the different perspectives of the pupils and for their discussion.
 
-2. *What meaning does it provide for the learners' and the educators' future*?
-
+2. *What meaning does it provide for the learners' and the educators' future*?  
+   This question complements the first and involves the same reflective movements.
 
 
 [[Back to top](Educational-Perspectives)]

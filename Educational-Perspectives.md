@@ -1454,7 +1454,7 @@ This critical-constructive perspective also revises the *didactic analysis* that
    This includes both general conditions of socialisation and more specific conditions, such as living in a particular region or belonging to 
    a particular social or cultural group.
 
-2. *What meaning does it provide for the learners' future*?
+2. *What meaning does it provide for the learners' and the educators' future*?
 
 
 

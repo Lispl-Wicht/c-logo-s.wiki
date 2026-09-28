@@ -1450,7 +1450,7 @@ This critical-constructive perspective also revises the *didactic analysis* that
 (Klafki 1997. In: [Gudjons/Winkel (ed.)](https://www.fachportal-paedagogik.de/literatur/vollanzeige.html?FId=2358741), pp. 17-31):
 
 1. *What significance does the selected thematic context and intended learning objective have for the concrete learners' and educators' 
-   present?*
+   present?*  
    This includes both general conditions of socialisation and more specific conditions, such as living in a particular region or belonging to 
    a particular social or cultural group.
 

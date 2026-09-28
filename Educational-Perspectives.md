@@ -1445,6 +1445,17 @@ series in the light of epochal-typical key problems and the continuing developme
 critical transformation of *humanistic didactics* (*Geisteswissenschaftliche Didaktik*), the dominant approach in German educational thought during the [Weimar Republic](https://www.britannica.com/place/Weimar-Republic) until 1933 and in West Germany between 1945 and around 1960 ([Klafki 2007](https://beltz.de/fachmedien/paedagogik/neue-studien-zur-bildungstheorie-und-didaktik/BEL29149), pp. 84–86). The *critical* 
 aspect of this transformed approach lies in analysing the conditions and impediments that prevent teaching and learning from contributing to the development of self-determination, co-determination, and solidarity; its *constructive* aspect lies in the practical orientation of this analysis towards developing, designing, and testing possible ways of overcoming such impediments (pp. 89–90).
 
+This critical-constructive perspective also revises the *didactic analysis* that Klafki first introduced in his 
+[1959 thesis](https://elibrary.utb.de/doi/abs/10.36198/9783838584645-261-263). The analysis is guided by seven interdependent questions, addressed to educators as prompts for critically and self-reflexively examining their lesson planning
+(Klafki 1997. In: [Gudjons/Winkel (ed.)](https://www.fachportal-paedagogik.de/literatur/vollanzeige.html?FId=2358741), pp. 17-31):
+
+1. *What significance does the selected thematic context and intended learning objective have for the concrete learners' and educators' 
+   present?*
+   This includes both general conditions of socialisation and more specific conditions, such as living in a particular region or belonging to 
+   a particular social or cultural group.
+
+2. *What meaning does it provide for the learners' future*?
+
 
 
 [[Back to top](Educational-Perspectives)]

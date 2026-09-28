@@ -1456,7 +1456,7 @@ This critical-constructive perspective also revises the *didactic analysis* that
    constitutive perspectives that may themselves become subject to questioning during the learning process. These considerations may prepare 
    educators for the different perspectives of the pupils and for their discussion.
 
-2. *What meaning does it provide for the learners' and the educators' future*?  
+2. *What significance does it have for the learners' and educators' future*?  
    This question complements the first and involves the same reflective movements.
 
 

@@ -1481,8 +1481,7 @@ The first three questions constitute what Klafki calls the *Begründungszusammen
    processes in relation to understood or jointly determined and justified objectives, within their group and through the ability to discuss 
    disagreements critically and constructively.
 
-These two questions concern the *thematic structuring and Erweisbarkeit* (*demonstrability*) during the overarching analysis.
-
+These two questions concern the *thematic structuring and Erweisbarkeit* (*demonstrability*) during the overarching analysis of lesson series planning.
 
 
 [[Back to top](Educational-Perspectives)]

@@ -1466,14 +1466,19 @@ doctoral dissertation ([Klafki 1957](https://d-nb.info/480765197)). The analysis
 The first three questions constitute what Klafki calls the *Begründungszusammenhang* (*context of justification*), concerning the pedagogical grounds for selecting the content. Each of these questions is interrelated with the fourth question, while the fifth question is to be answered in relation to the results of this analysis:
 
 4. *What is the topic's structure, and what are the educational objectives?*  
-   Here, various subquestions guide the analysis of this aspect:
-
+   Here, various subquestions guide the analysis of this aspect:  
    a) From which perspectives is the topic to be addressed?  
+
    b) What is the topic's inherent methodological structure when considered from the respective perspectives identified?  
+
    c) What are the moments that constitute the topic from the respective perspectives?  
+
    d) How are the identified moments (structural factors) related to one another?  
+
    e) Does the topic have a layered structure, such as surface and deep structures?  
+
    f) What are the larger contexts in which the topic is situated, depending on the perspectives taken?  
+
    g) What are the necessary terminological and categorial prerequisites for engaging with the topic, and which methods and procedures do the 
       pupils need to bring with them or acquire in the course of working through the topic?  
 

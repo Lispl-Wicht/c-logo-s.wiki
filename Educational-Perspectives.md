@@ -1446,7 +1446,7 @@ critical transformation of *humanistic didactics* (*Geisteswissenschaftliche Did
 aspect of this transformed approach lies in analysing the conditions and impediments that prevent teaching and learning from contributing to the development of self-determination, co-determination, and solidarity; its *constructive* aspect lies in the practical orientation of this analysis towards developing, designing, and testing possible ways of overcoming such impediments (pp. 89–90).
 
 This critical-constructive perspective also revises the *didactic analysis* that Klafki first introduced in his 
-[1959 thesis](https://elibrary.utb.de/doi/abs/10.36198/9783838584645-261-263). The analysis is guided by seven interdependent questions, addressed to educators as prompts for critically and self-reflexively examining their lesson planning, including potential difficulties arising for and within a particular group of learners 
+doctoral dissertation ([Klafki 1957](https://d-nb.info/480765197)). The analysis is guided by seven interdependent questions, addressed to educators as prompts for critically and self-reflexively examining their lesson planning, including potential difficulties arising for and within a particular group of learners 
 (Klafki 1997. In: [Gudjons/Winkel (ed.)](https://www.fachportal-paedagogik.de/literatur/vollanzeige.html?FId=2358741), pp. 17-31):
 
 1. *What significance does the selected thematic context and intended learning objective have for the concrete learners' and educators' 
@@ -1463,7 +1463,26 @@ This critical-constructive perspective also revises the *didactic analysis* that
    The potential topic needs to provide opportunities to explore more general relationships, regularities, structures, contradictions, 
    and possibilities for action.
 
-The first three questions constitute what Klafki calls the *Begründungszusammenhang* (*context of justification*), concerning the pedagogical grounds for selecting the content.
+The first three questions constitute what Klafki calls the *Begründungszusammenhang* (*context of justification*), concerning the pedagogical grounds for selecting the content. Each of these questions is interrelated with the fourth question, while the fifth question is to be answered in relation to the results of this analysis:
+
+4. *What is the topic's structure, and what are the educational objectives?*  
+   Here, various subquestions guide the analysis of this aspect:
+   a) From which perspectives is the topic to be addressed?
+   b) What is the topic's inherent methodological structure when considered from the respective perspectives identified?
+   c) What are the moments that constitute the topic from the respective perspectives?
+   d) How are the identified moments (structural factors) related to one another?
+   e) Does the topic have a layered structure, such as surface and deep structures?
+   f) What are the larger contexts in which the topic is situated, depending on the perspectives taken?
+   g) What are the necessary terminological and categorial prerequisites for engaging with the topic, and which methods and procedures do the 
+      pupils need to bring with them or acquire in the course of working through the topic?
+
+5. *In what ways can the successful process of appropriation or engagement be demonstrated or assessed?*  
+   This question addresses both the teacher and the pupils. The latter are to become increasingly able to evaluate their own learning 
+   processes in relation to understood or jointly determined and justified objectives, within their group and through the ability to discuss 
+   disagreements critically and constructively.
+
+These two questions concern the *thematic structuring and Erweisbarkeit* (*demonstrability*) during the overarching analysis.
+
 
 
 [[Back to top](Educational-Perspectives)]

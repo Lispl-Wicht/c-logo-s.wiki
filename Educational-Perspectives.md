@@ -1476,7 +1476,7 @@ The first three questions constitute what Klafki calls the *Begründungszusammen
    g) What are the necessary conceptual and *kategorial* prerequisites for engaging with the topic, and which methods and procedures do the 
       pupils need to bring with them or acquire in the course of working through the topic?  
   
-      *Kategorial prerequisites* refers to Klafki's concept of *kategoriale Bildung* (*kategorial formation*) which describes a 
+      *Kategorial prerequisites* refers to Klafki's concept of *kategorial formation* (*kategoriale Bildung*) which describes a 
       *reciprocal opening-up* (*doppelseitiges Erschließen*) of learner and world through the disclosure and appropriation of general 
       structures—*category-mediated formation*. Such a formation has a *material* and a *formal side*. On the material side, formative 
       paradigmatic content becomes accessible to the learner; on the formal side, its appropriation constitutes a self-formational movement 

@@ -1500,7 +1500,7 @@ These two questions concern the *thematic structuring and Erweisbarkeit* (*demon
    the sixth question also involves considerations of the institutional conditions of schooling, including the question of how given 
    conditions can be altered for the purpose of conducting the planned lessons. (pp. 29–30)
    
-This question hence outlines the *problem of accessibility and educibility*. It connects to the seventh question in this framework to be answered in its regard, facing the *problem of structuring the teaching and learning process*:
+This question hence outlines the *problem of accessibility and representability*. It connects to the seventh question in this framework to be answered in its regard, facing the *problem of structuring the teaching and learning process*:
 
 7. *How can the process of teaching and learning be structured methodically?*  
    Here, Klafki connects to "older and more recent approaches of *teaching and learning research* and *classroom interaction analysis*." 

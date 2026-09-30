@@ -1454,19 +1454,19 @@ doctoral dissertation ([Klafki 1957](https://d-nb.info/480765197)). The analysis
    This includes both general conditions of socialisation and more specific conditions, such as living in a particular region or belonging 
    to a particular social or cultural group. It also requires educators to reflect on their own preconceptions, prejudices, and interests as 
    constitutive perspectives that may themselves become subject to questioning during the learning process. These considerations may prepare 
-   educators for the different perspectives of the pupils and for their discussion.
+   educators for the different perspectives of the pupils and for their discussion. (p. 19-21)
 
 2. *What significance does it have for the learners' and educators' future*?  
-   This question complements the first and involves the same reflective movements.
+   This question complements the first and involves the same reflective movements. (ibid.)
 
 3. *What is the selected thematic context's exemplary significance?*  
    The potential topic needs to provide opportunities to explore more general relationships, regularities, structures, contradictions, 
-   and possibilities for action.
+   and possibilities for action. (pp. 21-25)
 
 The first three questions constitute what Klafki calls the *Begründungszusammenhang* (*context of justification*), concerning the pedagogical grounds for selecting the content. Each of these questions is interrelated with the fourth question, while the fifth question is to be answered in relation to the results of this analysis:
 
-4. *What is the topic's structure, and what are the educational objectives?*  
-   Here, various subquestions guide the analysis of this aspect:  
+4. *What is the topic's structure, and what are the educational objectives?*
+   Here, various subquestions guide the analysis of this aspect (pp. 25.27):  
    a) From which perspectives is the topic to be addressed?  
    b) What is the topic's inherent methodological structure when considered from the respective perspectives identified?  
    c) What are the moments that constitute the topic from the respective perspectives?  
@@ -1486,9 +1486,29 @@ The first three questions constitute what Klafki calls the *Begründungszusammen
 5. *In what ways can the successful process of appropriation or engagement be demonstrated or assessed?*  
    This question addresses both the teacher and the pupils. The latter are to become increasingly able to evaluate their own learning 
    processes in relation to understood or jointly determined and justified objectives, within their group and through the ability to discuss 
-   disagreements critically and constructively.
+   disagreements critically and constructively. (Klafki 1997, pp. 27-28)
 
-These two questions concern the *thematic structuring and Erweisbarkeit* (*demonstrability*) during the overarching analysis of lesson series planning.
+These two questions concern the *thematic structuring and Erweisbarkeit* (*demonstrability*) during the overarching analysis of lesson series planning. The sixth question is to be answered in relation to them:
+
+6. *How may the topic become accessible and representable (in the broader sense of the term)?*  
+   Access may be provided, among other things, through concrete actions, games, explorations, reconstructions or constructions, through 
+   presentation or defamiliarisation through media such as pictures, models, mashups, movies etc. Again, the analysis of the conditions 
+   provides indications of approaches suitable for the concrete group of learners, as well as of possible interfering factors. 
+   Klafki poses an example of a learning series about the topic of holidays, where different groups reacted differently to the same 
+   intervention intended as an introductory impulse: the use of travel brochures to initiate reflection on their own holiday experiences left 
+   many children uninterested for whom foreign travel was socially and experientially distant. Consequently, Klafki emphasises that answering 
+   the sixth question also involves considerations of the institutional conditions of schooling, including the question of how given 
+   conditions can be altered for the purpose of conducting the planned lessons. (pp. 29–30)
+   
+This question hence outlines the *problem of accessibility and educibility*. It connects to the seventh question in this framework to be answered in its regard, facing the *problem of structuring the teaching and learning process*:
+
+7. *How can the process of teaching and learning be structured methodically?*  
+   Here, Klafki connects to "older and more recent approaches of *teaching and learning research* and *classroom interaction analysis*." 
+   Teaching and learning methods need to be considered both as ways of learning and learning aids serving the respective topic, and as 
+   motivations, mediations as well as possible limitations of social learning processes; these considerations inform the deliberate planning 
+   of applying particular methods taken into account. (p. 30)
+
+
 
 
 [[Back to top](Educational-Perspectives)]

@@ -1446,7 +1446,8 @@ critical transformation of *humanistic didactics* (*Geisteswissenschaftliche Did
 aspect of this transformed approach lies in analysing the conditions and impediments that prevent teaching and learning from contributing to the development of self-determination, co-determination, and solidarity; its *constructive* aspect lies in the practical orientation of this analysis towards developing, designing, and testing possible ways of overcoming such impediments (pp. 89–90).
 
 This critical-constructive perspective also revises the *didactic analysis* that Klafki first introduced in his 
-doctoral dissertation ([Klafki 1957](https://d-nb.info/480765197)). The analysis is guided by seven interdependent questions, addressed to educators as prompts for critically and self-reflexively examining their lesson planning, including potential difficulties arising for and within a particular group of learners 
+doctoral dissertation ([Klafki 1957](https://d-nb.info/480765197)). The analysis is guided by seven interdependent *fundamental questions*, 
+addressed to educators as prompts for critically and self-reflexively examining their lesson planning, including potential difficulties arising for and within a particular group of learners 
 (Klafki 1997. In: [Gudjons/Winkel (ed.)](https://www.fachportal-paedagogik.de/literatur/vollanzeige.html?FId=2358741), pp. 17-31):
 
 1. *What significance does the selected thematic context and intended learning objective have for the concrete learners' and educators' 

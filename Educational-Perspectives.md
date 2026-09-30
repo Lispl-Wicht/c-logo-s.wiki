@@ -1686,7 +1686,7 @@ processes that contributed to their developing capacities for self-determination
 
 [21] Aebli formulates his critique of Klafki's first version of the didactical analysis based on five foundational questions from his 
      developmental psychological perspective as multifaceted and complex, potentially overextending and speculative, while essentially 
-     requiring the respective topics conceptual analysis (Aebli 2019, pp. 262-264). However, Klafki's revised version outlined here reveals 
+     requiring the respective topic's conceptual analysis (Aebli 2019, pp. 262-264). However, Klafki's revised version outlined here reveals 
      that Aebli's and Klafki's general didactical approaches address different aspects of the problem of teacher education: while Aebli aims 
      at making the cognitive structure of learning analysable and making teaching operationally tractable—his didactics therefore 
      naturally connect with Klafki's seventh question, but also with subquestion *g* of the fourth question—Klafki aims at a reflexive lesson 

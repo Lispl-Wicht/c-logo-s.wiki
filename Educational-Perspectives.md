@@ -1514,7 +1514,7 @@ Klafki characterises this general didactical concept of lesson planing as an ins
 decisions within the respective concrete pedagogical situations.* It needs to be specified by the specialised didactics of the disciplines 
 involved in the planned lessons. However, these specifications are grounded in the answers established through the analysis informed by the
 general didactical foundational questions. Klafki's framework explicitly aims at *joint planning of thematically determined sequences of lessons* which are treated as planning units. Such planning is intended to become open in the sense of enabling the educators to *flexible classroom actions*: the criterion for the didactical quality of a concrete scheme is the extent to which the planning enabled both the educators to didactically reasonable, flexible actions within the classroom, and the pupils to productive learning
-processes that contributed to their developing capacities for self-determination and solidarity. The complexity of the instrument recommends its occasional, exemplary full application as a reflexive tool in educators' ongoing professionalisation.[21](#Annotations) 
+processes that contributed to their developing capacities for self-determination and solidarity. The complexity of the instrument recommends its occasional, exemplary full application as a reflexive tool in educators' ongoing professionalisation.[[21](#Annotations)]
 (pp. 31-32)
 
 #### Microworlds as Potential Paradigmatic Operational Fields, and Topics Significant for Learners' Present and Future

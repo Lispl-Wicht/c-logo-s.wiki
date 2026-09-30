@@ -1690,6 +1690,6 @@ processes that contributed to their developing capacities for self-determination
      that Aebli's and Klafki's general didactical approaches address different aspects of the problem of teacher education: while Aebli aims 
      at making the cognitive structure of learning analysable and making teaching operationally tractable—his didactics therefore 
      naturally connect with Klafki's seventh question, but also with subquestion *g* of the fourth question—Klafki aims at a reflexive lesson 
-     planning that goes beyond questions of knowledge acquisition and also includes questions of personal and social formation.
+     series planning that goes beyond questions of knowledge acquisition and also includes questions of personal and social formation.
 
 [[Back to top](Educational-Perspectives)]

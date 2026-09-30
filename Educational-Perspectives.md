@@ -1514,7 +1514,8 @@ Klafki characterises this general didactical concept of lesson planing as an ins
 decisions within the respective concrete pedagogical situations.* It needs to be specified by the specialised didactics of the disciplines 
 involved in the planned lessons. However, these specifications are grounded in the answers established through the analysis informed by the
 general didactical foundational questions. Klafki's framework explicitly aims at *joint planning of thematically determined sequences of lessons* which are treated as planning units. Such planning is intended to become open in the sense of enabling the educators to *flexible classroom actions*: the criterion for the didactical quality of a concrete scheme is the extent to which the planning enabled both the educators to didactically reasonable, flexible actions within the classroom, and the pupils to productive learning
-processes that contributed to their developing capacities for self-determination and solidarity. The complexity of the instrument recommends its occasional, exemplary full application as a reflexive tool in educators' ongoing professionalisation. (pp. 31-32)
+processes that contributed to their developing capacities for self-determination and solidarity. The complexity of the instrument recommends its occasional, exemplary full application as a reflexive tool in educators' ongoing professionalisation.[21](#Annotations) 
+(pp. 31-32)
 
 #### Microworlds as Potential Paradigmatic Operational Fields, and Topics Significant for Learners' Present and Future
 
@@ -1682,5 +1683,13 @@ processes that contributed to their developing capacities for self-determination
      broader conception of *Bildungsmittel*. Possible selective receptions that elevated free play into a general pedagogical principle,
      framed here as "[one-eyed naturalistic orientations](#experiential-learning-dewey)" arguably detached it from the wider system of 
      activities through which Fröbel conceived development.
+
+[21] Aebli formulates his critique of Klafki's first version of the didactical analysis based on five foundational questions from his 
+     developmental psychological perspective as multifaceted and complex, potentially overextending and speculative, while essentially 
+     requiring the respective topics conceptual analysis (Aebli 2019, pp. 262-264). However, Klafki's revised version outlined here reveals 
+     that Aebli's and Klafki's general didactical approaches address different aspects of the problem of teacher education: while Aebli aims 
+     at making the cognitive structure of learning analysable and making teaching operationally tractable—his didactics therefore 
+     naturally connect with Klafki's seventh question, but also with subquestion *g* of the fourth question—Klafki aims at a reflexive lesson 
+     planning that goes beyond questions of knowledge acquisition and also includes questions of personal and social formation.
 
 [[Back to top](Educational-Perspectives)]

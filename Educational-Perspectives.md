@@ -7,7 +7,7 @@
 - [Cognitive Constructivism (Piaget)](#cognitive-constructivism-piaget)
 - [Experiential Learning (Dewey)](#experiential-learning-dewey)
 - [Cultural-historical (Activity) Theories (Vygotsky/Luria/Leontiev/Engeström)](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-Perspectives#cultural-historical-activity-theories-vygotskylurialeontievengestr%C3%B6m) 
-- [General didactics (Aebli/Fröbel/Klafki)](#general-didactics-aeblifr%C3%B6belklafki) [*](#klafki) 
+- [General didactics (Aebli/Fröbel/Klafki)](#general-didactics-aeblifr%C3%B6belklafki) [*](#microworlds-as-potential-paradigmatic-operational-fields-and-topics-significant-for-learners-present-and-future) 
   (September 2026)
 
 (The asterisk * references the current [sub]section under development.)
@@ -1515,6 +1515,8 @@ decisions within the respective concrete pedagogical situations.* It needs to be
 involved in the planned lessons. However, these specifications are grounded in the answers established through the analysis informed by the
 general didactical foundational questions. Klafki's framework explicitly aims at *joint planning of thematically determined sequences of lessons* which are treated as planning units. Such planning is intended to become open in the sense of enabling the educators to *flexible classroom actions*: the criterion for the didactical quality of a concrete scheme is the extent to which the planning enabled both the educators to didactically reasonable, flexible actions within the classroom, and the pupils to productive learning
 processes that contributed to their developing capacities for self-determination and solidarity. The complexity of the instrument recommends its occasional, exemplary full application as a reflexive tool in educators' ongoing professionalisation. (pp. 31-32)
+
+#### Microworlds as Potential Paradigmatic Operational Fields, and Topics Significant for Learners' Present and Future
 
 [[Back to top](Educational-Perspectives)]
 

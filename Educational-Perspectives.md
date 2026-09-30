@@ -1522,9 +1522,9 @@ processes that contributed to their developing capacities for self-determination
 
 # Representation, mediation, and meaning
 
-## Heuristic inquiry (Pólya)
-
 ## Symbolic Interactionism (Blumer)
+
+## Heuristic inquiry (Pólya)
 
 ## Semiotics and Programming Languages (Zemanek)
 

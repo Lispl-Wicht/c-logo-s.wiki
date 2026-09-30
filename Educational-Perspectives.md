@@ -1473,8 +1473,14 @@ The first three questions constitute what Klafki calls the *Begründungszusammen
    d) How are the identified moments (structural factors) related to one another?  
    e) Does the topic have a layered structure, such as surface and deep structures?  
    f) What are the larger contexts in which the topic is situated, depending on the perspectives taken?  
-   g) What are the necessary terminological and categorial prerequisites for engaging with the topic, and which methods and procedures do the 
+   g) What are the necessary conceptual and *kategorial* prerequisites for engaging with the topic, and which methods and procedures do the 
       pupils need to bring with them or acquire in the course of working through the topic?  
+      *Kategorial prerequisites* refers to Klafki's concept of *kategoriale Bildung* (*kategorial formation*) which describes a 
+      *reciprocal opening-up* (*doppelseitiges Erschließen*) of learner and world through the disclosure and appropriation of general 
+      structures—*category-mediated formation*. Such a formation has a *material* and a *formal side*. On the material side, formative 
+      paradigmatic content becomes accessible to the learner; on the formal side, its appropriation constitutes a self-formational movement 
+      towards generalisable insights (Klafki 1970 cited in: 
+      [Hauck-von den Driesch 2003](https://kups.ub.uni-koeln.de/1388/1/DissertationHauckvdDNEU.pdf?utm_source=chatgpt.com), p. 110).
 
 5. *In what ways can the successful process of appropriation or engagement be demonstrated or assessed?*  
    This question addresses both the teacher and the pupils. The latter are to become increasingly able to evaluate their own learning 

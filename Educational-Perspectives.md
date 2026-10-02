@@ -1031,8 +1031,20 @@ This matrix serves both as planning tool, and as presentation of the learning en
 presentation guides the use of the learning material associated with the tasks. The differentiation matrix's third function is that of documenting the learning process. The pupils participate by choosing their own trajectory through the learning environment, documented on their individual copy of the matrix, and with intersections in mandatory fields (= tasks).
 ([Held 2023. In: Sasse/Schulzeck (ed.)](https://klinkhardt.de/inklusiven-unterricht-planen-gestalten-und-reflektieren_2577), p. 59), p. 106).  
 
-Conceptually, the differentiation matrix can therefore be understood as the cross-product of two perspectives on the shared object of inquiry: a Vygotskyan/Piagetian- and Aebli-informed perspective on the cognitive complexity of individual learners' engagement with it, and a Vygotskyan/Leontiev-informed perspective on its thematic complexity within the activity system and its community.
+Conceptually, the differentiation matrix can therefore be understood as the intersection of two complementary perspectives on the shared 
+object of inquiry: a Vygotskyan-, Piagetian-, and Aebli-informed perspective on the cognitive demands and modes of individual learners' 
+engagement with it, and a Vygotskyan- and Leontiev-informed perspective on its thematic complexity within the activity system and its 
+community (see [Aebli and Klafki brought into dialogue](#aebli-and-klafki-brought-into-dialogue) for the connection to Klafki).
 
+**Notice:**  
+This differentiation model is distinct from the 
+*[Tomlinson](https://link.springer.com/rwe/10.1007/978-3-030-81037-5_193-1)* *model*, which differentiates instructional elements—*content*, *process*, *products*, and *affect/environment*—in relation to the learners’ *readiness*, *interest*, and *learning profile*, 
+using a variety of instructional strategies (Tomlinson 1999/2008, cited in 
+[Chen/Chen 2018](https://doi.org/10.5539/jel.v7n1p88)](https://doi.org/10.5539/jel.v7n1p88). These dimensions are also represented as a matrix 
+relating the three learner factors to the four instructional elements in materials such as those presented by 
+the [NCoC (2018)](https://www.youtube.com/watch?v=ASX08NeHGtM). While the two models organise differentiation along different primary 
+dimensions, both address the challenge of providing differentiated learning opportunities in response to learners’ varying needs.
+ 
 ### Logo Microworlds as shared objects of inquiry
 
 Papert introduced the term *microworld* in *Mindstorms* for self-contained models or environments in a Logo setting, such as the Turtle environment, that constitute "self-contained worlds, in which certain questions are relevant and others are not ... 'microworlds', each with its own assumptions and constraints" (Papert 1980, p. 117). Papert saw the potential of exploring these constrained worlds through self-directed, systematic inquiry, thereby connecting learners' lifeworlds with "their personal life to the formal domain of scientific theory construction" and providing "the opportunity to carry out [learning] projects of greater complexity than is usually possible in the physical world" (pp. 117–118). Counterintuitively at first glance, even an example in which a learner creates an own microworld by imposing stricter constraints within a less restricted microworld ultimately enables increasing complexity in the longer term (pp. 118–119)—possibly because it provides an experience of self-directed scaffolding: the learner discovers that the complexity of the given world can be deliberately constrained without making it disappear.
@@ -1517,6 +1529,25 @@ general didactical foundational questions. Klafki's framework explicitly aims at
 processes that contributed to their developing capacities for self-determination and solidarity. The complexity of the instrument recommends its occasional, exemplary full application as a reflexive tool in educators' ongoing professionalisation.[[21](#Annotations)]
 (pp. 31-32)
 
+#### Aebli and Klafki brought into dialogue
+
+Aebli formulates his critique of Klafki's first version of the didactical analysis—based on *five* foundational questions—from his 
+developmental psychological perspective as more multifaceted and complex than necessary, being potentially overextended and speculative, 
+while essentially requiring a conceptual analysis of the respective topic (Aebli 2019, pp. 262-264). However, Klafki's revised version 
+outlined here reveals that Aebli's and Klafki's general didactical approaches address different aspects of the didactical problem: while 
+Aebli aims at making the cognitive structure of learning analysable and making teaching operationally tractable—his 
+didactics therefore naturally connect with Klafki's seventh question, but also with subquestion *g* of the fourth question—Klafki aims at 
+a reflexive planning of thematically connected lesson sequences that goes beyond questions of knowledge acquisition and also includes 
+questions of the formation of the person in relation to the world.  
+
+The [differentiation matrix](#shared-object-of-inquiry-gemeinsamer-gegenstand-of-feuserjantzenholzkamp) can be seen as a possible way of 
+bringing both systems into fruitful dialogue in the light of the shared learning object, where Aebli's approach underlies the vertical 
+cognitive axis, and Klafki's critical-constructive considerations may guide the planning of the thematic complexity on the horizontal 
+axis. In this relation, the concrete cognitive progression within each column of the matrix may be considered in the light of Klafki's 
+questions 4g and 7, while Aebli's account of cognitive demands may help translate Klafki's thematic intentions into teachable 
+arrangements that inform the design of each row. See also Kracke 2023, pp. 47-49; Sasse/Schulzeck 2023, pp. 74-75.
+
+
 #### Microworlds as Potential Paradigmatic Operational Fields, and Topics Significant for Learners' Present and Future
 
 [[Back to top](Educational-Perspectives)]
@@ -1683,21 +1714,6 @@ processes that contributed to their developing capacities for self-determination
      broader conception of *Bildungsmittel*. Possible selective receptions that elevated free play into a general pedagogical principle,
      framed here as "[one-eyed naturalistic orientations](#experiential-learning-dewey)" arguably detached it from the wider system of 
      activities through which Fröbel conceived development.
-
-[21] Aebli formulates his critique of Klafki's first version of the didactical analysis—based on *five* foundational questions—from his 
-     developmental psychological perspective as more multifaceted and complex than necessary, being potentially overextended and speculative, 
-     while essentially requiring a conceptual analysis of the respective topic (Aebli 2019, pp. 262-264). However, Klafki's revised version 
-     outlined here reveals that Aebli's and Klafki's general didactical approaches address different aspects of the didactical problem: while 
-     Aebli aims at making the cognitive structure of learning analysable and making teaching operationally tractable—his 
-     didactics therefore naturally connect with Klafki's seventh question, but also with subquestion *g* of the fourth question—Klafki aims at 
-     a reflexive planning of thematically connected lesson sequences that goes beyond questions of knowledge acquisition and also includes 
-     questions of the formation of the person in relation to the world.  
-     The [differentiation matrix](#shared-object-of-inquiry-gemeinsamer-gegenstand-of-feuserjantzenholzkamp) can be seen as a possible way of 
-     bringing both systems into fruitful dialogue, where Aebli's approach underlies the vertical cognitive axis, and Klafki's 
-     critical-constructive considerations may guide the planning of the thematic complexity on the horizontal axis. In this relation, the 
-     concrete cognitive progression within each column of the matrix may be considered in the light of Klafki's questions 4g and 7, while 
-     Aebli's account of cognitive demands may help translate Klafki's thematic intentions into teachable arrangements that inform the design 
-     of each row.
      
 
 [[Back to top](Educational-Perspectives)]

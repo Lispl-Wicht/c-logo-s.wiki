@@ -1684,7 +1684,7 @@ processes that contributed to their developing capacities for self-determination
      framed here as "[one-eyed naturalistic orientations](#experiential-learning-dewey)" arguably detached it from the wider system of 
      activities through which Fröbel conceived development.
 
-[21] Aebli formulates his critique of Klafki's first version of the didactical analysis based on five foundational questions from his 
+[21] Aebli formulates his critique of Klafki's first version of the didactical analysis—based on *five* foundational questions—from his 
      developmental psychological perspective as multifaceted and complex, potentially overextending and speculative, while essentially 
      requiring the respective topic's conceptual analysis (Aebli 2019, pp. 262-264). However, Klafki's revised version outlined here reveals 
      that Aebli's and Klafki's general didactical approaches address different aspects of the problem of teacher education: while Aebli aims 

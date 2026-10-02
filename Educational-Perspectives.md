@@ -1037,13 +1037,13 @@ engagement with it, and a Vygotskyan- and Leontiev-informed perspective on its t
 community (see [Aebli and Klafki brought into dialogue](#aebli-and-klafki-brought-into-dialogue) for the connection to Klafki).
 
 **Notice:**  
-This differentiation model is distinct from the 
-*[Tomlinson](https://link.springer.com/rwe/10.1007/978-3-030-81037-5_193-1)* *model*, which differentiates instructional elements—*content*, *process*, *products*, and *affect/environment*—in relation to the learners’ *readiness*, *interest*, and *learning profile*, 
-using a variety of instructional strategies (Tomlinson 1999/2008, cited in 
-[Chen/Chen 2018](https://doi.org/10.5539/jel.v7n1p88)](https://doi.org/10.5539/jel.v7n1p88). These dimensions are also represented as a matrix 
-relating the three learner factors to the four instructional elements in materials such as those presented by 
-the [NCoC (2018)](https://www.youtube.com/watch?v=ASX08NeHGtM). While the two models organise differentiation along different primary 
-dimensions, both address the challenge of providing differentiated learning opportunities in response to learners’ varying needs.
+This differentiation model is distinct from the *[Tomlinson](https://link.springer.com/rwe/10.1007/978-3-030-81037-5_193-1)* *model*, which 
+differentiates instructional elements—*content*, *process*, *products*, and *affect/environment*—in relation to the learners’ *readiness*, 
+*interest*, and *learning profile*, using a variety of instructional strategies (Tomlinson 1999/2008, cited in 
+[Chen/Chen 2018](https://doi.org/10.5539/jel.v7n1p88). These dimensions are also represented as a matrix relating the three learner factors to 
+the four instructional elements in materials such as those presented by the [NCoC (2018)](https://www.youtube.com/watch?v=ASX08NeHGtM). While 
+the two models organise differentiation along different primary dimensions, both address the challenge of providing differentiated learning 
+opportunities in response to learners’ varying needs.
  
 ### Logo Microworlds as shared objects of inquiry
 

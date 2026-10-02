@@ -1685,11 +1685,19 @@ processes that contributed to their developing capacities for self-determination
      activities through which Fröbel conceived development.
 
 [21] Aebli formulates his critique of Klafki's first version of the didactical analysis—based on *five* foundational questions—from his 
-     developmental psychological perspective as multifaceted and complex, potentially overextending and speculative, while essentially 
-     requiring the respective topic's conceptual analysis (Aebli 2019, pp. 262-264). However, Klafki's revised version outlined here reveals 
-     that Aebli's and Klafki's general didactical approaches address different aspects of the problem of teacher education: while Aebli aims 
-     at making the cognitive structure of learning analysable and making teaching operationally tractable—his didactics therefore 
-     naturally connect with Klafki's seventh question, but also with subquestion *g* of the fourth question—Klafki aims at a reflexive lesson 
-     series planning that goes beyond questions of knowledge acquisition and also includes questions of personal and social formation.
+     developmental psychological perspective as more multifaceted and complex than necessary, being potentially overextended and speculative, 
+     while essentially requiring a conceptual analysis of the respective topic (Aebli 2019, pp. 262-264). However, Klafki's revised version 
+     outlined here reveals that Aebli's and Klafki's general didactical approaches address different aspects of the didactical problem: while 
+     Aebli aims at making the cognitive structure of learning analysable and making teaching operationally tractable—his 
+     didactics therefore naturally connect with Klafki's seventh question, but also with subquestion *g* of the fourth question—Klafki aims at 
+     a reflexive planning of thematically connected lesson sequences that goes beyond questions of knowledge acquisition and also includes 
+     questions of the formation of the person in relation to the world.  
+     The [differentiation matrix](#shared-object-of-inquiry-gemeinsamer-gegenstand-of-feuserjantzenholzkamp) can be seen as a possible way of 
+     bringing both systems into fruitful dialogue, where Aebli's approach underlies the vertical cognitive axis, and Klafki's 
+     critical-constructive considerations may guide the planning of the thematic complexity on the horizontal axis. In this relation, the 
+     concrete cognitive progression within each column of the matrix may be considered in the light of Klafki's questions 4g and 7, while 
+     Aebli's account of cognitive demands may help translate Klafki's thematic intentions into teachable arrangements that inform the design 
+     of each row.
+     
 
 [[Back to top](Educational-Perspectives)]

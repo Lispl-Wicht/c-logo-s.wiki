@@ -1536,7 +1536,7 @@ outlined here reveals that Aebli's and Klafki's general didactical approaches ad
 Aebli aims at making the cognitive structure of learning analysable and making teaching operationally tractable—his 
 didactics therefore naturally connect with Klafki's seventh question, but also with subquestion *g* of the fourth question—Klafki aims at 
 a reflexive planning of thematically connected lesson sequences that goes beyond questions of knowledge acquisition and also includes 
-questions of the formation of the person in relation to the world.  
+questions of the (self-)formation of the person in relation to the world.  
 
 The [differentiation matrix](#shared-object-of-inquiry-gemeinsamer-gegenstand-of-feuserjantzenholzkamp) can be seen as a possible way of 
 bringing both systems into fruitful dialogue in the light of the shared learning object, where Aebli's approach underlies the vertical 

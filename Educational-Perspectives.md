@@ -1550,14 +1550,11 @@ arrangements that inform the design of each row. See also Kracke 2023, pp. 47-49
 The term *microworld* is not exclusive to Logo as conceptualised by Papert in *Mindstorms*, nor does it refer to a single, uniform type of learning environment. It has also been used in psychological research on *complex problem-solving* since the 1970s, which has subsequently influenced educational research ([Dörner/Funke 2017](https://doi.org/10.3389/fpsyg.2017.01153), p. 2). In this context, microworlds are computer-based simulations of complex systems, such as a city, in which participants may assume roles such as that of a municipal administrator and explore the consequences of their decisions. These environments typically provide a predefined set of actions through a user interface, such as control buttons or limited textual input, rather than requiring users to formulate and execute programs as a means of interacting with the simulated system.
 
 This distinction helps to clarify the particular potential of Logo-based microworlds. Rather than merely selecting from predefined actions, learners can formulate, modify, and execute procedures that shape their interaction with the environment. However, the educational potential of a microworld does not follow from its designation as such, but from the relations between its structure, the learner's activity, and the possible objects of learning. The question, therefore, is under what conditions a Logo microworld might provide a 
-*potential paradigmatic operational field* through which learners can engage with topics that are significant both for their present experience and for their future learning.
+*potential paradigmatic operational field* in which learners can engage in activities that make topics significant both for their present experience and for their future learning, from a [CHAT-informed perspective](#cultural-historical-activity-theories-vygotskylurialeontievengestr%C3%B6m).
 
-Assessing this potential therefore requires considering not only the learning opportunities a microworld affords, but also the educational 
+Assessing this potential therefore requires considering not only the learning opportunities a microworld affords, but also the formational 
 significance of the topics with which learners engage. In Klafki’s terms, this includes examining their significance for learners’ present and 
-future *lives*. The significance of a topic for learners' present and future lives encompasses both their immediate experiences and learning 
-processes and the broader biographical, historical, and societal horizons within which these take place. While the former can be related more 
-directly to learners' existing knowledge and experiences, the latter necessarily involves a degree of anticipatory and speculative reflection 
-on possible future life situations and forms of social participation.
+future *lives*. This significance encompasses both learners’ immediate experiences and learning processes and the broader biographical, historical, and societal horizons within which these take place. While the former can be related more directly to learners’ existing knowledge and experiences, the latter necessarily involves a degree of anticipatory and speculative reflection on possible future life situations and forms of social participation.
 
 [[Back to top](Educational-Perspectives)]
 

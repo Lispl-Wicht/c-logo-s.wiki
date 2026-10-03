@@ -1552,6 +1552,13 @@ The term *microworld* is not exclusive to Logo as conceptualised by Papert in *M
 This distinction helps to clarify the particular potential of Logo-based microworlds. Rather than merely selecting from predefined actions, learners can formulate, modify, and execute procedures that shape their interaction with the environment. However, the educational potential of a microworld does not follow from its designation as such, but from the relations between its structure, the learner's activity, and the possible objects of learning. The question, therefore, is under what conditions a Logo microworld might provide a 
 *potential paradigmatic operational field* through which learners can engage with topics that are significant both for their present experience and for their future learning.
 
+Assessing this potential therefore requires considering not only the learning opportunities a microworld affords, but also the educational 
+significance of the topics with which learners engage. In Klafki’s terms, this includes examining their significance for learners’ present and 
+future *lives*. The significance of a topic for learners' present and future lives encompasses both their immediate experiences and learning 
+processes and the broader biographical, historical, and societal horizons within which these take place. While the former can be related more 
+directly to learners' existing knowledge and experiences, the latter necessarily involves a degree of anticipatory and speculative reflection 
+on possible future life situations and forms of social participation.
+
 [[Back to top](Educational-Perspectives)]
 
 # Representation, mediation, and meaning

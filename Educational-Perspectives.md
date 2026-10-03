@@ -1545,9 +1545,6 @@ axis. In this relation, the concrete cognitive progression within each column of
 questions 4g and 7, while Aebli's account of cognitive demands may help translate Klafki's thematic intentions into teachable 
 arrangements that inform the design of each row. See also Kracke 2023, pp. 47-49; Sasse/Schulzeck 2023, pp. 74-75.
 
-
-#### Microworlds as Potential Paradigmatic Operational Fields, and Topics Significant for Learners' Present and Future
-
 #### Microworlds as Potential Paradigmatic Operational Fields, and Topics Significant for Learners' Present and Future
 
 The term *microworld* is not exclusive to Logo as conceptualised by Papert in *Mindstorms*, nor does it refer to a single, uniform type of learning environment. It has also been used in psychological research on complex problem-solving since the 1970s, and has subsequently influenced educational research ([Dörner/Funke 2017](https://doi.org/10.3389/fpsyg.2017.01153), p. 2). In this context, microworlds are computer-based simulations of complex systems, such as a city, in which participants may assume roles such as that of a municipal administrator and explore the consequences of their decisions. These environments typically provide a predefined set of actions through a user interface, such as control buttons or limited textual input, rather than requiring users to formulate and execute programs as a means of interacting with the simulated system.

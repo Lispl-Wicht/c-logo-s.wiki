@@ -7,7 +7,8 @@
 - [Cognitive Constructivism (Piaget)](#cognitive-constructivism-piaget)
 - [Experiential Learning (Dewey)](#experiential-learning-dewey)
 - [Cultural-historical (Activity) Theories (Vygotsky/Luria/Leontiev/Engeström)](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-Perspectives#cultural-historical-activity-theories-vygotskylurialeontievengestr%C3%B6m) 
-- [General didactics (Aebli/Fröbel/Klafki)](#general-didactics-aeblifr%C3%B6belklafki) [*](#symbolic-interactionism-blumer) 
+- [General didactics (Aebli/Fröbel/Klafki)](#general-didactics-aeblifr%C3%B6belklafki) 
+- [Representation, mediation, and meaning](#representation-mediation-and-meaning) [*](#symbolic-interactionism-blumer) 
   (September 2026)
 
 (The asterisk * references the current [sub]section under development.)

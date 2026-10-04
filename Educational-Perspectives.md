@@ -1729,11 +1729,11 @@ present and future *lives*. This significance encompasses both learners’ immed
      conceptual grasping—pierces through the object, which no longer opposes me, and from which I have taken the particularity that it held 
      against me for itself.* ("Indem ich einen Gegenstand denke, mache ich ihn zum Gedanken und nehme ihm das Sinnliche; ich mache ihn zu
      etwas, das wesentlich und unmittelbar das Meinige ist: denn erst im Denken bin ich bei mir, erst das Begreifen ist das Durchbohren des 
-     Gegenstandes, der nicht mehr mir gegenübersteht und dem ich das Eigene genommen habe, das er für sich gegen mich hatte." [Hegel 1986]
-     (https://www.suhrkamp.de/buch/georg-wilhelm-friedrich-hegel-werke-in-20-baenden-mit-registerband-t-9783518282076), p. 47) — Here, 
-     *Begreifen* carries the double sense of intellectual comprehension and literal grasping (greifen), which is difficult to preserve in 
-     English. And although *I am with myself in my thought* echoes Descartes, the dialectical movement does not reduce the relation to a split 
-     between subject and object, but relates the thinking subject to perceivable objects.
+     Gegenstandes, der nicht mehr mir gegenübersteht und dem ich das Eigene genommen habe, das er für sich gegen mich hatte." 
+     [Hegel 1986](https://www.suhrkamp.de/buch/georg-wilhelm-friedrich-hegel-werke-in-20-baenden-mit-registerband-t-9783518282076), p. 47) — 
+     Here, *Begreifen* carries the double sense of intellectual comprehension and literal grasping (greifen), which is difficult to preserve 
+     in English. And although *I am with myself in my thought* echoes Descartes, the dialectical movement does not reduce the relation to a 
+     split between subject and object, but relates the thinking subject to perceivable objects.
 
 [14] Aebli completed his doctoral degree at Piaget's institute in 1951. Papert worked there from 1958 to 1963.
 

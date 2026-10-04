@@ -1547,7 +1547,8 @@ arrangements that inform the design of each row. See also Kracke 2023, pp. 47-49
 
 #### Microworlds as Potential Paradigmatic Operational Fields, and Topics Significant for Learners' Present and Future
 
-The term *microworld* is not exclusive to Logo as conceptualised by Papert in *Mindstorms*, nor does it refer to a single, uniform type of learning environment. It has also been used in psychological research on *complex problem-solving* since the 1970s, which has subsequently influenced educational research ([Dörner/Funke 2017](https://doi.org/10.3389/fpsyg.2017.01153), p. 2). In this context, microworlds are computer-based simulations of complex systems, such as a city, in which participants may assume roles such as that of a municipal administrator and explore the consequences of their decisions. These environments typically provide a predefined set of actions through a user interface, such as control buttons or limited textual input, rather than requiring users to formulate and execute programs as a means of interacting with the simulated system.
+The term *microworld* is not exclusive to Logo as conceptualised by Papert in *Mindstorms*, nor does it refer to a single, uniform type of learning environment.[21](#Annotations) It has also been used in psychological research on *complex problem-solving* since the 1970s, which 
+has subsequently influenced educational research ([Dörner/Funke 2017](https://doi.org/10.3389/fpsyg.2017.01153), p. 2). In this context, microworlds are computer-based simulations of complex systems, such as a city, in which participants may assume roles such as that of a municipal administrator and explore the consequences of their decisions. These environments typically provide a predefined set of actions through a user interface, such as control buttons or limited textual input, rather than requiring users to formulate and execute programs as a means of interacting with the simulated system.
 
 This distinction helps to clarify the particular potential of Logo-based microworlds. Rather than merely selecting from predefined actions, learners can formulate, modify, and execute procedures that shape their interaction with the environment. However, the educational potential of a microworld does not follow from its designation as such, but from the relations between its structure, the learner's activity, and the possible objects of learning. The question, therefore, is under what conditions a Logo microworld might provide a 
 *potential paradigmatic operational field* in which learners can engage in activities that make topics significant both for their present experience and for their future learning, from a [CHAT-informed perspective](#cultural-historical-activity-theories-vygotskylurialeontievengestr%C3%B6m).
@@ -1720,5 +1721,9 @@ present and future *lives*. This significance encompasses both learners’ immed
      framed here as "[one-eyed naturalistic orientations](#experiential-learning-dewey)" arguably detached it from the wider system of 
      activities through which Fröbel conceived development.
      
+[21] In German science education and political education, the terms microworld and macroworld may also be used to distinguish between 
+     phenomena and processes considered at the micro and macro levels, respectively. See, for instance, Gehlert 2020, pp. 
+     [291](https://doi.org/10.1007/978-3-658-29167-9_8), [544](https://doi.org/10.1007/978-3-658-29167-9_9); 
+     [Grammes 1995](https://doi.org/10.1007/978-3-322-97299-6_5).
 
 [[Back to top](Educational-Perspectives)]

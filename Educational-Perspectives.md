@@ -1721,7 +1721,7 @@ present and future *lives*. This significance encompasses both learners’ immed
      framed here as "[one-eyed naturalistic orientations](#experiential-learning-dewey)" arguably detached it from the wider system of 
      activities through which Fröbel conceived development.
      
-[21] In German science education and political education, the terms microworld and macroworld may also be used to distinguish between 
+[21] In German science education and political education, the terms *microworld* and *macroworld* may also be used to distinguish between 
      phenomena and processes considered at the micro and macro levels, respectively. See, for instance, Gehlert 2020, pp. 
      [291](https://doi.org/10.1007/978-3-658-29167-9_8), [544](https://doi.org/10.1007/978-3-658-29167-9_9); 
      [Grammes 1995](https://doi.org/10.1007/978-3-322-97299-6_5).

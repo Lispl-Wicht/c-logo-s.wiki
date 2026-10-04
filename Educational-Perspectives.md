@@ -105,7 +105,7 @@ aiming to co-determine how the project of [artificial intelligence](http://jmc.s
 
 **Subsections:**
 - [*Cognitive development (Bruner)*](#cognitive-development-bruner)
-- [*Radical constructivism](von Glasersfeld)*](#radical-constructivism-von-glasersfeld)
+- [*Radical constructivism (von Glasersfeld)*](#radical-constructivism-von-glasersfeld)
 - [*"Moderate" constructivism*](#moderate-constructivism)
 - [*Related approaches in mathematics and science education*](#related-approaches-in-mathematics-and-science-education)
 
@@ -489,9 +489,9 @@ dimension became the central object of inquiry within the cultural-historical tr
 # Cultural-historical (Activity) Theories (Vygotsky/Luria/Leontiev/Engeström)
 
 **Subsections:**
-- [Vygotsky's circle](#vygotskys-circle)
-- [Engeström's activity theory](#engestr%C3%B6ms-activity-theory)
-- [Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Jantzen/Holzkamp)](#shared-object-of-inquiry-gemeinsamer-gegenstand-of-feuserjantzenholzkamp)
+- [*Vygotsky's circle*](#vygotskys-circle)
+- [*Engeström's activity theory*](#engestr%C3%B6ms-activity-theory)
+- [*Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Jantzen/Holzkamp)*](#shared-object-of-inquiry-gemeinsamer-gegenstand-of-feuserjantzenholzkamp)
 
 Naturalistically oriented educators and rationalistically oriented educators agree in their extremes 
 to the extent that the child's mind initially provides no capacity for logical thinking. Their 
@@ -543,7 +543,7 @@ adds a further layer to the conversation with Papert's constructionism and to th
 ## Vygotsky's circle
 
 **Subsection:**
-- [An application with Logo](#an-application-with-logo)
+- [*An application with Logo*](#an-application-with-logo)
 
 Vygotsky was born in the same year as Piaget (1896), but died prematurely from tuberculosis in the Soviet 
 Union in 1934. Two years later, Piaget published *La naissance de l'intelligence chez l'enfant* (The Origins 
@@ -751,8 +751,8 @@ Sarama ([1997](https://www.tandfonline.com/doi/abs/10.1300/J025v14n01_02), p. 25
 ## Engeström's activity theory
 
 **Subsections:**
-- [Third Space](#third-space)
-- [Logo environments](#logo-environments)
+- [*Third Space*](#third-space)
+- [*Logo environments*](#logo-environments)
 
 Engeström's activity theory is situated within what he describes as the third generation of Cultural-Historical Activity 
 Theory (CHAT), succeeding Leontiev's second generation, which itself developed from the first generation originating in Vygotsky's work
@@ -995,7 +995,7 @@ interaction between the artefact, the participants, the teacher's mediation, and
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Jantzen/Holzkamp)
 
 **Subsection:**
-- [Logo Microworlds as shared objects of inquiry](#logo-microworlds-as-shared-objects-of-inquiry)
+- [*Logo Microworlds as shared objects of inquiry*](#logo-microworlds-as-shared-objects-of-inquiry)
 
 Sasse and Schulzeck trace the formation of Feuser's concept of the *shared object of inquiry* (gemeinsamer Gegenstand) to the beginning of the 1980s, emerging from a lively discourse that had developed within German critical and materialist inclusive education[[8](#Annotations)]
 since the 1970s, particularly around Jantzen's work, in dialogue with 
@@ -1090,8 +1090,8 @@ Eventually a microworld may constitute the shared object of inquiry itself or pr
 # General didactics (Aebli/Fröbel/Klafki)
 
 **Subsections:**
-- [Basic forms of teaching (Aebli)](#basic-forms-of-teaching-aebli)
-- [Approaches to (Self-)Formation (Bildung) (Fröbel/Klafki)](#approaches-to-self-formation-bildung-fr%C3%B6belklafki)
+- [*Basic forms of teaching (Aebli)*](#basic-forms-of-teaching-aebli)
+- [*Approaches to (Self-)Formation (Bildung) (Fröbel/Klafki)*](#approaches-to-self-formation-bildung-fr%C3%B6belklafki)
 
 In 1962, Gilbert introduced the term "*mathetics*" as a novel English word for a technology of "the systematic application of 
 [reinforcement theory](https://doi.org/10.1037/h0100529) to the analysis and reconstruction of those complex behavior repertories 
@@ -1151,7 +1151,7 @@ between general and specialised didactics is characteristic of several continent
 ## Basic forms of teaching (Aebli)
 
 **Subsection:**
-- [Aebli's general didactics and Papert's constructionism](#aeblis-general-didactics-and-paperts-constructionism)
+- [*Aebli's general didactics and Papert's constructionism*](#aeblis-general-didactics-and-paperts-constructionism)
 
 Piaget's developmental-psychological insights were first applied to general didactics by Aebli 
 ([1951](https://openlibrary.org/books/OL18651656M/Didactique_psychologique)), a former primary- and secondary-school
@@ -1329,8 +1329,8 @@ engagement. These questions, in turn, can help the educator accompany and suppor
 ## Approaches to *(Self-)Formation* (Bildung) (Fröbel/Klafki)
 
 **Subsections:**
-- [Fröbel](#fr%C3%B6bel)
-- [Klafki](#klafki)
+- [*Fröbel*](#fr%C3%B6bel)
+- [*Klafki*](#klafki)
 
 Usually, *Bildung* (/ˈbɪldʊŋ/) is translated as *education*, or it is deemed not easily translatable into English. Understanding *Bildung* as education may foreground the direct or indirect processes of fostering and guidance associated with the Latin *ēdūcō* and the ancient Greek *παιδαγωγία* (*paidagōgía*). The latter evokes the image of leading a child, while the former is commonly associated with bringing forth or guiding development, including the growth of a plant, the bearing of an animal, or the demeanour of a child (Matthes 2024. In: 
 [Götz et al. (eds.)](https://doi.org/10.36198/9783838588360), p. 274)—with possible connotations of externally imposed form.
@@ -1382,7 +1382,7 @@ The emphasis on self-determination certainly brings the concept closer to approa
 ### Fröbel
 
 **Subsection:**
-- [Logo as another *Bildungsmittel*](#logo-as-another-bildungsmittel)
+- [*Logo as another* Bildungsmittel](#logo-as-another-bildungsmittel)
 
 Coming from modest circumstances, [Fröbel](https://www.britannica.com/biography/Friedrich-Froebel) developed his vocation as an educator beginning in 1805, at the age of 23, through a lifelong process of self-formation, continually extending his knowledge and abilities through experience, study, and work (Seidel 1883. In: Fröbel, [pp. VII–XII](https://archive.org/details/friedrichfrbels00frgoog/page/n15/mode/2up)). This included working with Pestalozzi for two years and critically engaging with the pedagogical conception he encountered there; subsequently
 Fröbel studied natural sciences, with a particular emphasis on crystallography as a foundation for his own pedagogical vision, which he continued to develop through his practice as an educator ([pp. X–XII](https://archive.org/details/friedrichfrbels00frgoog/page/n19/mode/2up)). 
@@ -1450,8 +1450,8 @@ and actions.
 ### Klafki
 
 **Subsections:**
-- [Aebli and Klafki brought into dialogue](#aebli-and-klafki-brought-into-dialogue)
-- [Microworlds as Potential Paradigmatic Operational Fields, and Topics Significant for Learners' Present and Future](#microworlds-as-potential-paradigmatic-operational-fields-and-topics-significant-for-learners-present-and-future)
+- [*Aebli and Klafki brought into dialogue*](#aebli-and-klafki-brought-into-dialogue)
+- [*Microworlds as Potential Paradigmatic Operational Fields, and Topics Significant for Learners' Present and Future*](#microworlds-as-potential-paradigmatic-operational-fields-and-topics-significant-for-learners-present-and-future)
 
 Klafki introduced the distinction of *Bildungsinhalt* and *Bildungsgehalt* into the discourse of general didactics. A possible translation of the former is *educational content* or *content to be taught*, while the latter may be understood as *educational substance* or *content with educational substance* ([Meyer/Rakhkochkine 2017](https://doi.org/10.1177/1474904117718757), p. 21-22). As alternatives, the terms 
 *formative content* and *self-formational substance* are used here, emphasising the distinction between the content selected for education and 

@@ -352,10 +352,10 @@ At the extreme ends of this spectrum, *training of thought* becomes ineffective.
 Both extreme positions reject the capability of logical thinking in children's minds. 
 But they draw opposing conclusions:
 - While both agree that "the 'logical' is ... wholly artificial and extraneous", 
-  the one-eyed naturalists will reject any emphasis on logical thought, and 
+  the *one-eyed naturalists* will reject any emphasis on logical thought, and 
   solely "work towards the expression of existing aptitudes and 
   tastes" ([p. 61](https://archive.org/details/howwethink000838mbp/page/n73/mode/2up)).  
-  The excessive rationalists, in turn, insist in material that covers "certain steps 
+  The *excessive rationalists*, in turn, insist in material that covers "certain steps 
   arranged in a certain order, which expresses preëminently an understanding of the
   subject, and the [pupils are] made to 'analyze' [their] procedure into these 
   steps" ([p. 60](https://archive.org/details/howwethink000838mbp/page/n73/mode/2up)). 

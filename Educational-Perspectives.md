@@ -1606,6 +1606,19 @@ present and future *lives*. This significance encompasses both learners’ immed
 
 # Representation, mediation, and meaning
 
+**Subsections:**
+- [*Symbolic Interactionism (Blumer)*](#symbolic-interactionism-blumer)
+- [*Heuristic inquiry (Pólya)*](#heuristic-inquiry-p%C3%B3lya)
+- [*Semiotics and Programming Languages (Zemanek)*](#semiotics-and-programming-languages-zemanek)
+- [*Theory of Semiotic Mediation (Bartolini Bussi/Mariotti)*](#theory-of-semiotic-mediation-bartolini-bussimariotti)
+- [*Register shifts as transformations (Duval)*](#register-shifts-as-transformations-duval)
+- [*Dual conceptions and mathematical discourse (Sfard)*](#dual-conceptions-and-mathematical-discourse-sfard)
+- [*Artefact-centred activity and instrumental genesis (Rabardel)*](#artefact-centred-activity-and-instrumental-genesis-rabardel)
+- [*Semiotic activity in social practice (Radford)*](#semiotic-activity-in-social-practice-radford)
+- [*Bootstrap (Schanzer et al.)*](#bootstrap-schanzer-et-al)
+
+The purpose of this section is to bring together selected perspectives on how meaning is constructed and negotiated in classroom activity, and on the roles that representations, artefacts, language, and social interaction play in this process. Rather than seeking to integrate these perspectives into a unified theoretical account, the section presents them as distinct but potentially complementary lenses for understanding mathematical and computational activity, informing the design of learning environments, and analysing classroom interactions.
+
 ## Symbolic Interactionism (Blumer)
 
 ## Heuristic inquiry (Pólya)
@@ -1622,7 +1635,7 @@ present and future *lives*. This significance encompasses both learners’ immed
 
 ## Semiotic activity in social practice (Radford)
 
-## Bootstrap (Schanzer et. al.)
+## Bootstrap (Schanzer et al.)
 
 [[Back to top](Educational-Perspectives)]
 

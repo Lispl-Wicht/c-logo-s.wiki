@@ -602,7 +602,7 @@ If assumptions are violated, behaviour becomes undefined -- **by design**.
 
 ## Conclusion
 
-> **Declarations are contracts between the programmer and the compiler.**
+> **Declarations are promises that the programmers make to the compiler.**
 
 - ```ftype``` → how functions are called
 - ```type``` → what data is assumed to be

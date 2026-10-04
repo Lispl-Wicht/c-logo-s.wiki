@@ -375,8 +375,8 @@ But they draw opposing conclusions:
   more or less remote future" and "then regard [discipline] as 
   drill" ([p. 64](https://archive.org/details/howwethink000838mbp/page/n77/mode/2up)).
 
-The naturalistic orientation may be identified approximately with what is often described 
-as "learner-centred progressive" or "reform" pedagogy, while the rationalistic orientation 
+The *naturalistic orientation* may be identified approximately with what is often described 
+as "learner-centred progressive" or "reform" pedagogy, while the *rationalistic orientation* 
 approximates what may commonly be described as "teacher-centred conservative", often 
 "authoritarian" pedagogy.[[1](#Annotations)]  These expressions are used only as heuristic points 
 of orientation and should not be understood as synonymous with the more fundamental distinction 

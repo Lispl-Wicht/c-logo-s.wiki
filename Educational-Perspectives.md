@@ -1747,10 +1747,10 @@ present and future *lives*. This significance encompasses both learners’ immed
      but cultivate and nurture it through 
      [caring for *responsible* growth](https://github.com/Lispl-Wicht/c-logo-s/blob/development/CONTRIBUTING.md#relationship-between-the-charter-and-contribution-guidelines).
 
-[17] *"Alle Erscheinungen und Begegnisse des menschlichen Lebens mit ihren Wirkungen, so wie sie den Einzelnen oder eine Gesammtheit treffen, 
-      haben ihren Grund in dem Entwickelungsgange und der Entwickelungsstufe des Gemüthes und Geistes dieses Einzelnen, dieser Gesammtheit; 
-      so daß also auch die widersprechenden, überhaupt fehlerhaften Erscheinungen des Lebens in widersprechender, fehlerhafter Entwickelung 
-      und Ausbildung des Gemüthes und Geistes derselben ihre einzige Quelle haben."*
+[17] Original quote: *"Alle Erscheinungen und Begegnisse des menschlichen Lebens mit ihren Wirkungen, so wie sie den Einzelnen oder eine 
+     Gesammtheit treffen, haben ihren Grund in dem Entwickelungsgange und der Entwickelungsstufe des Gemüthes und Geistes dieses Einzelnen, 
+     dieser Gesammtheit; so daß also auch die widersprechenden, überhaupt fehlerhaften Erscheinungen des Lebens in widersprechender, 
+     fehlerhafter Entwickelung und Ausbildung des Gemüthes und Geistes derselben ihre einzige Quelle haben."*
 
 [18] Fröbel's original distinction is *Säugling* (= suckling/baby), *Kind* (= child), *Knabe* (= boy child). However, as a *Kind* he 
      describes a child already able to walk during language development, which in contemporary German would be called a *Kleinkind* 

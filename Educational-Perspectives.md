@@ -1757,8 +1757,8 @@ present and future *lives*. This significance encompasses both learners’ immed
      (= infant). The use of *Knabe* also reflects the gendered educational vocabulary of his time; here it is therefore interpreted 
      functionally as *Schulkind* (= pupil).
 
-[19] *"Entwurf eines Planes zur Begründung und Ausführung eines Kinder–Gartens, einer allgemeinen Anstalt zur Verbreitung allseitiger 
-     Beachtung des Lebens der Kinder, besonders durch Pflege ihres Thätigkeitstriebes"*
+[19] Original quote: *"Entwurf eines Planes zur Begründung und Ausführung eines Kinder–Gartens, einer allgemeinen Anstalt zur Verbreitung 
+     allseitiger Beachtung des Lebens der Kinder, besonders durch Pflege ihres Thätigkeitstriebes"*
 
 [20] What later appears as "self-directed learning through free play" can thus be recognised as only one element within Fröbel's considerably 
      broader conception of *Bildungsmittel*. Possible selective receptions that elevated free play into a general pedagogical principle,

@@ -977,7 +977,8 @@ interaction between the artefact, the participants, the teacher's mediation, and
 ## Shared object of inquiry ("Gemeinsamer Gegenstand" of Feuser/Jantzen/Holzkamp)
 
 Sasse and Schulzeck trace the formation of Feuser's concept of the *shared object of inquiry* (gemeinsamer Gegenstand) to the beginning of the 1980s, emerging from a lively discourse that had developed within German critical and materialist inclusive education[[8](#Annotations)]
-since the 1970s, particularly around Jantzen's work, in dialogue with Klafki's critical-constructive didactics and in critical engagement with German 
+since the 1970s, particularly around Jantzen's work, in dialogue with 
+[Klafki's critical-constructive didactics](#klafki) and in critical engagement with German 
 [Critical Psychology](https://doi.org/10.1016/B0-08-043076-7/01655-7) as represented by Holzkamp 
 ([Sasse/Schulzeck 2023b. In: Sasse/Schulzeck (ed.)](https://klinkhardt.de/inklusiven-unterricht-planen-gestalten-und-reflektieren_2577), p. 59)[[9](#Annotations)].
 

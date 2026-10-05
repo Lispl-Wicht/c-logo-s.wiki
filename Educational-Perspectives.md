@@ -1621,6 +1621,23 @@ The purpose of this section is to bring together selected perspectives on how me
 
 ## Symbolic Interactionism (Blumer)
 
+Although Symbolic Interactionism has taken many forms and has been developed by numerous contributors since the late nineteenth century  
+([Denzin 1992](https://archive.org/details/symbolicinteract0000denz/mode/2up), p. 2-3), 
+[*Blumer*](https://www.asanet.org/herbert-blumer/)'s formulation of *Symbolic Interactionism* (SI) is of particular interest here. 
+
+He coined the term "in an offhand way" ([Blumer 1969](https://archive.org/details/symbolicinteract0000unse_t4t1/page/n15/mode/2up), p. 1),
+which subsequently came to label a tradition rooted in the work of [James](https://www.britannica.com/biography/William-James/Interest-in-psychology), [Mead](https://www.britannica.com/biography/George-Herbert-Mead)'s, and also Dewey. Blumer himself identifies Mead as the main influence on his approach, which nevertheless developed into a distinct methodological perspective (Blumer 1969, p. 1-2; 
+[McPhail/Rexroat 1979](https://doi.org/10.2307/2094886), p. 449).
+
+Here, three premises guide the analysis (Blumer 1969, p. 2):
+
+1. *Human beings act toward things on the basis of the meanings that the things have for them.*
+2. *The meaning of such things is derived from, or arises out of, the social interaction that one has with one's fellows.*
+3. *These meanings are handled in, and modified through, an interpretive process used by the person in dealing with the things 
+    [that person] encounters.*
+
+
+
 ## Heuristic inquiry (Pólya)
 
 ## Semiotics and Programming Languages (Zemanek)

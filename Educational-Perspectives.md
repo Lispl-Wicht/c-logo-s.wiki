@@ -79,12 +79,12 @@ In educational theory, it is primarily associated with Papert's extension of Pia
 emphasising learning through the construction of personally meaningful artefacts. In parts of psychology, 
 sociology, and philosophy, however, constructionism (often discussed as social constructionism, and in 
 some contexts related 
-to [social constructivism](https://link.springer.com/content/pdf/10.1007/978-3-658-45155-4_6.pdf?pdf=inline%20link)) 
+to [social constructivism](https://doi.org/10.1007/978-3-658-45155-4_6)) 
 refers to theories investigating how meaning, knowledge, 
 and social reality are constituted through communication and social practices. 
 
 A further meaning appears in the foundations of mathematics. Mathematical constructivist traditions, 
-such as [Brouwer's intuitionism](https://link.springer.com/content/pdf/10.1007/978-3-662-72179-7_8.pdf?pdf=inline%20link) 
+such as [Brouwer's intuitionism](https://doi.org/10.1007/978-3-662-72179-7_8) 
 (1920s/30s), understand mathematical objects not as independently existing entities to be discovered, but as constructions 
 generated through  mathematical activity. This use of *constructivism* immediately concerns the epistemological foundations 
 of mathematics rather than theories of learning or education. Nevertheless, it forms part of a broader historical background 

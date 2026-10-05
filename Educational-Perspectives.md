@@ -1622,12 +1622,12 @@ The purpose of this section is to bring together selected perspectives on how me
 ## Symbolic Interactionism (Blumer)
 
 Although this research orientation has taken many forms and has been developed by numerous contributors since the late nineteenth century 
-([Denzin 1992](https://archive.org/details/symbolicinteract0000denz/mode/2up), p. 2-3), [*Blumer*](https://www.asanet.org/herbert-blumer/)'s 
-formulation of *Symbolic Interactionism* (SI) is of particular interest here. He coined the term "in an offhand way" 
+([Denzin 1992](https://archive.org/details/symbolicinteract0000denz/mode/2up), p. 2-3; 
+[Faberman 1985](https://psycnet.apa.org/record/1986-19786-001), p. 13). [*Blumer*](https://www.asanet.org/herbert-blumer/)'s formulation of *Symbolic Interactionism* (SI) is of particular interest here. He coined the term "in an offhand way" 
 ([Blumer 1969](https://archive.org/details/symbolicinteract0000unse_t4t1/page/n15/mode/2up), p. 1),
-which subsequently came to label a tradition rooted in the work of [James](https://www.britannica.com/biography/William-James/Interest-in-psychology), [Mead](https://www.britannica.com/biography/George-Herbert-Mead), and also 
-[Dewey](#experiential-learning-dewey). Blumer himself identifies Mead as the main influence on his approach, which nevertheless developed 
-into a distinct methodological perspective (Blumer 1969, p. 1-2; [McPhail/Rexroat 1979](https://doi.org/10.2307/2094886), p. 449).
+which subsequently came to label a tradition rooted in the work of [James](https://www.britannica.com/biography/William-James/Interest-in-psychology), [Mead](https://www.britannica.com/biography/George-Herbert-Mead), 
+[Cooley](https://www.britannica.com/biography/Charles-Horton-Cooley), and also [Dewey](#experiential-learning-dewey). Blumer himself identifies Mead as the main influence on his approach, which nevertheless developed into a distinct methodological perspective (Blumer 1969, 
+p. 1-2; [McPhail/Rexroat 1979](https://doi.org/10.2307/2094886), p. 449).
 
 Here, three premises guide the analysis (Blumer 1969, p. 2):
 

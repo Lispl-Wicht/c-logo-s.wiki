@@ -217,9 +217,8 @@ representation to another (pp. 100–113).
 
 The position that *learning involves the active construction of knowledge structures by the individual* inspired
 further interpretations with particular emphasis on the processes 
-of "[assimilation and accomodation](https://www.aippc.it/wp-content/uploads/2019/04/2014.02.094.107.pdf)" 
-through which cognitive structures are continually reorganised in response 
-to experience (von Glasersfeld 2014, p.96).
+of "assimilation and accomodation" through which cognitive structures are continually reorganised in response 
+to experience ([von Glasersfeld 2014](https://www.aippc.it/wp-content/uploads/2019/04/2014.02.094.107.pdf), p.96).
 
 In critical engagement with Piaget and in combination with [cybernetics views](https://cepa.info/fulltexts/1707.pdf), 
 von Glasersfeld published his conclusion in 1974 that learning is solely based on hypotheses about the world that 

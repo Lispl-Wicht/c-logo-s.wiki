@@ -1636,7 +1636,11 @@ Here, three premises guide the analysis (Blumer 1969, p. 2):
 3. *These meanings are handled in, and modified through, an interpretive process used by the person in dealing with the things 
     [that person] encounters.*
 
-
+Blumer emphasises that *the meanings* that *things* have *for* human beings cannot simply be disregarded, but must be treated as objects of inquiry in their own right; he therefore criticises the behaviourist paradigm in psychology and sociology of his time, where factors such as 
+stimuli, attitudes, motives, status demands, and social roles were alleged to produce behaviour, while meaning was either deemed irrelevant or 
+treated merely as a link between such factors and the behaviour they were assumed to produce (pp. 2-3). Moreover, Blumer sees meaning as 
+arising out of the process of interaction between people. In doing so, he opposes what he describes as a "traditional position of 'realism' in 
+philosophy", according to which meaning is inherent in things and no process of meaning formation is involved: meaning is simply disengaged by observing the thing that is deemed to "have" it (pp. 3-4). Ultimately, Blumer conceptualises interpretation as a two-step process (p. 5). First, it is an internalised social process in which the actor interacts with themselves: through inner communication, the person forms, selects, and directs the meanings of the things that become targets of their action. Second, this inner communication makes interpretation a matter of handling meanings in relation to the situation in which the action is to take place.
 
 ## Heuristic inquiry (Pólya)
 

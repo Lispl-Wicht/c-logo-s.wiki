@@ -112,7 +112,8 @@ observation visible.
 - [*"Moderate" constructivism*](#moderate-constructivism)
 - [*Related approaches in mathematics and science education*](#related-approaches-in-mathematics-and-science-education)
 
-Piaget developed his theory in close collaboration with colleagues and students, such as his later successor 
+[Piaget](https://www.britannica.com/biography/Jean-Piaget) developed his theory in close collaboration with colleagues and students, 
+such as his later successor 
 [Inhelder](https://psycnet.apa.org/doiLanding?doi=10.1037%2F0003-066X.53.11.1221), and 
 [Szemińska](https://www.fondationjeanpiaget.ch/fjp/site/presentation/index.php?DOCID=1270) who conducted the experiment of the 
 [conservation of liquids](https://dorsch.hogrefe.com/stichwort/szeminska-alina) Papert refers to in 

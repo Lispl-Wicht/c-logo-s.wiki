@@ -518,7 +518,7 @@ the certainty of the own thought stands beyond, forming self-consciousness and i
 ([Descartes 1901, p. 11](https://dn760000.eu.archive.org/0/items/RMCG0002/Descartes-Meditations-a1.pdf)).
 Elevating this analytic means to a dominant mindset of *Cartesianism* in European philosophy and science 
 is sometimes termed as 
-"Western ways of knowing" ([Gutiérrez et. al 2024, p. 759](https://doi.org/10.1007/s10857-024-09627-5)).
+"Western ways of knowing" ([Gutiérrez et al. 2024, p. 759](https://doi.org/10.1007/s10857-024-09627-5)).
 
 However, this -Ism is not undisputed also in European—and European-derived thinking, and the "West" is a 
 brittle category on the terrestrial globe.[[2](#Annotations)]  Considered in the light of the Cartesian coordinate 
@@ -666,7 +666,7 @@ Vygotsky's account
 and [Blumer's](https://www.encyclopedia.com/people/social-sciences-and-law/sociology-biographies/herbert-blumer) [Symbolic 
 Interactionism](https://soztheo.com/sociology/key-works-in-sociology/herbert-blumer-symbolic-interactionism-perspective-and-method-1969/).
 This perspective also offers another lens through which Cynthia Solomon's reflections on the distinctive "computer culture" at MIT may be understood, particularly her emphasis on its educational significance for learning programming with Logo 
-([Solomon in: Solomon et. al. 2020](https://doi.org/10.1145/3386329), pp. 10-13, 34-35).
+([Solomon in: Solomon et al. 2020](https://doi.org/10.1145/3386329), pp. 10-13, 34-35).
 
 As well Piaget's work can fruitfully be read in dialogue with Vygotsky, shown by numerous attempts to point out 
 differences, similarities, and overlaps of both research 
@@ -764,7 +764,7 @@ Theory (CHAT), succeeding Leontiev's second generation, which itself developed f
 [Engeström, 2001](https://doi.org/10.1080/13639080020028747), pp. 134-135).
 
 Here, another advanced definition of the ZPD is applied, also understood as a "Third Space" constituted by 
-"discursive spaces" ([Gutierrez et. al 1999](https://doi.org/10.1080/10749039909524733), pp. 286-287). 
+"discursive spaces" ([Gutierrez et al. 1999](https://doi.org/10.1080/10749039909524733), pp. 286-287). 
 Engeström reinterprets the concept of the ZPD from individual development towards collective transformation of activity systems:
 > It is the distance between the present everyday actions of the individuals and the historically new form
 > of the societal activity that can be collectively generated as a solution to the double bind potentially 
@@ -922,7 +922,7 @@ communities—which call for complementary perspectives.
 ### Third Space
 
 Gutiérrez and colleagues developed an analytic framework in dialogue with CHAT for school contexts. They described 
-a "hybrid activity system" in a Californian bilingual elementary school (Gutiérrez et. al 1999, p. 288), which they 
+a "hybrid activity system" in a Californian bilingual elementary school (Gutiérrez et al. 1999, p. 288), which they 
 visualised through Engeström's diagram (p. 289), identifying potential contradictions, or "points of disruption" 
 (p. 286) on the edge of mediating artefacts and the system's object, as well as between that object and the division 
 of labour (see also Engeström 2001, p. 144-145).
@@ -930,7 +930,7 @@ of labour (see also Engeström 2001, p. 144-145).
 ![Activity system](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Gutierrez_Activity_System-education.png)
 
 Consequently, the researchers define an activity system as the "social practice(s)" constituted by the components corresponding with 
-the diagram nodes, including "norms, values, division of labor, the goals of the community, and its participants' enduring disposition toward the social practice" (Gutierrez et. al. 1999, p. 287).  
+the diagram nodes, including "norms, values, division of labor, the goals of the community, and its participants' enduring disposition toward the social practice" (Gutierrez et al. 1999, p. 287).  
 
 Furthermore, they understand "learning contexts" as  "immanently hybrid, that is polycontextual, multivoiced, and multiscripted"
 (ibid.). Hybridity within such a context is described particularly  as the collision of diverse "cultural and linguistic practices, 
@@ -1119,7 +1119,7 @@ The work of Comenius himself can be considered as a bridge from Renaissance thin
 ([Jergus 2018. In: Peters (ed.)](https://doi.org/10.1007/978-981-287-588-4_201), p. 198). 
 Within this emerging modern discourse, three perspectives on education can be distinguished, each concerned both with the social function of teaching and with the possibilities of individual development through learning. The first two can be characterised as rationalistic and naturalistic orientations as seen above in the discussion of Dewey and Vygotsky. The former orientation aims at the emancipation of the individual mind from custom and preconceived oppinions through transmissive training of logic reasoning. The latter targets the freedom of natural development—in Rousseau's conception within carefully designed learning environments, that train the freedom of reasoning through the affordances of the environments. 
 
-The third perspective is concerned with the freedom to participate. In Gutierrez et. al's study about the *Third Space* in the classroom, the involved teacher represented an ambitious objective (Gutierrez et. al. 1999, p. 290):
+The third perspective is concerned with the freedom to participate. In Gutierrez et al.'s study about the *Third Space* in the classroom, the involved teacher represented an ambitious objective (Gutierrez et al. 1999, p. 290):
 
 > ... My teaching is informed by my beliefs about learning, and I believe that learning is a social process. Therefore, I try to set up
 > everything that happens in the classroom to occur socially. ... One of my goals is to give voice to the children, but not only voice,
@@ -1326,7 +1326,7 @@ need not be understood as a conflict between incompatible theories. Rather, Aebl
 of the same educational object.
 
 Deborah’s engagement with the Turtle microworld, already considered as 
-[a shared object of inquiry](#logo-microworlds-as-shared-objects-of-inquiry) within a framework informed by Feuser/Holzkamp et. al., provides an opportunity to consider this distinction at the level of activity. Her initial appropriation of the microworld involved constraining its possibilities before gradually widening the field of action (Papert 1980, pp. 118-119). From a constructionist perspective, this need not be interpreted primarily in terms of openness, freedom, or unlimited possibility; rather, it can be understood as the learner’s active construction of a sufficiently bounded, personally meaningful microworld within the larger environment. Read through Aebli’s framework, the 
+[a shared object of inquiry](#logo-microworlds-as-shared-objects-of-inquiry) within a framework informed by Feuser/Holzkamp et al., provides an opportunity to consider this distinction at the level of activity. Her initial appropriation of the microworld involved constraining its possibilities before gradually widening the field of action (Papert 1980, pp. 118-119). From a constructionist perspective, this need not be interpreted primarily in terms of openness, freedom, or unlimited possibility; rather, it can be understood as the learner’s active construction of a sufficiently bounded, personally meaningful microworld within the larger environment. Read through Aebli’s framework, the 
 same process invites questions about the action schemata, operations, and conceptual structures that become available through this progressive 
 engagement. These questions, in turn, can help the educator accompany and support the learner’s engagement with the chosen medium.
 
@@ -1375,13 +1375,13 @@ itself have contributed to the perception of its untranslatability.
 Buckingham suggests *literacy* in its broader sense of a "means of *cultural understanding*" as a term that at least overlaps with *Bildung*
 ([Buckingham 2010](https://doi.org/10.1007/978-3-531-92133-4_4). In: Bachmair (ed.), pp. 59-60). Nevertheless, here the literal translation 
 *formation*, or more precisely *self-formation*, is considered appropriate for capturing the essence of the term  
-(see [Dietrich et. al. 2013](https://beltz.de/fachmedien/erziehungswissenschaft/einfuehrung-in-die-aesthetische-bildung/BEL444329), 
+(see [Dietrich et al. 2013](https://beltz.de/fachmedien/erziehungswissenschaft/einfuehrung-in-die-aesthetische-bildung/BEL444329), 
 pp. 22-25; also Sjöström/Eilks 2020, p. 56). This should be distinguished from Dewey’s understanding of "education as formation." In his 
 criticism of the Herbartian tradition, which was shaped in part by his experience of its successors, Dewey associates this approach with the external shaping of learners according to prescribed didactic principles 
 (Dewey 1922, [pp. 81-84](https://archive.org/details/democracyeducati0000john/page/80/mode/2up)).[[15](#Annotations)] 
 The emphasis on self-determination certainly brings the concept closer to approaches associated with the activity school, insofar as 
 *formation* is pursued by fostering independent learning processes that inspire *self-formation* within society 
-(Matthes 2024, pp. 276, 279–280; Dietrich et. al. 2013, pp. 22–23).
+(Matthes 2024, pp. 276, 279–280; Dietrich et al. 2013, pp. 22–23).
 
 ### Fröbel
 
@@ -1492,7 +1492,7 @@ emerging tendencies towards depoliticisation and be understood as political form
 of democratisation (pp. 474–475).
 
 He acknowledges the different conditions of childhood and adulthood in the late 20th century, characterising them as strongly influenced by traffic, mass media, consumption incentives, and a simultaneous shortage of spaces suitable for children's free play and experience. These conditions shape, without determining, the socialisation of pupils and educators both outside and within school, and shape the lifeworld from which meaningful learning processes must take their bearings. For Klafki, the classical reform-pedagogical image of the primary-school child no longer corresponds to these circumstances. He instead observes a growing tension between different dimensions of the child's personality, reflecting contradictions and inconsistencies experienced within society. As an example, he notes that contemporary primary-school children may be capable of discussing aggression at a remarkably differentiated level without yet being equally capable of practically regulating their own aggression. He interprets this discrepancy as indicating two things: contemporary children may be capable of being challenged cognitively to a greater extent than was previously assumed, while their experiences of contradiction can provide opportunities for critical reflection when processed through appropriate concrete examples and forms of expression; at the same time, it has become more difficult to support children in bringing the possibilities and needs associated with their different dimensions of ability into a balance that is satisfying to themselves. (Klafki 1992. 
-In: [Lauterbach et. al. (ed.)](https://gdsu.de/sites/default/files/gdsu-info/files/JB3_Brennpunkte_des_Sachunterrichts.pdf), p. 17)
+In: [Lauterbach et al. (ed.)](https://gdsu.de/sites/default/files/gdsu-info/files/JB3_Brennpunkte_des_Sachunterrichts.pdf), p. 17)
 
 However, it is the duty of school, particularly primary school, to provide a child-appropriate space of experience in which children can process experiences they bring with them, gain and reflect on new experiences, and progressively develop their comprehensive self-formation (p. 18). Within this space, Klafki proposes curriculum-theoretical considerations of *Bildungsinhalt* and *Bildungsgehalt*, particularly for General Studies, oriented towards interconnected key problems characteristic of the present epoch (*epochaltypische Schlüsselprobleme*). These include the question of war and peace; the ecological question; the growth of the world population and the associated problem of limited resources; socially produced inequalities; the need for a critical engagement with contemporary technological, information, and communication media, including their possibilities and risks, their effects on the division of labour, employment, and interpersonal communication; and the relationship between individual claims to happiness, interpersonal responsibility, and recognition of others (pp. 19–21).
 
@@ -1696,7 +1696,7 @@ philosophy", according to which meaning is inherent in things and no process of 
 [2] The terminology of *Western thought* is nevertheless also used by Papert, who refers to "the history of 
     Western thought" (Papert 1980, p. 119), as well as by Holma et al., who speak of "current Western ways of 
     thinking" and "modern Western thinking" 
-    ([Holma et. al. 2023](https://doi.org/10.1007/s11618-025-01294-3), p. 269). Such usage reflects a persistent 
+    ([Holma et al. 2023](https://doi.org/10.1007/s11618-025-01294-3), p. 269). Such usage reflects a persistent 
     geographical and ideological dichotomy whose modern political form was strongly shaped by the 
     [Cold War](https://www.britannica.com/event/Cold-War) division between the capitalist "West" and the communist 
     "East" after 1945, a distinction that acquires its apparent absoluteness only when the globe is represented as a 

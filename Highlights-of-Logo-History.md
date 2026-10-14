@@ -399,7 +399,7 @@ the stepwise execution of instructions—features that anticipate aspects of lat
 > to the main computer. The terms do not yet carry all the meanings they acquired
 > later. In this historical context, direct interaction with the computer takes
 > place *on-line* 
-> [Tanenbaum
+> ([Tanenbaum
 2015](https://csc-knu.github.io/sys-prog/books/Andrew%20S.%20Tanenbaum%20-%20Modern%20Operating%20Systems.pdf),
 > pp. 8-9). 
 

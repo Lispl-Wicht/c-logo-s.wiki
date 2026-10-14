@@ -1000,9 +1000,10 @@ education, the preparation of local tutors, and continuing support for
 participating schools form essential parts of the programme. 
 
 In 1988, LEGO introduces *LEGO TC Logo*, an educational product developed
-through the collaboration with the Media Lab. In 1989, LEGO endows a chair at
-the Media Lab, and Papert becomes the first *LEGO Professor of Learning
-Research*. 
+through the collaboration with the Media Lab. 
+
+In 1989, LEGO endows a chair at the Media Lab, and Papert becomes the first 
+*LEGO Professor of Learning Research*.  
 
 ## 1990s
 

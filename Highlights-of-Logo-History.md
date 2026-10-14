@@ -1,5 +1,3 @@
-# Highlights of the History of Logo
-
 A lack of historical awareness invites repeated astonishment: developments whose
 histories are forgotten seem to arise out of nowhere. The "computer age" as a
 social movement, with its relentless marketing-oriented focus on the future, is
@@ -17,7 +15,7 @@ with further examples of early projects and their context, see [MIT CSAIL's
 collection of AI
 films](https://projects.csail.mit.edu/films/aifilms/AIFilms.html). 
 
-## Prehistory
+# Prehistory
 
 **1931** [*Kurt Gödel*](https://www.britannica.com/biography/Kurt-Godel),
 mathematician and logician, publishes 

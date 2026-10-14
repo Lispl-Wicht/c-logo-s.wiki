@@ -18,7 +18,8 @@
 [Papert](https://dailypapert.com/about-seymour-papert/)'s constructionism is one of the 
 most [profound and influential](https://dailypapert.com/wp-content/uploads/2025/06/Stager-Constructionism-2025-paper.pdf) 
 interpretations of Logo. However, constructionism and Logo have distinct histories: 
-Logo predates [constructionism as a named educational theory](https://dailypapert.com/wp-content/uploads/2021/02/Constructionism-NSF-Proposal.pdf), having originated within the work of [the BBN team](https://link.springer.com/article/10.1007/s10758-010-9168-4) (1960s), 
+Logo predates [constructionism as a named educational theory](https://dailypapert.com/wp-content/uploads/2021/02/Constructionism-NSF-Proposal.pdf), having originated within the work of [the BBN team](https://link.springer.com/article/10.1007/s10758-010-9168-4) 
+([1960s](https://github.com/Lispl-Wicht/c-logo-s/wiki/Highlights-of-Logo-History#logo-history-in-the-narrower-sense)), 
 while constructionism became a [central theoretical framework](https://constructionism2025.inf.ethz.ch/) 
 for understanding Logo as a learning medium (1980s).
 

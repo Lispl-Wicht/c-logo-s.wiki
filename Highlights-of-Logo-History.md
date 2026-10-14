@@ -491,7 +491,7 @@ interpreter](https://applescoop.org/story/history-of-microsoft-altair-basic-wind
 > languages such as Pascal incorporated these principles into their design and
 > teaching, although structured programming is not reducible to the use of any
 > single language 
-> [Dijkstra 1970](https://www.cs.utexas.edu/~EWD/ewd02xx/EWD249.PDF).
+> ([Dijkstra 1970](https://www.cs.utexas.edu/~EWD/ewd02xx/EWD249.PDF)).
 > Nor is the structured-programming approach equally appropriate to every
 > programming language or style of expression: languages grounded in different
 > computational and mathematical traditions may offer other means of expressing

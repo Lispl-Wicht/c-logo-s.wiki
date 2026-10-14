@@ -195,7 +195,7 @@ can be used—plattform independently: *Fortran*
 Around the same time, the soviet mathematician 
 [*Ekaterina Yushchenko*](https://icfcst.it-museum.com/MUSEUM/theoretical.html)
 and colleagues start developing the likewise plattform independent high-level
-programming language *address programming language* 
+programming language Адресный язык программирования (*Address Programming Language*) 
 ([Mullin/Hains 2026](https://arxiv.org/pdf/2609.23854); 
 [Glushkov/Yushchenko 1966/1962](https://apps.dtic.mil/sti/trecms/pdf/AD0637119.pdf);
 [Fels 1962](https://doi.org/10.2307/2964665)).

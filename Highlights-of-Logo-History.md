@@ -539,7 +539,7 @@ subsequently extends TELCOMP with string-processing capabilities, producing
 STRINGCOMP as a language intended to support mathematics education (Feurzeig
 2011, p. 290). 
 
-**1965** Feurzeig establishes the Educational Technology Department (ETD) at BBN
+**1965** Feurzeig establishes the *Educational Technology Department* (ETD) at BBN
 to investigate how interactive computing can support learning and teaching. The
 group's focus shifts from tutorial applications towards programming languages as
 educational environments. With government support, Feurzeig and his

@@ -17,6 +17,8 @@ films](https://projects.csail.mit.edu/films/aifilms/AIFilms.html).
 
 # Prehistory
 
+## 1930s
+
 **1931** [*Kurt Gödel*](https://www.britannica.com/biography/Kurt-Godel),
 mathematician and logician, publishes 
 [his paper](https://doi.org/10.1007/BF01700692) on formally undecidable
@@ -51,6 +53,8 @@ biologist and psychologist, publishes [*La construction du réel chez
 l'enfant*](https://www.fondationjeanpiaget.ch/fjp/site/textes/VE/JP37_CdR_Tdm.pdf)
 (*The Construction of Reality in the Child*), a study of how children construct
 their understanding of the world. 
+
+## 1940s
 
 **1942** The Macy Foundation's first *Cerebral Inhibition Meeting*, an
 interdisciplinary conference concerned with neural systems, takes place. Among
@@ -157,6 +161,8 @@ machine*](https://www.britannica.com/technology/von-Neumann-machine) is a
 foundation of computer technology until today (Burks 1966. In: von Neumann,
 pp. 
 [8-10](https://archive.org/details/theoryofselfrepr00vonn_0/page/8/mode/2up)).
+
+## 1950s
 
 **1950** Turing publishes his paper 
 [Computer Machinery and Intelligence](https://doi.org/10.1093/mind/LIX.236.433)
@@ -301,6 +307,8 @@ Laboratory*](https://distributedmuseum.illinois.edu/exhibit/biological_computer_
 interdisciplinary centre for research into cybernetics, self-organising systems,
 biological processes, and the relationships between living and artificial
 systems. 
+
+## 1960s
 
 **1960** In *Man-Computer Symbiosis*, Licklider outlines a vision of
 human–computer cooperation. He envisages computers handling routine operations
@@ -524,6 +532,8 @@ schools ([Feurzeig 1984](https://www.atariarchives.org/deli/logo.php)).
     
 # Logo history in the narrower sense
 
+## 1960s
+
 **1964** At BBN, TELCOMP is developed as an implementation of JOSS. Feurzeig
 subsequently extends TELCOMP with string-processing capabilities, producing
 STRINGCOMP as a language intended to support mathematics education (Feurzeig
@@ -647,6 +657,8 @@ p. 4).
 > important in the development of object-oriented programming and influenced
 > later languages, including SMALLTALK.
 
+## 1970s
+
 **1970** MIT's A.I. Group becomes becomes institutionally independent of Project
 MAC and for,s the *Artificial Intelligence Laboratory* (AI Lab). The Logo Group
 remains within *AI Lab* as the *Logo Lab*, continuing its research and
@@ -761,6 +773,8 @@ wider market.
 > research investigates how a computer can identify patterns in learners'
 > mistakes and use them to support learning ([Brown/Burton
 > 1978](https://www.sciencedirect.com/science/article/pii/S0364021378800044)).
+
+## 1980s
 
 **1980** With *[Mindstorms: Children, Computers, and Powerful
 Ideas](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf)*,
@@ -990,6 +1004,8 @@ through the collaboration with the Media Lab. In 1989, LEGO endows a chair at
 the Media Lab, and Papert becomes the first *LEGO Professor of Learning
 Research*. 
 
+## 1990s
+
 **1990** The *Self* programming environment, developed at Xerox PARC, explores
 prototype-based object-oriented programming and direct manipulation. Its Morphic
 construction environment, developed by *Randall B. Smith*, *John Maloney*, and
@@ -1113,6 +1129,8 @@ systems through the interactions of many individual agents. Its applications
 extend beyond elementary programming education to the modelling of phenomena in
 the natural and social sciences. 
 
+## 2000s
+
 **2001** A further version of StarLogo brings the environment to personal
 computers, continuing the effort to make agent-based modelling accessible beyond
 specialised research hardware. Subsequent development includes 
@@ -1146,6 +1164,8 @@ distinctive prominence in computer science education and public debate.
 Wing completed her bachelor's and master's degrees in electrical engineering and
 computer science at MIT in 1979 and earned her PhD there in 1983. 
 
+## 2010s
+
 **2011** Mönig and Harvey develop *BYOB* (*Build Your Own Blocks*), an extension
 of Scratch that brings features associated with more advanced programming
 languages into a graphical environment. These include user-defined blocks,
@@ -1160,6 +1180,8 @@ into an independent project.
 to explore [Papert's microworld
 concept](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-Perspectives#logo-microworlds-as-shared-objects-of-inquiry)
 in Scratch. 
+
+## 2020s
 
 **2021** Maloney and Mönig are associated with the development of
 [*MicroBlocks*](https://microblocks.fun/), a Scratch-like visual programming

@@ -895,7 +895,7 @@ collection brings together projects developed by Logo enthusiasts associated
 with the lab. Its activities range from wordplay, stories, and games to turtle
 geometry, music, and more advanced programming ideas. 
 
-Andrea diSessa and Hal Abelson develop
+Abelson and diSessa develop
 [*Boxer*](https://www.youtube.com/watch?v=J6htVJiJg94), an experimental
 computational environment described in their 1986 paper, [*Boxer: A
 Reconstructible Computational

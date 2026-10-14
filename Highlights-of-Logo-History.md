@@ -228,7 +228,7 @@ mathematician and a political scientist, demonstrate their
 [*Logic
 Theorist*](http://shelf1.library.cmu.edu/IMLS/MindModels/logictheorymachine.pdf) 
 at Dartmouth. It is a program they developed at the 
-[*RAND Corporation](https://www.rand.org/), designed to prove theorems in
+[*RAND Corporation*](https://www.rand.org/), designed to prove theorems in
 propositional logic.  Its implementation draws on IPL 
 (*Information Processing Language*), an assembly-language-based programming
 language developed for symbolic information processing 

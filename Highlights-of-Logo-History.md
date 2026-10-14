@@ -194,7 +194,7 @@ can be used—plattform independently: *Fortran*
 
 Around the same time, the soviet mathematician 
 [*Ekaterina Yushchenko*](https://icfcst.it-museum.com/MUSEUM/theoretical.html)
-and colleagues developed the likewise plattform independent high-level
+and colleagues start developing the likewise plattform independent high-level
 programming language *address programming language* 
 ([Mullin/Hains 2026](https://arxiv.org/pdf/2609.23854); 
 [Glushkov/Yushchenko 1966/1962](https://apps.dtic.mil/sti/trecms/pdf/AD0637119.pdf);

@@ -669,7 +669,7 @@ development under Papert's leadership.
     
 **1971** [Mike Paterson](https://grokipedia.com/page/mike_paterson), a visiting
 computer scientist at MIT, contributes to the development of the LOGO-controlled
-[floor
+[*floor
     turtle*](https://cyberneticzoo.com/cyberneticanimals/1969-the-logo-turtle-seymour-papert-marvin-minsky-et-al-american/),
 floor turtle, a physical robot connected to the computer by a cable. Its
 design draws inspiration from the 

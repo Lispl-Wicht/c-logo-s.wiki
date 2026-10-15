@@ -580,11 +580,11 @@ might make possible in children's learning.
 
 **Historical note: ELIZA and Joseph Weizenbaum**
 
-> In 1966, Joseph Weizenbaum publishes *ELIZA—A Computer Program for the Study of Natural Language Communication between Man and Machine* in 
-> Communications of the ACM ([Weizenbaum 1966](https://doi.org/10.1145/365153.365168)). Developed at MIT, ELIZA processes textual input using 
-> keyword recognition and transformation rules. Its best-known script, DOCTOR, simulates a psychotherapist by reformulating a user's 
-> statements and responding with questions. Although the program does not understand its interlocutors in the human sense, some users 
-> attribute a remarkable degree of understanding to it.
+> In 1966, Joseph Weizenbaum publishes *[ELIZA](https://norvig.github.io/paip-lisp/#/chapter5)—A Computer Program for the Study of Natural 
+> Language Communication between Man and Machine* in Communications of the ACM ([Weizenbaum 1966](https://doi.org/10.1145/365153.365168)). 
+> Developed at MIT, ELIZA processes textual input using keyword recognition and transformation rules. Its best-known script, DOCTOR, simulates 
+> a psychotherapist by reformulating a user's statements and responding with questions. Although the program does not understand its 
+> interlocutors in the human sense, some users attribute a remarkable degree of understanding to it.
 >
 > Weizenbaum is disturbed by this response. His experience with ELIZA contributes to his growing criticism of unreflective faith in 
 > technological progress and artificial intelligence. In 

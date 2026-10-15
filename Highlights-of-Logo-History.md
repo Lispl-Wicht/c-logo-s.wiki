@@ -627,8 +627,7 @@ The BBN and MIT participants publish their collaborative project's final report,
 *Programming-Languages as a Conceptual Framework for Teaching Mathematics* 
 ([1970](https://doi.org/10.1145/965754.965757)).
 
-In 1969, Solomon leaves BBN to join Papert at MIT, where they establish the Logo Group within the MIT Artificial Intelligence Laboratory. Feurzeig and his colleagues continue developing LOGO independently at BBN (Solomon et al. 2020, p. 36).
-Solomon returns with Papert to the MIT, and both form a *Logo Group* in Minsky's
+In 1969, Solomon returns with Papert to the MIT, and both form a *Logo Group* in Minsky's
 A.I. Group headed by Papert. This group and Feurzeigs ETD continue their
 LOGO research independently (Solomon et al. 2020, p. 36; Feurzeig 2011, p. 294).
 

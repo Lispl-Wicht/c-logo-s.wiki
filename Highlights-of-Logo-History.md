@@ -575,8 +575,8 @@ Papert's contribution is particularly significant in shaping the direction of
 the project towards a programming language designed specifically for
 children. The transition from STRINGCOMP to LOGO is therefore not merely a
 technical modification: it also reflects a reconsideration of what programming
-might make possible in children's learning (Solomon et al. 2020, pp. 9, 33;
-Feurzeig 2011, p. 291). 
+might make possible in children's learning.  
+(Solomon et al. 2020, pp. 9, 33; Feurzeig 2011, p. 291)
 
 **Historical note: ELIZA and Joseph Weizenbaum**
 
@@ -598,8 +598,8 @@ schoolchildren. The initial work, supported by the U.S. Office of Naval
 Research, includes experiments with fifth- and sixth-graders. Further research,
 supported by the U.S. National Science Foundation, extends the work with
 children from primary school through seventh grade, informing the continued
-development of the language and its educational environment (Solomon et
-al. 2020, pp. 33-35; Feurzeig 2011, p. 291). 
+development of the language and its educational environment.  
+(Solomon et al. 2020, pp. 33-35; Feurzeig 2011, p. 291)
 
 The project is evaluated by mathematics and science education researchers
 involved in the educational reform efforts of the 1960s: 

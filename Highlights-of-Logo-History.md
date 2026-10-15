@@ -594,8 +594,8 @@ might make possible in children's learning.
 > the development of artificial intelligence and educational computing.
 >
 > See Harvey (1997, pp. [147 ff.](https://people.eecs.berkeley.edu/~bh/pdf/v2ch09.pdf)) for a discussion of ELIZA in Logo, and Norvig (1992, 
-> [Chapter 5](https://norvig.github.io/paip-lisp/#/chapter5)) for another implementation in Common Lisp. Both accounts are informative even 
-> for readers with little or no prior knowledge of the respective programming language.
+> [Chapter 5](https://norvig.github.io/paip-lisp/#/chapter5)) for another implementation in Common Lisp. Both accounts are very informative 
+> even for readers with little or no prior knowledge of the respective programming language.
 
 **1967-69** Working implementations of LOGO are developed and tested with
 schoolchildren. The initial work, supported by the U.S. Office of Naval

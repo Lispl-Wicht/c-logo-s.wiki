@@ -664,7 +664,7 @@ p. 4).
 ## 1970s
 
 **1970** MIT's A.I. Group becomes becomes institutionally independent of Project
-MAC and for,s the *Artificial Intelligence Laboratory* (AI Lab). The Logo Group
+MAC and forms the *Artificial Intelligence Laboratory* (AI Lab). The Logo Group
 remains within *AI Lab* as the *Logo Lab*, continuing its research and
 development under Papert's leadership. 
     

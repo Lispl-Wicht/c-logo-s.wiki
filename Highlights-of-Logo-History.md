@@ -580,8 +580,8 @@ might make possible in children's learning.
 
 **Historical note: ELIZA and Joseph Weizenbaum**
 
-> In 1966, Joseph Weizenbaum publishes *[ELIZA](https://norvig.github.io/paip-lisp/#/chapter5)—A Computer Program for the Study of Natural 
-> Language Communication between Man and Machine* in Communications of the ACM ([Weizenbaum 1966](https://doi.org/10.1145/365153.365168)). 
+> In 1966, Joseph Weizenbaum publishes *ELIZA—A Computer Program for the Study of Natural Language Communication between Man and Machine* 
+> in Communications of the ACM ([Weizenbaum 1966](https://doi.org/10.1145/365153.365168)). 
 > Developed at MIT, ELIZA processes textual input using keyword recognition and transformation rules. Its best-known script, DOCTOR, simulates 
 > a psychotherapist by reformulating a user's statements and responding with questions. Although the program does not understand its 
 > interlocutors in the human sense, some users attribute a remarkable degree of understanding to it.
@@ -592,6 +592,10 @@ might make possible in children's learning.
 > he argues that the question of what computers can be made to do must be distinguished from the question of what they ought to be entrusted 
 > with doing. His work thus offers an important critical perspective from within computer science itself, alongside the enthusiasm surrounding 
 > the development of artificial intelligence and educational computing.
+>
+> See Harvey (1997, pp. [147 ff.](https://people.eecs.berkeley.edu/~bh/pdf/v2ch09.pdf)) for a discussion of ELIZA in Logo, and Norvig (1992, 
+> [Chapter 5](https://norvig.github.io/paip-lisp/#/chapter5)) for another implementation in Common Lisp. Both accounts are informative even 
+> for readers with little or no prior knowledge of the respective programming language.
 
 **1967-69** Working implementations of LOGO are developed and tested with
 schoolchildren. The initial work, supported by the U.S. Office of Naval

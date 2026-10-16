@@ -324,8 +324,10 @@ setting objectives and making judgements within the bounds they specify
 
 McCarthy publishes *Recursive Functions of Symbolic Expressions and Their
 Computation by Machine, Part I*, presenting LISP as a programming language and
-describing its computational foundations (McCarthy 1960). In the same year, the
-ALGOL 60 report establishes the definition of ALGOL 60 (Backus et al., 1960). 
+describing its computational foundations 
+([McCarthy 1960](https://dl.acm.org/doi/pdf/10.1145/367177.367199)). In the same year, the
+ALGOL 60 report establishes the definition of ALGOL 60 
+([Backus et al., 1960](https://doi.org/10.1145/367236.367262)). 
 
 **Historical note: ALGOL's legacy**
 

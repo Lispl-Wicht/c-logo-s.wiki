@@ -1131,7 +1131,7 @@ him as the **LEGO Papert Professor of Learning Research** at the Media
 Lab. Drawing inspiration from 
 [*Friedrich
 Fröbel*](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-Perspectives#fr%C3%B6bel)
-and the idea of kindergarten as a model for lifelong learning, Resnick develops
+and the idea of kindergarten as a model for lifelong learning, Resnick will develop
 the 
 [*Lifelong Kindergarten*](https://doi.org/10.7551/mitpress/11017.001.0001) 
 approach to creative learning. 

@@ -789,10 +789,11 @@ Ideas](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf)*,
 Papert presents the work of BBN's Educational Technology Department and MIT's
 Logo Group to a wider audience. The book develops an educational argument around 
 Logo and the computer as a medium for learning, advancing an emancipatory 
-conception of *computer literacy* that resonates with Weizenbaum's concerns, 
-and articulating a conception of *computational thinking* grounded in the 
-expansion of human ways of knowing (Papert 1980, pp. 155, 182). Among its central 
-themes are the screen turtle, turtle geometry, and the idea that children can learn 
+conception of *computer literacy* that resonates with 
+[Weizenbaum's concerns](#1960s-1), and articulating a conception of 
+*computational thinking* grounded in the expansion of human ways of 
+knowing (Papert 1980, pp. 155, 182). Among its central themes are the 
+screen turtle, turtle geometry, and the idea that children can learn 
 by constructing and exploring computational models. 
 
 Abelson and [Andrea diSessa](https://bse.berkeley.edu/andrea-disessa), a

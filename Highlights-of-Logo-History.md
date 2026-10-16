@@ -627,9 +627,7 @@ Karplus](https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1021&context
 (Solomon et al. 2020, p. 10). Although these researchers are associated with the
 [*New Math*](https://link.springer.com/article/10.1007/s11858-012-0393-2)
 movement, LOGO was not designed within this framework. Papert later articulates
-criticisms of aspects of the movement
-[Papert 1980](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf),
-p. 53).
+criticisms of aspects of the movement (Papert 1980, p. 53).
 
 The BBN and MIT participants publish their collaborative project's final report,
 *Programming-Languages as a Conceptual Framework for Teaching Mathematics* 
@@ -789,10 +787,13 @@ wider market.
 **1980** With *[Mindstorms: Children, Computers, and Powerful
 Ideas](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf)*,
 Papert presents the work of BBN's Educational Technology Department and MIT's
-Logo Group to a wider audience. The book develops an educational argument around
-Logo and the computer as a medium for learning. Among its central themes are the
-screen turtle, turtle geometry, and the idea that children can learn by
-constructing and exploring computational models. 
+Logo Group to a wider audience. The book develops an educational argument around 
+Logo and the computer as a medium for learning, advancing an emancipatory 
+conception of *computer literacy* that resonates with Weizenbaum's concerns, 
+and articulating a conception of *computational thinking* grounded in the 
+expansion of human ways of knowing (Papert 1980, pp. 155, 182). Among its central 
+themes are the screen turtle, turtle geometry, and the idea that children can learn 
+by constructing and exploring computational models. 
 
 Abelson and [Andrea diSessa](https://bse.berkeley.edu/andrea-disessa), a
 physicist and education researcher, publish *[Turtle Geometry: The Computer as a

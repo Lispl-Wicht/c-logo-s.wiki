@@ -944,7 +944,8 @@ variables and their visibility are handled.
 
 In 1985, the [MIT Media Lab](https://www.media.mit.edu/) is established,
 incorporating Papert's research into the *Epistemology and Learning* group. The
-group develops the educational and theoretical programme of constructionism,
+group develops the educational and theoretical programme of 
+[constructionism](Educational-Perspectives#paperts-constructionism),
 investigating how children learn by designing, building, and reflecting on
 computational objects and environments ([Papert,
 1986](https://dailypapert.com/wp-content/uploads/2021/02/Constructionism-NSF-Proposal.pdf)). 

@@ -1374,12 +1374,7 @@ reciprocal relationship (pp. 471-472). The term’s history as a politically con
 itself have contributed to the perception of its untranslatability.
 
 Buckingham suggests *literacy* in its broader sense of a "means of *cultural understanding*" as a term that at least overlaps with *Bildung*
-([Buckingham 2010](https://doi.org/10.1007/978-3-531-92133-4_4). In: Bachmair (ed.), pp. 59-60). Nevertheless, here the literal translation 
-*formation*, or more precisely *self-formation*, is considered appropriate for capturing the essence of the term  
-(see [Dietrich et al. 2013](https://beltz.de/fachmedien/erziehungswissenschaft/einfuehrung-in-die-aesthetische-bildung/BEL444329), 
-pp. 22-25; also Sjöström/Eilks 2020, p. 56). This should be distinguished from Dewey’s understanding of "education as formation." In his 
-criticism of the Herbartian tradition, which was shaped in part by his experience of its successors, Dewey associates this approach with the external shaping of learners according to prescribed didactic principles 
-(Dewey 1922, [pp. 81-84](https://archive.org/details/democracyeducati0000john/page/80/mode/2up)).[[15](#Annotations)] 
+([Buckingham 2010](https://doi.org/10.1007/978-3-531-92133-4_4). In: Bachmair (ed.), pp. 59-60). The term *computer literacy* as understood by Papert points into this direction (Papert 1980, p. 155). Nevertheless, here the literal translation *formation*, or more precisely *self-formation*, is considered appropriate for capturing the essence of the term (see [Dietrich et al. 2013](https://beltz.de/fachmedien/erziehungswissenschaft/einfuehrung-in-die-aesthetische-bildung/BEL444329), pp. 22-25; also Sjöström/Eilks 2020, p. 56). This should be distinguished from Dewey’s understanding of "education as formation." In his criticism of the Herbartian tradition, which was shaped in part by his experience of its successors, Dewey associates this approach with the external shaping of learners according to prescribed didactic principles (Dewey 1922, [pp. 81-84](https://archive.org/details/democracyeducati0000john/page/80/mode/2up)).[[15](#Annotations)] 
 The emphasis on self-determination certainly brings the concept closer to approaches associated with the activity school, insofar as 
 *formation* is pursued by fostering independent learning processes that inspire *self-formation* within society 
 (Matthes 2024, pp. 276, 279–280; Dietrich et al. 2013, pp. 22–23).

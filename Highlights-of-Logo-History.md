@@ -1133,7 +1133,7 @@ Lab. Drawing inspiration from
 Fröbel*](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-Perspectives#fr%C3%B6bel)
 and the idea of kindergarten as a model for lifelong learning, Resnick develops
 the 
-[*Lifelong Kindergarten*](https://direct.mit.edu/books/book/3134/Lifelong-KindergartenCultivating-Creativity) 
+[*Lifelong Kindergarten*](https://doi.org/10.7551/mitpress/11017.001.0001) 
 approach to creative learning. 
 
 **1999** LEGO launches the *LEGO Mindstorms Robotics Invention System*,

@@ -370,7 +370,7 @@ ALGOL 60 report establishes the definition of ALGOL 60
 > These languages may be regarded as prominent examples of the more explicitly
 > ALGOL-like tradition.
 
-**1961** 1961 Norbert Wiener expands Cybernetics: Or Control and Communication
+**1961** Norbert Wiener expands Cybernetics: Or Control and Communication
 in the Animal and the Machine with two supplementary chapters, “On Learning and
 Self-Reproducing Machines” and “Brain Waves and Self-Organizing Systems.” These
 chapters extend his discussion of learning and self-reproduction and revisit the

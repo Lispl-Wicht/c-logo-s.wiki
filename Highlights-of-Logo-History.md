@@ -126,11 +126,12 @@ Wiener publishes
 Machine*](https://archive.org/details/cyberneticsorcon0000unse), synthesising
 aspects of the ongoing interdisciplinary discourse. The book becomes a major
 theoretical foundation for subsequent developments in cybernetics and artificial
-intelligence. Wiener derives the term *cybernetics* from the Greek *kybernētēs*,
-meaning steersman, and presents cybernetics as an interdisciplinary study of
-control and communication in animals and machines. His work also anticipates
-problems associated with these developments—problems that, more than seventy
-years later, are still sometimes presented as novel and unprecedented. 
+intelligence. Wiener derives the term *cybernetics* from the ancient Greek 
+κυβερνήτης (*kybernētēs*), meaning steersman, and presents cybernetics as an 
+interdisciplinary study of control and communication in animals and machines. 
+His work also anticipates problems associated with these developments—problems 
+that, more than seventy years later, are still sometimes presented as novel 
+and unprecedented. 
 
 [*W. Ross Ashby*](https://www.ashby.info/), psychiatrist and cybernetician,
 presents the *Homeostat*, an adaptive mechanical apparatus of his own

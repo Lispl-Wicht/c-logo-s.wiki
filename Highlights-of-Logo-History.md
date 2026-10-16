@@ -793,7 +793,9 @@ conception of *computer literacy* that resonates with
 [Weizenbaum's concerns](#1960s-1), and articulating a conception of 
 *computational thinking* grounded in the expansion of human ways of 
 knowing (Papert 1980, pp. 155, 182; for earlier uses of the term “computational thinking," 
-see [Childs 2015](https://csed.phd/2015/12/29/the-origins-of-computational-thinking-part-1/)). 
+see [Childs 2015](https://csed.phd/2015/12/29/the-origins-of-computational-thinking-part-1/); 
+for later interpretations, see 
+[Lodi/Martini 2021](https://doi.org/10.1007/s11191-021-00202-5)). 
 Among *Mindstorm's* central themes are the screen turtle, turtle geometry, and the 
 idea that children can learn by constructing and exploring computational models. 
 

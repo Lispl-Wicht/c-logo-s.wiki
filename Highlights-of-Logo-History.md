@@ -695,9 +695,9 @@ At MIT, the Logo environment develops in parallel. The computer facilities
 provide interactive terminals with television-like display screens, alongside
 printers for hard-copy output 
 ([Goldstein et
-al. 1975](https://dspace.mit.edu/handle/1721.1/6221), p. 12). A *screen turtle*, 
-also called a *light turtle*, is introduced, enabling the movements of an
-idealised turtle to be represented on a display. 
+al. 1975](https://dspace.mit.edu/entities/publication/e872965e-f6e2-423c-885e-33163c9d3d63), p. 12). 
+A *screen turtle*, also called a *light turtle*, is introduced, enabling the 
+movements of an idealised turtle to be represented on a display. 
 
 The relationship between physical and screen turtles offers an opportunity to
 explore isomorphism: the correspondence between the movements of a physical

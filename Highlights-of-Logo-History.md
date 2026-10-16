@@ -729,8 +729,7 @@ the development and documentation of the MIT Logo system.
 The MIT implementation is written in MACLisp, the Lisp dialect widely used in
 the AI Lab. Its implementation strategy is documented in Logo Memo 11, LLOGO: An
 Implementation of LOGO in LISP 
-([Goldstein et al. 1974]([*Logo Memo
-11*](https://dspace.mit.edu/entities/publication/e872965e-f6e2-423c-885e-33163c9d3d63))). 
+([Goldstein et al. 1974](https://dspace.mit.edu/entities/publication/e872965e-f6e2-423c-885e-33163c9d3d63)). 
 The report discusses design decisions in the Lisp implementation and compares it
 with alternative implementations in assembly language. It also documents
 facilities for character-oriented terminals, graphical turtles, and music

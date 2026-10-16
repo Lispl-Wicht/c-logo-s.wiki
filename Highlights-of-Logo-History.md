@@ -719,7 +719,8 @@ sound output.
 
 At MIT, the Logo project continues to produce documentation and
 implementations. 
-[*Logo Memo 7*](https://dspace.mit.edu/bitstream/handle/1721.1/6226/AIM-313.pdf), the Logo Manual, is published in 1974, co-authored
+[*Logo Memo 7*](https://dspace.mit.edu/entities/publication/b3a67090-ad15-42da-98f4-df0a568c559b), 
+the Logo Manual, is published in 1974, co-authored
 by [*Harold
 Abelson*](https://ilpstex.mit.edu/content/faculty-profiles/harold-abelson) and
 collaborators. Abelson, a mathematician and computer scientist, contributes to
@@ -729,8 +730,8 @@ The MIT implementation is written in MACLisp, the Lisp dialect widely used in
 the AI Lab. Its implementation strategy is documented in Logo Memo 11, LLOGO: An
 Implementation of LOGO in LISP 
 ([Goldstein et al. 1974]([*Logo Memo
-11*](https://dspace.mit.edu/bitstream/handle/1721.1/6221/AIM-307a.pdf))). The
-report discusses design decisions in the Lisp implementation and compares it
+11*](https://dspace.mit.edu/entities/publication/e872965e-f6e2-423c-885e-33163c9d3d63))). 
+The report discusses design decisions in the Lisp implementation and compares it
 with alternative implementations in assembly language. It also documents
 facilities for character-oriented terminals, graphical turtles, and music
 generation. 

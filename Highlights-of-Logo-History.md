@@ -240,7 +240,7 @@ language developed for symbolic information processing
 psychologist with interdisciplinary interests spanning psychoacoustics,
 mathematics, and computing, joins 
 [*Bold, Beranek and Newman
-Inc.*](https://www.rtx.com/what-we-do/bbn-technologies#gdpr) (BBN}, 
+Inc.*](https://www.rtx.com/what-we-do/bbn-technologies#gdpr) (BBN), 
 an engineering consultancy with close ties to MIT. His work increasingly
 concerns the interaction between people and computer systems, including the use
 of computers to support learning, problem-solving, and decision-making 
@@ -282,6 +282,11 @@ in 1959 ([Winston
 2016](https://www.nature.com/articles/530282a.pdf); 
 [Bernstein 1981](https://www.newyorker.com/magazine/1981/12/14/a-i); 
 [McCarthy 1979](http://jmc.stanford.edu/articles/lisp/lisp.pdf), p. 6)).
+
+Papert joins Piaget's *Centre International d’Épistémologie Génétique* in Geneva, 
+Switzerland 
+([Papert 1980](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf), 
+p. 208).
 
 McCarthy develops the central ideas of LISP (LISt Processor), initially
 conceived as a formal language for manipulating symbolic expressions. To his

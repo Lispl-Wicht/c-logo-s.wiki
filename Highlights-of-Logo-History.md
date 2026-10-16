@@ -174,7 +174,7 @@ Wiener publishes [The Human Use of Human
 Beings](https://monoskop.org/images/9/90/Wiener_Norbert_The_Human_Use_of_Human_Beings_1950.pdf)
 as a critical perspective on the societal effects of cybernetics.
 
-**1951** Shannon presents a mechnic, cybernetic mouse which autonomously moves
+**1951** Shannon presents a mechanic, cybernetic mouse which autonomously moves
 through a maze 
 ([Hoggett
     2009](https://cyberneticzoo.com/mazesolvers/1951-maze-solving-mouse-claude-shannon-american/)). 

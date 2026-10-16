@@ -792,9 +792,10 @@ Logo and the computer as a medium for learning, advancing an emancipatory
 conception of *computer literacy* that resonates with 
 [Weizenbaum's concerns](#1960s-1), and articulating a conception of 
 *computational thinking* grounded in the expansion of human ways of 
-knowing (Papert 1980, pp. 155, 182). Among its central themes are the 
-screen turtle, turtle geometry, and the idea that children can learn 
-by constructing and exploring computational models. 
+knowing (Papert 1980, pp. 155, 182; for earlier uses of the term “computational thinking," 
+see [Childs 2015](https://csed.phd/2015/12/29/the-origins-of-computational-thinking-part-1/)). 
+Among *Mindstorm's* central themes are the screen turtle, turtle geometry, and the 
+idea that children can learn by constructing and exploring computational models. 
 
 Abelson and [Andrea diSessa](https://bse.berkeley.edu/andrea-disessa), a
 physicist and education researcher, publish *[Turtle Geometry: The Computer as a

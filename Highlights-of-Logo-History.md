@@ -247,7 +247,7 @@ of computers to support learning, problem-solving, and decision-making
 
 McCarthy moves from Dartmouth College to MIT 
 ([Rajamaran 2014](https://www.ias.ac.in/article/fulltext/reso/019/03/0198-0207),
-p. 203)).
+p. 203).
 
 **1957** FORTRAN I is presented at the Western Joint Computer Conference in Los
 Angeles ([Backus 1978](https://doi.org/10.1145/800025.1198345), p. 40).

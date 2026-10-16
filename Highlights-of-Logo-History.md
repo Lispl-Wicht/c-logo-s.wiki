@@ -281,7 +281,7 @@ Intelligence Group) of what becomes the MIT Artificial Intelligence Laboratory
 in 1959 ([Winston 
 2016](https://www.nature.com/articles/530282a.pdf); 
 [Bernstein 1981](https://www.newyorker.com/magazine/1981/12/14/a-i); 
-[McCarthy 1979](http://jmc.stanford.edu/articles/lisp/lisp.pdf), p. 6)).
+[McCarthy 1979](http://jmc.stanford.edu/articles/lisp/lisp.pdf), p. 6).
 
 Papert joins Piaget's *Centre International d’Épistémologie Génétique* in Geneva, 
 Switzerland 

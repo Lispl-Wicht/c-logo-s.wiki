@@ -256,7 +256,16 @@ McCarthy moves from Dartmouth College to MIT
 ([Rajamaran 2014](https://www.ias.ac.in/article/fulltext/reso/019/03/0198-0207),
 p. 203).
 
-**1957** FORTRAN I is presented at the Western Joint Computer Conference in Los
+**1957** [Frank Rosenblatt](https://www.britannica.com/biography/Frank-Rosenblatt) 
+publishes his report on *Project PARA*, titled: 
+[*The Perceptron: A Perceiving and Recognizing Automaton*](https://github.com/Dasin-star/computer-science-books/blob/main/ai/the-perceptron-a-perceiving-and-recognizing-automaton-rosenblatt-1957.pdf). Drawing on research in 
+physiological psychology, neural-network models, and statistical approaches to 
+learning and recognition, Rosenblatt proposes a system intended to model aspects 
+of perception and learning. The perceptron becomes an important precursor of modern 
+neural networks, although its capabilities and limitations will remain subjects of 
+substantial debate.
+
+FORTRAN I is presented at the Western Joint Computer Conference in Los
 Angeles ([Backus 1978](https://doi.org/10.1145/800025.1198345), p. 40).
     
 European and American mathematician and engineers begin working towards an
@@ -264,6 +273,7 @@ international standard for a high-level programming language, building on and
 seeking to improve upon existing languages such as FORTRAN. This collaboration
 leads to ALGOL ([Perlis
 1978](https://dl.acm.org/doi/pdf/10.1145/800025.1198352)).
+
 
 On 4 October, the Soviet Union launches Sputnik 1, the first artificial
 satellite to orbit Earth. The launch intensifies concerns in the United States
@@ -320,6 +330,16 @@ Laboratory*](https://distributedmuseum.illinois.edu/exhibit/biological_computer_
 interdisciplinary centre for research into cybernetics, self-organising systems,
 biological processes, and the relationships between living and artificial
 systems. 
+
+**1959** [Jerome Y. Lettvin](https://archivesspace.mit.edu/repositories/2/resources/1017), 
+[Humberto R. Maturana](https://onlinelibrary.wiley.com/doi/abs/10.1002/sres.3070), 
+McCulloch, and Pitts publish 
+[*What the Frog's Eye Tells the Frog's Brain*](https://ieeexplore.ieee.org/document/4065609).
+Investigating the frog's optic nerve, they identify four functionally distinct types of nerve 
+fibres that respond to different visual patterns, largely independently of overall illumination. 
+Their findings challenge the view of vision as a passive registration of light intensity and 
+suggest that sensory processing already involves the selective extraction of features from the 
+visual field.
 
 ## 1960s
 
@@ -643,6 +663,13 @@ The BBN and MIT participants publish their collaborative project's final report,
 In 1969, Solomon returns with Papert to the MIT, and both form a *Logo Group* in Minsky's
 A.I. Group headed by Papert. This group and Feurzeigs ETD continue their
 LOGO research independently (Solomon et al. 2020, p. 36; Feurzeig 2011, p. 294).
+
+Minsky and Papert publish 
+[*Perceptrons: An Introduction to Computational Geometry*](https://direct.mit.edu/books/monograph/3132/PerceptronsAn-Introduction-to-Computational), 
+in which they mathematically examine the capabilities and limitations of Rosenblatt's perceptron 
+model. They also discuss research on biological vision, including Lettvin et al.'s study of the 
+frog's visual system (1959), situating it within the wider history of cybernetics and pattern 
+recognition.
 
 At MIT, a tethered drawing robot is invented.
 

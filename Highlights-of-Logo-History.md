@@ -294,9 +294,8 @@ potential strategic importance
 
 Minsky [joins MIT](https://news.mit.edu/2016/marvin-minsky-obituary-0125) and,
 together with McCarthy, establishes the institutional foundations (Artificial
-Intelligence Group) of what becomes the MIT Artificial Intelligence Laboratory
-in 1959 ([Winston 
-2016](https://www.nature.com/articles/530282a.pdf); 
+Intelligence Group) of what later becomes the MIT Artificial Intelligence Laboratory 
+([Winston 2016](https://www.nature.com/articles/530282a.pdf); 
 [Bernstein 1981](https://www.newyorker.com/magazine/1981/12/14/a-i); 
 [McCarthy 1979](http://jmc.stanford.edu/articles/lisp/lisp.pdf), p. 6).
 

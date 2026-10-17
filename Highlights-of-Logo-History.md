@@ -841,7 +841,7 @@ which focuses on the mathematical ideas that can be explored through turtle
 geometry. They describe *TURTLE TALK* as a set of commands that can be
 implemented as an extension of Logo or adapted to other programming languages. 
 
-**Smalltalk-80** becomes an influential expression of object-oriented
+*Smalltalk-80* becomes an influential expression of object-oriented
 programming and an integrated programming environment. Its approach organises
 computation around objects that communicate by sending messages. The development
 of Smalltalk draws on several influences, including Simula, whose class and

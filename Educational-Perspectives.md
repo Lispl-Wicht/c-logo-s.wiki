@@ -222,7 +222,7 @@ representation to another (pp. 100–113).
 The position that *learning involves the active construction of knowledge structures by the individual* inspired
 further interpretations with particular emphasis on the processes 
 of "assimilation and accomodation" through which cognitive structures are continually reorganised in response 
-to experience ([von Glasersfeld 2014](https://www.aippc.it/wp-content/uploads/2019/04/2014.02.094.107.pdf), p.96). A 
+to experience ([von Glasersfeld 2014](https://www.aippc.it/wp-content/uploads/2019/04/2014.02.094.107.pdf), p.96)—a 
 position that resonates with von Foerster's *Second-Order Cybernetics* 
 ([Mueller 2007](https://philarchive.org/archive/MLLWIR), pp. 14-17).
 

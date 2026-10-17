@@ -106,9 +106,9 @@ conference proceedings (Edwards 1996, p. 189). In 1967, another participant in t
 be applied reflexively to the practice of cybernetics itself. Her address, published in 1968 as 
 *Cybernetics of Cybernetics* becomes an important reference point for the development of 
 *second-order cybernetics* 
-([von Foerster 2003], p. 302; Mead 1968. In: 
-[von Foerster et al. (eds.)](https://archive.org/details/lccn_66056435/page/n29/mode/2up), p. 1-11). 
-This epistemological orientation has affinities with 
+(von Foerster 2003, p. 302; Mead 1968. In: 
+[von Foerster et al. (eds.)](https://archive.org/details/lccn_66056435/page/n29/mode/2up), 
+p. 1-11). This epistemological orientation has affinities with 
 [radical constructivism](Educational-Perspectives#radical-constructivism-von-glasersfeld).
 
 **1947** Norbert Wiener publishes his open letter, [“A Scientist

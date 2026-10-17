@@ -1211,7 +1211,7 @@ Thinking”](https://doi.org/10.1145/1118178.1118215) in *Communications of the
 ACM*. Her article gives influential expression to the idea that concepts and
 approaches from computer science can inform problem-solving and system design
 across disciplines. Although Papert had already used the term *computational
-thinking* in *Mindstorms* (1980), Wing's formulation gives it a renewed and
+thinking* in *Mindstorms* ([1980](#1980s)), Wing's formulation gives it a renewed and
 distinctive prominence in computer science education and public debate. 
 
 Wing completed her bachelor's and master's degrees in electrical engineering and

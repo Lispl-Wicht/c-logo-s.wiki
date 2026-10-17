@@ -95,14 +95,21 @@ capable of describing natural and technical systems within a common framework
 
 **1946** McCulloch organises a series of conferences on these topics under the
 auspices of the Macy Foundation. Ten conferences in this series, subsequently
-known as the *Macy Conferences*, take place between 1946 and 1953 (ibid.). 
+known as the [*Macy Conferences*](https://www.asc-cybernetics.org/foundations/history/MacyPeople.htm), 
+take place between 1946 and 1953 (ibid.). 
 
 [*Heinz von Foerster*](https://doi.org/10.1007/978-1-84882-525-3_19) is invited
 to participate in a conference, where he gives a much-discussed presentation on
-a quantum-physical theory of memory. He is subsequently appointed editor of the
-conference proceedings and becomes one of the pioneers of [*radical
-constructivism*](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-Perspectives#radical-constructivism-von-glasersfeld)
-(Edwards 1996, p. 189). 
+a quantum-physical theory of memory; he is subsequently appointed editor of the
+conference proceedings (Edwards 1996, p. 189). In 1967, another participant in the conferences, 
+—[Margaret Mead](https://www.britannica.com/biography/Margaret-Mead)— calls for cybernetics to 
+be applied reflexively to the practice of cybernetics itself. Her address, published in 1968 as 
+*Cybernetics of Cybernetics* becomes an important reference point for the development of 
+*second-order cybernetics* 
+([von Foerster 2003], p. 302; Mead 1968. In: 
+[von Foerster et al. (eds.)](https://archive.org/details/lccn_66056435/page/n29/mode/2up), p. 1-11). 
+This epistemological orientation has affinities with 
+[radical constructivism](Educational-Perspectives#radical-constructivism-von-glasersfeld).
 
 **1947** Norbert Wiener publishes his open letter, [“A Scientist
 Rebels”](https://www.theatlantic.com/magazine/archive/1947/01/a-scientist-rebels/656040/),

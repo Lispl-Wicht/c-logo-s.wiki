@@ -102,7 +102,7 @@ take place between 1946 and 1953 (Edwards 1996, p. 189).
 to participate in a conference, where he gives a much-discussed presentation on
 a quantum-physical theory of memory; he is subsequently appointed editor of the
 conference proceedings (Edwards 1996, p. 189). In 1967, another participant in the conferences, 
-—[Margaret Mead](https://www.britannica.com/biography/Margaret-Mead)— calls for cybernetics to 
+[Margaret Mead](https://www.britannica.com/biography/Margaret-Mead), calls for cybernetics to 
 be applied reflexively to the practice of cybernetics itself. Her address, published in 1968 as 
 *Cybernetics of Cybernetics* becomes an important reference point for the development of 
 *second-order cybernetics* 

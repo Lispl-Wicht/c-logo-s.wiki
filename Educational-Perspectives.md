@@ -222,12 +222,14 @@ representation to another (pp. 100–113).
 The position that *learning involves the active construction of knowledge structures by the individual* inspired
 further interpretations with particular emphasis on the processes 
 of "assimilation and accomodation" through which cognitive structures are continually reorganised in response 
-to experience ([von Glasersfeld 2014](https://www.aippc.it/wp-content/uploads/2019/04/2014.02.094.107.pdf), p.96).
+to experience ([von Glasersfeld 2014](https://www.aippc.it/wp-content/uploads/2019/04/2014.02.094.107.pdf), p.96). A 
+position that resonates with von Foerster's *Second-Order Cybernetics* 
+([Mueller 2007](https://philarchive.org/archive/MLLWIR), pp. 14-17).
 
 In critical engagement with Piaget and in combination with [cybernetics views](https://cepa.info/fulltexts/1707.pdf), 
-von Glasersfeld published his conclusion in 1974 that learning is solely based on hypotheses about the world that 
-we cannot experience immediately. Any individual constructs individual cognitive structures that are locally adjusted during 
-equilibration when the schemata do not match concrete experiences. 
+von Glasersfeld published his conclusion in [1974](Highlights-of-Logo-History#1930s) that learning is solely based 
+on hypotheses about the world that we cannot experience immediately. Any individual constructs individual cognitive 
+structures that are locally adjusted during equilibration when the schemata do not match concrete experiences. 
 
 Learning theories inspired by radical constructivism fundamentally question transmissive conceptions of teaching. 
 If knowledge cannot simply be transferred from one mind to another, the educational task shifts from transmitting 

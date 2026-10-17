@@ -671,7 +671,7 @@ model (1957)](#1950s). They also discuss research on biological vision, includin
 frog's visual system (1959), situating it within the wider history of cybernetics and pattern 
 recognition.
 
-At MIT, a tethered drawing robot is invented.
+At MIT, [a tethered drawing robot is invented](https://logothings.github.io/logothings/The70s.html).
 
 **Late 1960s-early 1970s** At *Xerox Palo Alto Research Center (Xerox PARC)*, 
 [Alan Kay](https://computerhistory.org/profile/alan-kay-2/),

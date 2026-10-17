@@ -697,7 +697,9 @@ p. 2;
 [Kay 1970](https://tinlizzie.org/VPRIPapers/hc_pers_comp_for_children.pdf),
 p. 4). Engelbart's work at SRI provides an important antecedent to this research, 
 with technologies demonstrated in 1968 subsequently developed further in the interactive 
-computing systems of Xerox PARC
+computing systems of Xerox PARC. In the early 1980s, *Apple* will incorporate design ideas 
+associated with Xerox PARC's work on graphical user interfaces and interactive personal 
+computing into its own computers, notably the *Lisa* and *Macintosh*.
 
 **Historical note: On the legacy of SIMULA**
 > SIMULA emerged from work on simulation and was initially developed in 1962 by

@@ -1161,7 +1161,7 @@ and classroom use, it complements Harvey's more computer-science-oriented
 treatment of Logo. 
 
 **1998** *Seymour Papert* becomes emeritus at MIT. *Mitchel Resnick* succeeds
-him as the **LEGO Papert Professor of Learning Research** at the Media
+him as the *LEGO Papert Professor of Learning Research* at the Media
 Lab. Drawing inspiration from 
 [*Friedrich
 Fröbel*](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-Perspectives#fr%C3%B6bel)
@@ -1171,7 +1171,7 @@ the
 approach to creative learning. 
 
 **1999** LEGO launches the *LEGO Mindstorms Robotics Invention System*,
-featuring the programmable **RCX** (*Robotic Command eXplorer*). The product
+featuring the programmable *RCX* (*Robotic Command eXplorer*). The product
 brings programmable robotics, developed through the long-running collaboration
 between LEGO and the MIT Media Lab, to a much wider audience. The name
 *Mindstorms* recalls Papert's influential 1980 book. 

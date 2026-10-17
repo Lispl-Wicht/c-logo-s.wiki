@@ -660,7 +660,7 @@ The BBN and MIT participants publish their collaborative project's final report,
 *Programming-Languages as a Conceptual Framework for Teaching Mathematics* 
 ([1970](https://doi.org/10.1145/965754.965757)).
 
-In 1968, [*Douglas Engelbart*](https://www.britannica.com/biography/Douglas-Engelbart) and his team at the [*Stanford Research Institute*] 
+**1968** [*Douglas Engelbart*](https://www.britannica.com/biography/Douglas-Engelbart) and his team at the [*Stanford Research Institute*] 
 (https://www.britannica.com/place/SRI-International) (SRI) demonstrate the results of their research on augmenting human intellect. Their 
 presentation showcases computer technologies that anticipate many features of interactive computing that became widespread during the 1980s 
 and 1990s. The demonstration, widely known as [“the mother of all demos”](https://www.youtube.com/watch?v=B6rKUf9DWRI&t=2s), includes a 
@@ -668,7 +668,7 @@ computer mouse, hypertext, shared document editing, and videoconferencing. The c
 (https://www.youtube.com/watch?v=aJ6SbvrjxZA) of the “home computer of tomorrow” makes tangible the gap between experimental research and 
 contemporary visions of personal computing.
 
-In 1969, Papert and Feurzeig's former collaborator Solomon return to MIT, where both establish a *Logo Group* within Marvin Minsky's A.I. 
+**1969** Papert and Feurzeig's former collaborator Solomon return to MIT, where both establish a *Logo Group* within Marvin Minsky's A.I. 
 Group. The Logo Group and Feurzeig's ETD continue their Logo research independently (Solomon et al. 2020, p. 36; Feurzeig 2011, p. 294).
 
 Minsky and Papert publish 

@@ -666,7 +666,7 @@ augmenting human intellect. Their presentation showcases computer technologies t
 became widespread during the 1980s and 1990s. The demonstration, widely known as 
 [“the mother of all demos”](https://www.youtube.com/watch?v=B6rKUf9DWRI&t=2s), includes a 
 computer mouse, hypertext, shared document editing, and videoconferencing. The contrast between these achievements and the 
-[BBC's 1967 vision](https://www.youtube.com/watch?v=aJ6SbvrjxZA) of the “home computer of tomorrow” makes tangible the gap between 
+BBC's 1967 vision of the “[home computer of tomorrow](https://www.youtube.com/watch?v=aJ6SbvrjxZA) ” makes tangible the gap between 
 experimental research and contemporary visions of personal computing.
 
 **1969** Papert and Feurzeig's former collaborator Solomon return to MIT, where both establish a *Logo Group* within Marvin Minsky's A.I. 

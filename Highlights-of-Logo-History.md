@@ -666,8 +666,8 @@ LOGO research independently (Solomon et al. 2020, p. 36; Feurzeig 2011, p. 294).
 
 Minsky and Papert publish 
 [*Perceptrons: An Introduction to Computational Geometry*](https://direct.mit.edu/books/monograph/3132/PerceptronsAn-Introduction-to-Computational), 
-in which they mathematically examine the capabilities and limitations of Rosenblatt's perceptron 
-model. They also discuss research on biological vision, including Lettvin et al.'s study of the 
+in which they mathematically examine the capabilities and limitations of [Rosenblatt's perceptron 
+model (1957)](#1950s). They also discuss research on biological vision, including Lettvin et al.'s study of the 
 frog's visual system (1959), situating it within the wider history of cybernetics and pattern 
 recognition.
 

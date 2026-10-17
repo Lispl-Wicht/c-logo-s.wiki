@@ -950,9 +950,10 @@ beginning computer science students, the book introduces programming through
 symbolic computation, placing the emphasis on programming principles rather than
 turtle geometry. 
 
-**1985–1989** Following the closure of the Atari Cambridge Research Lab in 1984,
-Cynthia Solomon, Margaret Minsky, and Brian Harvey publish [*LogoWorks:
-Challenging Programs in
+**1985–1989** Following 
+[the closure of the Atari Cambridge Research Lab](https://atarionline.org/video-game-crash-1983) 
+in 1984, Cynthia Solomon, Margaret Minsky, and Brian Harvey publish 
+[*LogoWorks: Challenging Programs in 
 Logo*](https://logothings.github.io/logothings/logoworks/Home.html) in 1985. The
 collection brings together projects developed by Logo enthusiasts associated
 with the lab. Its activities range from wordplay, stories, and games to turtle

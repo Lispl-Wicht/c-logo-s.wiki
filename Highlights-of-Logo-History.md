@@ -833,7 +833,7 @@ for later interpretations, see
 Among *Mindstorm's* central themes are the screen turtle, turtle geometry, and the 
 idea that children can learn by constructing and exploring computational models. 
 
-Abelson and [Andrea diSessa](https://bse.berkeley.edu/andrea-disessa), a
+Abelson and [*Andrea diSessa*](https://bse.berkeley.edu/andrea-disessa), a
 physicist and education researcher, publish *[Turtle Geometry: The Computer as a
 Medium for Exploring
 Mathematics](https://direct.mit.edu/books/oa-monograph/4663/Turtle-GeometryThe-Computer-as-a-Medium-for)*,

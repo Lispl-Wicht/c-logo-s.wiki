@@ -96,7 +96,7 @@ capable of describing natural and technical systems within a common framework
 **1946** McCulloch organises a series of conferences on these topics under the
 auspices of the Macy Foundation. Ten conferences in this series, subsequently
 known as the [*Macy Conferences*](https://www.asc-cybernetics.org/foundations/history/MacyPeople.htm), 
-take place between 1946 and 1953 (ibid.). 
+take place between 1946 and 1953 (Edwards 1996, p. 189). 
 
 [*Heinz von Foerster*](https://doi.org/10.1007/978-1-84882-525-3_19) is invited
 to participate in a conference, where he gives a much-discussed presentation on

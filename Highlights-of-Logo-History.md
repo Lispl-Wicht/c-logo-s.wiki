@@ -880,7 +880,7 @@ Inc. (LCSI)](https://el.media.mit.edu/logo-foundation/what_is_logo/history.html)
 to develop and commercialise Logo. Papert becomes chairman, and his former
 student [Brian
 Silverman](https://discover.research.utoronto.ca/21307-brian-silverman) becomes 
-director of research. LCSI subsequently develops Apple Logo and versions for
+director of research. LCSI subsequently develops *Apple Logo* and versions for
 other computers, helping Logo reach a wider audience. 
  
 **Historical note: Another trajectory in the commercialisation of computer

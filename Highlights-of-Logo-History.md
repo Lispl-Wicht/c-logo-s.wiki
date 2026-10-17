@@ -1034,8 +1034,8 @@ worlds.
 
 Work on the [*Programmable Brick*](https://www.youtube.com/watch?v=vLbEh1Sik2M)
 begins at the Media Lab in 1986. The initial design team includes *Brian
-Silverman*, *Fred G. Martin*, Steve Ocko, Mitch Resnick, Seymour Papert, and
-*Allan Toft*, who joins the project from LEGO. A first breadboard prototype is
+Silverman*, *Fred G. Martin*, *Allan Toft*, who 
+joins the project from LEGO, Ocko, Resnick, and Papert. A first breadboard prototype is
 built in 1987. Unlike earlier LEGO/Logo systems, which connect physical
 constructions to a separate computer, the Programmable Brick aims to incorporate
 the computer itself into the construction. 

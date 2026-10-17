@@ -410,7 +410,7 @@ state of the art from his perspective
     
 [Seymour Papert](https://www.britannica.com/biography/Seymour-Papert) and Minsky
 begin a collaboration grounded in shared interests in intelligence, learning,
-and the work of Jean Piaget. Their subsequent work at MIT brings questions about
+and the work of Piaget. Their subsequent work at MIT brings questions about
 children's learning and cognitive development into sustained contact with
 research in artificial intelligence (Solomon et al. 2020, p. 8). 
 

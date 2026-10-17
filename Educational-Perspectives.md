@@ -19,10 +19,10 @@
 most [profound and influential](https://dailypapert.com/wp-content/uploads/2025/06/Stager-Constructionism-2025-paper.pdf) 
 interpretations of Logo. However, constructionism and Logo have distinct histories: 
 Logo predates [constructionism as a named educational theory](https://dailypapert.com/wp-content/uploads/2021/02/Constructionism-NSF-Proposal.pdf), having originated within the work of [the BBN team](https://link.springer.com/article/10.1007/s10758-010-9168-4) 
-([1960s](https://github.com/Lispl-Wicht/c-logo-s/wiki/Highlights-of-Logo-History#logo-history-in-the-narrower-sense)), 
+([1960s](Highlights-of-Logo-History#logo-history-in-the-narrower-sense)), 
 while constructionism became a [central theoretical framework](https://constructionism2025.inf.ethz.ch/) 
 for understanding Logo as a learning medium 
-([1980s](https://github.com/Lispl-Wicht/c-logo-s/wiki/Highlights-of-Logo-History#1980s)).
+([1980s](Highlights-of-Logo-History#1980s)).
 
 cLogos seeks to preserve the characteristics of Logo that have enabled such interpretations 
 to emerge, without committing the language itself to a single pedagogical framework.
@@ -121,7 +121,8 @@ such as his later successor
 [conservation of liquids](https://dorsch.hogrefe.com/stichwort/szeminska-alina) Papert refers to in 
 *Mindstorms* (Papert 1980, pp. 40-41).
 
-Central to Piaget's theory from the 1930s is that learning involves the active construction of knowledge structures by the individual 
+Central to Piaget's theory from the 
+[1930s](Highlights-of-Logo-History#1930s) is that learning involves the active construction of knowledge structures by the individual 
 through interaction with the environment. Papert describes Piaget's position as recognising "children as builders of their own 
 intellectual structures" which they acquire by "'Piagetian learning' or 'learning without being taught'" (p. 7). 
 Papert posits that development of knowledge structures is dependant from the cultural material that surrounds the children (ibid.). 

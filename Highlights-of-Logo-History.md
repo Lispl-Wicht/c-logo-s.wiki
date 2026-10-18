@@ -735,8 +735,21 @@ developing problem-solving strategies (Papert 1980, p. 58). This identification
 can also help children distance themselves from failure: rather than
 interpreting an unsuccessful result as a personal failure, they can treat it as
 a mistake in the turtle's program (Solomon et al. 2020, p. 41). 
-With Solomon, he publishes [Logo Memo No. 3](http://hdl.handle.net/1721.1/5836) on
-*Twenty Things To Do With A Computer*, particularly with the turtle.
+
+Papert outlines his vision of *A Computer Laboratory for Elementary Schools* in 
+[Logo Memo No. 1](http://hdl.handle.net/1721.1/5834). In 
+[Logo Memo No. 2](http://hdl.handle.net/1721.1/5835), 
+*Teaching Children Thinking*, he makes explicit his educational position, drawing on 
+Dewey, Montessori, and Piaget. Together with Solomon, he also publishes 
+[*Logo Memo No. 3*](http://hdl.handle.net/1721.1/5836), *Twenty Things to Do with a Computer*, 
+which proposes a wide range of applications, including activities involving the turtle.
+
+He elaborates his vision of *A Computer Laboratory for Elementary Schools* in 
+[*Logo Memo No. 1*](http://hdl.handle.net/1721.1/5834), and together with Solomon he publishes 
+[*Logo Memo No. 3*](http://hdl.handle.net/1721.1/5836) on
+*Twenty Things To Do With A Computer*, particularly with the turtle. With 
+[*Logo Memo No. 2*](http://hdl.handle.net/1721.1/5835), Papert indicates the connection to his 
+Piaget-informed position on children's thinking.
     
 **1972** BBN engineer *Paul Wexelblat* develops Irving, a wireless floor
 turtle controlled by Logo instructions transmitted by radio. The robot can move,

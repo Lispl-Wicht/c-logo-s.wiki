@@ -735,6 +735,8 @@ developing problem-solving strategies (Papert 1980, p. 58). This identification
 can also help children distance themselves from failure: rather than
 interpreting an unsuccessful result as a personal failure, they can treat it as
 a mistake in the turtle's program (Solomon et al. 2020, p. 41). 
+With Solomon, he publishes [Logo Memo No. 3](http://hdl.handle.net/1721.1/5836) on
+*Twenty Things To Do With A Computer*, particularly with the turtle.
     
 **1972** BBN engineer *Paul Wexelblat* develops Irving, a wireless floor
 turtle controlled by Logo instructions transmitted by radio. The robot can move,
@@ -746,7 +748,7 @@ At MIT, the Logo environment develops in parallel. The computer facilities
 provide interactive terminals with television-like display screens, alongside
 printers for hard-copy output 
 ([Goldstein et
-al. 1975](https://dspace.mit.edu/entities/publication/e872965e-f6e2-423c-885e-33163c9d3d63), p. 12). 
+al. 1975](http://hdl.handle.net/1721.1/6221), p. 12). 
 A *screen turtle*, also called a *light turtle*, is introduced, enabling the 
 movements of an idealised turtle to be represented on a display. 
 
@@ -770,7 +772,7 @@ sound output.
 
 At MIT, the Logo project continues to produce documentation and
 implementations. 
-[*Logo Memo 7*](https://dspace.mit.edu/entities/publication/b3a67090-ad15-42da-98f4-df0a568c559b), 
+[*Logo Memo No. 7*](http://hdl.handle.net/1721.1/6226), 
 the Logo Manual, is published in 1974, co-authored
 by [*Harold
 Abelson*](https://ilpstex.mit.edu/content/faculty-profiles/harold-abelson) and
@@ -778,9 +780,9 @@ collaborators. Abelson, a mathematician and computer scientist, contributes to
 the development and documentation of the MIT Logo system. 
 
 The MIT implementation is written in MACLisp, the Lisp dialect widely used in
-the AI Lab. Its implementation strategy is documented in Logo Memo 11, LLOGO: An
-Implementation of LOGO in LISP 
-([Goldstein et al. 1974](https://dspace.mit.edu/entities/publication/ec3d7996-c82f-4338-b5b4-39cbe7d33f12)). 
+the AI Lab. Its implementation strategy is documented in *Logo Memo No. 11*, 
+*LLOGO: An Implementation of LOGO in LISP* 
+([Goldstein et al. 1974](http://hdl.handle.net/1721.1/6220)). 
 The report discusses design decisions in the Lisp implementation and compares it
 with alternative implementations in assembly language. It also documents
 facilities for character-oriented terminals, graphical turtles, and music

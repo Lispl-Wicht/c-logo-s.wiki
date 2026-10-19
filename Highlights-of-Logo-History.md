@@ -720,13 +720,15 @@ development under Papert's leadership.
     
 **1971** [Mike Paterson](https://grokipedia.com/page/mike_paterson), a visiting
 computer scientist at MIT, contributes to the development of the LOGO-controlled
-[*floor
-    turtle*](https://cyberneticzoo.com/cyberneticanimals/1969-the-logo-turtle-seymour-papert-marvin-minsky-et-al-american/), 
+[*floor turtle*](https://cyberneticzoo.com/cyberneticanimals/1969-the-logo-turtle-seymour-papert-marvin-minsky-et-al-american/), 
 a physical robot connected to the computer by a cable. Its designation draws inspiration from the 
 [cybernetic
 tortoises](https://github.com/Lispl-Wicht/c-logo-s/wiki/Representational-shift-considerations#turtle-space)
 developed by Grey Walter. The robot's movements are controlled through Logo
-instructions, extending programming into physical space.
+instructions, extending programming into physical space. A *display turtle* 
+or *screen turtle*, later also called a *light turtle*, is introduced, enabling 
+the movements of an idealised turtle to be represented on a display 
+(Logo Memo No. 3, p. 12; Papert 1980, p. 56).
 
 Papert regards the turtle as a particularly promising educational
 object. Children can identify with it, imagine themselves in its place, and
@@ -761,9 +763,7 @@ At MIT, the Logo environment develops in parallel. The computer facilities
 provide interactive terminals with television-like display screens, alongside
 printers for hard-copy output 
 ([Goldstein et
-al. 1975](http://hdl.handle.net/1721.1/6221), p. 12). 
-A *screen turtle*, also called a *light turtle*, is introduced, enabling the 
-movements of an idealised turtle to be represented on a display. 
+al. 1975](http://hdl.handle.net/1721.1/6221), p. 12).  
 
 The relationship between physical and screen turtles offers an opportunity to
 explore isomorphism: the correspondence between the movements of a physical

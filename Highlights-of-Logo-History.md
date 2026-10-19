@@ -775,8 +775,10 @@ and visual representation becomes an important feature of the Logo educational
 environment. 
     
 **1973-1979** Different forms of interaction with the floor turtle are
-explored. A button-based controller (*button box*) allows children to direct the
-turtle without entering commands through the conventional computer
+explored. A button-based controller introduced by 
+[*Radia Perelman*](https://www.invent.org/inductees/radia-perlman) 
+(*TORTIS*, see [*Logo Memo No. 9*](http://hdl.handle.net/1721.1/6224)) 
+allows children to direct the turtle without entering commands through the conventional computer
 interface. The programming of movement can thus be approached independently of
 the usual Logo interaction. 
 

@@ -750,9 +750,10 @@ mathematics education, which informs the ongoing research on Logo. The
 [*Logo Memo Archive*](https://dailypapert.com/mit-logo-memos/) lists 61 memos published up to 
 1981, documenting technical, conceptual, and empirical aspects of the Logo Group's research.
     
-**1972** BBN engineer *Paul Wexelblat* develops Irving, a wireless floor
-turtle controlled by Logo instructions transmitted by radio. The robot can move,
-draw, sound its horn, and detect obstacles through contact sensors. Its mobility
+**1972** BBN engineer *Paul Wexelblat* develops 
+[*Irving*](https://cyberneticzoo.com/cyberneticanimals/1969-the-logo-turtle-seymour-papert-marvin-minsky-et-al-american/), 
+a wireless floor turtle controlled by Logo instructions transmitted by radio. The robot can move,
+draw, sound its horn, and later detect obstacles through contact sensors. Its mobility
 extends the possibilities for exploring problem-solving strategies, including
 those involving algebraic relationships (Feurzeig 2011, p. 293). 
 

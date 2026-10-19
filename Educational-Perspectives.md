@@ -327,8 +327,9 @@ integration of theory and practice that would later characterise much of educati
 
 There is another connection to the lineage that ultimately lead to 
 Constructionism: *[Wiener](https://www.norbertwiener.org/)*—who termed the foundational discipline
-of self-regulatory systems as "Cybernetics" that also was an important starting point of later computer 
-science—was [deeply influenced by Dewey's philosophy](https://doi.org/10.1109/NORBERT.2014.6893928). 
+of self-regulatory systems as [*Cybernetics*](Highlights-of-Logo-History#1940s) that also was an 
+important starting point of later computer science—was 
+[deeply influenced by Dewey's philosophy](https://doi.org/10.1109/NORBERT.2014.6893928). 
 
 These historical connections are only the visible traces of deeper conceptual intersections 
 of compatible approaches that might most likely cross-fertilise, by asking slightly different 

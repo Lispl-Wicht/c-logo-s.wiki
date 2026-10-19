@@ -1114,11 +1114,10 @@ implementations for. Berkeley Logo therefore occupies an intermediate position
 between Terrapin and LCSI in some respects, while all three share a substantial
 common foundation as Logo implementations. 
 
-**1993** *Logo Computer Systems, Inc.* (LCSI) releases *MicroWorlds Project
-Builder*, the first product in its *MicroWorlds* family. It extends the Logo
-environment with drawing tools, graphics, sound, and animation, supporting the
-creation of multimedia projects, games, and simulations. The environment builds
-on the educational ambitions of 
+**1993** LCSI releases *MicroWorlds Project Builder*, the first product in its 
+*MicroWorlds* family. It extends the Logo environment with drawing tools, graphics, 
+sound, and animation, supporting the creation of multimedia projects, games, and 
+simulations. The environment builds on the educational ambitions of 
 LogoWriter while taking advantage of more capable personal computers. 
 ([LCSI's history of Logo](https://el.media.mit.edu/logo-foundation/what_is_logo/history.html).) 
 

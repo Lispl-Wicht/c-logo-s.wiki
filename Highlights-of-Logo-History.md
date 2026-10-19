@@ -744,7 +744,11 @@ Papert outlines his vision of *A Computer Laboratory for Elementary Schools* in
 [Montessori](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-Perspectives#help-me-to-help-myself-montessori), and 
 [Piaget](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-Perspectives#cognitive-constructivism-piaget). Together with Solomon, he also publishes 
 [*Logo Memo No. 3*](http://hdl.handle.net/1721.1/5836), *Twenty Things to Do with a Computer*, 
-which proposes a wide range of applications, including activities involving the turtle.
+which proposes a wide range of applications, including activities involving the turtle. 
+In [*Logo Memo No. 4*](http://hdl.handle.net/1721.1/5837), Papert outlines his conception of 
+mathematics education, which informs the ongoing research on Logo. The 
+[*Logo Memo Archive*](https://dailypapert.com/mit-logo-memos/) lists 61 memos published up to 
+1981, documenting technical, conceptual, and empirical aspects of the Logo Group's research.
     
 **1972** BBN engineer *Paul Wexelblat* develops Irving, a wireless floor
 turtle controlled by Logo instructions transmitted by radio. The robot can move,

@@ -791,7 +791,7 @@ sound output.
 
 **Historical note: On the optimistic ideological position in engineering and computer science**
 > At Stanford, John McCarthy drafts a manuscript entitled 
-> *Technology and the Enhancement of Man (What Needs to Be Invented)*(https://stacks.stanford.edu/file/mt301nd7838/SC0524_1996-060_b03_f04_Tech_and_the_Enhancement_of_Man.pdf) (1974). 
+> [*Technology and the Enhancement of Man (What Needs to Be Invented)*](https://stacks.stanford.edu/file/mt301nd7838/SC0524_1996-060_b03_f04_Tech_and_the_Enhancement_of_Man.pdf) (1974). 
 > In this series of essays, the mathematician and AI pioneer outlines a broad vision of technology-driven societies. 
 > He envisages societies with necessarily limited populations (p. 6 of the archived PDF) and argues that technological 
 > advances will improve people's lives (p. 4). Economically, he maintains that "it is better to be rich than to be poor" 

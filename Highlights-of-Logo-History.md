@@ -304,8 +304,8 @@ Intelligence Group) of what later becomes the MIT Artificial Intelligence Labora
 [Bernstein 1981](https://www.newyorker.com/magazine/1981/12/14/a-i); 
 [McCarthy 1979](http://jmc.stanford.edu/articles/lisp/lisp.pdf), p. 6).
 
-Papert joins Piaget's *Centre International d’Épistémologie Génétique* in Geneva, 
-Switzerland 
+[Seymour Papert](https://www.britannica.com/biography/Seymour-Papert) joins Piaget's *Centre 
+International d’Épistémologie Génétique* in Geneva, Switzerland 
 ([Papert 1980](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf), 
 p. 208).
 
@@ -416,9 +416,8 @@ Minsky publishes *Steps Toward Artificial Intelligence*, surveying the field's
 state of the art from his perspective 
 ([Minsky 1961](https://courses.csail.mit.edu/6.803/pdf/steps.pdf)).
     
-[Seymour Papert](https://www.britannica.com/biography/Seymour-Papert) and Minsky
-begin a collaboration grounded in shared interests in intelligence, learning,
-and the work of Piaget. Their subsequent work at MIT brings questions about
+Papert and Minsky begin a collaboration grounded in shared interests in intelligence, 
+learning, and the work of Piaget. Their subsequent work at MIT brings questions about
 children's learning and cognitive development into sustained contact with
 research in artificial intelligence (Solomon et al. 2020, p. 8). 
 

@@ -1073,6 +1073,11 @@ the computer itself into the construction.
 The St. Paul Logo Project continues to document and publish its observations of
 Logo-based learning in schools. 
 
+*Paul E. Goldenberg* and Feurzeig publish 
+[*Exploring Language with Logo*](https://archive.org/details/exploringlanguag00gold/mode/2up) 
+in 1987, exploring how Logo can be used to investigate and work with linguistic structures of 
+natural languages.
+
 In Costa Rica, the *Programa Nacional de Informática Educativa* develops an
 extensive programme of educational computing in public schools. Beginning in the
 late 1980s, Logo becomes an important tool within the initiative. Teacher
@@ -1098,6 +1103,14 @@ objects within the environment
 prototype-based approach would later be among the influences on
 JavaScript. Morphic also develops ideas of directness, liveness, and live
 editing that are relevant to the history of graphical programming environments. 
+
+*Philip G. Lewis* publishes 
+[*Approaching Precalculus Mathematics Discretely*](https://archive.org/details/approachingpreca0000lewi/mode/2up),
+using Logo to explore a broad range of secondary-school mathematics topics through 
+discrete approaches. The book is complemented by 
+[*Investigations in Algebra*](https://mitpress.mit.edu/9780262031448/investigations-in-algebra/) 
+by *Albert A. Cuoco*, which explores "combinatorics, number theory, the study of discrete functions, 
+and other topics that are not on the traditional path to calculus."
 
 **1992** Harvey releases 
 [*Berkeley Logo*](https://github.com/jrincayc/ucblogo-code), an open-source

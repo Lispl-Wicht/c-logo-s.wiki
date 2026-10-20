@@ -42,7 +42,7 @@ mathematician, publishes
 Numbers*](https://doi.org/10.1007/BF01565439), a contribution to the development
 of recursion theory in the context of questions concerning formal calculability.
 
-[*Alan M. Turing*](https://www.britannica.com/biography/Alan-Turing), also a athematiciam,
+[*Alan M. Turing*](https://www.britannica.com/biography/Alan-Turing), also a mathematician,
 publishes 
 [*On Computable Numbers, with an Application to the
 Entscheidungsproblem*](https://doi.org/10.1112%2Fplms%2Fs2-42.1.230). He 

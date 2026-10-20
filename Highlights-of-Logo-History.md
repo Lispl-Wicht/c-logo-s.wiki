@@ -5,7 +5,8 @@ memory, with its relentless, marketing-driven focus on the future. Yet it is its
 a product of history, even as it tends to forget the foundations on which it rests.
 
 This collection aims to outline the wider context of the interdependent influences 
-that have shaped Logo and its legacy. It is not intended as a comprehensive history 
+that have shaped Logo and its legacy, and, through them, the ways computers have been 
+understood and used in classrooms. It is not intended as a comprehensive history 
 of every implementation or project, but as a selective account of the people, ideas, 
 technologies, and educational ambitions that intersect with the development of Logo. 
 It may serve as a means of continuing this work, giving those who boarded the train 

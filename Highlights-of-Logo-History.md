@@ -61,7 +61,7 @@ their understanding of the world.
 
 ## 1940s
 
-**1942** The Macy Foundation's first *Cerebral Inhibition Meeting*, an
+**1942** The [Macy Foundation's](https://macyfoundation.org/) first *Cerebral Inhibition Meeting*, an
 interdisciplinary conference concerned with neural systems, takes place. Among
 its invited participants is [*Warren
 S. McCulloch*](https://direct.mit.edu/books/monograph/4062/Rebel-GeniusWarren-S-McCulloch-s-Transdisciplinary),

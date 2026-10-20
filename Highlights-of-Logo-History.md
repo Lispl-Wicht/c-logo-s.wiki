@@ -533,8 +533,7 @@ interpreter](https://applescoop.org/story/history-of-microsoft-altair-basic-wind
 1998](https://www.cs.toronto.edu/~bor/199y08/backus-fortran-copy.pdf), p. 72; 
 > [Dijkstra
 1968](https://homepages.cwi.nl/~storm/teaching/reader/Dijkstra68.pdf), p. 147). 
-> (Backus 1998, p. 72; Dijkstra 1968, p. 147). Such jumps can facilitate the
-> development of so-called *spaghetti code*. 
+> Such jumps can facilitate the development of so-called *spaghetti code*. 
 >
 > The *structured-programming movement* sought to address these problems by
 > promoting more disciplined control structures and program organisation. Later

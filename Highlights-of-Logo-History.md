@@ -1,3 +1,23 @@
+A lack of historical awareness invites repeated astonishment: developments whose 
+histories have been forgotten seem to arise out of nowhere. The "computer age," 
+understood as a social movement, is particularly prone to this erosion of collective 
+memory, with its relentless, marketing-driven focus on the future. Yet it is itself 
+a product of history, even as it tends to forget the foundations on which it rests.
+
+This collection aims to outline the wider context of the interdependent influences 
+that have shaped Logo and its legacy. It is not intended as a comprehensive history 
+of every implementation or project, but as a selective account of the people, ideas, 
+technologies, and educational ambitions that intersect with the development of Logo. 
+It may serve as a means of continuing this work, giving those who boarded the train 
+at a later station the opportunity to take a few trains back into the past. They may 
+discover valuable ideas that illuminate new approaches—and find that some gaps thought 
+to have only recently been identified had already been explored by those who travelled 
+before them.
+
+For a brief overview of the broader history of artificial-intelligence research, including 
+further examples of early projects and their context, see 
+[MIT CSAIL's collection of AI films](https://projects.csail.mit.edu/films/aifilms/AIFilms.html).
+
 A lack of historical awareness invites repeated astonishment: developments whose
 histories are forgotten seem to arise out of nowhere. The "computer age" as a
 social movement, with its relentless marketing-oriented focus on the future, is
@@ -8,7 +28,11 @@ This collection of information aims to outline the wider context of the
 interdependent influences that have shaped Logo and its legacy. It is not
 intended as a comprehensive history of every implementation or project, but as a
 selective account of the people, ideas, technologies, and educational ambitions
-that intersect with the development of Logo. 
+that intersect with the development of Logo. It may become a tool for continuing 
+the work, and give those who boarded the train at a later station the opportunity 
+to take a few trains back into the past. They may discover valuable things that 
+illuminate new approaches—and find that some gaps thought to be newly discovered 
+had already been explored by those who travelled before them.
 
 For a brief overview of the broader history of artificial-intelligence research,
 with further examples of early projects and their context, see [MIT CSAIL's

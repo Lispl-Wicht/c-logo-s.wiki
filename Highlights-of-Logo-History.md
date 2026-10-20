@@ -789,8 +789,30 @@ the usual Logo interaction.
 The physical turtle is also developed with additional sensory capabilities and
 sound output. 
 
-At MIT, the Logo project continues to produce documentation and
-implementations. 
+**Historical note: On the optimistic ideological position in engineering and computer science**
+> At Stanford, John McCarthy drafts a manuscript entitled 
+> *Technology and the Enhancement of Man (What Needs to Be Invented)*(https://stacks.stanford.edu/file/mt301nd7838/SC0524_1996-060_b03_f04_Tech_and_the_Enhancement_of_Man.pdf) (1974). 
+> In this series of essays, the mathematician and AI pioneer outlines a broad vision of technology-driven societies. 
+> He envisages societies with necessarily limited populations (p. 6 of the archived PDF) and argues that technological 
+> advances will improve people's lives (p. 4). Economically, he maintains that "it is better to be rich than to be poor" 
+> and expects technology to provide more goods and thereby sustain prosperity. He also envisages technology relieving 
+> women of domestic work, including childcare (pp. 66–67).
+
+> McCarthy favours capitalism over a socialism whose improvement he locates in an indistinct future. He further argues that 
+> "the more well-off members of society" will legitimately be the first to benefit from technologies that improve society 
+> (p. 55). At the same time, he regards the United States as underdeveloped in several areas, including education, health, 
+> and inclusion (p. 49). He proposes that increasingly refined mathematical proofs, developed through interaction with 
+> artificially intelligent computer systems, could enable objective solutions to societal problems (pp. 43–45). In his 
+> discussion of education (p. 26), McCarthy questions both the effectiveness of the U.S. educational system in fostering 
+> intellectual curiosity and the assumption that the knowledge it seeks to impart is necessarily beneficial to students. 
+> He proposes redesigning textbooks so that students can learn directly from experts' written accounts, with computers 
+> potentially monitoring their progress and their difficulties serving as feedback for revising the instructional material. 
+> By advocating that textbooks bypass teachers as far as possible, McCarthy envisages an educational arrangement in which 
+> much of the teacher's instructional role becomes redundant. His proposal thus exemplifies a technologically oriented 
+> conception of education in which the transmission of subject knowledge and the monitoring of learning can be separated, 
+> to a considerable extent, from the teacher–student relationship.
+
+At MIT, the Logo project continues to produce documentation and implementations. 
 [*Logo Memo No. 7*](http://hdl.handle.net/1721.1/6226), 
 the Logo Manual, is published in 1974, co-authored
 by [*Harold

@@ -810,7 +810,8 @@ sound output.
 > By advocating that textbooks bypass teachers as far as possible, McCarthy envisages an educational arrangement in which 
 > much of the teacher's instructional role becomes redundant. His proposal thus exemplifies a technologically oriented 
 > conception of education in which the transmission of subject knowledge and the monitoring of learning can be separated, 
-> to a considerable extent, from the teacher–student relationship.
+> to a considerable extent, from the teacher–student relationship. See also *Powell* on the 1972 conference on the 
+> *social implications of machine intelligence research* ([2023](https://doi.org/10.1017/bjt.2023.8)).
 
 At MIT, the Logo project continues to produce documentation and implementations. 
 [*Logo Memo No. 7*](http://hdl.handle.net/1721.1/6226), 

@@ -346,11 +346,14 @@ visual field.
 
 ## 1960s
 
-**1960** In *Man-Computer Symbiosis*, Licklider outlines a vision of
-human–computer cooperation. He envisages computers handling routine operations
-and preparing information for decisions, while people retain responsibility for
-setting objectives and making judgements within the bounds they specify 
-([Licklider 1960](https://groups.csail.mit.edu/medg/people/psz/Licklider.html)).
+**1960**  In *Some Moral and Technical Consequences of Automation: As Machines Learn They May Develop 
+Unforeseen Strategies at Rates That Baffle Their Programmers*, Wiener continues to alert the public 
+to the societal risks of technological advancement ([Wiener 1960](https://doi.org/10.1126/science.131.3410.1355)).
+
+In *Man-Computer Symbiosis*, Licklider outlines a vision of human–computer cooperation. He 
+envisages computers handling routine operations and preparing information for decisions, 
+while people retain responsibility for setting objectives and making judgements within the 
+bounds they specify ([Licklider 1960](https://groups.csail.mit.edu/medg/people/psz/Licklider.html)).
 
 McCarthy publishes *Recursive Functions of Symbolic Expressions and Their
 Computation by Machine, Part I*, presenting LISP as a programming language and
@@ -810,8 +813,9 @@ sound output.
 > By advocating that textbooks bypass teachers as far as possible, McCarthy envisages an educational arrangement in which 
 > much of the teacher's instructional role becomes redundant. His proposal thus exemplifies a technologically oriented 
 > conception of education in which the transmission of subject knowledge and the monitoring of learning can be separated, 
-> to a considerable extent, from the teacher–student relationship. See also *Powell* on the 1972 conference on the 
-> *social implications of machine intelligence research* ([2023](https://doi.org/10.1017/bjt.2023.8)).
+> to a considerable extent, from the teacher–student relationship. For a contemporary discussion of the broader social 
+> implications of machine intelligence research, see Powell ([2023](https://doi.org/10.1017/bjt.2023.8)), on the 1972 
+> conference devoted to these issues.
 
 At MIT, the Logo project continues to produce documentation and implementations. 
 [*Logo Memo No. 7*](http://hdl.handle.net/1721.1/6226), 

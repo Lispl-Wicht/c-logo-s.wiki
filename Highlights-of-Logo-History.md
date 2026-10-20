@@ -564,7 +564,7 @@ interpreter](https://applescoop.org/story/history-of-microsoft-altair-basic-wind
 > necessarily means *undogmatic*, nor *mathematical* necessarily means
 > *impractical.*
 
-**1964** Papert joins Minsky's AI Group (Solomon 2020, p. 8).
+**1964** Papert joins Minsky's AI Group (Solomon 2020, p. 8; Papert 1980, p. 208).
 
 BBN demonstrates an interactive, multi-user computer system that points towards
 the practical use of time-sharing in educational settings, including public

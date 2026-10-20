@@ -502,7 +502,7 @@ direct interaction with a computer ([Shaw 1964](http://bitsavers.informatik.uni-
 
 [*John G. Kemeny*](https://history.computer.org/pioneers/kemeny.html) 
 and [*Thomas E. Kurtz*](https://history.computer.org/pioneers/kurtz.html), 
-both mathematician at Dartmouth college, pursue the goal of making computers and
+both mathematicians at Dartmouth college, pursue the goal of making computers and
 programming accessible to university students across disciplines. They begin
 developing [BASIC](https://www.dartmouth.edu/basicfifty/basic.html) 
 (*Beginner's All-purpose Symbolic Instruction Code*), a language

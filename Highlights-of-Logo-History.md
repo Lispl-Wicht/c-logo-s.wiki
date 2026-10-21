@@ -1007,7 +1007,7 @@ investigate the use of Logo in education. Its observations and intermediate
 findings are published in subsequent reports, including [a study published in
 1985](https://eric.ed.gov/?id=EJ323685). 
 
-[Brian Harvey](https://www2.eecs.berkeley.edu/Faculty/Homepages/harvey.html), a
+[*Brian Harvey*](https://www2.eecs.berkeley.edu/Faculty/Homepages/harvey.html), a
 computer science educator at the University of California, Berkeley, and a
 former member of MIT's Logo Group, publishes the [first
 volume](https://archive.org/details/computersciencel0000harv) of his series
@@ -1015,6 +1015,12 @@ volume](https://archive.org/details/computersciencel0000harv) of his series
 beginning computer science students, the book introduces programming through
 symbolic computation, placing the emphasis on programming principles rather than
 turtle geometry. 
+
+[*Sherry Turkle*](https://sherryturkle.mit.edu/), a sociologist and psychologist at MIT, 
+publishes the first edition of 
+[*The Second Self: Computers and the Human Spirit*](https://direct.mit.edu/books/monograph/2327/The-Second-SelfComputers-and-the-Human-Spirit). Drawing on interviews with children, students, engineers, and computer enthusiasts, 
+Turkle examines how people experience computers and how their encounters with them shape their 
+thinking, their understanding of themselves, and their relationship with the world.
 
 **1985–1989** Following 
 [the closure of the Atari Cambridge Research Lab](https://atarionline.org/video-game-crash-1983) 

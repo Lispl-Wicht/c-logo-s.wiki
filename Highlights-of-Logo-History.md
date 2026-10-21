@@ -1082,7 +1082,7 @@ variables and their visibility are handled.
 > In 1998, the term *open source* was adopted as a label for an approach to software development 
 > that substantially overlaps with the free-software movement but places greater emphasis on the 
 > practical benefits of source text availability and collaborative development. The 
-> [*Open Source Initiative* (OSI)(https://opensource.org/about/history-of-the-open-source-initiative), 
+> [*Open Source Initiative* (OSI)](https://opensource.org/about/history-of-the-open-source-initiative), 
 > founded that year, helped establish and promote the term.
 
 In 1985, the [MIT Media Lab](https://www.media.mit.edu/) is established,

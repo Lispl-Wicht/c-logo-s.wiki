@@ -1048,6 +1048,35 @@ extend Logo in different directions. *ObjectLOGO*, for example, introduces
 object-oriented programming facilities and lexical scoping, changing how
 variables and their visibility are handled. 
 
+**Historical note: On institutionalising free software**
+
+> *Richard Stallman*, a programmer at MIT's AI Lab, recalls the upheaval of the late 1970s 
+> and early 1980s, when the commercialisation of 
+> [*Lisp machines*](https://pqnelson.github.io/org-notes/comp-sci/lisp/machine.html) transformed 
+> the laboratory's established culture of software sharing. 
+> The emergence of two competing companies, *Symbolics* and *Lisp Machines, Inc. (LMI)*, 
+> and their recruitment of laboratory personnel eventually undermined the collaborative 
+> development of the laboratory's Lisp system 
+> ([Stallman 1983](https://www.gnu.org/gnu/road-to-gnu.html)).
+>
+> Stallman concluded that preserving software freedom required more than individual goodwill: 
+> it called for collective action and a legal framework that would protect users' rights to run, 
+> study, modify, and share software. He announced the 
+> [GNU Project](https://www.gnu.org/) in 1983 to develop a free, Unix-compatible operating system, 
+> and founded the [Free Software Foundation (FSF)](https://www.fsf.org/) in 1985 to support this 
+> effort and promote software freedom. The 
+> [GNU General Public License (GPL)](https://www.gnu.org/licenses/gpl-3.0.en.html), first published 
+> in 1989, subsequently provided a legal mechanism for protecting these freedoms through copyleft licensing.
+>
+> The GNU Project's history intersects with, but is distinct from, another struggle over the freedom to 
+> develop and distribute operating-system software: the legal dispute between 
+> *Unix System Laboratories* (USL) and *Berkeley Software Design, Inc.* (BSDI), which began in 1992 and 
+> concerned alleged use of AT&T-copyrighted code in BSD-related software. The litigation hindered the 
+> distribution and development of BSD systems at a crucial time. Meanwhile, Linus Torvalds began 
+> developing the [*Linux kernel*](https://www.kernel.org/) in 1991. Combined with GNU software, 
+> Linux subsequently became the kernel of a widely used free, Unix-like operating system, commonly known as 
+> [GNU/Linux](https://www.gnu.org/gnu/linux-and-gnu.html).
+
 In 1985, the [MIT Media Lab](https://www.media.mit.edu/) is established,
 incorporating Papert's research into the *Epistemology and Learning* group. The
 group develops the educational and theoretical programme of 
@@ -1155,7 +1184,7 @@ by *Albert A. Cuoco*, which explores "combinatorics, number theory, the study of
 and other topics that are not on the traditional path to calculus."
 
 **1992** Harvey releases 
-[*Berkeley Logo*](https://github.com/jrincayc/ucblogo-code), an open-source
+[*Berkeley Logo*](https://github.com/jrincayc/ucblogo-code), a GNU
 implementation developed in conjunction with his textbook series, *Computer
 Science Logo Style*. In its reference manual, Harvey describes its design as
 combining “Terrapin-style tokenization” with “LCSI-style syntax,” calling this
@@ -1315,7 +1344,7 @@ into an independent project.
 Turkle publishes 
 [*Alone Together: Why We Expect More From Technology And Less From Each Other*](https://sts-program.mit.edu/book/alone-together-expect-technology-less-eachother/). Drawing on 15 years of research and hundreds of 
 interviews with children and adults, she examines how mobile communication, 
-social networking, and sociable robots shape human relationships, exploring 
+online social networking, and sociable robots shape human relationships, exploring 
 the tensions between technological connectivity and the need for intimacy, 
 solitude, and genuine human connection.
 

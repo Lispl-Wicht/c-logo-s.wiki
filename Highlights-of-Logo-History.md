@@ -1073,9 +1073,10 @@ variables and their visibility are handled.
 > develop and distribute operating-system software: the legal dispute between 
 > *Unix System Laboratories* (USL) and *Berkeley Software Design, Inc.* (BSDI), which began in 1992 and 
 > concerned alleged use of AT&T-copyrighted code in BSD-related software. The litigation hindered the 
-> distribution and development of BSD systems at a crucial time. Meanwhile, Linus Torvalds began 
-> developing the [*Linux kernel*](https://www.kernel.org/) in 1991. Combined with GNU software, 
-> Linux subsequently became the kernel of a widely used free, Unix-like operating system, commonly known as 
+> distribution and development of [BSD systems](https://www.freebsd.org/) at a crucial time. Meanwhile, 
+> *Linus Torvalds* began developing the [*Linux kernel*](https://www.kernel.org/) in 1991 as a computer 
+> science student. Combined with GNU software, Linux subsequently became the kernel of a widely used 
+> free, Unix-like operating system, commonly known as 
 > [GNU/Linux](https://www.gnu.org/gnu/linux-and-gnu.html).
 
 In 1985, the [MIT Media Lab](https://www.media.mit.edu/) is established,

@@ -600,20 +600,18 @@ p. 291):
 > 3. It should permit the expression of mathematically rich non-numerical
 > algorithms, as well as numerical one.
 
-**1966** Feurzeig and his BBN group, including Cynthia Solomon and 
-[Daniel
-Bobrow](https://www.legacy.com/us/obituaries/nytimes/name/daniel-bobrow-obituary?id=20220750),
-begin developing LOGO in collaboration with Seymour Papert, who works with the
-group as a consultant. Bobrow, a former doctoral student in MIT's Artificial
-Intelligence Group, had completed his doctorate in 1964 and was heading BBN's AI
-Group. 
+**1966** [Daniel
+Bobrow](https://www.legacy.com/us/obituaries/nytimes/name/daniel-bobrow-obituary?id=20220750), 
+a former doctoral student in MIT's AI Group, had completed his doctorate in 1964 and worked at BBN since 1962. 
+With Solomon and other colleagues, he implements the *BBN-LISP System* based on LISP 1.5 
+([1966](https://softwarepreservation.computerhistory.org/LISP/bbnlisp/BBN-LISP-System_Feb1966.pdf)).
 
-The new language draws on Lisp, initially conceived by its developers as *Baby
-Lisp* or *Lisp without parentheses*. Feurzeig proposes the name LOGO, derived from
-the ancient Greek word λόγος (lógos), meaning thought, word or speech,
-reflecting the initial emphasis on manipulating words and sentences. The design
-combines this linguistic orientation with a conception of programming as a
-medium for exploring ideas. 
+Feurzeig and his BBN group, including Solomon and Bobrow, begin developing LOGO in collaboration 
+with Papert, who works with the group as a consultant. The new language draws on BBN-LISP, initially 
+conceived by its developers as *Baby Lisp* or *Lisp without parentheses*. Feurzeig proposes the 
+name LOGO, derived from the ancient Greek word λόγος (lógos), meaning thought, word or speech,
+reflecting the initial emphasis on manipulating words and sentences. The design combines this 
+linguistic orientation with a conception of programming as a medium for exploring ideas. 
 
 Papert's contribution is particularly significant in shaping the direction of
 the project towards a programming language designed specifically for

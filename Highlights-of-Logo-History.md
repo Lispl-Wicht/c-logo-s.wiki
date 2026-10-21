@@ -757,7 +757,8 @@ Papert outlines his vision of *A Computer Laboratory for Elementary Schools* in
 *Teaching Children Thinking*, he makes explicit his educational position, drawing on 
 [Dewey](Educational-Perspectives#experiential-learning-dewey), 
 [Montessori](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-Perspectives#help-me-to-help-myself-montessori), and 
-[Piaget](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-Perspectives#cognitive-constructivism-piaget). Together with Solomon, he also publishes 
+[Piaget](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-Perspectives#cognitive-constructivism-piaget)
+(see also [*Logo Memo No. 8*](https://dailypapert.com/wp-content/uploads/2021/12/AIM-298.pdf)). Together with Solomon, he also publishes 
 [*Logo Memo No. 3*](https://dailypapert.com/wp-content/uploads/2021/12/AIM-248.pdf), *Twenty Things to Do with a Computer*, 
 which proposes a wide range of applications, including activities involving the turtle. 
 In [*Logo Memo No. 4*](https://dailypapert.com/wp-content/uploads/2021/12/AIM-249.pdf), Papert outlines his conception of 

@@ -752,15 +752,15 @@ interpreting an unsuccessful result as a personal failure, they can treat it as
 a mistake in the turtle's program (Solomon et al. 2020, p. 41). 
 
 Papert outlines his vision of *A Computer Laboratory for Elementary Schools* in 
-[Logo Memo No. 1](http://hdl.handle.net/1721.1/5834). In 
-[Logo Memo No. 2](http://hdl.handle.net/1721.1/5835), 
+[*Logo Memo No. 1*](https://dailypapert.com/wp-content/uploads/2021/12/AIM-246.pdf). In 
+[*Logo Memo No. 2*](https://dailypapert.com/wp-content/uploads/2021/12/AIM-247.pdf), 
 *Teaching Children Thinking*, he makes explicit his educational position, drawing on 
 [Dewey](Educational-Perspectives#experiential-learning-dewey), 
 [Montessori](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-Perspectives#help-me-to-help-myself-montessori), and 
 [Piaget](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-Perspectives#cognitive-constructivism-piaget). Together with Solomon, he also publishes 
-[*Logo Memo No. 3*](http://hdl.handle.net/1721.1/5836), *Twenty Things to Do with a Computer*, 
+[*Logo Memo No. 3*](https://dailypapert.com/wp-content/uploads/2021/12/AIM-248.pdf), *Twenty Things to Do with a Computer*, 
 which proposes a wide range of applications, including activities involving the turtle. 
-In [*Logo Memo No. 4*](http://hdl.handle.net/1721.1/5837), Papert outlines his conception of 
+In [*Logo Memo No. 4*](https://dailypapert.com/wp-content/uploads/2021/12/AIM-249.pdf), Papert outlines his conception of 
 mathematics education, which informs the ongoing research on Logo. The 
 [*Logo Memo Archive*](https://dailypapert.com/mit-logo-memos/) lists 61 memos published up to 
 1981, documenting technical, conceptual, and empirical aspects of the Logo Group's research.
@@ -776,7 +776,7 @@ At MIT, the Logo environment develops in parallel. The computer facilities
 provide interactive terminals with television-like display screens, alongside
 printers for hard-copy output 
 ([Goldstein et
-al. 1975](http://hdl.handle.net/1721.1/6221), p. 12).  
+al. 1975](https://dailypapert.com/wp-content/uploads/2021/12/AIM-307a.pdf), p. 12).  
 
 The relationship between physical and screen turtles offers an opportunity to
 explore isomorphism: the correspondence between the movements of a physical
@@ -790,7 +790,7 @@ environment.
 **1973-1975** Different forms of interaction with the floor turtle are
 explored. A button-based controller introduced by 
 [*Radia Perlman*](https://www.invent.org/inductees/radia-perlman) 
-(*TORTIS*, see [*Logo Memo No. 9*](http://hdl.handle.net/1721.1/6224)) 
+(*TORTIS*, see [*Logo Memo No. 9*](https://dailypapert.com/wp-content/uploads/2021/12/AIM-311.pdf)) 
 allows children to direct the turtle without entering commands through the conventional computer
 interface. The programming of movement can thus be approached independently of
 the usual Logo interaction. The physical turtle is also developed with additional 
@@ -822,7 +822,7 @@ sensory capabilities and sound output.
 > conference devoted to these issues.
 
 At MIT, the Logo project continues to produce documentation and implementations. 
-[*Logo Memo No. 7*](http://hdl.handle.net/1721.1/6226), 
+[*Logo Memo No. 7*](https://dailypapert.com/wp-content/uploads/2021/12/AIM-313.pdf), 
 the Logo Manual, is published in 1974, co-authored
 by [*Harold
 Abelson*](https://ilpstex.mit.edu/content/faculty-profiles/harold-abelson) and
@@ -832,7 +832,7 @@ the development and documentation of the MIT Logo system.
 The MIT implementation is written in MACLisp, the Lisp dialect widely used in
 the AI Lab. Its implementation strategy is documented in *Logo Memo No. 11*, 
 *[LLOGO](https://github.com/PDP-10/its/tree/master/src/llogo): An Implementation of LOGO in LISP* 
-([Goldstein et al. 1974](http://hdl.handle.net/1721.1/6220)). 
+([Goldstein et al. 1974](https://dailypapert.com/wp-content/uploads/2021/12/AIM-307.pdf)). 
 The report discusses design decisions in the Lisp implementation and compares it
 with alternative implementations in assembly language. It also documents
 facilities for character-oriented terminals, graphical turtles, and music

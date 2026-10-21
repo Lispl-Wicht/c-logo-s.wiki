@@ -624,7 +624,7 @@ might make possible in children's learning.
 
 (Solomon et al. 2020, pp. 9, 33; Feurzeig 2011, p. 291)
 
-**Historical note: ELIZA and Joseph Weizenbaum**
+**Historical note: Natural Language Processing, ELIZA and Joseph Weizenbaum**
 
 > In 1966, Joseph Weizenbaum publishes *ELIZA—A Computer Program for the Study of Natural Language Communication between Man and Machine* 
 > in Communications of the ACM ([Weizenbaum 1966](https://doi.org/10.1145/365153.365168)). 

@@ -823,14 +823,6 @@ Abelson*](https://ilpstex.mit.edu/content/faculty-profiles/harold-abelson) and
 collaborators. Abelson, a mathematician and computer scientist, contributes to
 the development and documentation of the MIT Logo system. 
 
-In [*Logo Memo No. 20*](https://dailypapert.com/wp-content/uploads/2021/12/AIM-343.pdf), Solomon describes how 
-the teacher can use the Logo environment, including its anthropomorphised turtle, to lead learners towards a 
-*computer culture*. She emphasises the teacher's role in fostering an inquiry-oriented learning environment 
-in which learners can explore their ideas, encounter errors, and develop ways of investigating and correcting 
-them. The computer culture described by Solomon was rooted in the culture of the MIT AI Group 
-(Solomon et al. 2020, pp. 10–13). The aspiration to introduce children to such a culture was already present 
-in the first LOGO classroom experiments (Solomon et al. 2020, p. 35).
-
 The MIT implementation is written in MACLisp, the Lisp dialect widely used in
 the AI Lab. Its implementation strategy is documented in *Logo Memo No. 11*, 
 *[LLOGO](https://github.com/PDP-10/its/tree/master/src/llogo): An Implementation of LOGO in LISP* 
@@ -839,6 +831,14 @@ The report discusses design decisions in the Lisp implementation and compares it
 with alternative implementations in assembly language. It also documents
 facilities for character-oriented terminals, graphical turtles, and music
 generation. 
+
+In [*Logo Memo No. 20*](https://dailypapert.com/wp-content/uploads/2021/12/AIM-343.pdf), Solomon describes how 
+the teacher can use the Logo environment, including its anthropomorphised turtle, to lead learners towards a 
+*computer culture*. She emphasises the teacher's role in fostering an inquiry-oriented learning environment 
+in which learners can explore their ideas, encounter errors, and develop ways of investigating and correcting 
+them. The computer culture described by Solomon was rooted in the culture of the MIT AI Group 
+(Solomon et al. 2020, pp. 10–13). The aspiration to introduce children to such a culture was already present 
+in the first LOGO classroom experiments (Solomon et al. 2020, p. 35).
 
 Further applications of LOGO are explored across school subjects, including
 mathematics—particularly geometry—language education, music, and

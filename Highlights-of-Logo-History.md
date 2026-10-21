@@ -601,23 +601,27 @@ p. 291):
 > algorithms, as well as numerical one.
 
 **1966** [Daniel
-Bobrow](https://www.legacy.com/us/obituaries/nytimes/name/daniel-bobrow-obituary?id=20220750), 
-a BBN employee since 1962 had completed his doctorate in 1964 in MIT's AI Group. With Solomon 
-and other colleagues, he implements the *BBN-LISP System* based on LISP 1.5 
-([1966](https://softwarepreservation.computerhistory.org/LISP/bbnlisp/BBN-LISP-System_Feb1966.pdf)).
+Bobrow](https://www.legacy.com/us/obituaries/nytimes/name/daniel-bobrow-obituary?id=20220750) 
+a BBN employee since 1962, had completed his doctorate at MIT in 1964, working in its AI Group. 
+With *D. Lucille Darley*, *Daniel L. Murphy*, Solomon, and *Warren Teitelman*, he develops the 
+BBN-LISP System, documented in a report published in February 1966. The system's implementation 
+draws on the LISP 1.5 definition while incorporating its own design and implementation choices 
+([Bobrow et al. 1966](https://softwarepreservation.computerhistory.org/LISP/bbnlisp/BBN-LISP-System_Feb1966.pdf)).
 
 Feurzeig and his BBN group, including Solomon and Bobrow, begin developing LOGO in collaboration 
-with Papert, who works with the group as a consultant. The new language draws on BBN-LISP, initially 
-conceived by its developers as *Baby Lisp* or *Lisp without parentheses*. Feurzeig proposes the 
-name LOGO, derived from the ancient Greek word λόγος (lógos), meaning thought, word or speech,
-reflecting the initial emphasis on manipulating words and sentences. The design combines this 
-linguistic orientation with a conception of programming as a medium for exploring ideas. 
+with Papert, who works with the group as a consultant. Initially conceived by the group as 
+*Baby Lisp* or *Lisp without parentheses*, the new language is implemented in BBN-LISP on BBN's 
+time-shared SDS 940. Feurzeig proposes the name LOGO, derived from the ancient Greek λόγος (*lógos*), 
+associated with *word*, *speech*, and *thought*, reflecting the initial emphasis on manipulating words 
+and sentences. The design combines this linguistic orientation with a conception of programming 
+as a medium for exploring ideas.
 
 Papert's contribution is particularly significant in shaping the direction of
 the project towards a programming language designed specifically for
 children. The transition from STRINGCOMP to LOGO is therefore not merely a
 technical modification: it also reflects a reconsideration of what programming
 might make possible in children's learning.  
+
 (Solomon et al. 2020, pp. 9, 33; Feurzeig 2011, p. 291)
 
 **Historical note: ELIZA and Joseph Weizenbaum**

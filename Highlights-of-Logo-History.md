@@ -832,14 +832,6 @@ with alternative implementations in assembly language. It also documents
 facilities for character-oriented terminals, graphical turtles, and music
 generation. 
 
-In [*Logo Memo No. 20*](https://dailypapert.com/wp-content/uploads/2021/12/AIM-343.pdf), Solomon describes how 
-the teacher can use the Logo environment, including its anthropomorphised turtle, to lead learners towards a 
-*computer culture*. She emphasises the teacher's role in fostering an inquiry-oriented learning environment 
-in which learners can explore their ideas, encounter errors, and develop ways of investigating and correcting 
-them. The computer culture described by Solomon was rooted in the culture of the MIT AI Group 
-(Solomon et al. 2020, pp. 10–13). The aspiration to introduce children to such a culture was already present 
-in the first LOGO classroom experiments (Solomon et al. 2020, p. 35).
-
 Further applications of LOGO are explored across school subjects, including
 mathematics—particularly geometry—language education, music, and
 science. Turtle-based activities, increasingly involving the screen turtle,
@@ -848,6 +840,14 @@ become a prominent part of this work.
 Subsystems of the digital Logo environment designed to support introductory
 programming, mathematical learning, and musical exploration are investigated in
 learning laboratories with primary- and secondary-school-aged children. 
+
+In [*Logo Memo No. 20*](https://dailypapert.com/wp-content/uploads/2021/12/AIM-343.pdf), Solomon describes how 
+the teacher can use the Logo environment, including its anthropomorphised turtle, to lead learners towards a 
+*computer culture*. She emphasises the teacher's role in fostering an inquiry-oriented learning environment 
+in which learners can explore their ideas, encounter errors, and develop ways of investigating and correcting 
+them. The computer culture described by Solomon was rooted in the culture of the MIT AI Group 
+(Solomon et al. 2020, pp. 10–13). The aspiration to introduce children to such a culture was already present 
+in the first LOGO classroom experiments (Solomon et al. 2020, p. 35).
 
 **1976-1977** The *Apple Computer 1 (Apple I)* is introduced in 1976 as an early
 *microcomputers* aimed primarily at computer hobbyists. Its design anticipates

@@ -681,7 +681,7 @@ BBC's 1967 vision of the “[home computer of tomorrow](https://www.youtube.com/
 experimental research and contemporary visions of personal computing.
 
 **1969** Papert and Feurzeig's former collaborator Solomon return to MIT, where both establish a *Logo Group* within Marvin Minsky's A.I. 
-Group. The Logo Group and Feurzeig's ETD continue their Logo research independently (Solomon et al. 2020, p. 36; Feurzeig 2011, p. 294).
+Group. Papert's Logo Group and Feurzeig's ETD continue their Logo research independently (Solomon et al. 2020, p. 36; Feurzeig 2011, p. 294).
 
 Minsky and Papert publish 
 [*Perceptrons: An Introduction to Computational Geometry*](https://direct.mit.edu/books/monograph/3132/PerceptronsAn-Introduction-to-Computational), 

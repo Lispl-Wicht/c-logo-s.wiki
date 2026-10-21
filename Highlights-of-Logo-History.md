@@ -1065,9 +1065,10 @@ variables and their visibility are handled.
 > [GNU Project](https://www.gnu.org/) in 1983 to develop a free, Unix-compatible operating system, 
 > and founded the [Free Software Foundation (FSF)](https://www.fsf.org/) in 1985 to support this 
 > effort and promote software freedom. The 
-> [GNU General Public License (GPL)](https://www.gnu.org/licenses/gpl-3.0.en.html), first published 
+> [*GNU General Public License* (GPL)](https://www.gnu.org/licenses/gpl-3.0.en.html), first published 
 > in 1989, subsequently provided a legal mechanism for protecting these freedoms through 
-> [*copyleft*](https://www.gnu.org/licenses/copyleft.html.en) licensing.
+> [*copyleft*](https://www.gnu.org/licenses/copyleft.html.en) licensing,  alongside older permissive 
+> licensing traditions, exemplified by the [*MIT License*](https://mit-license.org/).
 >
 > The GNU Project's history intersects with, but is distinct from, another struggle over the freedom to 
 > develop and distribute operating-system software: the legal dispute between 
@@ -1083,7 +1084,9 @@ variables and their visibility are handled.
 > that substantially overlaps with the free-software movement but places greater emphasis on the 
 > practical benefits of source text availability and collaborative development. The 
 > [*Open Source Initiative* (OSI)](https://opensource.org/about/history-of-the-open-source-initiative), 
-> founded that year, helped establish and promote the term.
+> founded that year, helped establish and promote the term, which encompasses software distributed 
+> under a [variety of licences](https://opensource.org/licenses) 
+> meeting the [*Open Source Definition*](https://opensource.org/osd).
 
 In 1985, the [MIT Media Lab](https://www.media.mit.edu/) is established,
 incorporating Papert's research into the *Epistemology and Learning* group. The

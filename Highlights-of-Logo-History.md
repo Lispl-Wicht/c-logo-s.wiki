@@ -1311,7 +1311,14 @@ recursion, and first-class procedures and data structures. BYOB's development
 eventually leads to [*Snap!*](https://snap.berkeley.edu/), which retains
 Scratch's accessible visual interface while supporting more advanced computer
 science concepts. Snap! is subsequently reimplemented in JavaScript and develops
-into an independent project. 
+into an independent project.
+
+Turkle publishes 
+[*Alone Together: Why We Expect More From Technology And Less From Each Other*](https://sts-program.mit.edu/book/alone-together-expect-technology-less-eachother/). Drawing on 15 years of research and hundreds of 
+interviews with children and adults, she examines how mobile communication, 
+social networking, and sociable robots shape human relationships, exploring 
+the tensions between technological connectivity and the need for intimacy, 
+solitude, and genuine human connection.
 
 **2015** The *MIT Scratch Team* starts 
 [*Project Microworlds*](https://www.media.mit.edu/projects/microworlds/overview/) 

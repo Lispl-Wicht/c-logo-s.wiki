@@ -1066,7 +1066,8 @@ variables and their visibility are handled.
 > and founded the [Free Software Foundation (FSF)](https://www.fsf.org/) in 1985 to support this 
 > effort and promote software freedom. The 
 > [GNU General Public License (GPL)](https://www.gnu.org/licenses/gpl-3.0.en.html), first published 
-> in 1989, subsequently provided a legal mechanism for protecting these freedoms through copyleft licensing.
+> in 1989, subsequently provided a legal mechanism for protecting these freedoms through 
+> [*copyleft*](https://www.gnu.org/licenses/copyleft.html.en) licensing.
 >
 > The GNU Project's history intersects with, but is distinct from, another struggle over the freedom to 
 > develop and distribute operating-system software: the legal dispute between 

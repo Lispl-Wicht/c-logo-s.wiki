@@ -429,8 +429,8 @@ University* (Solomon et al. 2020, p. 10; Swets 2011. In:
 [Walden/Nickerson
 (Eds.)](https://www.walden-family.com/waterside/bbn-print2.pdf), pp. 28-29).
 
-The *LISP 1.5 Programmer's Manual* is published, listing the contributors to 
-the development of the language and its documentation 
+The *LISP 1.5 Programmer's Manual* is published, acknowledging those who contributed 
+to the development of the language and the preparation of its documentation
 ([1962](https://www.lispmachine.net/books/LISP_1.5_Programmers_Manual.pdf), p. iii).
 
 Licklider and [*Welden E. Clark*](), an engineer, publish

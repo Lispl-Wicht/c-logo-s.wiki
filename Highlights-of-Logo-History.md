@@ -1078,6 +1078,12 @@ variables and their visibility are handled.
 > science student. Combined with GNU software, Linux subsequently became the kernel of a widely used 
 > free, Unix-like operating system, commonly known as 
 > [GNU/Linux](https://www.gnu.org/gnu/linux-and-gnu.html).
+> 
+> In 1998, the term *open source* was adopted as a label for an approach to software development 
+> that substantially overlaps with the free-software movement but places greater emphasis on the 
+> practical benefits of source text availability and collaborative development. The 
+> [*Open Source Initiative* (OSI)(https://opensource.org/about/history-of-the-open-source-initiative), 
+> founded that year, helped establish and promote the term.
 
 In 1985, the [MIT Media Lab](https://www.media.mit.edu/) is established,
 incorporating Papert's research into the *Epistemology and Learning* group. The

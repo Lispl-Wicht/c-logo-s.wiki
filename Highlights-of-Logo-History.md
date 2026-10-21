@@ -825,7 +825,7 @@ the development and documentation of the MIT Logo system.
 
 In [*Logo Memo No. 20*](https://dailypapert.com/wp-content/uploads/2021/12/AIM-343.pdf), Solomon describes how 
 the teacher can use the Logo environment, including its anthropomorphised turtle, to lead learners towards a 
-*computer culture. She emphasises the teacher's role in fostering an inquiry-oriented learning environment 
+*computer culture*. She emphasises the teacher's role in fostering an inquiry-oriented learning environment 
 in which learners can explore their ideas, encounter errors, and develop ways of investigating and correcting 
 them. The computer culture described by Solomon was rooted in the culture of the MIT AI Group 
 (Solomon et al. 2020, pp. 10–13). The aspiration to introduce children to such a culture was already present 

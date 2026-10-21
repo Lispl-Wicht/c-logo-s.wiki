@@ -602,8 +602,8 @@ p. 291):
 
 **1966** [Daniel
 Bobrow](https://www.legacy.com/us/obituaries/nytimes/name/daniel-bobrow-obituary?id=20220750), 
-a former doctoral student in MIT's AI Group, had completed his doctorate in 1964 and worked at BBN since 1962. 
-With Solomon and other colleagues, he implements the *BBN-LISP System* based on LISP 1.5 
+a BBN employee since 1962 had completed his doctorate in 1964 in MIT's AI Group. With Solomon 
+and other colleagues, he implements the *BBN-LISP System* based on LISP 1.5 
 ([1966](https://softwarepreservation.computerhistory.org/LISP/bbnlisp/BBN-LISP-System_Feb1966.pdf)).
 
 Feurzeig and his BBN group, including Solomon and Bobrow, begin developing LOGO in collaboration 

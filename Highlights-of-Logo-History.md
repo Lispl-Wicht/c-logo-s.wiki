@@ -1016,8 +1016,7 @@ beginning computer science students, the book introduces programming through
 symbolic computation, placing the emphasis on programming principles rather than
 turtle geometry. 
 
-[*Sherry Turkle*](https://sherryturkle.mit.edu/), a sociologist and psychologist at MIT, 
-publishes the first edition of 
+[*Sherry Turkle*](https://sherryturkle.mit.edu/), a sociologist at MIT, publishes the first edition of 
 [*The Second Self: Computers and the Human Spirit*](https://direct.mit.edu/books/monograph/2327/The-Second-SelfComputers-and-the-Human-Spirit). Drawing on interviews with children, students, engineers, and computer enthusiasts, 
 Turkle examines how people experience computers and how their encounters with them shape their 
 thinking, their understanding of themselves, and their relationship with the world.

@@ -693,8 +693,9 @@ software engineer and musician,
 [Adele Goldberg](https://computerhistory.org/profile/adele-goldberg/), computer
 scientist with research focus on computer-aided learning, and further
 collaborators begin developing SMALLTALK. Their work draws on several
-programming language traditions, including LISP and LOGO, as well as
-SIMULA. SMALLTALK is conceived not only as a programming language but also as
+programming language traditions, including LISP and LOGO 
+([Kay 2013](https://web.archive.org/web/20190128191307/http://www.vpri.org/pdf/hc_what_Is_a_dynabook.pdf), p. 2), 
+as well as SIMULA. SMALLTALK is conceived not only as a programming language but also as
 part of a broader vision of interactive personal computing and educational environments
 ([Kay
 2019](https://web.archive.org/web/20190128191307/http://www.vpri.org/pdf/hc_what_Is_a_dynabook.pdf),
@@ -780,16 +781,14 @@ provides a visible representation of the corresponding geometric relationships
 and visual representation becomes an important feature of the Logo educational
 environment. 
     
-**1973-1979** Different forms of interaction with the floor turtle are
+**1973-1975** Different forms of interaction with the floor turtle are
 explored. A button-based controller introduced by 
 [*Radia Perlman*](https://www.invent.org/inductees/radia-perlman) 
 (*TORTIS*, see [*Logo Memo No. 9*](http://hdl.handle.net/1721.1/6224)) 
 allows children to direct the turtle without entering commands through the conventional computer
 interface. The programming of movement can thus be approached independently of
-the usual Logo interaction. 
-
-The physical turtle is also developed with additional sensory capabilities and
-sound output. 
+the usual Logo interaction. The physical turtle is also developed with additional 
+sensory capabilities and sound output. 
 
 **Historical note: On the optimistic ideological position in engineering and computer science**
 > At Stanford, John McCarthy drafts a manuscript entitled 
@@ -823,6 +822,14 @@ by [*Harold
 Abelson*](https://ilpstex.mit.edu/content/faculty-profiles/harold-abelson) and
 collaborators. Abelson, a mathematician and computer scientist, contributes to
 the development and documentation of the MIT Logo system. 
+
+In [*Logo Memo No. 20*](https://dailypapert.com/wp-content/uploads/2021/12/AIM-343.pdf), Solomon describes how 
+the teacher can use the Logo environment, including its anthropomorphised turtle, to lead learners towards a 
+*computer culture. She emphasises the teacher's role in fostering an inquiry-oriented learning environment 
+in which learners can explore their ideas, encounter errors, and develop ways of investigating and correcting 
+them. The computer culture described by Solomon was rooted in the culture of the MIT AI Group 
+(Solomon et al. 2020, pp. 10–13). The aspiration to introduce children to such a culture was already present 
+in the first LOGO classroom experiments (Solomon et al. 2020, p. 35).
 
 The MIT implementation is written in MACLisp, the Lisp dialect widely used in
 the AI Lab. Its implementation strategy is documented in *Logo Memo No. 11*, 

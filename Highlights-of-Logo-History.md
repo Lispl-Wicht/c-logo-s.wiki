@@ -1395,11 +1395,11 @@ programming interface: the commands are not entered on the robot itself but repr
 can arrange, inspect, and rearrange before execution.
 
 [*KUBO*](https://www.robot-advance.com/EN/actualite-the-kubo-robot-from-3-years-old-code-and-programming-163.htm) 
-is presented at CES, introducing another approach to screen-free programming. Its tangible programming language, 
-*TagTile*, consists of interlocking tiles bearing symbols that represent commands. The robot reads the physically 
-arranged command sequence using RFID technology and then executes it. The arrangement thus provides a tangible 
-representation of the program, connecting the manipulation of physical objects with the execution of instructions 
-by a floor robot.
+is presented at [CES](https://www.ces.tech/), introducing another approach to screen-free programming. Its tangible 
+programming language, *TagTile*, consists of interlocking tiles bearing symbols that represent commands. The robot 
+reads the physically arranged command sequence using RFID technology and then executes it. The arrangement thus 
+provides a tangible representation of the program, connecting the manipulation of physical objects with the execution 
+of instructions by a floor robot.
 
 ## 2020s
 

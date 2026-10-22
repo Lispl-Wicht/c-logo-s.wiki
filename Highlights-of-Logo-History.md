@@ -857,7 +857,7 @@ them. The computer culture described by Solomon was rooted in the culture of the
 in the first LOGO classroom experiments (Solomon et al. 2020, p. 35).
 
 **1976-1977** The *Apple Computer 1 (Apple I)* is introduced in 1976 as an early
-*microcomputers* aimed primarily at computer hobbyists. Its design anticipates
+*microcomputer* aimed primarily at computer hobbyists. Its design anticipates
 the growing availability of relatively affordable computers for individual
 use. BASIC provides a means of interacting with the machine through a high-level
 programming language, although the Apple I does not have BASIC preinstalled in

@@ -98,7 +98,8 @@ machines. Their aim is to establish a foundation for a new scientific discipline
 capable of describing natural and technical systems within a common framework
 (Edwards 1996, p. 189). 
 
-**1945** The mathematician *George Pólya* publishes 
+**1945** [*George Pólya*](https://notablepeopleproject.org/george_polya), a mathematician at 
+[*Stanford University*](https://www.stanford.edu/) publishes 
 [*How to Solve It: A New Aspect of Mathematical Method*](https://ia801406.us.archive.org/3/items/polya-how-to-solve-it/Polya%20-%20How%20to%20solve%20it_text.pdf), 
 presenting [heuristic](https://www.britannica.com/topic/heuristic-reasoning) strategies for mathematical 
 problem solving and their implications for mathematics teaching. 

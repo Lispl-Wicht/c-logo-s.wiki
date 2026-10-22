@@ -911,8 +911,10 @@ physicist and education researcher, publish *[Turtle Geometry: The Computer as a
 Medium for Exploring
 Mathematics](https://direct.mit.edu/books/oa-monograph/4663/Turtle-GeometryThe-Computer-as-a-Medium-for)*,
 which focuses on the mathematical ideas that can be explored through turtle
-geometry. They describe *TURTLE TALK* as a set of commands that can be
-implemented as an extension of Logo or adapted to other programming languages. 
+geometry. They describe 
+[*TURTLE TALK*](Insights-about-the-target-language#insight-3-turtle-talk-is-a-small-subset-of-logo) 
+as a set of commands that can be implemented as an extension of Logo or adapted 
+to other programming languages. 
 
 *Smalltalk-80* becomes an influential expression of object-oriented
 programming and an integrated programming environment. Its approach organises
@@ -1336,6 +1338,14 @@ of Logo's history and from related educational computing environments.
 [*FMSLogo*](https://fmslogo.sourceforge.io/), extending the life of a textual
 Logo implementation for Windows. 
 
+The [*Bee-Bot*](https://www.tts-international.com/programmable-robots/bee-bot/) is 
+introduced by TTS as a programmable floor robot for young learners. Its onboard 
+buttons allow learners to enter and store sequences of directional commands for 
+the robot to execute. Bee-Bot thus implements the concept of *Turtle Talk* in a 
+compact electronic device, integrating command input, sequence storage, and 
+movement in a single unit. Its button-based interface recalls Perlman's 
+[button boxes](Highlights-of-Logo-History/#1970s)
+
 **2006** *Jeannette M. Wing*, a computer scientist at Carnegie Mellon University
 in Pittsburgh, publishes [“Computational
 Thinking”](https://doi.org/10.1145/1118178.1118215) in *Communications of the
@@ -1371,6 +1381,12 @@ solitude, and genuine human connection.
 to explore [Papert's microworld
 concept](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-Perspectives#logo-microworlds-as-shared-objects-of-inquiry)
 in Scratch. 
+
+**2017** [Matatalab](https://matatalab.com/en/about-us) is established, developing a floor-turtle environment in which 
+learners construct programs by arranging physical command blocks on a programming board. A separate command tower reads 
+the arrangement and transmits the instructions to a mobile robot. Matatalab thus implements Turtle Talk through a tangible 
+programming interface: the commands are not entered on the robot itself but represented as manipulable objects that learners 
+can arrange, inspect, and rearrange before execution.
 
 ## 2020s
 

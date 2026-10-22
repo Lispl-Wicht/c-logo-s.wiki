@@ -1388,18 +1388,19 @@ adding Bluetooth connectivity and further commands to the Bee-Bot, and providing
 interface through a dedicated app. TTS presents the app as a bridge between screen-free programming and 
 "block-based coding" ([TTS 2015](https://www.tts-group.co.uk/blog/2015/02/18/blue-bot-story-tts-robot.html)).
 
-**2017** [Matatalab](https://matatalab.com/en/about-us) is established, developing a floor-turtle environment in which 
+**2017** [*KUBO*](https://www.robot-advance.com/EN/actualite-the-kubo-robot-from-3-years-old-code-and-programming-163.htm) 
+is presented at [CES](https://www.ces.tech/), introducing another approach to screen-free programming. Its tangible 
+programming language, *TagTile*, consists of interlocking tiles bearing symbols that represent Turtle-Talk commands. 
+The robot reads the physically arranged command sequence using RFID technology and then executes it. The arrangement thus 
+provides a tangible representation of the program, connecting the manipulation of physical objects with the execution 
+of instructions by a mobile robot. Thereby the route itself becomes the program.
+
+[Matatalab](https://matatalab.com/en/about-us) is established, developing another floor-turtle environment in which 
 learners construct programs by arranging physical command blocks on a programming board. A separate command tower reads 
 the arrangement and transmits the instructions to a mobile robot. Matatalab thus implements Turtle Talk through a tangible 
 programming interface: the commands are not entered on the robot itself but represented as manipulable objects that learners 
 can arrange, inspect, and rearrange before execution.
 
-[*KUBO*](https://www.robot-advance.com/EN/actualite-the-kubo-robot-from-3-years-old-code-and-programming-163.htm) 
-is presented at [CES](https://www.ces.tech/), introducing another approach to screen-free programming. Its tangible 
-programming language, *TagTile*, consists of interlocking tiles bearing symbols that represent commands. The robot 
-reads the physically arranged command sequence using RFID technology and then executes it. The arrangement thus 
-provides a tangible representation of the program, connecting the manipulation of physical objects with the execution 
-of instructions by a floor robot.
 
 ## 2020s
 

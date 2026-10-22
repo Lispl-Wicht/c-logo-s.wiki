@@ -1071,7 +1071,9 @@ variables and their visibility are handled.
 > and early 1980s, when the commercialisation of 
 > [*Lisp machines*](https://pqnelson.github.io/org-notes/comp-sci/lisp/machine.html) transformed 
 > the laboratory's established culture of software sharing. 
-> The emergence of two competing companies, *Symbolics* and *Lisp Machines, Inc. (LMI)*, 
+> The emergence of two competing companies, 
+> [*Symbolics*](https://smbx.org/) and 
+> [*Lisp Machines, Inc. (LMI)*](https://fare.tunes.org/tmp/emergent/kmachine.htm), 
 > and their recruitment of laboratory personnel eventually undermined the collaborative 
 > development of the laboratory's Lisp system 
 > ([Stallman 1983](https://www.gnu.org/gnu/road-to-gnu.html)).

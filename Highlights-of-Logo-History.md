@@ -98,6 +98,14 @@ machines. Their aim is to establish a foundation for a new scientific discipline
 capable of describing natural and technical systems within a common framework
 (Edwards 1996, p. 189). 
 
+**1945** The mathematician *George Pólya* publishes 
+[*How to Solve It: A New Aspect of Mathematical Method*](https://ia801406.us.archive.org/3/items/polya-how-to-solve-it/Polya%20-%20How%20to%20solve%20it_text.pdf), 
+presenting heuristic strategies for mathematical problem solving and their implications for mathematics teaching. 
+His account of understanding a problem, devising and carrying out a plan, and looking back provides an influential 
+framework for reflecting on mathematical activity. Pólya's work later becomes an important point of reference for 
+[*Seymour Papert's*](https://www.britannica.com/biography/Seymour-Papert) educational thinking in 
+[*Mindstorms*](#1980s). 
+
 **1946** McCulloch organises a series of conferences on these topics under the
 auspices of the Macy Foundation. Ten conferences in this series, subsequently
 known as the [*Macy Conferences*](https://www.asc-cybernetics.org/foundations/history/MacyPeople.htm), 
@@ -304,9 +312,8 @@ Intelligence Group) of what later becomes the MIT Artificial Intelligence Labora
 [Bernstein 1981](https://www.newyorker.com/magazine/1981/12/14/a-i); 
 [McCarthy 1979](http://jmc.stanford.edu/articles/lisp/lisp.pdf), p. 6).
 
-[Seymour Papert](https://www.britannica.com/biography/Seymour-Papert) joins Piaget's *Centre 
-International d’Épistémologie Génétique* in Geneva, Switzerland 
-([Papert 1980](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf), 
+Papert joins Piaget's *Centre International d’Épistémologie Génétique* in Geneva, 
+Switzerland ([Papert 1980](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf), 
 p. 208).
 
 McCarthy develops the central ideas of LISP (LISt Processor), initially
@@ -424,8 +431,8 @@ research in artificial intelligence (Solomon et al. 2020, p. 8).
 **1962** Licklider, McCarthy and Minsky are closely involved in the development
 of [*time-sharing systems*](https://www.jstor.org/stable/24931051) at BBN and
 MIT, an approach that allows multiple users to interact with a computer and
-share its computational resources. Later that year, McCarthy moves to *Stanford
-University* (Solomon et al. 2020, p. 10; Swets 2011. In: 
+share its computational resources. Later that year, McCarthy moves to Stanford
+University (Solomon et al. 2020, p. 10; Swets 2011. In: 
 [Walden/Nickerson
 (Eds.)](https://www.walden-family.com/waterside/bbn-print2.pdf), pp. 28-29).
 

@@ -1401,10 +1401,6 @@ arranged command sequence using RFID technology and then executes it. The arrang
 representation of the program, connecting the manipulation of physical objects with the execution of instructions 
 by a floor robot.
 
-[*Kubo*](https://www.robot-advance.com/EN/actualite-the-kubo-robot-from-3-years-old-code-and-programming-163.htm) is 
-presented in the same year, another floor robot with a further approach to screen-free programming. Its tangible command set 
-forms the route on the floor which the robot follows.
-
 ## 2020s
 
 **2021** Maloney and Mönig are associated with the development of

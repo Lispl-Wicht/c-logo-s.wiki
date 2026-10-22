@@ -100,7 +100,8 @@ capable of describing natural and technical systems within a common framework
 
 **1945** The mathematician *George Pólya* publishes 
 [*How to Solve It: A New Aspect of Mathematical Method*](https://ia801406.us.archive.org/3/items/polya-how-to-solve-it/Polya%20-%20How%20to%20solve%20it_text.pdf), 
-presenting heuristic strategies for mathematical problem solving and their implications for mathematics teaching. 
+presenting [heuristic](https://www.britannica.com/topic/heuristic-reasoning) strategies for mathematical 
+problem solving and their implications for mathematics teaching. 
 His account of understanding a problem, devising and carrying out a plan, and looking back provides an influential 
 framework for reflecting on mathematical activity. Pólya's work later becomes an important point of reference for 
 [*Seymour Papert's*](https://www.britannica.com/biography/Seymour-Papert) educational thinking in 

@@ -108,8 +108,8 @@ framework for reflecting on mathematical activity. Pólya's work later becomes a
 [*Seymour Papert's*](https://www.britannica.com/biography/Seymour-Papert) educational thinking in 
 [*Mindstorms*](#1980s). 
 
-**1946** McCulloch organises a series of conferences on these topics under the
-auspices of the Macy Foundation. Ten conferences in this series, subsequently
+**1946** McCulloch organises a series of conferences following the meetings with von Neumann and Wiener 
+under the auspices of the Macy Foundation. Ten conferences in this series, subsequently
 known as the [*Macy Conferences*](https://www.asc-cybernetics.org/foundations/history/MacyPeople.htm), 
 take place between 1946 and 1953 (Edwards 1996, p. 189). 
 

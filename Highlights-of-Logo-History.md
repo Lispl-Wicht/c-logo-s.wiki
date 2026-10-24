@@ -59,7 +59,7 @@ l'enfant*](https://www.fondationjeanpiaget.ch/fjp/site/textes/VE/JP37_CdR_Tdm.pd
 (*The Construction of Reality in the Child*), a study of how children construct
 their understanding of the world. 
 
-**1937** [*Howard Aiken*](https://www.britannica.com/biography/Howard-Aiken) proposes an 
+[*Howard Aiken*](https://www.britannica.com/biography/Howard-Aiken) proposes an 
 [automatic computing machine](https://doi.org/10.1007/978-3-642-96145-8_5) inspired by 
 [*Charles Babbage's](https://www.britannica.com/biography/Charles-Babbage) 
 [*Difference Engine*](https://www.britannica.com/technology/Difference-Engine), conceived in 1823.

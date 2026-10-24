@@ -217,10 +217,10 @@ through a maze
     2009](https://cyberneticzoo.com/mazesolvers/1951-maze-solving-mouse-claude-shannon-american/)). 
 
 **1951/52** The electronic computer developed under von Neumann's direction at the 
-[Institute for Advanced Study](https://www.ias.edu/) begins performing calculations in 1951 and is 
-formally completed in 1952. Its design implements a stored-program architecture in which instructions 
-and data are held in internal memory. The machine and the design reports produced by the Electronic 
-Computer Project become influential models for subsequent computer development 
+IAS begins performing calculations in 1951 and is formally completed in 1952. Its design 
+implements a stored-program architecture in which instructions and data are held in internal memory. 
+The machine and the design reports produced by the Electronic Computer Project become influential 
+models for subsequent computer development 
 (Burks 1966, pp. 8–10; [Institute for Advanced Study](https://www.ias.edu/ideas/electronic-computer-project); 
 [Pawson 2022](https://doi.org/10.1109/MAHC.2022.3175612)).
     

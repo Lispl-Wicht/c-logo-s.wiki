@@ -59,6 +59,13 @@ l'enfant*](https://www.fondationjeanpiaget.ch/fjp/site/textes/VE/JP37_CdR_Tdm.pd
 (*The Construction of Reality in the Child*), a study of how children construct
 their understanding of the world. 
 
+[*Howard Aiken*](https://www.britannica.com/biography/Howard-Aiken) 
+[proposes his plans](https://doi.org/10.1007/978-3-642-96145-8_5) 
+for an automatic computing machine inspired by 
+[*Charles Babbage's*](https://www.britannica.com/biography/Charles-Babbage) 
+[*Difference Engine*](https://www.britannica.com/technology/Difference-Engine) 
+from 1823.
+
 ## 1940s
 
 **1942** The [Macy Foundation's](https://macyfoundation.org/) first *Cerebral Inhibition Meeting*, an
@@ -89,13 +96,20 @@ Teleology*](https://www.jstor.org/stable/184878). The paper examines how
 goal-directed behaviour can be understood through feedback and circular causal
 relations. 
 
+**1943/44** The *Automatic Sequence Controlled Calculator (ASCC)* 
+(later called *Harvard Mark I*) is built following Aiken's design 
+as one of the first operational program-controlled computers 
+([Aiken et al. 1973](https://doi.org/10.1007/978-3-642-96145-8_5). 
+In: Randell et al. (eds.), pp. 187-188).
+
 **1944/45** [*John von
-Neumann*](https://www.britannica.com/biography/John-von-Neumann), mathematician,
-and Wiener organise further meetings involving mathematicians, engineers,
-neuroscientists and social scientists. These meetings provide a forum for
-discussing common features of natural nervous systems and artificial computing
-machines. Their aim is to establish a foundation for a new scientific discipline
-capable of describing natural and technical systems within a common framework
+Neumann*](https://www.britannica.com/biography/John-von-Neumann), contributor to the Manhattan Project
+as mathematician, and Wiener organise further meetings 
+involving mathematicians, engineers, neuroscientists and social scientists. These 
+meetings provide a forum for discussing common features of natural nervous systems 
+and artificial computing machines. Their aim is to establish a foundation for a 
+new scientific discipline capable of describing natural and technical systems 
+within a common framework
 (Edwards 1996, p. 189). 
 
 **1945** [*George Pólya*](https://notablepeopleproject.org/george_polya), a mathematician at 
@@ -133,7 +147,8 @@ wartime research paper. Acknowledging that the paper could still be obtained
 through other channels, Wiener describes his refusal as a *pro forma* protest
 against the military use of scientific knowledge. He also declares that he will
 not publish future work that might cause harm in the hands of irresponsible
-militarists. 
+militarists. He continues [to inform the public](https://archivesspace.mit.edu/repositories/2/resources/600) 
+of the risks of the emerging technologies.
 
 **1948** [*Claude
 Shannon*](https://www.britannica.com/biography/Claude-Shannon), mathematician
@@ -176,14 +191,16 @@ robot named *Palomilla* (Spanish for “moth”). Its control system enables it 
 respond autonomously to light ([Hoggett
 2009](https://cyberneticzoo.com/cyberneticanimals/1949-wieners-moth-wiener-wiesner-singleton/)). 
 
-**1949** Von Neumann implements his conception of an electronic general-purpose
-computer at the 
+**1949** Von Neumann implements [his conception](https://people.csail.mit.edu/brooks/idocs/JvN.pdf) 
+of an electronic general-purpose computer at the 
 [Institute for Advanced Studies](https://www.ias.edu/); his 
 [*Von-Neumann
 machine*](https://www.britannica.com/technology/von-Neumann-machine) is a
 foundation of computer technology until today (Burks 1966. In: von Neumann,
 pp. 
-[8-10](https://archive.org/details/theoryofselfrepr00vonn_0/page/8/mode/2up)).
+[8-10](https://archive.org/details/theoryofselfrepr00vonn_0/page/8/mode/2up); 
+[Pawson 2022](https://doi.org/10.1109/MAHC.2022.3175612); see also 
+[Akhtar 2026](https://www.embeddedtechlearn.com/computer-architecture/von-neumann-vs-harvard-architecture)). 
 
 ## 1950s
 

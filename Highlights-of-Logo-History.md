@@ -59,12 +59,10 @@ l'enfant*](https://www.fondationjeanpiaget.ch/fjp/site/textes/VE/JP37_CdR_Tdm.pd
 (*The Construction of Reality in the Child*), a study of how children construct
 their understanding of the world. 
 
-[*Howard Aiken*](https://www.britannica.com/biography/Howard-Aiken) 
-[proposes his plans](https://doi.org/10.1007/978-3-642-96145-8_5) 
-for an automatic computing machine inspired by 
-[*Charles Babbage's*](https://www.britannica.com/biography/Charles-Babbage) 
-[*Difference Engine*](https://www.britannica.com/technology/Difference-Engine) 
-from 1823.
+**1937** [*Howard Aiken*](https://www.britannica.com/biography/Howard-Aiken) proposes an 
+[automatic computing machine](https://doi.org/10.1007/978-3-642-96145-8_5) inspired by 
+[*Charles Babbage's](https://www.britannica.com/biography/Charles-Babbage) 
+[*Difference Engine*](https://www.britannica.com/technology/Difference-Engine), conceived in 1823.
 
 ## 1940s
 
@@ -96,20 +94,22 @@ Teleology*](https://www.jstor.org/stable/184878). The paper examines how
 goal-directed behaviour can be understood through feedback and circular causal
 relations. 
 
-**1943/44** The *Automatic Sequence Controlled Calculator (ASCC)* 
-(later called *Harvard Mark I*) is built following Aiken's design 
-as one of the first operational program-controlled computers 
-([Aiken et al. 1973](https://doi.org/10.1007/978-3-642-96145-8_5). 
-In: Randell et al. (eds.), pp. 187-188).
+**1944** The *Automatic Sequence Controlled Calculator (ASCC)*, later known 
+as the 
+[*Harvard Mark I*](https://chsi.harvard.edu/harvard-ibm-mark-1-about), is 
+completed by IBM following Aiken's design and becomes operational at 
+Harvard in May. It is one of the earliest large-scale, 
+automatically sequenced computing machines, capable of carrying out long 
+calculations under program control 
+([Aiken et al. 1973](https://doi.org/10.1007/978-3-642-96145-8_5), pp. 187–188).
 
-**1944/45** [*John von
-Neumann*](https://www.britannica.com/biography/John-von-Neumann), contributor to the Manhattan Project
-as mathematician, and Wiener organise further meetings 
-involving mathematicians, engineers, neuroscientists and social scientists. These 
-meetings provide a forum for discussing common features of natural nervous systems 
-and artificial computing machines. Their aim is to establish a foundation for a 
-new scientific discipline capable of describing natural and technical systems 
-within a common framework
+**1944/45** Wiener and 
+[*John von Neumann*](https://www.britannica.com/biography/John-von-Neumann), 
+a mathematician who is working on the Manhattan Project, participate in interdisciplinary 
+discussions involving mathematicians, engineers, neuroscientists, and social scientists. These 
+discussions explore common problems arising in the study of natural nervous systems and artificial 
+computing machines, contributing to the intellectual foundations of cybernetics and the wider 
+investigation of control and communication in natural and technical systems
 (Edwards 1996, p. 189). 
 
 **1945** [*George Pólya*](https://notablepeopleproject.org/george_polya), a mathematician at 
@@ -121,6 +121,12 @@ His account of understanding a problem, devising and carrying out a plan, and lo
 framework for reflecting on mathematical activity. Pólya's work later becomes an important point of reference for 
 [*Seymour Papert's*](https://www.britannica.com/biography/Seymour-Papert) educational thinking in 
 [*Mindstorms*](#1980s). 
+
+As a consultant to the developers of the *Electronic Discrete Variable Automatic Computer (EDVAC)*, 
+von Neumann drafts an influential report describing the design of a general-purpose electronic digital computer. 
+The report sets out a design in which instructions and data are held in a common internal memory, and becomes 
+a widely influential reference for subsequent computer architectures 
+([von Neumann 1945](https://people.csail.mit.edu/brooks/idocs/JvN.pdf)).
 
 **1946** McCulloch organises a series of conferences following the meetings with von Neumann and Wiener 
 under the auspices of the Macy Foundation. Ten conferences in this series, subsequently
@@ -147,8 +153,8 @@ wartime research paper. Acknowledging that the paper could still be obtained
 through other channels, Wiener describes his refusal as a *pro forma* protest
 against the military use of scientific knowledge. He also declares that he will
 not publish future work that might cause harm in the hands of irresponsible
-militarists. He continues [to inform the public](https://archivesspace.mit.edu/repositories/2/resources/600) 
-of the risks of the emerging technologies.
+militarists. He continues [to address the public](https://archivesspace.mit.edu/repositories/2/resources/600) 
+about the social consequences of automation and the military use of scientific knowledge.
 
 **1948** [*Claude
 Shannon*](https://www.britannica.com/biography/Claude-Shannon), mathematician
@@ -191,16 +197,8 @@ robot named *Palomilla* (Spanish for “moth”). Its control system enables it 
 respond autonomously to light ([Hoggett
 2009](https://cyberneticzoo.com/cyberneticanimals/1949-wieners-moth-wiener-wiesner-singleton/)). 
 
-**1949** Von Neumann implements [his conception](https://people.csail.mit.edu/brooks/idocs/JvN.pdf) 
-of an electronic general-purpose computer at the 
-[Institute for Advanced Studies](https://www.ias.edu/); his 
-[*Von-Neumann
-machine*](https://www.britannica.com/technology/von-Neumann-machine) is a
-foundation of computer technology until today (Burks 1966. In: von Neumann,
-pp. 
-[8-10](https://archive.org/details/theoryofselfrepr00vonn_0/page/8/mode/2up); 
-[Pawson 2022](https://doi.org/10.1109/MAHC.2022.3175612); see also 
-[Akhtar 2026](https://www.embeddedtechlearn.com/computer-architecture/von-neumann-vs-harvard-architecture)). 
+**1949** Von Neumann begins to implement his conception of an electronic general-purpose computer 
+at the [Institute for Advanced Studies](https://www.ias.edu/).
 
 ## 1950s
 
@@ -217,6 +215,14 @@ as a critical perspective on the societal effects of cybernetics.
 through a maze 
 ([Hoggett
     2009](https://cyberneticzoo.com/mazesolvers/1951-maze-solving-mouse-claude-shannon-american/)). 
+
+**1951/52** The electronic computer developed under von Neumann's direction at the 
+[Institute for Advanced Study](https://www.ias.edu/) begins performing calculations in 1951 and is 
+formally completed in 1952. Its design implements a stored-program architecture in which instructions 
+and data are held in internal memory. The machine and the design reports produced by the Electronic 
+Computer Project become influential models for subsequent computer development 
+(Burks 1966, pp. 8–10; [Institute for Advanced Study](https://www.ias.edu/ideas/electronic-computer-project); 
+[Pawson 2022](https://doi.org/10.1109/MAHC.2022.3175612)).
     
 **1952** McCulloch starts teaching at the MIT where Wiener arguably fell out
 with Pitts and him irreconcilable 

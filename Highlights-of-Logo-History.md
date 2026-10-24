@@ -61,7 +61,7 @@ their understanding of the world.
 
 [*Howard Aiken*](https://www.britannica.com/biography/Howard-Aiken) proposes an 
 [automatic computing machine](https://doi.org/10.1007/978-3-642-96145-8_5) inspired by 
-[*Charles Babbage's](https://www.britannica.com/biography/Charles-Babbage) 
+[*Charles Babbage's*](https://www.britannica.com/biography/Charles-Babbage) 
 [*Difference Engine*](https://www.britannica.com/technology/Difference-Engine), conceived in 1823.
 
 ## 1940s

@@ -21,6 +21,81 @@ further examples of early projects and their context, see
 
 # Prehistory
 
+## 1600/1700s
+
+**1642** The mathematician and inventor [Blaise Pascal](https://www.britannica.com/biography/Blaise-Pascal) develops 
+the *Pascaline*, a mechanical calculator designed to assist his father with tax calculations. The machine uses 
+interconnected wheels to perform arithmetic, including addition and subtraction. It becomes an important early 
+example of the mechanisation of numerical calculation ([Touretzky 2015](https://doi.org/10.1145/2676723.2691911)).
+
+**1673 / 1703** The mathematician and philosopher 
+[Gottfried Wilhelm Leibniz](https://www.britannica.com/biography/Gottfried-Wilhelm-Leibniz) demonstrates a 
+calculating machine known as the 
+[*Step Reckoner*](https://techhistorylab.com/leibniz-step-reckoner-mechanical-calculator/), designed to perform 
+the four basic arithmetic operations. In a separate line of work, Leibniz develops and publishes an account 
+of binary arithmetic, representing numbers using only two digits, 0 and 1. His work on mechanical calculation 
+and binary representation anticipates two important aspects of later computing, although they would not be 
+combined in electronic computers until much later 
+([Weckend 2026](https://doi.org/10.1017/S1477175625100924)).
+
+## 1800s
+
+**1822 / 1834** The mathematician and engineer 
+[Charles Babbage](https://www.britannica.com/biography/Charles-Babbage) proposes the 
+[*Difference Engine*](https://www.printables.com/model/660789-charles-babbages-difference-engine-trialpiece-work) 
+for the automatic calculation of numerical tables. He subsequently conceives the more ambitious 
+[*Analytical Engine*](https://worldsfirstcomputer.blogspot.com/), a general-purpose programmable mechanical 
+computer with a separate processing unit and store. Although never completed in his lifetime, its design 
+anticipates important principles of later computers.
+
+**1843** The mathematician [*Ada Lovelace*](https://www.britannica.com/biography/Ada-Lovelace) publishes her translation 
+of *Luigi Menabrea*'s account of Babbage's Analytical Engine, accompanied by extensive notes of her own. These include 
+a detailed procedure for calculating [*Bernoulli numbers*](https://www.bernoulli.org/) and a discussion of how the 
+Engine might manipulate symbols representing entities other than numbers. Her work provides an early account of 
+programming a general-purpose computing machine, later acknowledged also by 
+[*Alan M. Turing*](https://www.britannica.com/biography/Alan-Turing) in his paper from [1950](#1950s).
+
+**1854** The mathematician [*George Boole*](https://www.britannica.com/biography/George-Boole) publishes 
+[*An Investigation of the Laws of Thought*](https://archive.org/details/bub_gb_pFsmwHjdHSsC/mode/2up), developing 
+an algebraic treatment of logic. By expressing logical relations in symbolic form, Boole helps establish a 
+mathematical foundation for later work on logical circuits and digital computation.
+
+**1874** In 
+[*Über eine Eigenschaft des Inbegriffes aller reellen algebraischen Zahlen*](https://doi.org/10.1007/978-3-7091-9516-1_2) 
+(On a Property of the Collection of All Real Algebraic Numbers), 
+[*Georg Cantor*](https://www.britannica.com/biography/Georg-Ferdinand-Ludwig-Philipp-Cantor) 
+demonstrated that the real numbers cannot be put into a one-to-one correspondence with the natural numbers. His work 
+helped establish set theory and transformed the mathematical investigation of infinity: rather than treating infinity 
+merely as an unbounded process, mathematicians could begin to distinguish and compare different sizes of infinite sets.
+
+**1879** The mathematician and logician [*Gottlob Frege*](https://archive.org/details/bub_gb_pFsmwHjdHSsC/mode/2up) 
+publishes [*Begriffsschrift*](https://archive.org/details/begriffsschriftu0000freg) (Concept Script), introducing 
+a formal system for representing logical relations and inferences. His work becomes a landmark in modern mathematical 
+logic and the formal analysis of mathematical reasoning.
+
+## 1910s
+
+**1910–1913** The mathematicians and philosophers 
+[Alfred North Whitehead](https://www.britannica.com/biography/Alfred-North-Whitehead) and 
+[Bertrand Russell](https://www.britannica.com/biography/Bertrand-Russell) publish 
+[*Principia Mathematica*](https://archive.org/details/cu31924001575244/mode/2up), an ambitious attempt to derive 
+mathematical principles from a formal logical system. The work advances the logicist programme and becomes an 
+influential reference in the development of mathematical logic and the foundations of mathematics.
+
+**Historical note: On the effect of Cantor's work**
+
+> Cantor's work became part of the intellectual landscape in which later foundational questions 
+> about mathematics were pursued. Frege sought to ground arithmetic in logic, while Russell's 
+> discovery of [a paradox in naive set theory](https://doi.org/10.1007/s10699-020-09689-7) 
+> directly challenged Frege's system and contributed to the wider foundational debates taken 
+> Russell and Whitehead in Principia Mathematica.
+> 
+> **Educational perspective:** Cantor's work exemplifies how mathematics can turn what initially 
+> seems beyond explicit investigation into an object of systematic reasoning. Questions about 
+> infinity become questions about relations between sets, mappings, and the possibility of 
+> establishing a correspondence. The mathematical idea is not simply stated: it is made available 
+> for examination through a precise construction and argument.
+
 ## 1930s
 
 **1931** [*Kurt Gödel*](https://www.britannica.com/biography/Kurt-Godel),
@@ -42,8 +117,7 @@ mathematician, publishes
 Numbers*](https://doi.org/10.1007/BF01565439), a contribution to the development
 of recursion theory in the context of questions concerning formal calculability.
 
-[*Alan M. Turing*](https://www.britannica.com/biography/Alan-Turing), also a mathematician,
-publishes 
+Turing, also a mathematician, publishes 
 [*On Computable Numbers, with an Application to the
 Entscheidungsproblem*](https://doi.org/10.1112%2Fplms%2Fs2-42.1.230). He 
 introduces an abstract model of computation, subsequently known as the 
@@ -61,8 +135,7 @@ their understanding of the world.
 
 [*Howard Aiken*](https://www.britannica.com/biography/Howard-Aiken) proposes an 
 [automatic computing machine](https://doi.org/10.1007/978-3-642-96145-8_5) inspired by 
-[*Charles Babbage's*](https://www.britannica.com/biography/Charles-Babbage) 
-[*Difference Engine*](https://www.britannica.com/technology/Difference-Engine), conceived in 1823.
+Babbage's Difference Engine.
 
 ## 1940s
 

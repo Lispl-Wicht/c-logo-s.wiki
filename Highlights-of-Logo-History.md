@@ -75,7 +75,7 @@ results depending on the data supplied. She contrasts this principle with the Di
 > We may say most aptly, that the Analytical Engine *weaves algebraical patterns* just as the Jacquard-loom weaves flowers 
 > and leaves.
 
-(Lovelace 1843, Note A, in Taylor (ed.), [p. 696](https://archive.org/details/scientificmemoir03memo/page/696/mode/2up).)
+(Lovelace 1843. In: Taylor (ed.), [p. 696](https://archive.org/details/scientificmemoir03memo/page/696/mode/2up).)
 
 In Note G, she cautions against exaggerated expectations of the Engine's capabilities:
 
@@ -83,7 +83,7 @@ In Note G, she cautions against exaggerated expectations of the Engine's capabil
 > to perform. It can *follow* analysis; but it has no power of *anticipating* any analytical relations or truths. Its 
 > province is to assist us in making *available* what we are already acquainted with.
 
-(Lovelace 1843, Note G, in Taylor (ed.), [p. 722](https://archive.org/details/scientificmemoir03memo/page/722/mode/2up).)
+(Lovelace 1843, [p. 722](https://archive.org/details/scientificmemoir03memo/page/722/mode/2up).)
 
 **1854** The mathematician [*George Boole*](https://www.britannica.com/biography/George-Boole) publishes 
 [*An Investigation of the Laws of Thought*](https://archive.org/details/bub_gb_pFsmwHjdHSsC/mode/2up), developing 

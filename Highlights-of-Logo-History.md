@@ -38,15 +38,26 @@ and binary representation anticipates two important aspects of later computing, 
 combined in electronic computers until much later 
 ([Weckend 2026](https://doi.org/10.1017/S1477175625100924)).
 
+**1725-1746** *Basile Bouchon* adapts a principle associated with 
+[*music automata*](https://doi.org/10.1016/j.mechmachtheory.2017.10.015) 
+to the [mechanisation of weaving](https://www.historyofinformation.com/detail.php?id=4727), using perforated paper to control a loom.
+*Jean-Baptiste Falcon* soon refines the control mechanism by replacing the paper strip with a chain of punched cards. Later, 
+[*Jacques de Vaucanson*](https://automationhistory.com/pages/vaucanson-mechanized-silk-loom)  
+develops a loom incorporating a perforated cylinder. 
+
 ## 1800s
+
+**1801-1805** [*Joseph-Marie Jacquard*](https://www.scienceandindustrymuseum.org.uk/objects-and-stories/jacquard-loom)
+develops a commercially successful loom attachment building on earlier inventions 
+and using punched cards to control weaving patterns.
 
 **1822 / 1834** The mathematician and engineer 
 [Charles Babbage](https://www.britannica.com/biography/Charles-Babbage) proposes the 
 [*Difference Engine*](https://www.printables.com/model/660789-charles-babbages-difference-engine-trialpiece-work) 
 for the automatic calculation of numerical tables. He subsequently conceives the more ambitious 
 [*Analytical Engine*](https://worldsfirstcomputer.blogspot.com/), a general-purpose programmable mechanical 
-computer with a separate processing unit and store. Although never completed in his lifetime, its design 
-anticipates important principles of later computers.
+computer with a separate processing unit (*mill*) and store, also controlled by punch cards. Although never 
+completed in his lifetime, its design anticipates important principles of later computers.
 
 **1843** The mathematician [*Ada Lovelace*](https://www.britannica.com/biography/Ada-Lovelace) publishes her translation 
 of *Luigi Menabrea*'s account of Babbage's Analytical Engine, accompanied by extensive notes of her own. These include 

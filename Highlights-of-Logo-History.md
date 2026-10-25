@@ -88,7 +88,7 @@ influential reference in the development of mathematical logic and the foundatio
 > about mathematics were pursued. Frege sought to ground arithmetic in logic, while Russell's 
 > discovery of [a paradox in naive set theory](https://doi.org/10.1007/s10699-020-09689-7) 
 > directly challenged Frege's system and contributed to the wider foundational debates taken 
-> Russell and Whitehead in Principia Mathematica.
+> up by Russell and Whitehead in Principia Mathematica.
 > 
 > **Educational perspective:** Cantor's work exemplifies how mathematics can turn what initially 
 > seems beyond explicit investigation into an object of systematic reasoning. Questions about 

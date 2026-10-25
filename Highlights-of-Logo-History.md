@@ -60,10 +60,10 @@ for the automatic calculation of numerical tables. He subsequently conceives the
 computer with a separate processing unit (*mill*) and store, also controlled by punch cards. Although never 
 completed in his lifetime, its design anticipates important principles of later computers.
 
-**1843** The mathematician [*Ada Lovelace](https://www.britannica.com/biography/Ada-Lovelace) publishes her 
+**1843** The mathematician [*Ada Lovelace*](https://www.britannica.com/biography/Ada-Lovelace) publishes her 
 translation of *Luigi Menabrea*'s account of Babbage's Analytical Engine, accompanied by extensive notes 
 of her own. These include a detailed procedure for calculating 
-[*Bernoulli numbers](https://archive.org/details/scientificmemoir03memo/page/n733/mode/2up) and a discussion 
+[*Bernoulli numbers*](https://archive.org/details/scientificmemoir03memo/page/n733/mode/2up) and a discussion 
 of how the Engine might manipulate symbols representing entities other than numbers. Her work provides an early 
 account of programming a general-purpose computing machine.
 

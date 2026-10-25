@@ -63,8 +63,7 @@ completed in his lifetime, its design anticipates important principles of later 
 of *Luigi Menabrea*'s account of Babbage's Analytical Engine, accompanied by extensive notes of her own. These include 
 a detailed procedure for calculating [*Bernoulli numbers*](https://www.bernoulli.org/) and a discussion of how the 
 Engine might manipulate symbols representing entities other than numbers. Her work provides an early account of 
-programming a general-purpose computing machine, later acknowledged also by 
-[*Alan M. Turing*](https://www.britannica.com/biography/Alan-Turing) in his paper from [1950](#1950s).
+programming a general-purpose computing machine.
 
 **1854** The mathematician [*George Boole*](https://www.britannica.com/biography/George-Boole) publishes 
 [*An Investigation of the Laws of Thought*](https://archive.org/details/bub_gb_pFsmwHjdHSsC/mode/2up), developing 
@@ -128,7 +127,7 @@ mathematician, publishes
 Numbers*](https://doi.org/10.1007/BF01565439), a contribution to the development
 of recursion theory in the context of questions concerning formal calculability.
 
-Turing, also a mathematician, publishes 
+[*Alan M. Turing*](https://www.britannica.com/biography/Alan-Turing), also a mathematician, publishes 
 [*On Computable Numbers, with an Application to the
 Entscheidungsproblem*](https://doi.org/10.1112%2Fplms%2Fs2-42.1.230). He 
 introduces an abstract model of computation, subsequently known as the 
@@ -289,7 +288,7 @@ at the [Institute for Advanced Studies](https://www.ias.edu/).
 **1950** Turing publishes his paper 
 [Computer Machinery and Intelligence](https://doi.org/10.1093/mind/LIX.236.433)
 in which he develops the thought experiment of the *Imitation Game*, later 
-commonly known today as the *Turing test*.
+commonly known today as the *Turing test*, and also acknowledges [Lovelace's](#1800s) contribution.
     
 Wiener publishes [The Human Use of Human
 Beings](https://monoskop.org/images/9/90/Wiener_Norbert_The_Human_Use_of_Human_Beings_1950.pdf)

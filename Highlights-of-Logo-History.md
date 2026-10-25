@@ -308,7 +308,8 @@ at the [Institute for Advanced Studies](https://www.ias.edu/).
 **1950** Turing publishes his paper 
 [Computer Machinery and Intelligence](https://doi.org/10.1093/mind/LIX.236.433)
 in which he develops the thought experiment of the *Imitation Game*, later 
-commonly known today as the *Turing test*, and also acknowledges [Lovelace's](#1800s) contribution.
+commonly known today as the *Turing test*. He also discusses Lovelace's argument 
+in Note G (see [1843](#1800s)), referring to it as *Lady Lovelace's Objection*.
     
 Wiener publishes [The Human Use of Human
 Beings](https://monoskop.org/images/9/90/Wiener_Norbert_The_Human_Use_of_Human_Beings_1950.pdf)

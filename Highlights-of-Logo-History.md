@@ -48,7 +48,7 @@ develops a loom incorporating a perforated cylinder.
 ## 1800s
 
 **1801-1805** [*Joseph-Marie Jacquard*](https://www.scienceandindustrymuseum.org.uk/objects-and-stories/jacquard-loom)
-develops a commercially successful loom attachment building on earlier inventions 
+develops a commercially successful automated loom building on earlier inventions 
 and using punched cards to control weaving patterns.
 
 **1822 / 1834** The mathematician and engineer 

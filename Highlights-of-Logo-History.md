@@ -43,7 +43,8 @@ combined in electronic computers until much later
 to the [mechanisation of weaving](https://www.historyofinformation.com/detail.php?id=4727), using perforated paper to control a loom.
 *Jean-Baptiste Falcon* soon refines the control mechanism by replacing the paper strip with a chain of punched cards. Later, 
 [*Jacques de Vaucanson*](https://automationhistory.com/pages/vaucanson-mechanized-silk-loom) 
-develops a loom incorporating a perforated cylinder. 
+develops a loom incorporating a perforated cylinder. In all inventions, the procedure embodied in the 
+mechanism itself is represented in another medium distinct from the machinery to be controlled.
 
 ## 1800s
 
@@ -56,8 +57,9 @@ and using punched cards to control weaving patterns.
 [*Difference Engine*](https://www.printables.com/model/660789-charles-babbages-difference-engine-trialpiece-work) 
 for the automatic calculation of numerical tables. He subsequently conceives the more ambitious 
 [*Analytical Engine*](https://worldsfirstcomputer.blogspot.com/), a general-purpose programmable mechanical 
-computer with a separate processing unit (*mill*) and store, also controlled by punch cards. Although never 
-completed in his lifetime, its design anticipates important principles of later computers.
+computer with a separate processing unit (*mill*) and store, also controlled by punch cards now representing 
+numerical instructions to be performed by the engine. Although never completed in his lifetime, its design 
+anticipates important principles of later computers.
 
 **1843** The mathematician [*Ada Lovelace*](https://www.britannica.com/biography/Ada-Lovelace) publishes her translation 
 of *Luigi Menabrea*'s account of Babbage's Analytical Engine, accompanied by extensive notes of her own. These include 

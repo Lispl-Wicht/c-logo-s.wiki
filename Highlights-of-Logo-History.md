@@ -57,7 +57,7 @@ and using punched cards to control weaving patterns.
 [*Difference Engine*](https://www.printables.com/model/660789-charles-babbages-difference-engine-trialpiece-work) 
 for the automatic calculation of numerical tables. He subsequently conceives the more ambitious 
 [*Analytical Engine*](https://worldsfirstcomputer.blogspot.com/), a general-purpose programmable mechanical 
-computer with a separate processing unit (*mill*) and store, also controlled by punch cards. Although never 
+computer with a separate processing unit (*mill*) and store, also controlled by punched cards. Although never 
 completed in his lifetime, its design anticipates important principles of later computers.
 
 **1843** The mathematician [*Ada Lovelace*](https://www.britannica.com/biography/Ada-Lovelace) publishes her 

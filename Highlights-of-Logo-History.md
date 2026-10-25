@@ -58,7 +58,7 @@ and using punched cards to control weaving patterns.
 for the automatic calculation of numerical tables. He subsequently conceives the more ambitious 
 [*Analytical Engine*](https://worldsfirstcomputer.blogspot.com/), a general-purpose programmable mechanical 
 computer with a separate processing unit (*mill*) and store, also controlled by punch cards now representing 
-numerical instructions to be performed by the engine. Although never completed in his lifetime, its design 
+numerical instructions to be executed by the engine. Although never completed in his lifetime, its design 
 anticipates important principles of later computers.
 
 **1843** The mathematician [*Ada Lovelace*](https://www.britannica.com/biography/Ada-Lovelace) publishes her translation 

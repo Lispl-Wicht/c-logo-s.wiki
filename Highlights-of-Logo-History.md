@@ -67,8 +67,9 @@ of her own. These include a detailed procedure for calculating
 of how the Engine might manipulate symbols representing entities other than numbers. Her work provides an early 
 account of programming a general-purpose computing machine.
 
-In Note A, she contrasts the Analytical Engine with the Difference Engine, emphasising the significance of 
-punched-card control:
+In Note A, Lovelace distinguishes the operations encoded by the punched cards from the numerical data on which 
+those operations act. The same sequence of operations can be applied to different numerical values, with the 
+results depending on the data supplied. She contrasts this principle with the Difference Engine, famously concluding:
 
 > It is in this that the distinction between the two engines lies. Nothing of the sort exists in the Difference Engine. 
 > We may say most aptly, that the Analytical Engine *weaves algebraical patterns* just as the Jacquard-loom weaves flowers 

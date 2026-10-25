@@ -307,7 +307,7 @@ at the [Institute for Advanced Studies](https://www.ias.edu/).
 
 **1950** Turing publishes his paper 
 [Computer Machinery and Intelligence](https://doi.org/10.1093/mind/LIX.236.433)
-in which he develops the thought experiment of the *Imitation Game*, later 
+in which he introduces the thought experiment of the *Imitation Game*, later 
 commonly known today as the *Turing test*. He also discusses Lovelace's argument 
 in Note G (see [1843](#1800s)), referring to it as *Lady Lovelace's Objection*.
     

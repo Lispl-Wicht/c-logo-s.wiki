@@ -57,15 +57,32 @@ and using punched cards to control weaving patterns.
 [*Difference Engine*](https://www.printables.com/model/660789-charles-babbages-difference-engine-trialpiece-work) 
 for the automatic calculation of numerical tables. He subsequently conceives the more ambitious 
 [*Analytical Engine*](https://worldsfirstcomputer.blogspot.com/), a general-purpose programmable mechanical 
-computer with a separate processing unit (*mill*) and store, also controlled by punch cards now representing 
-numerical instructions to be executed by the engine. Although never completed in his lifetime, its design 
-anticipates important principles of later computers.
+computer with a separate processing unit (*mill*) and store, also controlled by punch cards. Although never 
+completed in his lifetime, its design anticipates important principles of later computers.
 
-**1843** The mathematician [*Ada Lovelace*](https://www.britannica.com/biography/Ada-Lovelace) publishes her translation 
-of *Luigi Menabrea*'s account of Babbage's Analytical Engine, accompanied by extensive notes of her own. These include 
-a detailed procedure for calculating [*Bernoulli numbers*](https://www.bernoulli.org/) and a discussion of how the 
-Engine might manipulate symbols representing entities other than numbers. Her work provides an early account of 
-programming a general-purpose computing machine.
+**1843** The mathematician [*Ada Lovelace](https://www.britannica.com/biography/Ada-Lovelace) publishes her 
+translation of *Luigi Menabrea*'s account of Babbage's Analytical Engine, accompanied by extensive notes 
+of her own. These include a detailed procedure for calculating 
+[*Bernoulli numbers](https://archive.org/details/scientificmemoir03memo/page/n733/mode/2up) and a discussion 
+of how the Engine might manipulate symbols representing entities other than numbers. Her work provides an early 
+account of programming a general-purpose computing machine.
+
+In Note A, she contrasts the Analytical Engine with the Difference Engine, emphasising the significance of 
+punched-card control:
+
+> It is in this that the distinction between the two engines lies. Nothing of the sort exists in the Difference Engine. 
+> We may say most aptly, that the Analytical Engine *weaves algebraical patterns* just as the Jacquard-loom weaves flowers 
+> and leaves.
+
+(Lovelace 1843, Note A, in Taylor (ed.), [p. 696](https://archive.org/details/scientificmemoir03memo/page/696/mode/2up).)
+
+In Note G, she cautions against exaggerated expectations of the Engine's capabilities:
+
+> The Analytical Engine has no pretensions whatever to *originate* any thing. It can do whatever we *know how to order it*
+> to perform. It can *follow* analysis; but it has no power of *anticipating* any analytical relations or truths. Its 
+> province is to assist us in making *available* what we are already acquainted with.
+
+(Lovelace 1843, Note G, in Taylor (ed.), [p. 722](https://archive.org/details/scientificmemoir03memo/page/722/mode/2up).)
 
 **1854** The mathematician [*George Boole*](https://www.britannica.com/biography/George-Boole) publishes 
 [*An Investigation of the Laws of Thought*](https://archive.org/details/bub_gb_pFsmwHjdHSsC/mode/2up), developing 

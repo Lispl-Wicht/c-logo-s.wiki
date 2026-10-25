@@ -42,7 +42,7 @@ combined in electronic computers until much later
 [*music automata*](https://doi.org/10.1016/j.mechmachtheory.2017.10.015) 
 to the [mechanisation of weaving](https://www.historyofinformation.com/detail.php?id=4727), using perforated paper to control a loom.
 *Jean-Baptiste Falcon* soon refines the control mechanism by replacing the paper strip with a chain of punched cards. Later, 
-[*Jacques de Vaucanson*](https://automationhistory.com/pages/vaucanson-mechanized-silk-loom)  
+[*Jacques de Vaucanson*](https://automationhistory.com/pages/vaucanson-mechanized-silk-loom) 
 develops a loom incorporating a perforated cylinder. 
 
 ## 1800s

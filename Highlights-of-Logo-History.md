@@ -12,7 +12,7 @@ technologies, and educational ambitions that intersect with the development of L
 It may serve as a means of continuing this work, giving those who boarded the train 
 at a later station the opportunity to take a few trains back into the past. They may 
 discover valuable ideas that illuminate new approaches—and find that some gaps thought 
-to have only recently been identified had already been explored by those who travelled 
+to have only recently been identified had already been explored by those who traveled 
 before them.
 
 For a brief overview of the broader history of artificial-intelligence research, including 
@@ -1553,7 +1553,7 @@ languages into a graphical environment. These include user-defined blocks,
 recursion, and first-class procedures and data structures. BYOB's development
 eventually leads to [*Snap!*](https://snap.berkeley.edu/), which retains
 Scratch's accessible visual interface while supporting more advanced computer
-science concepts. Snap! is subsequently reimplemented in JavaScript and develops
+science concepts. *Snap!* is subsequently reimplemented in JavaScript and develops
 into an independent project.
 
 Turkle publishes 

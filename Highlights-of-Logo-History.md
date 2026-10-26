@@ -69,8 +69,8 @@ associated with teacher-directed schooling.
 ## 1800s
 
 **1801-1805** [*Joseph-Marie Jacquard*](https://www.scienceandindustrymuseum.org.uk/objects-and-stories/jacquard-loom)
-develops a commercially successful automated loom building on earlier inventions 
-and using punched cards to control weaving patterns.
+develops a commercially successful automated loom building [on earlier inventions](#16001700s) and using 
+punched cards to control weaving patterns.
 
 **1816-1817** [*Friedrich Fröbel*](Educational-Perspectives#fr%C3%B6bel) establishes an educational institute 
 at Griesheim, which moves to Keilhau in 1817 and develops with the collaboration of fellow educators. Drawing 
@@ -98,8 +98,8 @@ those operations act. The same sequence of operations can be applied to differen
 results depending on the data supplied. She contrasts this principle with the Difference Engine, famously concluding:
 
 > It is in this that the distinction between the two engines lies. Nothing of the sort exists in the Difference Engine. 
-> We may say most aptly, that the Analytical Engine *weaves algebraical patterns* just as the Jacquard-loom weaves flowers 
-> and leaves.
+> We may say most aptly, that the Analytical Engine *weaves algebraical patterns* just as the 
+> [Jacquard-loom](#1800s) weaves flowers and leaves.
 
 (Lovelace 1843. In: Taylor (ed.), [p. 696](https://archive.org/details/scientificmemoir03memo/page/696/mode/2up).)
 

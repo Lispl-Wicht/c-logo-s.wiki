@@ -928,7 +928,8 @@ developed by Grey Walter. The robot's movements are controlled through Logo
 instructions, extending programming into physical space. A *display turtle* 
 or *screen turtle*, later also called a *light turtle*, is introduced, enabling 
 the movements of an idealised turtle to be represented on a display 
-(Logo Memo No. 3, p. 12; Papert 1980, p. 56).
+([Papert/Solomon 1971](https://dailypapert.com/wp-content/uploads/2021/12/AIM-248.pdf), p. 12; 
+Papert 1980, p. 56).
 
 Papert regards the turtle as a particularly promising educational
 object. Children can identify with it, imagine themselves in its place, and

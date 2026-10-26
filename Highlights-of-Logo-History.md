@@ -966,10 +966,10 @@ printers for hard-copy output
 ([Goldstein et
 al. 1975](https://dailypapert.com/wp-content/uploads/2021/12/AIM-307a.pdf), p. 12).  
 
-The relationship between physical and screen turtles offers an opportunity to
+The relationship between physical and display turtles offers an opportunity to
 explore isomorphism: the correspondence between the movements of a physical
 object and their representation through a mathematical model. The physical
-turtle can enact movements specified through Logo, while the screen turtle
+turtle can enact movements specified through Logo, while the display turtle
 provides a visible representation of the corresponding geometric relationships
 (Papert 1980, p. 56). This relationship between bodily experience, programming,
 and visual representation becomes an important feature of the Logo educational

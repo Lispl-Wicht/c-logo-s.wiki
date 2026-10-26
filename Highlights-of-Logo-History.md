@@ -178,14 +178,22 @@ influential reference in the development of mathematical logic and the foundatio
 > establishing a correspondence. The mathematical idea is not simply stated: it is made available 
 > for examination through a precise construction and argument.
 
+## 1920s
+
+**1920-22** [*David Hilbert*](https://www.britannica.com/biography/David-Hilbert) develops his programme 
+for establishing the consistency of mathematics through formal methods 
+([Sieg 1999](https://doi.org/10.2307/421139), p. 32-33).
+
+
 ## 1930s
 
 **1931** [*Kurt Gödel*](https://www.britannica.com/biography/Kurt-Godel),
 mathematician and logician, publishes 
 [his paper](https://doi.org/10.1007/BF01700692) on formally undecidable
 propositions in *Principia Mathematica* and related systems, establishing his
-first incompleteness theorem: sufficiently powerful, consistent formal systems
-cannot be both complete and consistent in the relevant sense. 
+incompleteness theorems. These show, under appropriate conditions, that 
+sufficiently powerful, consistent formal systems cannot be complete and 
+cannot establish their own consistency.
 
 **1935** [*Alonzo Church*](https://www.britannica.com/biography/Alonzo-Church),
 mathematician, develops and presents his lambda calculus, work that also engages

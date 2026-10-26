@@ -134,14 +134,14 @@ publishes [*Begriffsschrift*](https://archive.org/details/begriffsschriftu0000fr
 a formal system for representing logical relations and inferences. His work becomes a landmark in modern mathematical 
 logic and the formal analysis of mathematical reasoning.
 
+## 1900s
+
 **1896-1903** At the University of Chicago, Dewey establishes and directs the 
 [*Laboratory School*](https://doi.org/10.1007/978-3-031-65219-6), an experimental 
 educational institution in which he and his collaborators investigate the implications of their educational 
 ideas in practice. Drawing on and critically engaging with earlier educational thinkers, including Rousseau, 
 Herbart, and Fröbel, Dewey explores how learning can be organised around experience, purposeful activity, 
 social cooperation, and the relationship between thinking and doing.
-
-## 1900s
 
 **1909** [*Maria Montessori*](https://www.britannica.com/biography/Maria-Montessori) publishes 
 *Il metodo della pedagogia scientifica applicato all’educazione infantile nelle Case dei Bambini*, 
@@ -207,8 +207,7 @@ recursive-function approach provide equivalent accounts of
 computability. Together, these approaches become foundational to theoretical
 computer science and the modern understanding of computation. 
 
-**1937** [*Jean
-Piaget*](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-Perspectives#cognitive-constructivism-piaget),
+**1937** [*Jean Piaget*](Educational-Perspectives#cognitive-constructivism-piaget),
 biologist and psychologist, publishes [*La construction du réel chez
 l'enfant*](https://www.fondationjeanpiaget.ch/fjp/site/textes/VE/JP37_CdR_Tdm.pdf)
 (*The Construction of Reality in the Child*), a study of how children construct
@@ -942,7 +941,7 @@ Papert outlines his vision of *A Computer Laboratory for Elementary Schools* in
 [*Logo Memo No. 1*](https://dailypapert.com/wp-content/uploads/2021/12/AIM-246.pdf). In 
 [*Logo Memo No. 2*](https://dailypapert.com/wp-content/uploads/2021/12/AIM-247.pdf), 
 *Teaching Children Thinking*, he makes explicit his educational position, drawing on 
-[Dewey](#1800s), 
+[Dewey](#1900s), 
 [Montessori](#1900s), and 
 [Piaget](#1930s)
 (see as well [*Logo Memo No. 8*](https://dailypapert.com/wp-content/uploads/2021/12/AIM-298.pdf)). Together with Solomon, he also publishes 

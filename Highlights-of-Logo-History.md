@@ -118,7 +118,8 @@ mathematical foundation for later work on logical circuits and digital computati
 
 **1859** [*Charles Darwin*](https://www.britannica.com/biography/Charles-Darwin) publishes his influential work 
 [*On The Origin Of Species By Means Of Natural Selection*](https://archive.org/details/darwin-online_1859_Origin_F373/page/n7/mode/2up), presenting a theory of evolution by natural selection. Evolutionary thinking subsequently contributes to 
-intellectual developments in psychology and education, including the work of *John Dewey* and [*Jean Piaget*](#1930s).
+intellectual developments in psychology and education, including the work of 
+[*John Dewey*](Educational-Perspectives#experiential-learning-dewey) and [*Jean Piaget*](#1930s).
 
 **1874** In 
 [*Über eine Eigenschaft des Inbegriffes aller reellen algebraischen Zahlen*](https://doi.org/10.1007/978-3-7091-9516-1_2) 
@@ -133,8 +134,8 @@ publishes [*Begriffsschrift*](https://archive.org/details/begriffsschriftu0000fr
 a formal system for representing logical relations and inferences. His work becomes a landmark in modern mathematical 
 logic and the formal analysis of mathematical reasoning.
 
-**1896-1903** At the University of Chicago, [*John Dewey*](Educational-Perspectives#experiential-learning-dewey) 
-establishes and directs the [*Laboratory School*](https://doi.org/10.1007/978-3-031-65219-6), an experimental 
+**1896-1903** At the University of Chicago, Dewey establishes and directs the 
+[*Laboratory School*](https://doi.org/10.1007/978-3-031-65219-6), an experimental 
 educational institution in which he and his collaborators investigate the implications of their educational 
 ideas in practice. Drawing on and critically engaging with earlier educational thinkers, including Rousseau, 
 Herbart, and Fröbel, Dewey explores how learning can be organised around experience, purposeful activity, 

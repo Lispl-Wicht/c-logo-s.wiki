@@ -1588,8 +1588,8 @@ of instructions by a mobile robot. Thereby the route itself becomes the program.
 [Matatalab](https://matatalab.com/en/about-us) is established, developing another floor-turtle environment in which 
 learners construct programs by arranging physical command blocks on a programming board. A separate command tower reads 
 the arrangement and transmits the instructions to a mobile robot. Matatalab thus implements Turtle Talk through a tangible 
-programming interface: the commands are not entered on the robot itself but represented as manipulable objects that learners 
-can arrange, inspect, and rearrange before execution.
+programming interface: the commands are not entered on the robot itself, or on its route, but represented as manipulable 
+objects that learners can arrange, inspect, and rearrange before execution on the tangible programming interface.
 
 
 ## 2020s

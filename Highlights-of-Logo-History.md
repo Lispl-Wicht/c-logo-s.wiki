@@ -942,9 +942,9 @@ Papert outlines his vision of *A Computer Laboratory for Elementary Schools* in
 [*Logo Memo No. 1*](https://dailypapert.com/wp-content/uploads/2021/12/AIM-246.pdf). In 
 [*Logo Memo No. 2*](https://dailypapert.com/wp-content/uploads/2021/12/AIM-247.pdf), 
 *Teaching Children Thinking*, he makes explicit his educational position, drawing on 
-[Dewey](Educational-Perspectives#experiential-learning-dewey), 
-[Montessori](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-Perspectives#help-me-to-help-myself-montessori), and 
-[Piaget](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-Perspectives#cognitive-constructivism-piaget)
+[Dewey](#1800s), 
+[Montessori](#1900s), and 
+[Piaget](#1930s)
 (see as well [*Logo Memo No. 8*](https://dailypapert.com/wp-content/uploads/2021/12/AIM-298.pdf)). Together with Solomon, he also publishes 
 [*Logo Memo No. 3*](https://dailypapert.com/wp-content/uploads/2021/12/AIM-248.pdf), *Twenty Things to Do with a Computer*, 
 which proposes a wide range of applications, including activities involving the turtle. 
@@ -1230,7 +1230,7 @@ Abelson and diSessa develop
 [*Boxer*](https://www.youtube.com/watch?v=J6htVJiJg94), an experimental
 computational environment described in their 1986 paper, [*Boxer: A
 Reconstructible Computational
-Medium*](https://web.media.mit.edu/~mres/papers/boxer.pdf). In Boxer,
+Medium*](https://web.media.mit.edu/~mres/papers/boxer.pdf). In Boxer,presenting an educational method developed through systematic observation of children and their activity in a prepared environment.
 semantically meaningful boxes can contain program text, data, and graphical
 output. Their spatial and hierarchical relationships are part of the
 computational structure, allowing users to work with programs and their results
@@ -1291,7 +1291,7 @@ incorporating Papert's research into the *Epistemology and Learning* group. The
 group develops the educational and theoretical programme of 
 [constructionism](Educational-Perspectives#paperts-constructionism),
 investigating how children learn by designing, building, and reflecting on
-computational objects and environments ([Papert,
+computational objects and environments ([Papert,presenting an educational method developed through systematic observation of children and their activity in a prepared environment.
 1986](https://dailypapert.com/wp-content/uploads/2021/02/Constructionism-NSF-Proposal.pdf)). 
 
 In 1986, 

@@ -58,8 +58,9 @@ by Rousseau's work. They combine practical work with instruction for children li
 enterprise eventually fails financially, Pestalozzi's subsequent work and writings help shape influential 
 approaches to child-centred education.
 
-**1798** [*Johann Friedrich Herbart*] meets Pestalozzi, whose educational ideas influence his developing 
-pedagogical thought. Herbart subsequently develops a systematic account of education concerned with the 
+**1798** [*Johann Friedrich Herbart*](https://www.britannica.com/biography/Johann-Friedrich-Herbart) meets 
+Pestalozzi, whose educational ideas influence his developing pedagogical thought. Herbart subsequently 
+develops a systematic account of education concerned with the 
 [formation](#approaches-to-self-formation-bildung-fr%C3%B6belklafki) 
 of character, the development of individual interests, and the organisation of instruction. His work later 
 inspires *Herbartianism*, a movement whose formalised approaches to lesson planning and instruction are often 

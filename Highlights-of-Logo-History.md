@@ -141,6 +141,15 @@ ideas in practice. Drawing on and critically engaging with earlier educational t
 Herbart, and Fröbel, Dewey explores how learning can be organised around experience, purposeful activity, 
 social cooperation, and the relationship between thinking and doing.
 
+## 1900s
+
+**1909** [*Maria Montessori*](https://www.britannica.com/biography/Maria-Montessori) publishes 
+*Il metodo della pedagogia scientifica applicato all’educazione infantile nelle Case dei Bambini*, 
+translated as 
+[*The Montessori Method: Scientific Pedagogy As Applied To Child Education In "The Children's Houses"*](https://archive.org/details/montessorimethod00montuoft/page/n7/mode/2up) 
+in 1912. She presents an educational method developed through systematic observation of children and their activity in a 
+prepared environment.
+
 ## 1910s
 
 **1910** Dewey publishes [*How We Think*](https://archive.org/details/howwethink000838mbp/page/n7/mode/2up), 

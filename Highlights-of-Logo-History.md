@@ -224,7 +224,7 @@ their understanding of the world.
 
 [*Howard Aiken*](https://www.britannica.com/biography/Howard-Aiken) proposes an 
 [automatic computing machine](https://doi.org/10.1007/978-3-642-96145-8_5) inspired by 
-Babbage's Difference Engine.
+[Babbage's Difference Engine](#1800s).
 
 ## 1940s
 

@@ -46,11 +46,36 @@ to the [mechanisation of weaving](https://www.historyofinformation.com/detail.ph
 develops a loom incorporating a perforated cylinder. In all inventions, the procedure embodied in the 
 mechanism itself is represented in another medium distinct from the machinery to be controlled.
 
+**1762** [*Jean-Jacques Rousseau*](https://www.britannica.com/biography/Jean-Jacques-Rousseau) publishes
+his influential *Émile ou de l'Éducation* 
+([*Émile, or On Education*](https://archive.org/details/rousseausemileor00rousiala/page/n5/mode/2up)), 
+a fictional account exploring how education might support a boy's development towards adulthood while 
+protecting his natural dispositions from the corrupting influences of society.
+
+**1773 / 1774** [*Johann Heinrich Pestalozzi*](https://www.britannica.com/biography/Johann-Heinrich-Pestalozzi) 
+and his wife, *Anna Pestalozzi*, establish an educational and poor-relief project at Neuhof, inspired in part 
+by Rousseau's work. They combine practical work with instruction for children living in poverty. Although the 
+enterprise eventually fails financially, Pestalozzi's subsequent work and writings help shape influential 
+approaches to child-centred education.
+
+**1798** [*Johann Friedrich Herbart*] meets Pestalozzi, whose educational ideas influence his developing 
+pedagogical thought. Herbart subsequently develops a systematic account of education concerned with the 
+[formation](#approaches-to-self-formation-bildung-fr%C3%B6belklafki) 
+of character, the development of individual interests, and the organisation of instruction. His work later 
+inspires *Herbartianism*, a movement whose formalised approaches to lesson planning and instruction are often 
+associated with teacher-directed schooling.
+
 ## 1800s
 
 **1801-1805** [*Joseph-Marie Jacquard*](https://www.scienceandindustrymuseum.org.uk/objects-and-stories/jacquard-loom)
 develops a commercially successful automated loom building on earlier inventions 
 and using punched cards to control weaving patterns.
+
+**1816-1817** [*Friedrich Fröbel*](Educational-Perspectives#fr%C3%B6bel) establishes an educational institute 
+at Griesheim, which moves to Keilhau in 1817 and develops with the collaboration of fellow educators. Drawing 
+on his practical experience and critical engagement with Pestalozzi's pedagogy, Fröbel develops an approach 
+that emphasises activity, play, and the relationship between thought and action. His educational work subsequently 
+leads to the establishment of the first *Kindergarten* in 1840, a concept that spreads internationally.
 
 **1822 / 1834** The mathematician and engineer 
 [Charles Babbage](https://www.britannica.com/biography/Charles-Babbage) proposes the 
@@ -90,6 +115,10 @@ In Note G, she cautions against exaggerated expectations of the Engine's capabil
 an algebraic treatment of logic. By expressing logical relations in symbolic form, Boole helps establish a 
 mathematical foundation for later work on logical circuits and digital computation.
 
+**1859** [*Charles Darwin*](https://www.britannica.com/biography/Charles-Darwin) publishes his influential work 
+[*On The Origin Of Species By Means Of Natural Selection*](https://archive.org/details/darwin-online_1859_Origin_F373/page/n7/mode/2up), presenting a theory of evolution by natural selection. Evolutionary thinking subsequently contributes to 
+intellectual developments in psychology and education, including the work of *John Dewey* and [*Jean Piaget*](#1930s).
+
 **1874** In 
 [*Über eine Eigenschaft des Inbegriffes aller reellen algebraischen Zahlen*](https://doi.org/10.1007/978-3-7091-9516-1_2) 
 (On a Property of the Collection of All Real Algebraic Numbers), 
@@ -103,7 +132,18 @@ publishes [*Begriffsschrift*](https://archive.org/details/begriffsschriftu0000fr
 a formal system for representing logical relations and inferences. His work becomes a landmark in modern mathematical 
 logic and the formal analysis of mathematical reasoning.
 
+**1896-1903** At the University of Chicago, [*John Dewey*](Educational-Perspectives#experiential-learning-dewey) 
+establishes and directs the [*Laboratory School*](https://doi.org/10.1007/978-3-031-65219-6), an experimental 
+educational institution in which he and his collaborators investigate the implications of their educational 
+ideas in practice. Drawing on and critically engaging with earlier educational thinkers, including Rousseau, 
+Herbart, and Fröbel, Dewey explores how learning can be organised around experience, purposeful activity, 
+social cooperation, and the relationship between thinking and doing.
+
 ## 1910s
+
+**1910** Dewey publishes [*How We Think*](https://archive.org/details/howwethink000838mbp/page/n7/mode/2up), 
+presenting an account of reflective thinking and its significance for education, informed in part by the 
+educational work of the Laboratory School.
 
 **1910–1913** The mathematicians and philosophers 
 [Alfred North Whitehead](https://www.britannica.com/biography/Alfred-North-Whitehead) and 

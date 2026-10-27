@@ -1698,8 +1698,8 @@ philosophy", according to which meaning is inherent in things and no process of 
 
 # Annotations
 [1] Papert's substantial contribution to the *Centre international d'épistémologie génétique* in Geneva is documented 
-in Piaget's reports on the Centre's work ([[1960(https://www.unige.ch/piaget/piaget1960a16); 
-[1964(https://www.unige.ch/piaget/piaget1964a13)). In the 1958–59 research year, Papert pursued theoretical questions 
+in Piaget's reports on the Centre's work ([1960](https://www.unige.ch/piaget/piaget1960a16); 
+[1964](https://www.unige.ch/piaget/piaget1964a13)). In the 1958–59 research year, Papert pursued theoretical questions 
 concerning levels of recursion and mathematical induction in the construction of number, drawing on his interests in 
 logic and mathematics. The report situates this work within a broader programme combining logical-mathematical analysis 
 with psychological and experimental investigation. During the 1960–61 research year, Papert contributed further 

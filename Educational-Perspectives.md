@@ -13,6 +13,12 @@
 
 (The asterisk * references the current [sub]section under development.)
 
+> Endure the contradiction; scrutinise the arguments; preserve the friendship.
+> Or:
+> Let no contradiction be dismissed merely because it is uncomfortable, no 
+> interpretation accepted merely because it is congenial, and no disagreement 
+> allowed to excuse us from understanding one another.
+
 # Introduction
 
 [Papert](https://dailypapert.com/about-seymour-papert/)'s constructionism is one of the 

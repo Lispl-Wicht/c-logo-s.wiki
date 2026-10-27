@@ -1698,19 +1698,20 @@ philosophy", according to which meaning is inherent in things and no process of 
 
 # Annotations
 [1] Papert's substantial contribution to the *Centre international d'épistémologie génétique* in Geneva is documented 
-in Piaget's reports on the Centre's work ([1960](https://www.unige.ch/piaget/piaget1960a16); 
-[1964](https://www.unige.ch/piaget/piaget1964a13)). In the 1958–59 research year, Papert pursued theoretical questions 
-concerning levels of recursion and mathematical induction in the construction of number, drawing on his interests in 
-logic and mathematics. The report situates this work within a broader programme combining logical-mathematical analysis 
-with psychological and experimental investigation. During the 1960–61 research year, Papert contributed further 
-theoretical analyses of the relations between geometrical and logical-arithmetic operations, worked on a cybernetic model 
-of the development of logical-mathematical structures, and continued experimental research on perception using distorting 
-glasses.  
-His empirical contribution is also visible in a joint paper with Piaget on the Müller-Lyer and Delboeuf illusions 
-([1963](https://www.unige.ch/piaget/piaget1963a05)). There, Papert devised a figure intended to provide a counterexample 
-to an existing explanation, and measurements from five participants were reported in support of the argument. These 
-sources thus document an engagement with both theoretical and empirical research, without by themselves establishing the 
-full extent of Papert's role in the Centre's experimental work.
+    in Piaget's reports on the Centre's work ([1960](https://www.unige.ch/piaget/piaget1960a16); 
+    [1964](https://www.unige.ch/piaget/piaget1964a13)). In the 1958–59 research year, Papert pursued theoretical questions 
+    concerning levels of recursion and mathematical induction in the construction of number, drawing on his interests in 
+    logic and mathematics. The report situates this work within a broader programme combining logical-mathematical analysis 
+    with psychological and experimental investigation. During the 1960–61 research year, Papert contributed further 
+    theoretical analyses of the relations between geometrical and logical-arithmetic operations, worked on a cybernetic model 
+    of the development of logical-mathematical structures, and continued experimental research on perception using distorting 
+    glasses.  
+    His empirical contribution is also visible in a joint paper with Piaget on the 
+    [Müller-Lyer and Delboeuf illusions]( https://doi.org/10.3758/BF03206457) 
+    ([1963](https://www.unige.ch/piaget/piaget1963a05)). There, Papert devised a figure intended to provide a counterexample 
+    to an existing explanation, and measurements from five participants were reported in support of the argument. These 
+    sources thus document an engagement with both theoretical and empirical research, without by themselves establishing the 
+    full extent of Papert's role in the Centre's experimental work.
 
 
 [2] Dewey introduced "Education as Conservative and Progressive" through 

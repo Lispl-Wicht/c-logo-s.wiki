@@ -64,7 +64,8 @@ develops a systematic account of education concerned with the
 [formation](#approaches-to-self-formation-bildung-fr%C3%B6belklafki) 
 of character, the development of individual interests, and the organisation of instruction. His work later 
 inspires *Herbartianism*, a movement whose formalised approaches to lesson planning and instruction are often 
-associated with teacher-directed schooling.
+associated with teacher-directed schooling, and can be understood as a deviation of Herbart's intentions 
+([Benner 1986](https://books.google.de/books/about/Die_P%C3%A4dagogik_Herbarts.html?id=VQ6pOXX4g0kC&redir_esc=y)).
 
 ## 1800s
 

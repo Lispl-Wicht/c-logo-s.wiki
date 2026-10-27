@@ -13,7 +13,7 @@
 
 (The asterisk * references the current [sub]section under development.)
 
-> Endure the contradiction; scrutinise the arguments; preserve the friendship.  
+> *Endure the contradiction; scrutinise the arguments; preserve the friendship.*
 > Or:  
 > Let no contradiction be dismissed merely because it is uncomfortable, no 
 > interpretation accepted merely because it is congenial, and no disagreement 
@@ -103,7 +103,7 @@ should not be conflated. Therefore, throughout this page, *Papert's construction
 distinguish this *educational theory* from other meanings associated with the term. 
 
 An oft-repeated anecdotal attribution to Piaget, apparently traceable to Thornburg 
-([2013](https://www.wiley.com/en-us/shop/general-introductory-education/from-the-campfire-to-the-holodeck-creating-engaging-and-powerful-21st-century-learning-environments-p-9781118633939), p. 78), but without an identified primary source, portrays Papert as an exceptionally insightful interpreter and continuation of Piaget's work. However, Papert's own inspiring writing suggests a rather selective lens through which he considered the landscape of psychological and educational discourse of his time and before, as a mathematician at the 
+([2013](https://www.wiley.com/en-us/shop/general-introductory-education/from-the-campfire-to-the-holodeck-creating-engaging-and-powerful-21st-century-learning-environments-p-9781118633939), p. 78), but without an identified primary source, portrays Papert as an exceptionally insightful interpreter and continuation of Piaget's work.[[1](#Annotations)] However, Papert's own inspiring writing suggests a rather selective lens through which he considered the landscape of psychological and educational discourse of his time and before, as a mathematician at the 
 [MIT](https://www.media.mit.edu/posts/in-memory-seymour-papert/) 
 aiming to co-determine how the project of [artificial intelligence](http://jmc.stanford.edu/articles/dartmouth.html) would reshape the culture of learning and transform the institutions of education
 ([Papert 1980](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf), pp. 208-209). The following therefore intends to highlight 
@@ -394,7 +394,7 @@ But they draw opposing conclusions:
 The *naturalistic orientation* may be identified approximately with what is often described 
 as "learner-centred progressive" or "reform" pedagogy, while the *rationalistic orientation* 
 approximates what may commonly be described as "teacher-centred conservative", often 
-"authoritarian" pedagogy.[[1](#Annotations)]  These expressions are used only as heuristic points 
+"authoritarian" pedagogy.[[2](#Annotations)]  These expressions are used only as heuristic points 
 of orientation and should not be understood as synonymous with the more fundamental distinction 
 between naturalistic and rationalistic educational orientations.
 
@@ -536,7 +536,7 @@ is sometimes termed as
 "Western ways of knowing" ([Gutiérrez et al. 2024, p. 759](https://doi.org/10.1007/s10857-024-09627-5)).
 
 However, this -Ism is not undisputed also in European—and European-derived thinking, and the "West" is a 
-brittle category on the terrestrial globe.[[2](#Annotations)]  Considered in the light of the Cartesian coordinate 
+brittle category on the terrestrial globe.[[3](#Annotations)]  Considered in the light of the Cartesian coordinate 
 system—another instrument that was advertised by Descartes as a mathematician—this separation can already 
 be dissolved tangibly, with the body and the mind understood as its orthogonal axes: examining the body 
 alone takes place on one axis, investigating the mind occurs on the other. The holistic consideraration of
@@ -553,7 +553,7 @@ Within this current of developmental psychology, the social aspect of learning w
 on the interactional effects of learners instead of circling around the individual. In the following, Vygotsky's
 work is considered through informed sources, which contextualise his work, also in relation to Piaget. 
 Subsequently, [Engeström's](https://researchportal.helsinki.fi/en/persons/yrj%C3%B6-engestr%C3%B6m/) expansion 
-of [Leontiev's](https://study.sagepub.com/sites/default/files/Aleksei%20N.%20Leontiev.pdf)[[3](#Annotations)] Activity 
+of [Leontiev's](https://study.sagepub.com/sites/default/files/Aleksei%20N.%20Leontiev.pdf)[[4](#Annotations)] Activity 
 Theory—in itself "a departure from Vygotsky's own 
 ideas" ([Vasileva/Balyasnikova 2019, p. 5](https://doi.org/10.3389/fpsyg.2019.01515))—is addressed, 
 as well as the influence of the "cultural-historical approach" on German inclusive education. The discussion 
@@ -752,7 +752,7 @@ design for comparing cooperative and individual Logo-based *computer-aided **lea
 environments with non-CAL control conditions within the ordinary context of schooling—90 minutes per week over the 
 course of an academic year.  Here, CAL denotes open learning environments that support exploration and problem solving, 
 in contrast to *computer-aided **instruction*** (CAI), where the computer primarily presents predefined tasks together with 
-evaluative feedback ([Clements/Nastasi 1985](https://doi.org/10.1300/J025v02n02_04), p. 17).[[4](#Annotations)]
+evaluative feedback ([Clements/Nastasi 1985](https://doi.org/10.1300/J025v02n02_04), p. 17).[[5](#Annotations)]
 
 Together with a parallel study designed to examine possible effects on participants' creativity and interpersonal 
 relationships in a problem-solving-oriented Logo learning environment, an instructive Logo programming class termed 
@@ -793,7 +793,7 @@ that of the *operation* (Burner/Svendsen 2025, p. 317). These analytic distincti
 Focusing "the object and motive", as Leontiev suggested (p. 317), clarifies that the term "object" does not primarily denote 
 the opposite of "subject" in this framework. Instead, the "*object* is the goal of the activity" (p. 318), which is the "response" in Vygotsky's "basic triangle" on which the subject cannot act directly (p. 316). In this sense, "object-oriented theory" (p. 314) 
 refers to the shared object toward which an activity is directed, rather than to the philosophical subject-object distinction 
-or the programming paradigm of object-oriented programming.[[5](#Annotations)] Engeström characterises this shift in the 
+or the programming paradigm of object-oriented programming.[[6](#Annotations)] Engeström characterises this shift in the 
 understanding of objects between Piagetian and cultural-historical perspectives as follows:
 > This meant that objects ceased to be just raw material for the formation of logical operations in the subject as they were 
 > for Piaget. Objects became cultural entities and the object-orientedness of action became the key to understanding human psyche.
@@ -844,7 +844,7 @@ system", hence applying Leontiev's framework (p. 134-135):
 
 ![Engeström's activity system](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Engestr%C3%B6ms_activity_system.png)
 
-The placement of "Mediating artifacts" in the expanded activity system diagram appears somewhat ambiguous, as artefacts function not as an independent element comparable to object, rules, or community, but as mediational means through which subjects orient themselves toward objects.[[6](#Annotations)] Yet apart from that, this extended graph enables several observations. The oval depicting the object is supposed to indicate, that "object-oriented actions are always, explicitly or implicitly, characterized by ambiguity, surprise, interpretation, sense making, and potential for change" (p. 134). Beyond that, the *subject*, the *community*, and the *object* are mutually related with all nodes of the system. Therefore, each represents a point of intersection among five relations within the whole system, whereas *mediating artefacts* (or *tools and signs*), *rules*, and *division of labour* appear as structural conditions of the activity system, connecting three edges. So this advanced triangle communicates: the activity system is not merely a collection of external constraints around an individual; subject, object, and community are mutually constituted within a shared activity.
+The placement of "Mediating artifacts" in the expanded activity system diagram appears somewhat ambiguous, as artefacts function not as an independent element comparable to object, rules, or community, but as mediational means through which subjects orient themselves toward objects.[[7](#Annotations)] Yet apart from that, this extended graph enables several observations. The oval depicting the object is supposed to indicate, that "object-oriented actions are always, explicitly or implicitly, characterized by ambiguity, surprise, interpretation, sense making, and potential for change" (p. 134). Beyond that, the *subject*, the *community*, and the *object* are mutually related with all nodes of the system. Therefore, each represents a point of intersection among five relations within the whole system, whereas *mediating artefacts* (or *tools and signs*), *rules*, and *division of labour* appear as structural conditions of the activity system, connecting three edges. So this advanced triangle communicates: the activity system is not merely a collection of external constraints around an individual; subject, object, and community are mutually constituted within a shared activity.
 
 This regular triangular visualisation enables certain forms of modelling interacting activity systems. However, an alternative visualisation—created with [Graphviz](https://www.graphviz.org/) from 
 [this](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/AT-system.dot) source—that recalls Vygotsky's emphasis on mediation may instead highlight the activity system as a network of relations, or even as a *relational space*, thereby opening different analytical perspectives.
@@ -967,7 +967,7 @@ across six weeks with parental consent by generating a specific Third Space, cha
 ![Third Space as bridge](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Gutierrez-Third_space.png)
 
 This conceptualisation of the Third Space as an expanded, hybrid activity within the ZPD suggested the arrangement of the classroom transcript to distinguish communication that took place in the Official Space, the Unofficial Space, and the mediating Third Space (pp. 294-298). This separation enabled the systematic analysis of the hybrid language practices within the ZPD (p. 301). Thus, these spaces 
-constitute through communication *within the classroom* reflecting the different aspects of the participant's lifeworlds[[7](#Annotations)].
+constitute through communication *within the classroom* reflecting the different aspects of the participant's lifeworlds[[8](#Annotations)].
 Within the ZPD as Third Space, the use of register shifts between formal and colloquial language serves the bridging function. The Official Space targets Learning I, and the Unofficial Space gives room for productively challenging "the normative scripts, practices, and participation frameworks of the" Official Space (p. 293). Thus, action from the Unofficial Space may be reframed as valuable contribution
 in such a classroom culture, instead being "considered counterscript" (p. 295). 
 
@@ -1016,21 +1016,21 @@ interaction between the artefact, the participants, the teacher's mediation, and
 **Subsection:**
 - [*Logo Microworlds as shared objects of inquiry*](#logo-microworlds-as-shared-objects-of-inquiry)
 
-Sasse and Schulzeck trace the formation of Feuser's concept of the *shared object of inquiry* (gemeinsamer Gegenstand) to the beginning of the 1980s, emerging from a lively discourse that had developed within German critical and materialist inclusive education[[8](#Annotations)]
+Sasse and Schulzeck trace the formation of Feuser's concept of the *shared object of inquiry* (gemeinsamer Gegenstand) to the beginning of the 1980s, emerging from a lively discourse that had developed within German critical and materialist inclusive education[[9](#Annotations)]
 since the 1970s, particularly around Jantzen's work, in dialogue with 
 [Klafki's critical-constructive didactics](#klafki) and in critical engagement with German 
 [Critical Psychology](https://doi.org/10.1016/B0-08-043076-7/01655-7) as represented by Holzkamp 
-([Sasse/Schulzeck 2023b. In: Sasse/Schulzeck (ed.)](https://klinkhardt.de/inklusiven-unterricht-planen-gestalten-und-reflektieren_2577), p. 59)[[9](#Annotations)].
+([Sasse/Schulzeck 2023b. In: Sasse/Schulzeck (ed.)](https://klinkhardt.de/inklusiven-unterricht-planen-gestalten-und-reflektieren_2577), p. 59)[[10](#Annotations)].
 
 Both critical and materialist inclusive education and Critical Psychology were theoretically informed by the cultural-historical approaches developed by [Vygotsky's circle](#vygotskys-circle). Holzkamp engaged primarily with Leontiev's work, whereas Jantzen and Feuser also drew on Vygotsky, Luria, and other representatives of the circle (p. 59). After several years of intellectual convergence, however, Jantzen and Feuser rejected further affiliation with Critical Psychology in 1985, considering its subsequent development no longer helpful for their own theoretical work (p. 60). Sasse and Schulzeck nevertheless identify Critical Psychology as fundamental to understanding Feuser's concept of the shared object of inquiry as a category of inclusive education, introduced in 1982 (pp. 60–61). Thus, although Feuser's theoretical engagement reached directly into the first-generation cultural-historical tradition—in CHAT terms—the influence of Holzkamp's Critical Psychology provides an important connection to the second-generation development, particularly through Holzkamp's engagement with Leontiev.
 
-Feuser defined *inclusion*[[10](#Annotations)] as *the shared activity (Play/Learning/Work) around the shared object of inquiry/product in cooperation of persons with and without disabilities.* (p. 61)[[11](#Annotations)] The shared object is thus not merely a common topic of activity, but a mediating structure through which different participants can engage in a common activity without requiring identical forms of participation.
+Feuser defined *inclusion*[[11](#Annotations)] as *the shared activity (Play/Learning/Work) around the shared object of inquiry/product in cooperation of persons with and without disabilities.* (p. 61)[[12](#Annotations)] The shared object is thus not merely a common topic of activity, but a mediating structure through which different participants can engage in a common activity without requiring identical forms of participation.
 
 Following Holzkamp's characterisation of how people sustain their existence through their development within the circumstances into which they are born as "development-logical", Feuser further defined disability as *a "development-logical" result of a person's attempts to sustain their own existence by adapting most appropriately to those conditions which isolate the individual, rather than a pathological consequence* (ibid.). Also the concepts of *cooperation*, *activity*, and *object* are used in Holzkamp's preceding work, supporting Feuser's later conception (p. 61). Holzkamp's formulations further reveal the cultural-historical inspiration of his conceptual reconstruction, alongside the critique of dualism and the Marxian tradition underlying it:
 > Regarding "the human-world-context that has become historical" and the terminology of the traditional psychological discourse 
 > within the 1970s, "the interaction concept of the bourgeoisie is suspended within the concept of *cooperation*"—so is 
 > "the behaviour concept of the bourgoisie suspended within the concept of *activity*," and "the concept of stimulus conditions 
-> is suspended within  the concept of *object meanings*."[[12](#Annotations)] (p. 62) 
+> is suspended within  the concept of *object meanings*."[[13](#Annotations)] (p. 62) 
 
 Another distinctive feature of Feuser's concept as an educational theory informed by cultural-historical approaches is its adoption of the ZPD concept (p. 64). The way Sasse and Schulzeck subsequently introduce and operationalise it, however, suggests a formulation that differs from the co-constructive space considered in the sense of Radford, Engeström, and Gutiérrez et al. *Zone der nächsten Entwicklung*, as their translation of зона ближайшего развития, is rendered here as the "zone of the **next** development" rather than the "zone of the *nearest*" or "*closest* development." More importantly, Sasse and Schulzeck introduce the "**zone** of actual development" as its complementary term, referring to the possibility that the ability to accomplish tasks learned through the support of others may subsequently move into that zone (p. 65). The ***potential level** of development*, however, is not mentioned at this point. This formulation may therefore blur the distinction between the ZPD as a **relation** between the *actual **level** of development* and the *potential level of development* itself, and adds another individualised interpretation. Maintaining this distinction avoids conceiving developmental possibilities as spaces located within the learner that exchange structures or abilities, rather than as a relational field constituted through activity and assistance. Nonetheless, Kracke refers to a notion of the ZPD in this context which may be in line with the relational interpretation ([Kracke 2023. In: Sasse/Schulzeck (ed.)](https://klinkhardt.de/inklusiven-unterricht-planen-gestalten-und-reflektieren_2577), pp. 43-44).
 
@@ -1041,7 +1041,7 @@ Feuser insisted that the shared object should not be conceived as something perc
 of [general didactics](#general-didactics) (Sasse/Schulzeck 2023b, pp. 57-58). Consequently, he outlined a *general inclusive pedagogy and* *development-logical didactics* where the educators are challenged to individualise the shared object in accordance with the subject's developmental logic. (p. 65). Following Holzkamp, *the developmental logic of becoming a human individual is the absence of a species-specific natural environment, thus being forced to attain the ability to establish the order of developmental stages corresponding with the idiosyncrasies of the respective societal requirements* (p. 66). Sasse and Schulzeck conclude that Feuser, by contrast, focused on *a development-logical individualisation of pedagogical offerings alongside the specific learning conditions of all pupils*—inclusive general pedagogy took shape as *subject-scientifically informed pedagogy aiming at forming the need of the human for the human*, and *structuring human activity for the most mature control of reality* (ibid.). 
 
 However, Sasse and Schulzeck highlight that *subject-scientifical*, *cooperation*, and *control of reality* are terms already utilised in the 
-theory of Holzkamp and his colleagues which, in turn, builds on Leontiev. It relates to an anthropological epistemology in which learning is considered *an activity characterised by individual motivations and emotions of the subject*, that aims at *agency*, which is defined by *participating in societal control of reality* for *deliberate control over the own circumstances* (p. 67). The subject learns when she reaches the limit of her agency—her learning challenge to overcome. Following Holzkamp, cooperation eventually takes shape as a process of co-construction wherein learning challenges and objects are negotiated as relevant for the participants in individual variations (p. 73). This is rather a joint interest in the same object for different reasons than a distribution of labour, but also a chance to organise the process of *unlocking* the shared object together (p. 71). The process of individualisation and *appropriation* is understood as differentiating possible learning objects from the shared object, which is ultimately not a physical object but may emerge through engaging with such an object in thought.[[13](#Annotations)]
+theory of Holzkamp and his colleagues which, in turn, builds on Leontiev. It relates to an anthropological epistemology in which learning is considered *an activity characterised by individual motivations and emotions of the subject*, that aims at *agency*, which is defined by *participating in societal control of reality* for *deliberate control over the own circumstances* (p. 67). The subject learns when she reaches the limit of her agency—her learning challenge to overcome. Following Holzkamp, cooperation eventually takes shape as a process of co-construction wherein learning challenges and objects are negotiated as relevant for the participants in individual variations (p. 73). This is rather a joint interest in the same object for different reasons than a distribution of labour, but also a chance to organise the process of *unlocking* the shared object together (p. 71). The process of individualisation and *appropriation* is understood as differentiating possible learning objects from the shared object, which is ultimately not a physical object but may emerge through engaging with such an object in thought.[[14](#Annotations)]
 
 The second-generation CHAT model, as visualised in Engeström's activity-system triangle, may also serve as an analytical tool for examining this conception of Holzkamp and Feuser, grounded in Leontiev and Vygotsky. The shared object might therefore be regarded in the light of CHAT's conception of the object as mediated through artefacts within an activity system, whose other relations connect subject and community and whose structural conditions shape the activity. The shared object of learning in this conception could therefore be understood in terms of Papert's *object-to-think-with* (Papert 1980, pp. 11, 23, 182): a mediating artefact through which the shared activity of unlocking meaning becomes possible, while the object itself is constructed differently through that activity by the community of learners and by each individual subject. The developers of the differentiation matrix call this shared object the *learning object to be jointly defined* (*Gemeinsam zu definierender Lerngegenstand*), or *shared learning object* (*Gemeinsamer Lerngegenstand*; 
 Sasse/Schulzeck 2023b, pp. 69, 71; Kracke 2023, p. 47).  The characterisation of these interdependent processes within the activity system, however, suggests *shared object of inquiry* as a useful complementary term: while shared learning object foregrounds what may potentially be learned, shared object of inquiry foregrounds the collective activity through which its meaning is jointly opened up.
@@ -1215,7 +1215,7 @@ The purpose of such foundations is to develop viable concepts of processes *that
 This pertains to any such attempt, whether in the still observable didactics predominant in the nineteenth and twentieth centuries or in 
 contemporary action-oriented approaches tracing back to the activity-school tradition and its precursors. Also, Papert's later constructionism 
 can be understood as a member of this tradition—although probably developed without awareness of Aebli's 1951 
-study,[[14](#Annotations)] it remains closely 
+study,[[15](#Annotations)] it remains closely 
 related to the latter's general didactics, rooted in a dialogue between the activity-school approaches and the psychodevelopmental findings of their common mentor, Piaget.
 
 Aebli dissolves the tension between associativist and operationalist thinking by pointing out Piaget's findings on 
@@ -1391,7 +1391,7 @@ reciprocal relationship (pp. 471-472). The term’s history as a politically con
 itself have contributed to the perception of its untranslatability.
 
 Buckingham suggests *literacy* in its broader sense of a "means of *cultural understanding*" as a term that at least overlaps with *Bildung*
-([Buckingham 2010](https://doi.org/10.1007/978-3-531-92133-4_4). In: Bachmair (ed.), pp. 59-60). The term *computer literacy* as understood by Papert points into this direction (Papert 1980, p. 155). Nevertheless, here the literal translation *formation*, or more precisely *self-formation*, is considered appropriate for capturing the essence of the term (see [Dietrich et al. 2013](https://beltz.de/fachmedien/erziehungswissenschaft/einfuehrung-in-die-aesthetische-bildung/BEL444329), pp. 22-25; also Sjöström/Eilks 2020, p. 56). This should be distinguished from Dewey’s understanding of "education as formation." In his criticism of the Herbartian tradition, which was shaped in part by his experience of its successors, Dewey associates this approach with the external shaping of learners according to prescribed didactic principles (Dewey 1922, [pp. 81-84](https://archive.org/details/democracyeducati0000john/page/80/mode/2up)).[[15](#Annotations)] 
+([Buckingham 2010](https://doi.org/10.1007/978-3-531-92133-4_4). In: Bachmair (ed.), pp. 59-60). The term *computer literacy* as understood by Papert points into this direction (Papert 1980, p. 155). Nevertheless, here the literal translation *formation*, or more precisely *self-formation*, is considered appropriate for capturing the essence of the term (see [Dietrich et al. 2013](https://beltz.de/fachmedien/erziehungswissenschaft/einfuehrung-in-die-aesthetische-bildung/BEL444329), pp. 22-25; also Sjöström/Eilks 2020, p. 56). This should be distinguished from Dewey’s understanding of "education as formation." In his criticism of the Herbartian tradition, which was shaped in part by his experience of its successors, Dewey associates this approach with the external shaping of learners according to prescribed didactic principles (Dewey 1922, [pp. 81-84](https://archive.org/details/democracyeducati0000john/page/80/mode/2up)).[[16](#Annotations)] 
 The emphasis on self-determination certainly brings the concept closer to approaches associated with the activity school, insofar as 
 *formation* is pursued by fostering independent learning processes that inspire *self-formation* within society 
 (Matthes 2024, pp. 276, 279–280; Dietrich et al. 2013, pp. 22–23).
@@ -1406,14 +1406,14 @@ Fröbel studied natural sciences, with a particular emphasis on crystallography 
 He understood the educator's work as a *human garden* (*Menschengarten*), *"reaching out" for a nurturer's careful eye* 
 ([Fröbel 1827](https://editionen.bbf.dipf.de/exist/apps/briefedition-friedrich-froebel/briefe/fb1827-11-05-01.xml). In: Heiland/BBF (ed.), p. 32R). The garden metaphor subsequently reappeared in his conception of a *children's garden* (*Kindergarten*) as 
 *a paradise of development to return to the children* 
-([Fröbel 1848](https://editionen.bbf.dipf.de/exist/apps/briefedition-friedrich-froebel/briefe/fb1848-11-11-01.xml). In: Heiland/BBF (ed.), p. 50).[[16](#Annotations)]
+([Fröbel 1848](https://editionen.bbf.dipf.de/exist/apps/briefedition-friedrich-froebel/briefe/fb1848-11-11-01.xml). In: Heiland/BBF (ed.), p. 50).[[17](#Annotations)]
 
 Fröbel presented the conception he developed with colleagues as the *Common German Educational Institution in Keilhau near Rudolstadt*
 ([Fröbel 1822](https://de.wikisource.org/wiki/Die_allgemeine_deutsche_Erziehungsanstalt_in_Keilhau_bey_Rudolstadt_betreffend)). There he states:
 > All phenomena and events of human life, together with their effects, as they affect the individual or a community, have their basis in the 
 > course and stage of development of the disposition and mind of that individual and community; thus, even contradictory and, more generally, 
 > defective manifestations of life have their sole source in a contradictory and defective development and formation of that disposition and 
-> mind.[[17](#Annotations)]
+> mind.[[18](#Annotations)]
 
 He observes a common uneasiness with the circumstances of his time, which are experienced as contradictions to healthy human development, from which the demand for necessary change emerges. Fröbel and his allies are concerned with the concrete development of disposition and mind within an educational environment that responds to the individual's course of development while remaining connected to the family and the larger community. This development, however, is not to be shaped according to arbitrary external principles, but according to the necessary and enduring laws inherent in human disposition and mind, which Fröbel regards as underlying and conditioning other phenomena of human life. 
 This conception of development consequently becomes a principle for the organisation of educational practice.
@@ -1427,14 +1427,14 @@ pedagogical approaches centred on the transmission of knowledge, instead insisti
 nurture children's learning ([pp.164-245](https://archive.org/details/friedrichfrbels00frgoog/page/n205/mode/2up)). These practices provide the foundation for school education, which is continued through what he calls *more school-based means of supporting self-formation* 
 (*mehr schulische Bildungsmittel*) [pp. 245-281](https://archive.org/details/friedrichfrbels00frgoog/page/n285/mode/2up).
 
-Fröbel distinguishes three phases of child development, the *suckling*, the *infant*, and the *pupil*.[[18](#Annotations)] The first phase is characterised by the baby's non-verbal encountering of the world through the senses and activities such as sucking and grasping—crucially requiring frequent opportunities to get in contact with the world through tools 
+Fröbel distinguishes three phases of child development, the *suckling*, the *infant*, and the *pupil*.[[19](#Annotations)] The first phase is characterised by the baby's non-verbal encountering of the world through the senses and activities such as sucking and grasping—crucially requiring frequent opportunities to get in contact with the world through tools 
 ([pp. 27-30](https://archive.org/details/friedrichfrbels00frgoog/page/n67/mode/2up)). The second phase is characterised by increasingly developed bodily control and the emergence of speech—fostered within the family through play as the characteristic activity of childhood, alongside careful language education as the educating persons' primary concern ([pp. 31-56](https://archive.org/details/friedrichfrbels00frgoog/page/n71/mode/2up)). Across these phases, development is therefore not conceived as a process occurring independently of activity and education, but as one that unfolds through the child's progressively changing ways of engaging with the world. 
 
 In contrast with Rousseau—who imagined a single male tutor selected for the male child "of rank" before birth and responsible for the 
 education of that individual throughout his life to remain unaffected by wealthy people's socialisation 
 ([Rousseau 1918](https://archive.org/details/rousseausemileor00rousiala/page/18/mode/2up), pp. 19-21)—Fröbel 
 explicitly identified women as the more suitable educators for children generally with his *Draft of a Plan for the Establishment and 
-Implementation of a Children’s Garden (Kindergarten), a General Institution for Promoting Comprehensive Attention to Children’s Lives, Particularly through the Cultivation of their Impulse to Act*[[19](#Annotations)]; he attributed women's particular educative competence to 
+Implementation of a Children’s Garden (Kindergarten), a General Institution for Promoting Comprehensive Attention to Children’s Lives, Particularly through the Cultivation of their Impulse to Act*[[20](#Annotations)]; he attributed women's particular educative competence to 
 their traditional social position ([Fröbel 1840](https://archive.org/details/bub_gb_SwUZBYgEJnMC/page/n5/mode/2up), pp. 5-7). These educators were intended to professionally support the families in developmentally appropriate childcare during the infant phase, prior to schooling; Fröbel calls the children entrusted to the Kindergarten *Bildlinge*—a neologism that might be rendered as *formationlings*, designating them not merely as children under care but as persons in the process *Bildung*, including their own activity and development beyond this phase (p. 9).
 
 Ultimately, the recognition of language as distinct from the things it denotes—as a thing in itself—marks the transition to the third phase
@@ -1442,7 +1442,7 @@ of childhood: the former infants develop into pupils, and their educational envi
 (Fröbel 1883, [pp. 58–59](https://archive.org/details/friedrichfrbels00frgoog/page/n99/mode/2up)). Fröbel defines school as *the pursuit of bringing the nature and life inherent in things and in the individual's self to the pupil's mind*, and identifies school lessons as the means and path towards the purpose of schooling: *fostering insights into the unity of things and utilising this unity for everyday life's activity* 
 ([pp. 80–81](https://archive.org/details/friedrichfrbels00frgoog/page/n121/mode/2up)).
 
-Across these phases and adapted to them, Fröbel proposes the common means of supporting self-formation. These include physical exercises; observation and exploration of the surrounding natural environment, providing opportunities for language development through exercises and lyrics; the development of spatial perception through meaningful handicraft work and geometrical drawing exercises; engagement with colours through painting; self-directed learning through free play;[[20](#Annotations)] as well as storytelling and excursions 
+Across these phases and adapted to them, Fröbel proposes the common means of supporting self-formation. These include physical exercises; observation and exploration of the surrounding natural environment, providing opportunities for language development through exercises and lyrics; the development of spatial perception through meaningful handicraft work and geometrical drawing exercises; engagement with colours through painting; self-directed learning through free play;[[21](#Annotations)] as well as storytelling and excursions 
 ([pp. 164–166](https://archive.org/details/friedrichfrbels00frgoog/page/n207/mode/2up)]). A *Bildungsmittel* therefore is not necessarily a 
 single activity. It is an organised means through which a plurality of formative activities can become possible. For Fröbel, the unifying 
 principle of these activities is a religious conception of the world, through which the various forms of learning are understood as connected 
@@ -1605,7 +1605,7 @@ arrangements that inform the design of each row. See also Kracke 2023, pp. 47-49
 
 #### Microworlds as Potential Paradigmatic Operational Fields, and Topics Significant for Learners' Present and Future
 
-The term *microworld* is not exclusive to Logo as conceptualised by Papert in *Mindstorms*, nor does it refer to a single, uniform type of learning environment.[[21](#Annotations)] It has also been used in psychological research on *complex problem-solving* since the 1970s, which 
+The term *microworld* is not exclusive to Logo as conceptualised by Papert in *Mindstorms*, nor does it refer to a single, uniform type of learning environment.[[22](#Annotations)] It has also been used in psychological research on *complex problem-solving* since the 1970s, which 
 has subsequently influenced educational research ([Dörner/Funke 2017](https://doi.org/10.3389/fpsyg.2017.01153), p. 2;
 [Funke 2010](https://doi.org/10.1007/s10339-009-0345-0)). In this context, microworlds are computer-based simulations of complex systems, such 
 as a city, in which participants may assume roles such as that of a municipal administrator and explore the consequences of their decisions. These environments typically provide a predefined set of actions through a user interface, such as control buttons or limited textual input, rather than requiring users to formulate and execute programs as a means of interacting with the simulated system.
@@ -1697,7 +1697,23 @@ philosophy", according to which meaning is inherent in things and no process of 
 ## Education in a language that is not one's own (Ngũgĩ wa Thiong'o)
 
 # Annotations
-[1] Dewey introduced "Education as Conservative and Progressive" through 
+[1] Papert's substantial contribution to the *Centre international d'épistémologie génétique* in Geneva is documented 
+in Piaget's reports on the Centre's work ([[1960(https://www.unige.ch/piaget/piaget1960a16); 
+[1964(https://www.unige.ch/piaget/piaget1964a13)). In the 1958–59 research year, Papert pursued theoretical questions 
+concerning levels of recursion and mathematical induction in the construction of number, drawing on his interests in 
+logic and mathematics. The report situates this work within a broader programme combining logical-mathematical analysis 
+with psychological and experimental investigation. During the 1960–61 research year, Papert contributed further 
+theoretical analyses of the relations between geometrical and logical-arithmetic operations, worked on a cybernetic model 
+of the development of logical-mathematical structures, and continued experimental research on perception using distorting 
+glasses.  
+His empirical contribution is also visible in a joint paper with Piaget on the Müller-Lyer and Delboeuf illusions 
+([1963](https://www.unige.ch/piaget/piaget1963a05)). There, Papert devised a figure intended to provide a counterexample 
+to an existing explanation, and measurements from five participants were reported in support of the argument. These 
+sources thus document an engagement with both theoretical and empirical research, without by themselves establishing the 
+full extent of Papert's role in the Centre's experimental work.
+
+
+[2] Dewey introduced "Education as Conservative and Progressive" through 
     his [sixth chapter](https://archive.org/details/democracyeducati0000john/page/80/mode/2up) 
     of "Democracy *and* Education." The conservative model of education discussed by Dewey is 
     largely directed at the [Herbartian](https://www.britannica.com/topic/Herbartianism) tradition that 
@@ -1706,7 +1722,7 @@ philosophy", according to which meaning is inherent in things and no process of 
     whereas progressive education uses "the past as a resource in a developing future"
     (Dewey 1922, [pp. 92-93](https://archive.org/details/democracyeducati0000john/page/92/mode/2up)). 
 
-[2] The terminology of *Western thought* is nevertheless also used by Papert, who refers to "the history of 
+[3] The terminology of *Western thought* is nevertheless also used by Papert, who refers to "the history of 
     Western thought" (Papert 1980, p. 119), as well as by Holma et al., who speak of "current Western ways of 
     thinking" and "modern Western thinking" 
     ([Holma et al. 2023](https://doi.org/10.1007/s11618-025-01294-3), p. 269). Such usage reflects a persistent 
@@ -1721,7 +1737,7 @@ philosophy", according to which meaning is inherent in things and no process of 
     philosophical traditions that had developed in Europe since the seventeenth century, while those traditions 
     themselves crossed political and cultural boundaries.
 
-[3] Лео́нтьев is the Cyrillic form of the researcher's name, often transliterated as *Leont'ev* in 
+[4] Лео́нтьев is the Cyrillic form of the researcher's name, often transliterated as *Leont'ev* in 
     literature on cultural-historical activity theory. The apostrophe represents the Cyrillic soft sign ь 
     and serves the purposes of transliteration, particularly *bibliographic identification*. In some 
     sans-serif fonts, it may visually suggest an "i", while in some serif typefaces it may instead 
@@ -1729,11 +1745,11 @@ philosophy", according to which meaning is inherent in things and no process of 
     *j*. *Leontiev*, however, is preferred here as one possible approximation of the Russian *pronunciation* 
     that remains independent of the typeface.
 
-[4] A contemporary example (2026) of a predominantly CAI-oriented environment is 
+[5] A contemporary example (2026) of a predominantly CAI-oriented environment is 
     the [Anton app](https://anton.app/en_us/), which is widely used in primary schools in Berlin and other 
     German educational contexts.
 
-[5] Miettinen ([1999](https://doi.org/10.1080/10749039909524725), p. 175) uses "object-oriented" for
+[6] Miettinen ([1999](https://doi.org/10.1080/10749039909524725), p. 175) uses "object-oriented" for
     German "gegenständliche" in 
     Marx's *[Theses on Feuerbach](https://www.marxists.org/deutsch/archiv/marx-engels/1845/thesen/thesfeue-or.htm)* 
     (1845), who in his first thesis states: "aber er [i.e. [Feuerbach](https://www.britannica.com/biography/Ludwig-Feuerbach)] 
@@ -1748,33 +1764,33 @@ philosophy", according to which meaning is inherent in things and no process of 
     contemplative materialism with a conception of reality grounded in practical, social human activity, developed 
     more fully in his later *[historical-materialist](https://doi.org/10.1007/978-981-95-7401-8_1)* work.
 
-[6] The present analysis follows the spatial logic of the diagram as published by Engeström (1987), although 
+[7] The present analysis follows the spatial logic of the diagram as published by Engeström (1987), although 
     the placement differs from the clearer mediation relation represented in Vygotsky's original triangle.
 
-[7] "Lifeworld" is used here as a useful, intuitively intelligible general term, although it does not belong directly to the CHAT framework. 
+[8] "Lifeworld" is used here as a useful, intuitively intelligible general term, although it does not belong directly to the CHAT framework. 
      The term has its philosophical origin in [Husserl's](https://www.britannica.com/biography/Edmund-Husserl) phenomenology, particularly his 
      later critique of the objectivist abstraction of the sciences from the pre-scientific world of lived experience. In sociology, 
      [Schütz](https://www.britannica.com/biography/Alfred-Schutz) appropriated phenomenological concepts in *The Phenomenology of the 
      Social World*, thereby contributing to the development of sociological approaches concerned with the constitution of everyday social 
      reality and influencing later constructivist and communication-theoretical traditions.
 
-[8] The term in use at the time was literally “education for the disabled” (*Behindertenpädagogik*). However, the work of Jantzen and Feuser 
+[9] The term in use at the time was literally “education for the disabled” (*Behindertenpädagogik*). However, the work of Jantzen and Feuser 
     was directed towards developing a theoretical foundation for what is today understood as inclusive education.
 
-[9] Page references refer to the second edition published in 2023; the revised 
-    [third edition](https://www.utb.de/doi/book/10.36198/9783838567112) is scheduled for publication in 2026.
+[10] Page references refer to the second edition published in 2023; the revised 
+     [third edition](https://www.utb.de/doi/book/10.36198/9783838567112) is scheduled for publication in 2026.
 
-[10] Originally "Integration", the synonym of *inclusion* in Germany at that time.
+[11] Originally "Integration", the synonym of *inclusion* in Germany at that time.
 
-[11] Original quote: *Integration = die gemeinsame Tätigkeit (Spielen/Lernen/Arbeit) am gemeinsamen Gegenstand/Produkt in Kooperation 
-    von behinderten und nicht-behinderten Menschen.*
+[12] Original quote: *Integration = die gemeinsame Tätigkeit (Spielen/Lernen/Arbeit) am gemeinsamen Gegenstand/Produkt in Kooperation 
+     von behinderten und nicht-behinderten Menschen.*
 
-[12] Original quotes: "... 'in Kritik an traditionell-psychologischer Begrifflichkeit' mit Blick auf den 'historisch gewordenenen 
+[13] Original quotes: "... 'in Kritik an traditionell-psychologischer Begrifflichkeit' mit Blick auf den 'historisch gewordenenen 
      Mensch-Welt-Zusammenhang' [ersetzte Holzkamp] unter anderem folgende Begriffe: 'im Konzept der "Kooperation"' ist das 'bürgerliche 
      Interaktionskonzept aufgehoben', "im Konzept der "Tätigkeit" das bürgerliche "Verhaltens"-Konzept, im Konzept der 
      "Gegenstandsbedeutungen" das bürgerliche Konzept der "Reizgegebenheiten."'"
 
-[13] This resembles Hegel's notion phrased in his quote: *By thinking a physical object, I transform it into a thought and thereby remove its 
+[14] This resembles Hegel's notion phrased in his quote: *By thinking a physical object, I transform it into a thought and thereby remove its 
      sensual quality; I make it something essentially and immediately my own: for only in thought am I with myself; only comprehension—
      conceptual grasping—pierces through the object, which no longer opposes me, and from which I have taken the particularity that it held 
      against me for itself.* ("Indem ich einen Gegenstand denke, mache ich ihn zum Gedanken und nehme ihm das Sinnliche; ich mache ihn zu
@@ -1785,37 +1801,37 @@ philosophy", according to which meaning is inherent in things and no process of 
      in English. And although *I am with myself in my thought* echoes Descartes, the dialectical movement does not reduce the relation to a 
      split between subject and object, but relates the thinking subject to perceivable objects.
 
-[14] Aebli completed his doctoral degree at Piaget's institute in 1951. Papert worked there from 1958 to 1963.
+[15] Aebli completed his doctoral degree at Piaget's institute in 1951. Papert worked there from 1958 to 1963.
 
-[15] This criticism should not, however, be taken as an exhaustive assessment of Herbart’s own work or of its possible contribution to a more 
+[16] This criticism should not, however, be taken as an exhaustive assessment of Herbart’s own work or of its possible contribution to a more 
      systematic understanding of teaching and learning.
 
-[16] Coincidentally, the garden metaphor reappears in the cLogos project, emerging from the description of 
+[17] Coincidentally, the garden metaphor reappears in the cLogos project, emerging from the description of 
      [forking a GitHub tree](https://github.com/Lispl-Wicht/c-logo-s/blob/development/CONTRIBUTING.md#what-is-a-pull-request) and leading to a 
      [Taxonomy of care and stewardship](A-taxonomy-of-care-and-stewardship), complementing a prior [Taxonomy of bugs](A-taxonomy-of-bugs). 
      Thus, this garden, too, requires the gardeners' careful eyes. These gardeners are stewards who do not *manufacture* the garden's growth 
      but cultivate and nurture it through 
      [caring for *responsible* growth](https://github.com/Lispl-Wicht/c-logo-s/blob/development/CONTRIBUTING.md#relationship-between-the-charter-and-contribution-guidelines).
 
-[17] Original quote: *"Alle Erscheinungen und Begegnisse des menschlichen Lebens mit ihren Wirkungen, so wie sie den Einzelnen oder eine 
+[18] Original quote: *"Alle Erscheinungen und Begegnisse des menschlichen Lebens mit ihren Wirkungen, so wie sie den Einzelnen oder eine 
      Gesammtheit treffen, haben ihren Grund in dem Entwickelungsgange und der Entwickelungsstufe des Gemüthes und Geistes dieses Einzelnen, 
      dieser Gesammtheit; so daß also auch die widersprechenden, überhaupt fehlerhaften Erscheinungen des Lebens in widersprechender, 
      fehlerhafter Entwickelung und Ausbildung des Gemüthes und Geistes derselben ihre einzige Quelle haben."*
 
-[18] Fröbel's original distinction is *Säugling* (= suckling/baby), *Kind* (= child), *Knabe* (= boy child). However, as a *Kind* he 
+[19] Fröbel's original distinction is *Säugling* (= suckling/baby), *Kind* (= child), *Knabe* (= boy child). However, as a *Kind* he 
      describes a child already able to walk during language development, which in contemporary German would be called a *Kleinkind* 
      (= infant). The use of *Knabe* also reflects the gendered educational vocabulary of his time; here it is therefore interpreted 
      functionally as *Schulkind* (= pupil).
 
-[19] Original quote: *"Entwurf eines Planes zur Begründung und Ausführung eines Kinder–Gartens, einer allgemeinen Anstalt zur Verbreitung 
+[20] Original quote: *"Entwurf eines Planes zur Begründung und Ausführung eines Kinder–Gartens, einer allgemeinen Anstalt zur Verbreitung 
      allseitiger Beachtung des Lebens der Kinder, besonders durch Pflege ihres Thätigkeitstriebes"*
 
-[20] What later appears as "self-directed learning through free play" can thus be recognised as only one element within Fröbel's considerably 
+[21] What later appears as "self-directed learning through free play" can thus be recognised as only one element within Fröbel's considerably 
      broader conception of *Bildungsmittel*. Possible selective receptions that elevated free play into a general pedagogical principle,
      framed here as "[one-eyed naturalistic orientations](#experiential-learning-dewey)" arguably detached it from the wider system of 
      activities through which Fröbel conceived development.
      
-[21] In German science education and political education, the terms *microworld* and *macroworld* may also be used to distinguish between 
+[22] In German science education and political education, the terms *microworld* and *macroworld* may also be used to distinguish between 
      phenomena and processes considered at the micro and macro levels, respectively. See, for instance, Gehlert 2020, pp. 
      [291](https://doi.org/10.1007/978-3-658-29167-9_8), [544](https://doi.org/10.1007/978-3-658-29167-9_9); 
      [Grammes 1995](https://doi.org/10.1007/978-3-322-97299-6_5).

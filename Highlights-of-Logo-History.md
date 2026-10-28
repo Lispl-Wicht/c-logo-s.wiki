@@ -1535,7 +1535,7 @@ interface for creating games and simulations. The last approach will be
 **2003** Building on earlier work in graphical programming, including LogoBlocks
 and Etoys, the MIT Media Lab's Lifelong Kindergarten group develops the first
 prototype of [*Scratch*](https://scratch.mit.edu/), implemented in Squeak under
-Resnick supervision. The development involves Maloney, *Jens Mönig*, and
+Resnick's supervision. The development involves Maloney, *Jens Mönig*, and
 others. Scratch combines a graphical programming interface with the 
 creation and sharing of interactive stories, games, animations, and other
 media. Its development brings together ideas and practices from several strands

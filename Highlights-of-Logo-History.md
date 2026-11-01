@@ -1443,7 +1443,11 @@ edition](https://web.mit.edu/6.001/6.037/sicp.pdf)). Sussman had been associated
 with Project MAC and developed Scheme with *Guy L. Steele Jr.* at MIT. Steele
 later played a leading role in the development of [*Common
 Lisp*](https://lisp-lang.org/) ([Steele et
-al. 1990](https://archive.org/details/commonlisplangua0000stee/mode/2up)). 
+al. 1990](https://archive.org/details/commonlisplangua0000stee/mode/2up)), 
+drawing on various Lisp implementations such as MacLisp, 
+[Lisp Machine Lisp](https://hanshuebner.github.io/lmman/frontpage.html), and 
+Interlisp 
+([LispWorks Ltd. (ed.) 1996](https://www.lispworks.com/documentation/HyperSpec/Body/01_ab.htm)). 
 
 **1994** Resnick advances his work on MultiLogo into *StarLogo*, a
 massively parallel version of Logo designed to explore decentralised systems. It

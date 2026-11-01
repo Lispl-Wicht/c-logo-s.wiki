@@ -1139,7 +1139,7 @@ course of this work.
 > develops along a different path from Smalltalk, reflecting different
 > priorities in programming-language design. 
 
-**1980** Seymour Papert and several colleagues establish [Logo Computer Systems,
+**1980** Papert and several colleagues establish [Logo Computer Systems,
 Inc. (LCSI)](https://el.media.mit.edu/logo-foundation/what_is_logo/history.html)
 to develop and commercialise Logo. Papert becomes chairman, and his former
 student [Brian
@@ -1200,7 +1200,7 @@ technology**
 > F. Supp. 2d 1295 (D. Utah
 > 1999)](https://law.justia.com/cases/federal/district-courts/FSupp2/72/1295/2336233/)). 
 
-**1982** Robert G. Dromey, educator and computer scientist, publishes 
+**1982** *Robert G. Dromey*, educator and computer scientist, publishes 
 [*How to Solve It by Computer*](https://archive.org/details/howtosolveitbyco0000drom/mode/2up), 
 a [Pólya](#1940s)-inspired textbook on computer problem-solving and algorithm design. It presents 
 *top-down design*, employing [*stepwise refinement*](https://doi.org/10.1145/362575.362577), and 

@@ -800,7 +800,7 @@ p. 291):
 Bobrow](https://www.legacy.com/us/obituaries/nytimes/name/daniel-bobrow-obituary?id=20220750) 
 a BBN employee since 1962, had completed his doctorate at MIT in 1964, working in its AI Group. 
 With *D. Lucille Darley*, *Daniel L. Murphy*, Solomon, and *Warren Teitelman*, he develops the 
-BBN-LISP System, documented in a report published in February 1966 (later called 
+BBN-LISP System, documented in a report published in February 1966 (later advanced to 
 [*Interlisp*](https://wiki.c2.com/index.html?InterLisp)). The system's implementation draws on the LISP 1.5 
 definition while incorporating its own design and implementation choices 
 ([Bobrow et al. 1966](https://softwarepreservation.computerhistory.org/LISP/bbnlisp/BBN-LISP-System_Feb1966.pdf)).

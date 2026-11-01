@@ -1428,6 +1428,12 @@ implementations for. Berkeley Logo therefore occupies an intermediate position
 between Terrapin and LCSI in some respects, while all three share a substantial
 common foundation as Logo implementations. 
 
+*Peter Norvig*, a computer scientist, publishes 
+[*Paradigms of Artificial Intelligence Programming: Case Studies in Common Lisp*](https://norvig.github.io/paip-lisp/#/) 
+(PAIP), a comprehensive introduction to symbolic artificial intelligence programming through case studies in Common Lisp. 
+As Norvig puts it in the preface, the book presents "a course in 'the great programs' that define the AI culture" 
+([Norvig 1992](https://norvig.github.io/paip-lisp/#/preface))—established between 1960 and 1990.
+
 **1993** LCSI releases *MicroWorlds Project Builder*, the first product in its 
 *MicroWorlds* family. It extends the Logo environment with drawing tools, graphics, 
 sound, and animation, supporting the creation of multimedia projects, games, and 
@@ -1484,6 +1490,14 @@ lines of textual code. Work associated with *Bakhtiar Mikhak*, *Robby Berg*,
 Martin, and Resnick contributes to this development. The distinction between
 textual and graphical programming becomes a central question for subsequent
 educational environments.
+
+*Stuart J. Russell*, a computer scientist, and Norvig publish the first edition of 
+[Artificial Intelligence: A Modern Approach](https://aima.cs.berkeley.edu/global-index.html) 
+(AIMA), a comprehensive textbook introducing the field of artificial intelligence. Its 
+[programming examples]([examples](https://github.com/aimacode/aima-lisp)) are implemented 
+in Common Lisp, reflecting the language's prominent role in AI at the time. Subsequent 
+editions shift their principal code examples to Java and Python. AIMA becomes one of the 
+field's widely adopted university textbooks.
 
 **1996** [*Squeak*](https://squeak.org/), a new Smalltalk implementation, is
 released by a team including Ingalls, Kay, *Ted Kaehler*, *Scott Wallace*, and

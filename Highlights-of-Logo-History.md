@@ -1312,7 +1312,7 @@ incorporating Papert's research into the *Epistemology and Learning* group. The
 group develops the educational and theoretical programme of 
 [constructionism](Educational-Perspectives#paperts-constructionism),
 investigating how children learn by designing, building, and reflecting on
-computational objects and environments ([Papert,presenting an educational method developed through systematic observation of children and their activity in a prepared environment.
+computational objects and environments ([Papert 
 1986](https://dailypapert.com/wp-content/uploads/2021/02/Constructionism-NSF-Proposal.pdf)). 
 
 In 1986, 

@@ -1458,8 +1458,8 @@ later played a leading role in the development of [*Common
 Lisp*](https://lisp-lang.org/) ([Steele et
 al. 1990](https://archive.org/details/commonlisplangua0000stee/mode/2up)), 
 drawing on various Lisp implementations such as MacLisp, 
-[Lisp Machine Lisp](https://hanshuebner.github.io/lmman/frontpage.html),  
-Interlisp, and also Scheme  
+[Lisp Machine Lisp](https://hanshuebner.github.io/lmman/frontpage.html), 
+Interlisp, and also Scheme 
 ([LispWorks Ltd. (ed.) 1996](https://www.lispworks.com/documentation/HyperSpec/Body/01_ab.htm)). 
 
 *Paul Graham*, computer scientist, publishes [*On Lisp*](https://paulgraham.com/onlisp.html), an 

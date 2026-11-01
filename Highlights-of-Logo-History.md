@@ -590,10 +590,10 @@ ALGOL 60 report establishes the definition of ALGOL 60
 > [C. A. R. Hoare](https://history.computer.org/pioneers/hoare.html) on 
 > *ALGOL W* (1966), a language that served as a basis for Wirth's later design of
 > *Pascal* (1970). Named in tribute to 
-> [Blaise Pascal](https://www.britannica.com/biography/Blaise-Pascal), Pascal was 
-> designed in part for teaching *structured programming*. Wirth subsequently
-> developed languages including *Modula* and *Modula-2*. Another language in the
-> broader ALGOL tradition is *Ada*, named in tribute to 
+> [Blaise Pascal](#16001700s), Pascal was designed in part for teaching 
+> *structured programming*. Wirth subsequently developed languages including 
+> *Modula* and *Modula-2*. Another language in the broader ALGOL tradition 
+> is *Ada*, named in tribute to 
 > [Ada Lovelace](https://www.britannica.com/biography/Ada-Lovelace), and
 > designed by a team led by 
 > [Jean Ichbiah](https://www.computerhope.com/people/jean_ichbiah.htm). 
@@ -1200,6 +1200,13 @@ technology**
 > F. Supp. 2d 1295 (D. Utah
 > 1999)](https://law.justia.com/cases/federal/district-courts/FSupp2/72/1295/2336233/)). 
 
+**1982** Robert G. Dromey, educator and computer scientist, publishes 
+[*How to Solve It by Computer*](https://archive.org/details/howtosolveitbyco0000drom/mode/2up), 
+a [Pólya](#1940s)-inspired textbook on computer problem-solving and algorithm design. It presents 
+*top-down design*, employing [*stepwise refinement*](https://doi.org/10.1145/362575.362577), and 
+demonstrates the development, implementation, and verification of algorithms using [Pascal](#1960s), 
+drawing on the principles of structured programming.
+
 **1982–1984** Cynthia Solomon leads the newly established [*Atari Cambridge
 Research
 Lab*](https://www.youtube.com/watch?v=CR2CwKculBU&list=PL10mbgMrTE5pkm2HLO2IJmozTHVct6kOg). This
@@ -1448,6 +1455,12 @@ drawing on various Lisp implementations such as MacLisp,
 [Lisp Machine Lisp](https://hanshuebner.github.io/lmman/frontpage.html),  
 Interlisp, and also Scheme  
 ([LispWorks Ltd. (ed.) 1996](https://www.lispworks.com/documentation/HyperSpec/Body/01_ab.htm)). 
+
+*Paul Graham*, computer scientist, publishes [*On Lisp*](https://paulgraham.com/onlisp.html), an 
+influential study of advanced programming techniques in Common Lisp. In 
+[*Programming Bottom-Up*](https://paulgraham.com/progbot.html), he describes an approach in 
+which the programming language is progressively extended to accommodate the problem, 
+complementing the conventional top-down design approach.
 
 **1994** Resnick advances his work on MultiLogo into *StarLogo*, a
 massively parallel version of Logo designed to explore decentralised systems. It

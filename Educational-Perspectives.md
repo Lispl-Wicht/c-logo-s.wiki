@@ -1123,7 +1123,7 @@ usually known as 'subject-matter mastery,' 'knowledge,' and 'skill.'"
 
 Papert later took up this proposal in Mindstorms, where 
 [he defined mathetics](https://dailypapert.com/keynote-address-1992-new-jersey-educational-computing-conference/) as "the set of principles 
-that govern learning" (p. 52), and identified "a fundamental mathetic principle: Make sense of what you want to learn"—principle illustrated by the introduction of [Turtle Geometry](https://doi.org/10.7551/mitpress/6933.001.0001) in Logo teaching (p. 63). Papert understood mathetic 
+that govern learning" (p. 52), and identified "a fundamental mathetic principle: Make sense of what you want to learn"—a principle illustrated by the introduction of [Turtle Geometry](https://doi.org/10.7551/mitpress/6933.001.0001) in Logo teaching (p. 63). Papert understood mathetic 
 principles as "ideas that illuminate and facilitate the process of learning" (p. 102). Another mathetic principle applied in doing Turtle Geometry is "[make] components to favor modularity" (p. 60). More general principles are "relate what is new and to be learned to something you already know"—again a formulation of what Minsky called "Papert's principle"—and "take what is new and make it your own: Make something new with it, play with it, build with it" (p. 129). In 2026, *Levin*, *Semenov*, and *Gorski* revisit mathetics in proposing a 
 *New Constructionism* for education in the age of generative AI, where the set of principles is understood as 
 "the science of how people learn, in the tradition running from Comenius to Papert" ([2026](https://doi.org/10.3389/feduc.2026.1902338), 

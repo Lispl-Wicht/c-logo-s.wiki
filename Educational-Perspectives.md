@@ -126,7 +126,8 @@ such as his later successor
 [Inhelder](https://psycnet.apa.org/doiLanding?doi=10.1037%2F0003-066X.53.11.1221), and 
 [Szemińska](https://www.fondationjeanpiaget.ch/fjp/site/presentation/index.php?DOCID=1270) who conducted the experiment of the 
 [conservation of liquids](https://dorsch.hogrefe.com/stichwort/szeminska-alina) Papert refers to in 
-*Mindstorms* (Papert 1980, pp. 40-41).
+*Mindstorms* (Papert 1980, pp. 40-41). (A small impression of the empirical work under Piaget is referenced 
+[in the Aebli section](#the-activity-school-as-starting-point) below.)
 
 Central to Piaget's theory from the 
 [1930s](Highlights-of-Logo-History#1930s) is that learning involves the active construction of knowledge structures by the individual 

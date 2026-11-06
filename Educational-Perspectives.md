@@ -1140,7 +1140,7 @@ The work of Comenius himself can be considered as a bridge from Renaissance thin
 [*Age of Enlightenment*](https://www.britannica.com/event/Enlightenment-European-history)
 ([Jergus 2018. In: Peters (ed.)](https://doi.org/10.1007/978-981-287-588-4_201), p. 198). 
 Within this emerging modern discourse, three perspectives on education can be distinguished, each concerned both with the social function of teaching and with the possibilities of individual development through learning. The first two can be characterised as rationalistic and naturalistic orientations as seen above in the discussion of 
-[Dewey](#experiential-learning-dewey) and 
+[Dewey](#naturalistic-and-rationalistic-orientations-in-education) and 
 [Vygotsky](#cultural-historical-activity-theories-vygotskylurialeontievengestr%C3%B6m). 
 The former orientation aims at the emancipation of the individual mind from custom and preconceived oppinions through transmissive 
 training of logic reasoning. The latter targets the freedom of natural development—in Rousseau's conception within carefully designed 

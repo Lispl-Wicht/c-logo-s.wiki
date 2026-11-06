@@ -1206,6 +1206,8 @@ to develop a notion of the respective learning object: coloured-chalk illustrati
 human knowledge" (Papert 1980, p. 39), Aebli had already argued, on the basis of his own teaching experience and research, that *the common 
 way of teaching ... isolates artificially what should be related to each other, therefore prevents the child from understanding and forces her to seek refuge in rote learning and formulas* (Aebli 1976, p. 25).
 
+### The Activity School as starting point
+
 A movement towards such a holistic approach can be seen in the *didactics of the activity school* (*école active*), a broad designation for the several progressive and reform-oriented pedagogical movements of the late nineteenth and early twentieth centuries, including the German *work-school tradition* (*Arbeitsschule*). Drawing on the works of four educational theorists and practitioners associated with activity school frameworks, Aebli illustrates how such attempts moved beyond sensualist-empirical and associationist approaches, yet remained unsatisfying from his Piaget-informed perspective (pp. 26-27). 
 
 While [Lay](https://doi.org/10.1007/978-3-663-09944-4_3) utilised the psychological concepts of *reflex arc* and *kinaesthetic sensation* in material-based learning arrangements, he ultimately cleaved to the sensualist-empirical mindset (pp. 27-34). Dewey in turn—and similarly 
@@ -1227,6 +1229,8 @@ contemporary action-oriented approaches tracing back to the activity-school trad
 can be understood as a member of this tradition—although probably developed without awareness of Aebli's 1951 
 study,[[15](#Annotations)] it remains closely 
 related to the latter's general didactics, rooted in a dialogue between the activity-school approaches and the psychodevelopmental findings of their common mentor, Piaget.
+
+### Refinement informed by Piaget
 
 Aebli dissolves the tension between associativist and operationalist thinking by pointing out Piaget's findings on 
 *mental image*, *action*, and *operation* and giving examples of his empirical method. An image is characterised as a snapshot 
@@ -1269,6 +1273,8 @@ In the contemporary context of CAI software, gamification, and "artificially int
 If the answer points to the children as mainly passive users of the software, the application risks restaging the associativist "coloured 
 chalk" didactics in a digital form, with its emphasis on the reception of representations rather than on the productive assimilation of 
 experience.
+
+### Advancement of teacher training
 
 Aebli dedicated his professional life to educational psychology and teacher training, developing his general didactics from the psychological didactics presented in his 1951 thesis. In his mature conception, Aebli eventually organises twelve basic forms of teaching within a 
 three-dimensional didactic configuration space, or *body*. The first dimension concerns five media of didactic communication (M), the second three structural forms (S), and the third four functions of learning processes (L). Their combination yields 60 possible cells, corresponding to different configurations of media, structures, and learning-process functions; Aebli does not attempt to describe all of these combinations individually (Aebli 2019, pp. 24–26).

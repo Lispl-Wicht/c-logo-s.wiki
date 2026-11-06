@@ -1360,7 +1360,8 @@ Usually, *Bildung* (/ˈbɪldʊŋ/) is translated as *education*, or it is deemed
 [Götz et al. (eds.)](https://doi.org/10.36198/9783838588360), p. 274)—with possible connotations of externally imposed form.
 
 However, the term *Bildung* developed during the late Enlightenment and 
-[German Idealism](https://www.philosophos.org/modern-philosophical-schools-german-idealism) through idealising reinterpretations of *παιδεία* (*paideía*) together with *φιλανθρωπία* (*philanthrōpía*), or *hūmānitas* 
+[German Idealism](https://www.philosophos.org/modern-philosophical-schools-german-idealism) through idealising reinterpretations of *παιδεία* (*paideía*) together with *φιλανθρωπία* ([*philanthrōpía*](Educational-Perspectives#general-didactics-aeblifr%C3%B6belklafki)), 
+or *hūmānitas* 
 ([Klafki 1986](https://doi.org/10.25656/01:14397), pp. 456–457). It is mainly associated with 
 [W. von Humboldt](https://www.britannica.com/biography/Wilhelm-von-Humboldt)
 ([Sjöström/Eilks 2020](https://doi.org/10.1007/978-3-030-43620-9_5), p. 55), owing to his influence on educational policy in Prussia 
@@ -1425,7 +1426,8 @@ In his didactics laid out in *Human Education* (*Menschenerziehung*, first publi
 processes of self-formation starting in the earliest childhood within the family to be continued in school—two interconnected contexts of 
 development in his model (Fröbel 1883, [p. 161](https://archive.org/details/friedrichfrbels00frgoog/page/n201/mode/2up)). He opposes 
 pedagogical approaches centred on the transmission of knowledge, instead insisting on supporting the developmental potential inherent in children ([pp. 162-164](https://archive.org/details/friedrichfrbels00frgoog/page/n203/mode/2up)). For this purpose, he suggests various 
-*common means of supporting self-formation* (*gemeinsame Bildungsmittel*) intended for those involved in family and (pre-)school life to 
+*common means of supporting [self-formation](#approaches-to-self-formation-bildung-fr%C3%B6belklafki)* 
+(*gemeinsame Bildungsmittel*) intended for those involved in family and (pre-)school life to 
 nurture children's learning ([pp.164-245](https://archive.org/details/friedrichfrbels00frgoog/page/n205/mode/2up)). These practices provide the foundation for school education, which is continued through what he calls *more school-based means of supporting self-formation* 
 (*mehr schulische Bildungsmittel*) [pp. 245-281](https://archive.org/details/friedrichfrbels00frgoog/page/n285/mode/2up).
 

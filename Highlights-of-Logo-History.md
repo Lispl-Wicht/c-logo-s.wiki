@@ -801,7 +801,7 @@ Bobrow](https://www.legacy.com/us/obituaries/nytimes/name/daniel-bobrow-obituary
 a BBN employee since 1962, had completed his doctorate at MIT in 1964, working in its AI Group. 
 With *D. Lucille Darley*, *Daniel L. Murphy*, Solomon, and *Warren Teitelman*, he develops the 
 BBN-LISP System, documented in a report published in February 1966. BBN-LISP later advanced to 
-[*Interlisp*](https://wiki.c2.com/index.html?InterLisp) at 
+*Interlisp* at 
 [*Xerox Palo Alto Research Center (Xerox PARC)*](https://www.sri.com/research/future-concepts-division/) 
 (Teitelman et al. 1974, [p. i](https://archive.org/details/bitsavers_xeroxinternceManual1974_28534016/page/n3/mode/2up)). 
 The system's implementation draws on the LISP 1.5 

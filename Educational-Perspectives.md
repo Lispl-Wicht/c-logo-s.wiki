@@ -362,6 +362,8 @@ Dewey already characterises *the teachers' problem* as **the need of being**
 > the natural resources with which [they have] to ally 
 > [themselves]. ([p. 30](https://archive.org/details/howwethink000838mbp/page/n43/mode/2up))
 
+## Naturalistic and rationalistic orientations in education
+
 Dewey recognises a spectrum of naturalistically oriented educational theories, contrasting rationalistically 
 oriented theories ([pp. 58-59](https://archive.org/details/howwethink000838mbp/page/n71/mode/2up)). 
 At the extreme ends of this spectrum, *training of thought* becomes ineffective.
@@ -397,7 +399,7 @@ as "learner-centred progressive" or "reform" pedagogy, while the *rationalistic 
 approximates what may commonly be described as "teacher-centred conservative", often 
 "authoritarian" pedagogy.[[2](#Annotations)]  These expressions are used only as heuristic points 
 of orientation and should not be understood as synonymous with the more fundamental distinction 
-between naturalistic and rationalistic educational orientations.
+between naturalistic and rationalistic educational orientations applied here.
 
 Both orientations represent characteristic attempts to address enduring educational problems. 
 Although Dewey is commonly regarded as a progressive educator, his educational philosophy can 

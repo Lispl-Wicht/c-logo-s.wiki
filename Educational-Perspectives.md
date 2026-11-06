@@ -95,7 +95,8 @@ A further meaning appears in the foundations of mathematics. Mathematical constr
 such as [Brouwer's intuitionism](https://doi.org/10.1007/978-3-662-72179-7_8) 
 (1920s/30s), understand mathematical objects not as independently existing entities to be discovered, but as constructions 
 generated through  mathematical activity. This use of *constructivism* immediately concerns the epistemological foundations 
-of mathematics rather than theories of learning or education. Nevertheless, it forms part of a broader historical background 
+of mathematics rather than theories of learning or education. Nevertheless, it forms part of 
+[a broader historical background](Highlights-of-Logo-History#1920s) 
 in which ideas of construction, activity, and the generation of knowledge have developed.
 
 Although these traditions share an emphasis on construction rather than passive reception, they address different questions and 

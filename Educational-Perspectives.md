@@ -364,8 +364,9 @@ Dewey already characterises *the teachers' problem* as **the need of being**
 
 ## Naturalistic and rationalistic orientations in education
 
-Dewey recognises a spectrum of naturalistically oriented educational theories, contrasting rationalistically 
-oriented theories ([pp. 58-59](https://archive.org/details/howwethink000838mbp/page/n71/mode/2up)). 
+Dewey recognises a spectrum of positions that are considered here as naturalistically oriented educational 
+theories, contrasting rationalistically oriented theories 
+([pp. 58-59](https://archive.org/details/howwethink000838mbp/page/n71/mode/2up)). 
 At the extreme ends of this spectrum, *training of thought* becomes ineffective.
 
 Both extreme positions reject the capability of logical thinking in children's minds. 

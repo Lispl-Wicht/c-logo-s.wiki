@@ -1851,8 +1851,8 @@ philosophy", according to which meaning is inherent in things and no process of 
 
 [21] What later appears as "self-directed learning through free play" can thus be recognised as only one element within Fröbel's considerably 
      broader conception of *Bildungsmittel*. Possible selective receptions that elevated free play into a general pedagogical principle,
-     framed here as "[one-eyed naturalistic orientations](#experiential-learning-dewey)" arguably detached it from the wider system of 
-     activities through which Fröbel conceived development.
+     framed here as "[one-eyed naturalistic orientations](#naturalistic-and-rationalistic-orientations-in-education)" arguably detached it 
+     from the wider system of activities through which Fröbel conceived development.
      
 [22] In German science education and political education, the terms *microworld* and *macroworld* may also be used to distinguish between 
      phenomena and processes considered at the micro and macro levels, respectively. See, for instance, Gehlert 2020, pp. 

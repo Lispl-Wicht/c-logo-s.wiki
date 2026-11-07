@@ -508,7 +508,13 @@ neural networks, although its capabilities and limitations will remain subjects 
 substantial debate.
 
 FORTRAN I is presented at the Western Joint Computer Conference in Los
-Angeles ([Backus 1978](https://doi.org/10.1145/800025.1198345), p. 40).
+Angeles. This new language can be understood as taking the abstraction principle 
+already visible in symbolic instruction codes and assembler macros considerably 
+further: instead of merely giving names to machine instructions or predefined 
+instruction sequences, it introduced a higher-level language whose expressions 
+and control structures were translated into machine instructions by an optimising 
+compiler. ([Backus 1978](https://doi.org/10.1145/800025.1198345), p. 40; 
+[Backus 1957](https://softwarepreservation.computerhistory.org/FORTRAN/paper/BackusEtAl-FortranAutomaticCodingSystem-1957.pdf)).
 
 European and American mathematicians and engineers, working through the 
 [*Gesellschaft für Angewandte Mathematik und Mechanik* (GAMM)](https://www.gamm.org/) 

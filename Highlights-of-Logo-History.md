@@ -524,8 +524,9 @@ than treating interaction as a subsequent addition to the language. This follows
 naturally (in principle) from composing the three procedures ```read```, ```eval```,
 and ```print``` in an infinite loop:
 ```lisp
-(do () ()
-  (print (eval (read))))
+(do () ; no assignment
+    () ; no halt condition
+  (print (eval (read)))) ; read an expression, evaluate it, and print the result.
 ```
 
 The name ALGOL (*ALGO*rithmic *L*anguage) is adopted for the international

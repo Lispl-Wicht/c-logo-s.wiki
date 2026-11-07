@@ -571,7 +571,7 @@ naturally (in principle) from composing the three procedures ```read```, ```eval
 and ```print``` in an infinite loop:
 ```lisp
 (do () ; no assignment
-    () ; no halt condition
+    (nil) ; no halt condition
   (print (eval (read)))) ; read an expression, evaluate it, and print the result.
                         ;; conceptually: (print ∘ eval ∘ read)(), or
                         ;;               print(eval(read()))

@@ -336,6 +336,16 @@ not publish future work that might cause harm in the hands of irresponsible
 militarists. He continues [to address the public](https://archivesspace.mit.edu/repositories/2/resources/600) 
 about the social consequences of automation and the military use of scientific knowledge.
 
+[*Andrew D. Booth*](https://history.computer.org/pioneers/booth-ad.html), engineer, and 
+[*Kathleen H. V. Britten*](https://www.computinghistory.org.uk/det/32489/Kathleen-Booth/), 
+mathematician, publish *Coding for A.R.C.* at the [Institute for Advanced Studies (IAS), Princeton](https://www.ias.edu/). 
+The report describes a systematic, human-readable symbolic coding scheme for the *Automatic Relay Calculator* 
+(A.R.C.), designed by Booth with Britten's substantial collaboration. Their work is considered one of the earliest 
+documented examples of an *assembly language*, providing low-level symbolic representations of machine instructions and 
+a systematic means of coding computational procedures 
+([Booth/Britten 1947](https://albert.ias.edu/20.500.12111/7941); 
+[Johnson 2010](https://link.springer.com/content/pdf/10.1007/978-3-642-15199-6_4)).
+
 **1948** Shannon, now a mathematician and engineer at 
 [AT&T Bell Laboratories](https://www.britannica.com/money/Bell-Laboratories), publishes 
 [*A Mathematical Theory of
@@ -376,7 +386,7 @@ respond autonomously to light ([Hoggett
 2009](https://cyberneticzoo.com/cyberneticanimals/1949-wieners-moth-wiener-wiesner-singleton/)). 
 
 **1949** Von Neumann begins to implement his conception of an electronic general-purpose computer 
-at the [Institute for Advanced Studies](https://www.ias.edu/).
+at the IAS.
 
 ## 1950s
 

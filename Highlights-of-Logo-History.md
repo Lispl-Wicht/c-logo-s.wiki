@@ -262,15 +262,6 @@ Teleology*](https://www.jstor.org/stable/184878). The paper examines how
 goal-directed behaviour can be understood through feedback and circular causal
 relations. 
 
-**1944** The *Automatic Sequence Controlled Calculator (ASCC)*, later known 
-as the 
-[*Harvard Mark I*](https://chsi.harvard.edu/harvard-ibm-mark-1-about), is 
-completed by IBM following Aiken's design and becomes operational at 
-Harvard in May. It is one of the earliest large-scale, 
-automatically sequenced computing machines, capable of carrying out long 
-calculations under program control 
-([Aiken et al. 1973](https://doi.org/10.1007/978-3-642-96145-8_5), pp. 187–188).
-
 **1943–45** [*Konrad Zuse*](https://history.computer.org/pioneers/zuse.html), an engineer, develops 
 his *Plankalkül* (plan calculus), an ambitious formal language for expressing computational procedures, 
 including assignments, conditional operations, iteration, function calls and structured data. Conceived 
@@ -280,6 +271,15 @@ influence on European programming-language development is particularly evident i
 [*Heinz Rutishauser*](https://mathshistory.st-andrews.ac.uk/Biographies/Rutishauser/) 
 ([Knuth and Trabb Pardo 1980](https://doi.org/10.1016/B978-0-12-491650-0.50019-8); 
 [Bauer and Wössner 1972](https://www.catb.org/esr/retro/plankalkuel/)).
+
+**1944** The *Automatic Sequence Controlled Calculator (ASCC)*, later known 
+as the 
+[*Harvard Mark I*](https://chsi.harvard.edu/harvard-ibm-mark-1-about), is 
+completed by IBM following Aiken's design and becomes operational at 
+Harvard in May. It is one of the earliest large-scale, 
+automatically sequenced computing machines, capable of carrying out long 
+calculations under program control 
+([Aiken et al. 1973](https://doi.org/10.1007/978-3-642-96145-8_5), pp. 187–188).
 
 **1944/45** Wiener and 
 [*John von Neumann*](https://www.britannica.com/biography/John-von-Neumann), 
@@ -301,7 +301,7 @@ framework for reflecting on mathematical activity. Pólya's work later becomes a
 [*Mindstorms*](#1980s). 
 
 As a consultant to the developers of the *Electronic Discrete Variable Automatic Computer (EDVAC)*, a successor 
-of the *Electronic Numerical Integrator and Computer (ENIAC)* 
+of the [*Electronic Numerical Integrator and Computer (ENIAC)*](https://www.computerhistory.org/revolution/birth-of-the-computer/4/78) 
 ([O'Regan 2018](https://link.springer.com/chapter/10.1007/978-3-030-02619-6_23)), 
 von Neumann drafts an influential report describing the design of a general-purpose electronic digital computer. 
 The report sets out a design in which instructions and data are held in a common internal memory, and becomes 

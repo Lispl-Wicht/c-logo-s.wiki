@@ -568,7 +568,7 @@ The early LISP programming system already incorporated interactive evaluation
 through its interpreter and associated reading and printing facilities, rather 
 than treating interaction as a subsequent addition to the language. This follows
 naturally (in principle) from composing the three procedures ```read```, ```eval```,
-and ```print``` in an infinite loop:
+and ```print``` in an infinite loop (with an abstraction of later Lisp implementations):
 ```lisp
 (do () ; no assignment
     (nil) ; no halt condition

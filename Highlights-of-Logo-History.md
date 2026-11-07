@@ -326,7 +326,7 @@ be applied reflexively to the practice of cybernetics itself. Her address, publi
 p. 1-11). This epistemological orientation has affinities with 
 [radical constructivism](Educational-Perspectives#radical-constructivism-von-glasersfeld).
 
-**1947** Norbert Wiener publishes his open letter, [“A Scientist
+**1947** Wiener publishes his open letter, [“A Scientist
 Rebels”](https://www.theatlantic.com/magazine/archive/1947/01/a-scientist-rebels/656040/),
 refusing to provide a researcher working on guided missiles with a copy of his
 wartime research paper. Acknowledging that the paper could still be obtained

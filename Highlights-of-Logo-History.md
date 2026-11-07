@@ -473,8 +473,8 @@ Angeles ([Backus 1978](https://doi.org/10.1145/800025.1198345), p. 40).
 European and American mathematician and engineers begin working towards an
 international standard for a high-level programming language, building on and
 seeking to improve upon existing languages such as FORTRAN. This collaboration
-leads to ALGOL ([Perlis
-1978](https://dl.acm.org/doi/pdf/10.1145/800025.1198352)).
+leads to ALGOL ([Naur 1978](https://doi.org/10.1145/800025.1198353);
+[Perlis 1978](https://dl.acm.org/doi/pdf/10.1145/800025.1198352)).
 
 
 On 4 October, the Soviet Union launches Sputnik 1, the first artificial

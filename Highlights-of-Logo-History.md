@@ -393,11 +393,11 @@ through a maze
 ([Hoggett
     2009](https://cyberneticzoo.com/mazesolvers/1951-maze-solving-mouse-claude-shannon-american/)). 
 
-**1951** Heinz Rutishauser presents his work on *automatische Rechenplanfertigung* 
-(automatic computation-plan production), developing ideas for a high-level algorithmic programming language 
-and the automatic generation of machine programs. His language introduces an explicit iteration construct 
-using the keyword `für` (for), anticipating the familiar `for` loop. Drawing, among other things, on Zuse's 
-Plankalkül, this work contributes to the emerging European tradition of algorithmic language design 
+Rutishauser presents his work on *automatische Rechenplanfertigung* (automatic computation-plan production), 
+developing ideas for a high-level algorithmic programming language and the automatic generation of machine 
+programs. His language introduces an explicit iteration construct using the keyword `für` (for), 
+anticipating the familiar `for` loop. Drawing, among other things, on Zuse's Plankalkül, this work 
+contributes to the emerging European tradition of algorithmic language design 
 ([Knuth and Trabb Pardo 1980](https://doi.org/10.1016/B978-0-12-491650-0.50019-8); 
 [Rutishauser 1952](https://link.springer.com/article/10.1007/BF02009622)).
 

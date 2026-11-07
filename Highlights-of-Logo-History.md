@@ -518,6 +518,15 @@ language ([Turner
 [Graham 2002](http://lib.store.yahoo.net/lib/paulgraham/jmc.ps), p. 4;
 [Sridharan 1982](https://dl.acm.org/doi/pdf/10.1145/1056602.1056609), p. 26;
 [McCarthy 1960](https://dl.acm.org/doi/pdf/10.1145/367177.367199), p. 185). 
+The early LISP programming system already incorporated interactive evaluation 
+through its interpreter and associated reading and printing facilities, rather 
+than treating interaction as a subsequent addition to the language. This follows
+naturally (in principle) from composing the three procedures ```read```, ```eval```,
+and ```print``` in an infinite loop:
+```lisp
+(do () ()
+  (print (eval (read))))
+```
 
 The name ALGOL (*ALGO*rithmic *L*anguage) is adopted for the international
 programming-language project, initially known as IAL 
@@ -697,7 +706,8 @@ Minsky's AI Group
 development of IPL, begins developing JOSS (Johnniac Open-Shop System), an
 interactive, high-level programming language based on FORTRAN. Its purpose is to
 make the formulation and solution of numerical problems more convenient through
-direct interaction with a computer ([Shaw 1964](http://bitsavers.informatik.uni-stuttgart.de/pdf/rand/joss/P-2922_JOSS_A_Designers_View_Of_An_Experimental_On-Line_Computing_System_Aug64.pdf), p. 2).
+direct interaction with a computer 
+([Shaw 1964](https://doi.org/10.1145/1464052.1464093), p. 2).
 
 [*John G. Kemeny*](https://history.computer.org/pioneers/kemeny.html) 
 and [*Thomas E. Kurtz*](https://history.computer.org/pioneers/kurtz.html), 

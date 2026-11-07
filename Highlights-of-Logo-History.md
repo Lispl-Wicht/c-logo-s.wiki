@@ -47,9 +47,9 @@ develops a loom incorporating a perforated cylinder. In all inventions, the proc
 mechanism itself is represented in another medium distinct from the machinery to be controlled.
 
 **1762** [*Jean-Jacques Rousseau*](https://www.britannica.com/biography/Jean-Jacques-Rousseau) publishes
-his influential [*Émile, or On Education*](https://archive.org/details/rousseausemileor00rousiala/page/n5/mode/2up)
-(written between 1759 and 1761 in Montmorency, France), a fictional account exploring how education might support a 
-boy's development towards adulthood while protecting his natural dispositions from the corrupting influences of society.
+his influential [*Émile, or On Education*](https://archive.org/details/rousseausemileor00rousiala/page/n5/mode/2up), 
+a fictional account exploring how education might support a boy's development towards adulthood while protecting 
+his natural dispositions from the corrupting influences of society.
 
 **1773 / 1774** [*Johann Heinrich Pestalozzi*](https://www.britannica.com/biography/Johann-Heinrich-Pestalozzi) 
 and his wife, *Anna Pestalozzi*, establish an educational and poor-relief project at Neuhof (Switzerland), inspired 

@@ -410,7 +410,8 @@ models for subsequent computer development
 [Pawson 2022](https://doi.org/10.1109/MAHC.2022.3175612)).
     
 **1952** [*Grace Hopper*](https://history.computer.org/hopper.html), a mathematician and computer programmer 
-working at Remington Rand, completes the A-0 system for the UNIVAC I. Often described as the first compiler, 
+working at [Remington Rand](https://www.britannica.com/topic/Remington-Rand-Inc), 
+completes the *A-0* system for the *UNIVAC I*, a successor of the EDVAC. Often described as the first compiler, 
 A-0 automatically assembles executable programs from previously written subroutines stored in a library, 
 using symbolic references to retrieve and combine them. This pioneering work in automatic programming makes 
 an important contribution to the development of compiler technology 

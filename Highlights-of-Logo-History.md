@@ -47,14 +47,13 @@ develops a loom incorporating a perforated cylinder. In all inventions, the proc
 mechanism itself is represented in another medium distinct from the machinery to be controlled.
 
 **1762** [*Jean-Jacques Rousseau*](https://www.britannica.com/biography/Jean-Jacques-Rousseau) publishes
-his influential *Émile ou de l'Éducation* 
-([*Émile, or On Education*](https://archive.org/details/rousseausemileor00rousiala/page/n5/mode/2up)), 
-a fictional account exploring how education might support a boy's development towards adulthood while 
-protecting his natural dispositions from the corrupting influences of society.
+his influential [*Émile, or On Education*](https://archive.org/details/rousseausemileor00rousiala/page/n5/mode/2up)
+(written between 1759 and 1761 in Montmorency, France), a fictional account exploring how education might support a 
+boy's development towards adulthood while protecting his natural dispositions from the corrupting influences of society.
 
 **1773 / 1774** [*Johann Heinrich Pestalozzi*](https://www.britannica.com/biography/Johann-Heinrich-Pestalozzi) 
-and his wife, *Anna Pestalozzi*, establish an educational and poor-relief project at Neuhof, inspired in part 
-by Rousseau's work. They combine practical work with instruction for children living in poverty. Although the 
+and his wife, *Anna Pestalozzi*, establish an educational and poor-relief project at Neuhof (Switzerland), inspired 
+in part by Rousseau's work. They combine practical work with instruction for children living in poverty. Although the 
 enterprise eventually fails financially, Pestalozzi's subsequent work and writings help shape influential 
 approaches to child-centred education.
 
@@ -73,11 +72,12 @@ associated with teacher-directed schooling, and can be understood as a deviation
 develops a commercially successful automated loom building [on earlier inventions](#16001700s) and using 
 punched cards to control weaving patterns.
 
-**1816-1817** [*Friedrich Fröbel*](Educational-Perspectives#fr%C3%B6bel) establishes an educational institute 
-at Griesheim, which moves to Keilhau in 1817 and develops with the collaboration of fellow educators. Drawing 
-on his practical experience and critical engagement with Pestalozzi's pedagogy, Fröbel develops an approach 
-that emphasises activity, play, and the relationship between thought and action. His educational work subsequently 
-leads to the establishment of the first *Kindergarten* in 1840, a concept that spreads internationally.
+**1816-1817** In the Principality Schwarzburg-Rudolstadt (today, a part of Thüringen, Germany), 
+[*Friedrich Fröbel*](Educational-Perspectives#fr%C3%B6bel) establishes an educational institute at Griesheim, which 
+moves to Keilhau in 1817 and develops with the collaboration of fellow educators. Drawing on his practical experience 
+and critical engagement with Pestalozzi's pedagogy, Fröbel develops an approach that emphasises activity, play, and 
+the relationship between thought and action. His educational work subsequently leads to the establishment of the first 
+*Kindergarten* in 1840, a concept that spreads internationally.
 
 **1822 / 1834** The mathematician and engineer 
 [Charles Babbage](https://www.britannica.com/biography/Charles-Babbage) proposes the 

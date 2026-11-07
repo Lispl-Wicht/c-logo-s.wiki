@@ -271,7 +271,7 @@ influence on European programming-language development is particularly evident i
 [*Heinz Rutishauser*](https://mathshistory.st-andrews.ac.uk/Biographies/Rutishauser/) 
 ([Knuth and Trabb Pardo 1980](https://doi.org/10.1016/B978-0-12-491650-0.50019-8); 
 [Bauer and Wössner 1972](https://www.catb.org/esr/retro/plankalkuel/)). Between 1936 and 1945 he also 
-developed special-purpose and general-purpose relay computers 
+develops special-purpose and general-purpose relay computers 
 ([Rojas 2014](https://arxiv.org/pdf/1406.1886v2)).
 
 **1944** The *Automatic Sequence Controlled Calculator (ASCC)*, later known 

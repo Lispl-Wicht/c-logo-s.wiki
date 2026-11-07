@@ -229,6 +229,12 @@ their understanding of the world.
 
 ## 1940s
 
+**1940** [*Claude Shannon*]() submits his Master's thesis at the [Massachusetts Institute of Technology
+(MIT)](https://web.mit.edu/) 
+[*A Symbolic Analysis of Relay and Switching Curcuits*](http://hdl.handle.net/1721.1/11173), 
+in which he demonstrates how Boolean algebra could be used to analyse and design electrical 
+switching circuits.
+
 **1942** The [Macy Foundation's](https://macyfoundation.org/) first *Cerebral Inhibition Meeting*, an
 interdisciplinary conference concerned with neural systems, takes place in New York. Among
 its invited participants is [*Warren
@@ -246,8 +252,7 @@ work becomes one of the foundations of research into artificial neural networks
 and machine learning. The model also has a formal relationship to the Turing
 machine (Edwards 1996, p. 188). 
 
-Pitts begins his studies at the [Massachusetts Institute of Technology
-(MIT)](https://web.mit.edu/) under [*Norbert
+Pitts begins his studies at the MIT under [*Norbert
 Wiener*](https://www.britannica.com/biography/Norbert-Wiener), mathematician.
 
 Together with [*Arturo Rosenblueth
@@ -265,6 +270,16 @@ Harvard in May. It is one of the earliest large-scale,
 automatically sequenced computing machines, capable of carrying out long 
 calculations under program control 
 ([Aiken et al. 1973](https://doi.org/10.1007/978-3-642-96145-8_5), pp. 187–188).
+
+**1943–45** [*Konrad Zuse*](https://history.computer.org/pioneers/zuse.html), an engineer, develops 
+his *Plankalkül* (plan calculus), an ambitious formal language for expressing computational procedures, 
+including assignments, conditional operations, iteration, function calls and structured data. Conceived 
+independently of contemporary developments in the United States and remaining unimplemented at the time, 
+Plankalkül anticipates numerous features of later expressive—high-level—programming languages. Its subsequent 
+influence on European programming-language development is particularly evident in the work of 
+[*Heinz Rutishauser*](https://mathshistory.st-andrews.ac.uk/Biographies/Rutishauser/) 
+([Knuth and Trabb Pardo 1980](https://doi.org/10.1016/B978-0-12-491650-0.50019-8); 
+[Bauer and Wössner 1972](https://www.catb.org/esr/retro/plankalkuel/)).
 
 **1944/45** Wiener and 
 [*John von Neumann*](https://www.britannica.com/biography/John-von-Neumann), 
@@ -319,11 +334,9 @@ not publish future work that might cause harm in the hands of irresponsible
 militarists. He continues [to address the public](https://archivesspace.mit.edu/repositories/2/resources/600) 
 about the social consequences of automation and the military use of scientific knowledge.
 
-**1948** [*Claude
-Shannon*](https://www.britannica.com/biography/Claude-Shannon), mathematician
-and engineer at [AT&T Bell
-Laboratories](https://www.britannica.com/money/Bell-Laboratories), publishes [*A
-Mathematical Theory of
+**1948** Shannon, now a mathematician and engineer at 
+[AT&T Bell Laboratories](https://www.britannica.com/money/Bell-Laboratories), publishes 
+[*A Mathematical Theory of
 Communication*](https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf),
 laying the foundations of information theory. 
 
@@ -380,6 +393,14 @@ through a maze
 ([Hoggett
     2009](https://cyberneticzoo.com/mazesolvers/1951-maze-solving-mouse-claude-shannon-american/)). 
 
+**1951** Heinz Rutishauser presents his work on *automatische Rechenplanfertigung* 
+(automatic computation-plan production), developing ideas for a high-level algorithmic programming language 
+and the automatic generation of machine programs. His language introduces an explicit iteration construct 
+using the keyword `für` (for), anticipating the familiar `for` loop. Drawing, among other things, on Zuse's 
+Plankalkül, this work contributes to the emerging European tradition of algorithmic language design 
+([Knuth and Trabb Pardo 1980](https://doi.org/10.1016/B978-0-12-491650-0.50019-8); 
+[Rutishauser 1952](https://link.springer.com/article/10.1007/BF02009622)).
+
 **1951/52** The electronic computer developed under von Neumann's direction at the 
 IAS begins performing calculations in 1951 and is formally completed in 1952. Its design 
 implements a stored-program architecture in which instructions and data are held in internal memory. 
@@ -398,8 +419,8 @@ with Pitts and him irreconcilable
 
 **1954** [*John
     W. Backus*](https://www.britannica.com/biography/John-Warner-Backus) and
-colleagues start developing an expressive—high-level—programming language, which
-can be used—plattform independently: *Fortran* 
+colleagues start developing another high-level programming language, which
+can be used plattform independently: *Fortran* 
 ([Backus 1998](https://doi.org/10.1145/367236.367262))
 
 Around the same time, the soviet mathematician 
@@ -469,13 +490,18 @@ substantial debate.
 
 FORTRAN I is presented at the Western Joint Computer Conference in Los
 Angeles ([Backus 1978](https://doi.org/10.1145/800025.1198345), p. 40).
-    
-European and American mathematician and engineers begin working towards an
-international standard for a high-level programming language, building on and
-seeking to improve upon existing languages such as FORTRAN. This collaboration
-leads to ALGOL ([Naur 1978](https://doi.org/10.1145/800025.1198353);
-[Perlis 1978](https://dl.acm.org/doi/pdf/10.1145/800025.1198352)).
 
+European and American mathematicians and engineers, working through the 
+[*Gesellschaft für Angewandte Mathematik und Mechanik* (GAMM)](https://www.gamm.org/) 
+and the 
+[*Association for Computing Machinery* (ACM)](https://www.acm.org), initiate an 
+international collaboration towards a common high-level algorithmic language. 
+Building on earlier European and American proposals and responding to the growing 
+diversity of programming languages, the collaboration seeks to establish 
+a systematic, machine-independent means of expressing algorithms. The joint 
+GAMM–ACM conference in Zürich in 1958 will produce the first report on 
+ALGOL (ALGOrithmic Language) ([Naur 1978](https://doi.org/10.1145/800025.1198353); 
+[Perlis 1978](https://dl.acm.org/doi/pdf/10.1145/800025.1198352)).
 
 On 4 October, the Soviet Union launches Sputnik 1, the first artificial
 satellite to orbit Earth. The launch intensifies concerns in the United States

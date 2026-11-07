@@ -300,7 +300,9 @@ framework for reflecting on mathematical activity. Pólya's work later becomes a
 [*Seymour Papert's*](https://www.britannica.com/biography/Seymour-Papert) educational thinking in 
 [*Mindstorms*](#1980s). 
 
-As a consultant to the developers of the *Electronic Discrete Variable Automatic Computer (EDVAC)*, 
+As a consultant to the developers of the *Electronic Discrete Variable Automatic Computer (EDVAC)*, a successor 
+of the *Electronic Numerical Integrator and Computer (ENIAC)* 
+([O'Regan 2018](https://link.springer.com/chapter/10.1007/978-3-030-02619-6_23)), 
 von Neumann drafts an influential report describing the design of a general-purpose electronic digital computer. 
 The report sets out a design in which instructions and data are held in a common internal memory, and becomes 
 a widely influential reference for subsequent computer architectures 
@@ -411,10 +413,10 @@ models for subsequent computer development
     
 **1952** [*Grace Hopper*](https://history.computer.org/hopper.html), a mathematician and computer programmer 
 working at [Remington Rand](https://www.britannica.com/topic/Remington-Rand-Inc), 
-completes the *A-0* system for the *UNIVAC I*, a successor of the EDVAC. Often described as the first compiler, 
-A-0 automatically assembles executable programs from previously written subroutines stored in a library, 
-using symbolic references to retrieve and combine them. This pioneering work in automatic programming makes 
-an important contribution to the development of compiler technology 
+completes the *A-0* system for the *UNIVAC I*, a successor of the [EDVAC](#1940s). Often described as the 
+first compiler, A-0 automatically assembles executable programs from previously written subroutines stored 
+in a library, using symbolic references to retrieve and combine them. This pioneering work in automatic 
+programming makes an important contribution to the development of compiler technology 
 ([Hopper 1980, Computer History Museum Oral History](https://archive.computerhistory.org/resources/access/text/2015/06/102702026-05-01-acc.pdf)).
 
 McCulloch starts teaching at the MIT where Wiener arguably fell out with Pitts and him irreconcilable 
@@ -510,7 +512,7 @@ GAMM–ACM conference in Zürich in 1958 will produce the first report on
 ALGOL (ALGOrithmic Language) ([Naur 1978](https://doi.org/10.1145/800025.1198353); 
 [Perlis 1978](https://dl.acm.org/doi/pdf/10.1145/800025.1198352)).
 
-Hopper and her team at Sperry Rand develop B-0, later known as 
+Hopper and her team at Sperry Rand develop *B-0*, later known as 
 [*FLOW-MATIC*](https://archive.org/details/bitsavers_univacflowProgrammingSystem1958_9367413), 
 an English-like programming language and compiler for business data processing. 
 Building on her earlier work on automatic programming, Hopper pursues the idea 

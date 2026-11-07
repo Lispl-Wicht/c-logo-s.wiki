@@ -527,6 +527,10 @@ and ```print``` in an infinite loop:
 (do () ; no assignment
     () ; no halt condition
   (print (eval (read)))) ; read an expression, evaluate it, and print the result.
+                        ;; conceptually: (print ∘ eval ∘ read)(), or
+                        ;;               print(eval(read()))
+                        ;; where 'read' consumes the next expression
+                        ;; from the input stream.
 ```
 
 The name ALGOL (*ALGO*rithmic *L*anguage) is adopted for the international

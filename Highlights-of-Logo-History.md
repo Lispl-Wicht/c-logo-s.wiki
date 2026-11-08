@@ -268,13 +268,14 @@ relations.
 his *Plankalkül* (plan calculus), an ambitious formal language for expressing computational procedures, 
 including assignments, conditional operations, iteration, function calls and structured data. Conceived 
 independently of contemporary developments in the United States and remaining unimplemented at the time, 
-Plankalkül anticipates numerous features of later expressive—high-level—programming languages. Its subsequent 
+Plankalkül anticipates numerous features of later expressive—high-level—programming languages
+([Rojas 2023](https://link.springer.com/chapter/10.1007/978-3-031-39876-6_10)). Its subsequent 
 influence on European programming-language development is particularly evident in the work of 
 [*Heinz Rutishauser*](https://mathshistory.st-andrews.ac.uk/Biographies/Rutishauser/) 
 ([Knuth and Trabb Pardo 1976](https://bitsavers.retropc.se/pdf/stanford/cs_techReports/STAN-CS-76-562_EarlyDevelPgmgLang_Aug76.pdf),
 pp. 8-15, 29-35; [Bauer and Wössner 1972](https://www.catb.org/esr/retro/plankalkuel/)). Between 1936 and 1945 he also 
 develops a binary calculating machine (Z1) from which he continues to construct general-purpose relay 
-computers, Z3 and Z4 ([Rojas 2014](https://arxiv.org/pdf/1406.1886v2)).
+computers, Z3 and Z4 ([Rojas 2025](https://arxiv.org/pdf/1406.1886v2)).
 
 **1944** The *Automatic Sequence Controlled Calculator (ASCC)*, later known 
 as the 

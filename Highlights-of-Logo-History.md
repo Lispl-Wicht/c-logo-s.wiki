@@ -271,8 +271,8 @@ influence on European programming-language development is particularly evident i
 [*Heinz Rutishauser*](https://mathshistory.st-andrews.ac.uk/Biographies/Rutishauser/) 
 ([Knuth and Trabb Pardo 1980](https://doi.org/10.1016/B978-0-12-491650-0.50019-8); 
 [Bauer and Wössner 1972](https://www.catb.org/esr/retro/plankalkuel/)). Between 1936 and 1945 he also 
-develops binary special-purpose and general-purpose relay computers 
-([Rojas 2014](https://arxiv.org/pdf/1406.1886v2)).
+develops a binary calculating machine (Z1) from which he continues to construct general-purpose relay 
+computers, Z3 and Z4 ([Rojas 2014](https://arxiv.org/pdf/1406.1886v2)).
 
 **1944** The *Automatic Sequence Controlled Calculator (ASCC)*, later known 
 as the 
@@ -340,7 +340,7 @@ about the social consequences of automation and the military use of scientific k
 
 [*Andrew D. Booth*](https://history.computer.org/pioneers/booth-ad.html), engineer, and 
 [*Kathleen H. V. Britten*](https://www.computinghistory.org.uk/det/32489/Kathleen-Booth/), 
-mathematician, publish *Coding for A.R.C.* at the [Institute for Advanced Studies (IAS), Princeton](https://www.ias.edu/). 
+mathematician, publish *Coding for A.R.C.* at the [Institute for Advanced Study (IAS), Princeton](https://www.ias.edu/). 
 The report describes a systematic, human-readable symbolic coding scheme for the *Automatic Relay Calculator* 
 (A.R.C.), designed by Booth with Britten's substantial collaboration. Their work is considered one of the earliest 
 documented examples of an *assembly language*, providing low-level symbolic representations of machine instructions and 
@@ -416,7 +416,7 @@ contributes to the emerging European tradition of algorithmic language design
 [Rutishauser 1952](https://link.springer.com/article/10.1007/BF02009622)).
 
 **1951/52** The electronic computer developed under von Neumann's direction at the 
-IAS begins performing calculations in 1951 and is formally completed in 1952. Its design 
+IAS since 1945/46 begins performing calculations in 1951 and is formally completed in 1952. Its design 
 implements a stored-program architecture in which instructions and data are held in internal memory. 
 The machine and the design reports produced by the Electronic Computer Project become influential 
 models for subsequent computer development 
@@ -431,8 +431,8 @@ in a library, using symbolic references to retrieve and combine them. This pione
 programming makes an important contribution to the development of compiler technology 
 ([Hopper 1980, Computer History Museum Oral History](https://archive.computerhistory.org/resources/access/text/2015/06/102702026-05-01-acc.pdf)).
 
-McCulloch starts teaching at the MIT where Wiener arguably fell out with Pitts and him irreconcilable 
-([Gefter
+McCulloch joins MIT as a professor of electrical engineering where Wiener arguably fell out with 
+Pitts and him irreconcilable ([Gefter
 2015](https://nautil.us/the-man-who-tried-to-redeem-the-world-with-logic-235253/)).
 
 **1953** Von Neumann develops a theory of self-reproducing automata
@@ -441,12 +441,12 @@ McCulloch starts teaching at the MIT where Wiener arguably fell out with Pitts a
 **1954** [*John
     W. Backus*](https://www.britannica.com/biography/John-Warner-Backus) and
 colleagues start developing another high-level programming language, which
-can be used plattform independently: *Fortran* 
+can be used machine-independently: *Fortran* 
 ([Backus 1998](https://doi.org/10.1145/367236.367262))
 
 Around the same time, the soviet mathematician 
 [*Ekaterina Yushchenko*](https://icfcst.it-museum.com/MUSEUM/theoretical.html)
-and colleagues start developing the likewise plattform independent high-level
+and colleagues start developing the likewise machine-independent high-level
 programming language Адресный язык программирования (*Address Programming Language*) 
 ([Mullin/Hains 2026](https://arxiv.org/pdf/2609.23854); 
 [Glushkov/Yushchenko 1966/1962](https://apps.dtic.mil/sti/trecms/pdf/AD0637119.pdf);
@@ -461,7 +461,7 @@ as well as with Shannon, and with
 [Nathaniel Rochester](https://history.computer.org/pioneers/rochester.html),
 engineer, who substantially contributed to the design of the first computer
 of IBM, developed for research purposes. In the proposal, McCarthy uses the term
-*artificial intelligence* for the first time, meant to attract researcher's in
+*artificial intelligence* for the first time, meant to attract researchers in
 the field and as distinction from cybernetics associated with Wiener 
 ([Anderson 2024](https://doi.org/10.1007/s13347-024-00731-1), p. 4;
 [N.A. 2019](https://doi.org/10.1038/s42256-019-0100-x), p. 385; 
@@ -476,7 +476,7 @@ an accessible introduction to the emerging discipline.
 [*Allen Newell*](https://history.computer.org/pioneers/newell.html), 
 [*John Cliford Shaw*](https://history.computer.org/pioneers/shaw.html) and 
 [*Herbert A. Simon*](https://history.computer.org/pioneers/simon.html), two
-mathematician and a political scientist, demonstrate their 
+mathematicians and a political scientist, demonstrate their 
 [*Logic
 Theorist*](http://shelf1.library.cmu.edu/IMLS/MindModels/logictheorymachine.pdf) 
 at Dartmouth. It is a program they developed at the 
@@ -521,7 +521,7 @@ compiler. ([Backus 1978](https://doi.org/10.1145/800025.1198345), p. 40;
 European and American mathematicians and engineers, working through the 
 [*Gesellschaft für Angewandte Mathematik und Mechanik* (GAMM)](https://www.gamm.org/) 
 and the 
-[*Association for Computing Machinery* (ACM)](https://www.acm.org), initiate an 
+[*Association for Computing Machinery* (ACM)](https://www.acm.org), propose an 
 international collaboration towards a common high-level algorithmic language. 
 Building on earlier European and American proposals and responding to the growing 
 diversity of programming languages, the collaboration seeks to establish 

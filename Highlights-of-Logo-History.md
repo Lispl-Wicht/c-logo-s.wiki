@@ -1138,7 +1138,9 @@ Abelson*](https://ilpstex.mit.edu/content/faculty-profiles/harold-abelson) and
 collaborators. Abelson, a mathematician and computer scientist, contributes to
 the development and documentation of the MIT Logo system. 
 
-The MIT implementation is written in MACLisp, the Lisp dialect widely used in
+The MIT implementation is written in 
+[*MACLisp*](https://softwarepreservation.computerhistory.org/LISP/MIT/MACLISP_Reference_Manual-Dec_17_1975.pdf), 
+the Lisp dialect widely used in
 the AI Lab. Its implementation strategy is documented in *Logo Memo No. 11*, 
 *[LLOGO](https://github.com/PDP-10/its/tree/master/src/llogo): An Implementation of LOGO in LISP* 
 ([Goldstein et al. 1974](https://dailypapert.com/wp-content/uploads/2021/12/AIM-307.pdf)). 

@@ -328,6 +328,17 @@ be applied reflexively to the practice of cybernetics itself. Her address, publi
 p. 1-11). This epistemological orientation has affinities with 
 [radical constructivism](Educational-Perspectives#radical-constructivism-von-glasersfeld).
 
+[*Andrew D. Booth*](https://history.computer.org/pioneers/booth-ad.html), engineer, 
+visits the [Institute for Advanced Study (IAS), Princeton](https://www.ias.edu/), where 
+he meets von Neumann and becomes acquainted with the work of the American computer research 
+groups. In 1945 he began designing an automatic digital calculating machine, later called 
+the *Automatic Relay Computer (A.R.C.)*, initially conceived as a relatively specialised 
+machine for Fourier synthesis. 
+ .
+They work together with von Neumann whose design proposal for a general-purpose computer 
+inspired them to redesign their *Automatic Relay Calculator*, or *Computer (A.R.C.)*
+in alignment with what will later be called the *Von-Neuman architecture*.
+
 **1947** Wiener publishes his open letter, [“A Scientist
 Rebels”](https://www.theatlantic.com/magazine/archive/1947/01/a-scientist-rebels/656040/),
 refusing to provide a researcher working on guided missiles with a copy of his
@@ -338,14 +349,20 @@ not publish future work that might cause harm in the hands of irresponsible
 militarists. He continues [to address the public](https://archivesspace.mit.edu/repositories/2/resources/600) 
 about the social consequences of automation and the military use of scientific knowledge.
 
-[*Andrew D. Booth*](https://history.computer.org/pioneers/booth-ad.html), engineer, and 
+Booth returns to Princeton with 
 [*Kathleen H. V. Britten*](https://www.computinghistory.org.uk/det/32489/Kathleen-Booth/), 
-mathematician, publish *Coding for A.R.C.* at the [Institute for Advanced Study (IAS), Princeton](https://www.ias.edu/). 
-The report describes a systematic, human-readable symbolic coding scheme for the *Automatic Relay Calculator* 
-(A.R.C.), designed by Booth with Britten's substantial collaboration. Their work is considered one of the earliest 
-documented examples of an *assembly language*, providing low-level symbolic representations of machine instructions and 
-a systematic means of coding computational procedures 
-([Booth/Britten 1947](https://albert.ias.edu/20.500.12111/7941); 
+mathematician, for a six-month research visit. Having studied the reports by Burks, Goldstine 
+and von Neumann on the logical design of an electronic computing instrument, Booth redesigns 
+the A.R.C. as a relay-based, parallel computer following the emerging stored-program 
+architecture ([Booth n.d.](https://archive.computerhistory.org/resources/access/text/2023/09/102803629-05-01-acc.pdf)). 
+The revised machine is developed alongside a projected electronic successor 
+([Booth/Britten 1947a](https://albert.ias.edu/server/api/core/bitstreams/3460b664-5715-421e-b601-37e019a0d359/content)).
+
+Booth and Britten publish *Coding for A.R.C.* at the IAS. The report describes 
+a systematic, human-readable symbolic coding scheme. Their work is considered one of the earliest 
+documented examples of an *assembly language*, providing low-level symbolic representations of machine 
+instructions and a systematic means of coding computational procedures 
+([Booth/Britten 1947b](https://albert.ias.edu/20.500.12111/7941); 
 [Johnson 2010](https://link.springer.com/content/pdf/10.1007/978-3-642-15199-6_4)).
 
 **1948** Shannon, now a mathematician and engineer at 

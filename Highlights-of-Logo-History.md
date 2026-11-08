@@ -351,9 +351,12 @@ about the social consequences of automation and the military use of scientific k
 
 Booth returns to Princeton with 
 [*Kathleen H. V. Britten*](https://www.computinghistory.org.uk/det/32489/Kathleen-Booth/), 
-mathematician, for a six-month research visit. Having studied the reports by Burks, Goldstine 
-and von Neumann on the logical design of an electronic computing instrument, Booth redesigns 
-the A.R.C. as a relay-based, parallel computer following the emerging stored-program 
+mathematician, for a six-month research visit. Having studied the reports by 
+[*Arthur W. Burks*](https://history.computer.org/pioneers/burks-aw.html), mathematician and physicist,
+[*Herman H. Goldstine*](https://www.ias.edu/scholars/herman-heine-goldstine), mathematician,
+and von Neumann on the logical design of an electronic computing instrument 
+([1982](doi.org/10.1007/978-3-642-61812-3_32)), 
+Booth redesigns the A.R.C. as a relay-based, parallel computer following the emerging stored-program 
 architecture ([Booth n.d.](https://archive.computerhistory.org/resources/access/text/2023/09/102803629-05-01-acc.pdf)). 
 The revised machine is developed alongside a projected electronic successor 
 ([Booth/Britten 1947a](https://albert.ias.edu/server/api/core/bitstreams/3460b664-5715-421e-b601-37e019a0d359/content)).

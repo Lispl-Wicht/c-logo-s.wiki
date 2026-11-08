@@ -614,7 +614,8 @@ through its interpreter and associated reading and printing facilities, rather
 than treating interaction as a subsequent addition to the language. This follows
 naturally (in principle) from composing the three procedures ```read```, ```eval```,
 and ```print``` in an infinite loop (with an abstraction introduced in later Lisp 
-implementations):
+implementations, [n.A. 1975](https://softwarepreservation.computerhistory.org/LISP/MIT/MACLISP_Reference_Manual-Dec_17_1975.pdf), 
+pp. 35-37):
 ```lisp
 (do ()    ; no assignment
     (nil) ; no halt condition

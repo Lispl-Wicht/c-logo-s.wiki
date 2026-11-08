@@ -487,7 +487,7 @@ Cybernetics](https://philarchive.org/go.pl?id=ASHAIT-6&proxyId=&u=https%3A%2F%2F
 an accessible introduction to the emerging discipline. 
     
 [*Allen Newell*](https://history.computer.org/pioneers/newell.html), 
-[*John Cliford Shaw*](https://history.computer.org/pioneers/shaw.html) and 
+[*John Clifford Shaw*](https://history.computer.org/pioneers/shaw.html) and 
 [*Herbert A. Simon*](https://history.computer.org/pioneers/simon.html), two
 mathematicians and a political scientist, demonstrate their 
 [*Logic

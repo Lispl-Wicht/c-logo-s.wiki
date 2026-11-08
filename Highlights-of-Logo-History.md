@@ -609,7 +609,7 @@ naturally (in principle) from composing the three procedures ```read```, ```eval
 and ```print``` in an infinite loop (with an abstraction introduced in later Lisp 
 implementations):
 ```lisp
-(do () ; no assignment
+(do ()    ; no assignment
     (nil) ; no halt condition
   (print (eval (read)))) ; read an expression, evaluate it, and print the result.
                         ;; conceptually: (print ∘ eval ∘ read)(), or

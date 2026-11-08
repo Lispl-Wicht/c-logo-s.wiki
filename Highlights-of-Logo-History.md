@@ -273,7 +273,7 @@ Plankalkül anticipates numerous features of later expressive—high-level—pro
 influence on European programming-language development is particularly evident in the work of 
 [*Heinz Rutishauser*](https://mathshistory.st-andrews.ac.uk/Biographies/Rutishauser/) 
 ([Knuth and Trabb Pardo 1976](https://bitsavers.retropc.se/pdf/stanford/cs_techReports/STAN-CS-76-562_EarlyDevelPgmgLang_Aug76.pdf),
-pp. 8-15, 29-35; [Bauer and Wössner 1972](https://www.catb.org/esr/retro/plankalkuel/)). Between 1936 and 1945 he also 
+pp. 8-15, 29-35; [Bauer and Wössner 1972](https://www.catb.org/esr/retro/plankalkuel/)). Between 1936 and 1945, Zuse also 
 develops a binary calculating machine (Z1) from which he continues to construct general-purpose relay 
 computers, Z3 and Z4 ([Rojas 2025](https://arxiv.org/pdf/1406.1886v2)).
 

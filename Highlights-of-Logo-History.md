@@ -265,12 +265,13 @@ goal-directed behaviour can be understood through feedback and circular causal
 relations. 
 
 **1943–45** [*Konrad Zuse*](https://history.computer.org/pioneers/zuse.html), an engineer, develops 
-his *Plankalkül* (plan calculus), an ambitious formal language for expressing computational procedures, 
-including assignments, conditional operations, iteration, function calls and structured data. Conceived 
-independently of contemporary developments in the United States and remaining unimplemented at the time, 
-Plankalkül anticipates numerous features of later expressive—high-level—programming languages
-([Rojas 2023](https://link.springer.com/chapter/10.1007/978-3-031-39876-6_10)). Its subsequent 
-influence on European programming-language development is particularly evident in the work of 
+his [*Plankalkül*](https://github.com/Zaneham/plankalkul-compiler) (plan calculus), an ambitious formal 
+language for expressing computational procedures, including assignments, conditional operations, 
+iteration, function calls and structured data. Conceived independently of contemporary developments 
+in the United States and remaining unimplemented at the time, Plankalkül anticipates numerous 
+features of later expressive—high-level—programming languages
+([Rojas 2023](https://link.springer.com/chapter/10.1007/978-3-031-39876-6_10)).  
+Its subsequent influence on European programming-language development is particularly evident in the work of 
 [*Heinz Rutishauser*](https://mathshistory.st-andrews.ac.uk/Biographies/Rutishauser/) 
 ([Knuth and Trabb Pardo 1976](https://bitsavers.retropc.se/pdf/stanford/cs_techReports/STAN-CS-76-562_EarlyDevelPgmgLang_Aug76.pdf),
 pp. 8-15, 29-35; [Bauer and Wössner 1972](https://www.catb.org/esr/retro/plankalkuel/)). Between 1936 and 1945, Zuse also 

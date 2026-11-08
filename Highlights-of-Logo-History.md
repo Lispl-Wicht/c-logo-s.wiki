@@ -19,6 +19,8 @@ For a brief overview of the broader history of artificial-intelligence research,
 further examples of early projects and their context, see 
 [MIT CSAIL's collection of AI films](https://projects.csail.mit.edu/films/aifilms/AIFilms.html).
 
+[Jump to *Logo history in the narrower sense*](#logo-history-in-the-narrower-sense)
+
 # Prehistory
 
 ## 1600/1700s

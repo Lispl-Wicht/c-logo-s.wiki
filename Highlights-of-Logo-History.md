@@ -269,8 +269,8 @@ independently of contemporary developments in the United States and remaining un
 Plankalkül anticipates numerous features of later expressive—high-level—programming languages. Its subsequent 
 influence on European programming-language development is particularly evident in the work of 
 [*Heinz Rutishauser*](https://mathshistory.st-andrews.ac.uk/Biographies/Rutishauser/) 
-([Knuth and Trabb Pardo 1980](https://doi.org/10.1016/B978-0-12-491650-0.50019-8); 
-[Bauer and Wössner 1972](https://www.catb.org/esr/retro/plankalkuel/)). Between 1936 and 1945 he also 
+([Knuth and Trabb Pardo 1976](https://bitsavers.retropc.se/pdf/stanford/cs_techReports/STAN-CS-76-562_EarlyDevelPgmgLang_Aug76.pdf),
+pp. 8-15, 29-35; [Bauer and Wössner 1972](https://www.catb.org/esr/retro/plankalkuel/)). Between 1936 and 1945 he also 
 develops a binary calculating machine (Z1) from which he continues to construct general-purpose relay 
 computers, Z3 and Z4 ([Rojas 2014](https://arxiv.org/pdf/1406.1886v2)).
 
@@ -425,8 +425,9 @@ developing ideas for a high-level algorithmic programming language and the autom
 programs. His language introduces an explicit iteration construct using the keyword `für` (for), 
 anticipating the familiar `for` loop. Drawing, among other things, on Zuse's Plankalkül, this work 
 contributes to the emerging European tradition of algorithmic language design 
-([Knuth and Trabb Pardo 1980](https://doi.org/10.1016/B978-0-12-491650-0.50019-8); 
-[Rutishauser 1952](https://link.springer.com/article/10.1007/BF02009622)).
+([Rutishauser 1952](https://link.springer.com/article/10.1007/BF02009622)). 
+"Automatic computation-plan production," "automatic coding," or "codification automatique" are the terms
+used for what will later be called *compiler* (Knuth/Trabb Pardo 1976, p. 50).
 
 **1951/52** The electronic computer developed under von Neumann's direction at the 
 IAS since 1945/46 begins performing calculations in 1951 and is formally completed in 1952. Its design 
@@ -442,7 +443,7 @@ completes the *A-0* system for the *UNIVAC I*, a successor of the [EDVAC](#1940s
 first compiler, A-0 automatically assembles executable programs from previously written subroutines stored 
 in a library, using symbolic references to retrieve and combine them. This pioneering work in automatic 
 programming makes an important contribution to the development of compiler technology 
-([Hopper 1980, Computer History Museum Oral History](https://archive.computerhistory.org/resources/access/text/2015/06/102702026-05-01-acc.pdf)).
+([Hopper 1980, Computer History Museum Oral History](https://archive.computerhistory.org/resources/access/text/2015/06/102702026-05-01-acc.pdf); Knuth/Trabb Pardo 1976, p. 51).
 
 McCulloch joins MIT as a professor of electrical engineering where Wiener arguably fell out with 
 Pitts and him irreconcilable ([Gefter
@@ -548,8 +549,14 @@ Hopper and her team at Sperry Rand develop *B-0*, later known as
 an English-like programming language and compiler for business data processing. 
 Building on her earlier work on automatic programming, Hopper pursues the idea 
 that computer instructions can be formulated in terms closer to the language of 
-their intended application. FLOW-MATIC subsequently becomes an important precursor 
-to 
+their intended application (Knuth/Trabb Pardo 1976, p. 90): 
+```flow-matic
+COMPARE PART-NUMBER (A) TO PART-NUMBER (B);
+IF GREATER GO TO OPERATION 13;
+IF EQUAL GO TO OPERATION 4;
+OTHERWISE GO TO OPERATION 2.
+```
+FLOW-MATIC subsequently becomes an important precursor to 
 [*COBOL*](https://archive.org/details/bitsavers_codasylCOB_6843924), 
 whose development Hopper also helps advance through the work of *CODASYL* 
 ([Hopper 1980, Computer History Museum Oral History](https://archive.computerhistory.org/resources/access/text/2015/06/102702026-05-01-acc.pdf)).

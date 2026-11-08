@@ -333,11 +333,7 @@ visits the [Institute for Advanced Study (IAS), Princeton](https://www.ias.edu/)
 he meets von Neumann and becomes acquainted with the work of the American computer research 
 groups. In 1945 he began designing an automatic digital calculating machine, later called 
 the *Automatic Relay Computer (A.R.C.)*, initially conceived as a relatively specialised 
-machine for Fourier synthesis. 
- .
-They work together with von Neumann whose design proposal for a general-purpose computer 
-inspired them to redesign their *Automatic Relay Calculator*, or *Computer (A.R.C.)*
-in alignment with what will later be called the *Von-Neuman architecture*.
+machine for Fourier synthesis.
 
 **1947** Wiener publishes his open letter, [“A Scientist
 Rebels”](https://www.theatlantic.com/magazine/archive/1947/01/a-scientist-rebels/656040/),

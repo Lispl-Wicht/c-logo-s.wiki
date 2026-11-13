@@ -22,7 +22,8 @@ insights into the development process and its objectives of
 
 The underlying research investigates how expressive symbolic systems can become epistemological 
 instruments in education, and how teachers and learners can jointly appropriate, interpret and 
-develop their potential.
+develop their potential. Its programme is about developing the conditions under which programming 
+can become a medium for disciplinary thinking—and about the teachers who make that possible.
 
 # From the cLogos Charter
 

@@ -1047,7 +1047,7 @@ computing into its own computers, notably the *Lisa* and *Macintosh*.
 > important in the development of object-oriented programming and influenced
 > later languages, including SMALLTALK.
 
-[[Jump to *Logo history in the narrower sense*](#logo-history-in-the-narrower-sense)]
+[[Jump to *Logo history in the narrower sense* (1964)](#logo-history-in-the-narrower-sense)]
 
 ## 1970s
 

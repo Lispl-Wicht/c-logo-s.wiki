@@ -126,7 +126,7 @@ intellectual developments in psychology and education, including the work of
 
 **1874** In 
 [*Über eine Eigenschaft des Inbegriffes aller reellen algebraischen Zahlen*](https://doi.org/10.1007/978-3-7091-9516-1_2) 
-(On a Property of the Collection of All Real Algebraic Numbers), 
+(On a Property of the Collection of All Real Algebraic Numbers), the mathematician 
 [*Georg Cantor*](https://www.britannica.com/biography/Georg-Ferdinand-Ludwig-Philipp-Cantor) 
 demonstrated that the real numbers cannot be put into a one-to-one correspondence with the natural numbers. His work 
 helped establish set theory and transformed the mathematical investigation of infinity: rather than treating infinity 

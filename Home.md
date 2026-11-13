@@ -11,7 +11,7 @@ insights into the development process and its objectives of
   environment as mediating educational tool of tools, 
   [Open Educational Resources](https://www.unesco.org/en/open-educational-resources),
 - gaining deeper insights into the targeted programming language by implementing it in
-  [Common Lisp](https://lisp-lang.org/) and gradually extend it,
+  [Common Lisp](https://lisp-lang.org/) and gradually extending it,
 - gaining deeper insights into the host language, by solving the problem of implementing
   a programming language and its environment,
 - developing a [theoretically informed](Educational-Perspectives) educational framework 

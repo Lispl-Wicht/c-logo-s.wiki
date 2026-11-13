@@ -20,6 +20,10 @@ insights into the development process and its objectives of
   basis of the host language, both for teacher education, and for use in classrooms—as an 
   alternative to Logo as well as a progression.
 
+The underlying research investigates how expressive symbolic systems can become epistemological 
+instruments in education, and how teachers and learners can jointly appropriate, interpret and 
+develop their potential.
+
 # From the cLogos Charter
 
 ## Mission Statement

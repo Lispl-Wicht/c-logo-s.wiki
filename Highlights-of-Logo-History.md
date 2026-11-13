@@ -701,7 +701,7 @@ ALGOL 60 report establishes the definition of ALGOL 60
 > *structured programming*. Wirth subsequently developed languages including 
 > *Modula* and *Modula-2*. Another language in the broader ALGOL tradition 
 > is *Ada*, named in tribute to 
-> [Ada Lovelace](https://www.britannica.com/biography/Ada-Lovelace), and
+> [Ada Lovelace](#1800s), and
 > designed by a team led by 
 > [Jean Ichbiah](https://www.computerhope.com/people/jean_ichbiah.htm). 
 > These languages may be regarded as prominent examples of the more explicitly

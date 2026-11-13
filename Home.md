@@ -9,7 +9,7 @@ This Wiki represents immediate outcomes and points of contact with the *Lisp Wor
 insights into the development process and its objectives of 
 - implementing a comprehensive [Logo](https://el.media.mit.edu/logo-foundation/what_is_logo/index.html) 
   environment as mediating educational tool of tools, 
-  [Open Educational Ressources](https://www.unesco.org/en/open-educational-resources),
+  [Open Educational Resources](https://www.unesco.org/en/open-educational-resources),
 - gaining deeper insights into the targeted programming language by implementing it in
   [Common Lisp](https://lisp-lang.org/) and gradually extend it,
 - gaining deeper insights into the host language, by solving the problem of implementing

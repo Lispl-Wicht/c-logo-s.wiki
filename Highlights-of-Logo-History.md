@@ -68,6 +68,8 @@ inspires *Herbartianism*, a movement whose formalised approaches to lesson plann
 associated with teacher-directed schooling, and can be understood as a deviation from Herbart's intentions 
 ([Benner 1986](https://books.google.de/books/about/Die_P%C3%A4dagogik_Herbarts.html?id=VQ6pOXX4g0kC&redir_esc=y)).
 
+[[Jump to *Logo history in the narrower sense*](#logo-history-in-the-narrower-sense)]
+
 ## 1800s
 
 **1801-1805** [*Joseph-Marie Jacquard*](https://www.scienceandindustrymuseum.org.uk/objects-and-stories/jacquard-loom)
@@ -137,6 +139,8 @@ publishes [*Begriffsschrift*](https://archive.org/details/begriffsschriftu0000fr
 a formal system for representing logical relations and inferences. His work becomes a landmark in modern mathematical 
 logic and the formal analysis of mathematical reasoning.
 
+[[Jump to *Logo history in the narrower sense*](#logo-history-in-the-narrower-sense)]
+
 ## 1900s
 
 **1896-1903** At the University of Chicago, [Dewey](Educational-Perspectives#experiential-learning-dewey) 
@@ -153,6 +157,8 @@ translated as
 [*The Montessori Method: Scientific Pedagogy As Applied To Child Education In "The Children's Houses"*](https://archive.org/details/montessorimethod00montuoft/page/n7/mode/2up) 
 in 1912. She presents an educational method developed through systematic observation of children and their activity in a 
 prepared environment.
+
+[[Jump to *Logo history in the narrower sense*](#logo-history-in-the-narrower-sense)]
 
 ## 1910s
 
@@ -181,12 +187,15 @@ influential reference in the development of mathematical logic and the foundatio
 > establishing a correspondence. The mathematical idea is not simply stated: it is made available 
 > for examination through a precise construction and argument.
 
+[[Jump to *Logo history in the narrower sense*](#logo-history-in-the-narrower-sense)]
+
 ## 1920s
 
 **1920-22** [*David Hilbert*](https://www.britannica.com/biography/David-Hilbert) develops his programme 
 for establishing the consistency of mathematics through formal methods 
 ([Sieg 1999](https://doi.org/10.2307/421139), p. 32-33).
 
+[[Jump to *Logo history in the narrower sense*](#logo-history-in-the-narrower-sense)]
 
 ## 1930s
 
@@ -228,6 +237,8 @@ their understanding of the world.
 [*Howard Aiken*](https://www.britannica.com/biography/Howard-Aiken) proposes an 
 [automatic computing machine](https://doi.org/10.1007/978-3-642-96145-8_5) inspired by 
 [Babbage's Difference Engine](#1800s).
+
+[[Jump to *Logo history in the narrower sense*](#logo-history-in-the-narrower-sense)]
 
 ## 1940s
 
@@ -409,6 +420,8 @@ respond autonomously to light ([Hoggett
 
 **1949** Von Neumann begins to implement his conception of an electronic general-purpose computer 
 at the IAS.
+
+[[Jump to *Logo history in the narrower sense*](#logo-history-in-the-narrower-sense)]
 
 ## 1950s
 
@@ -647,6 +660,8 @@ fibres that respond to different visual patterns, largely independently of overa
 Their findings challenge the view of vision as a passive registration of light intensity and 
 suggest that sensory processing already involves the selective extraction of features from the 
 visual field.
+
+[[Jump to *Logo history in the narrower sense*](#logo-history-in-the-narrower-sense)]
 
 ## 1960s
 
@@ -1032,6 +1047,8 @@ computing into its own computers, notably the *Lisa* and *Macintosh*.
 > important in the development of object-oriented programming and influenced
 > later languages, including SMALLTALK.
 
+[[Jump to *Logo history in the narrower sense*](#logo-history-in-the-narrower-sense)]
+
 ## 1970s
 
 **1970** MIT's A.I. Group becomes institutionally independent of Project
@@ -1201,6 +1218,8 @@ wider market.
 > research investigates how a computer can identify patterns in learners'
 > mistakes and use them to support learning ([Brown/Burton
 > 1978](https://www.sciencedirect.com/science/article/pii/S0364021378800044)).
+
+[[Jump to *Logo history in the narrower sense* (1964)](#logo-history-in-the-narrower-sense)]
 
 ## 1980s
 
@@ -1504,6 +1523,8 @@ through the collaboration with the Media Lab.
 In 1989, LEGO endows a chair at the Media Lab, and Papert becomes the first 
 *LEGO Professor of Learning Research*.  
 
+[[Jump to *Logo history in the narrower sense* (1964)](#logo-history-in-the-narrower-sense)]
+
 ## 1990s
 
 **1990** The *Self* programming environment, developed at Xerox PARC, explores
@@ -1661,6 +1682,8 @@ systems through the interactions of many individual agents. Its applications
 extend beyond elementary programming education to the modelling of phenomena in
 the natural and social sciences. 
 
+[[Jump to *Logo history in the narrower sense* (1964)](#logo-history-in-the-narrower-sense)]
+
 ## 2000s
 
 **2001** *Larry Cuban*, historian of education, publishes 
@@ -1710,6 +1733,8 @@ distinctive prominence in computer science education and public debate. (Wing co
 her bachelor's and master's degrees in electrical engineering and
 computer science at MIT in 1979 and earned her PhD there in 1983.)
 
+[[Jump to *Logo history in the narrower sense* (1964)](#logo-history-in-the-narrower-sense)]
+
 ## 2010s
 
 **2011** Mönig and Harvey develop *BYOB* (*Build Your Own Blocks*), an extension
@@ -1756,7 +1781,6 @@ the arrangement and transmits the instructions to a mobile robot. Matatalab thus
 programming interface: the commands are not entered on the robot itself, or on its route, but represented as manipulable 
 objects that learners can arrange, inspect, and rearrange before execution on the tangible programming interface.
 
-
 ## 2020s
 
 **2021** Maloney and Mönig are associated with the development of
@@ -1764,3 +1788,5 @@ objects that learners can arrange, inspect, and rearrange before execution on th
 environment for physical computing. It extends the tradition of accessible
 graphical programming to microcontrollers and tangible devices, allowing
 programs to interact directly with sensors, motors, and other hardware. 
+
+[[Jump to *Logo history in the narrower sense* (1964)](#logo-history-in-the-narrower-sense)]

@@ -1364,8 +1364,8 @@ Abelson and diSessa develop
 [*Boxer*](https://www.youtube.com/watch?v=J6htVJiJg94), an experimental
 computational environment described in their 1986 paper, [*Boxer: A
 Reconstructible Computational
-Medium*](https://web.media.mit.edu/~mres/papers/boxer.pdf). In Boxer,presenting an educational method developed through systematic observation of children and their activity in a prepared environment.
-semantically meaningful boxes can contain program text, data, and graphical
+Medium*](https://web.media.mit.edu/~mres/papers/boxer.pdf). In Boxer, semantically 
+meaningful boxes can contain program text, data, and graphical
 output. Their spatial and hierarchical relationships are part of the
 computational structure, allowing users to work with programs and their results
 within an integrated environment rather than treating programming as an activity

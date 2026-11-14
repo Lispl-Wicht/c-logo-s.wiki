@@ -889,7 +889,7 @@ number of times and in the intended order.
 
 The relevant techniques and their application are discussed in:
 
-- Barski, [*[Land of Lisp](http://landoflisp.com/)*](http://landoflisp.com/), pp. 339–353.
+- Barski, [*[Land of Lisp*](http://landoflisp.com/), pp. 339–353.
 - Seibel, [*Practical Common Lisp*](https://gigamonkeys.com/book/), pp. 89–102.
 - Graham, [*On Lisp*](https://paulgraham.com/onlisp.html), pp. 82–142.
 

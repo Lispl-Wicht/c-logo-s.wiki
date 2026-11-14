@@ -861,6 +861,8 @@ that collaborators must first learn.
 If custom macros are introduced, their interfaces and behaviour should follow established Common Lisp idioms as closely as possible. 
 Their syntactic convenience should justify the additional conceptual and maintenance costs they introduce.
 
+(See also [these *style recommendations*](https://github.com/foxsae/The-One-True-Lisp-Style-Guide#11-macros-1).)
+
 ---
 
 # Insight 8.1: Macro expansions require special care.

@@ -833,3 +833,68 @@ Common Lisp does not enforce a single model of meaning.
 Instead, it provides *a palette of representational strategies*, and places responsibility on the programmer to decide:
 
 > Where should meaning live: in structure, in state, or in identity?
+
+# Insight 8: Macros abstract program structure.
+
+Macro programming in Common Lisp is a mature abstraction technique to which Graham devoted his textbook 
+[*On Lisp*](https://paulgraham.com/onlisp.html).
+
+Common Lisp Macros operate on unevaluated program forms and transform them into forms that are subsequently evaluated or 
+compiled. Unlike functions, they therefore allow programmers to abstract not only computations, but also evaluation patterns 
+and syntactic structures.
+
+Those Macros should nevertheless not be preferred over functions (or generic functions and methods in an object-oriented setting) 
+when ordinary functions suffice. Nor should new syntactic forms or embedded sublanguages be introduced without compelling reason.
+
+In Common Lisp, macros serve particularly well to abstract recurring structures that cannot conveniently be expressed through 
+ordinary function calls. They can, for example, introduce new control structures, establish bindings around expressions, or 
+provide specialised notations for particular problem domains.
+
+This makes the macro system of Common Lisp an exceptionally convenient framework for educational and prototyping experiments that explore foreign language structures or adapt the language to the problem at hand 
+([Norvig 1992](https://norvig.github.io/paip-lisp/#/preface?id=why-lisp-why-common-lisp)). A canonical example is the embedded 
+```loop``` language itself.
+
+Beyond such experimentation, however, productive collaborative work generally benefits more from the well-tested constructs of the 
+standard language, extended through composition according to its established syntax rules, than from newly invented sublanguages 
+that collaborators must first learn.
+
+If custom macros are introduced, their interfaces and behaviour should follow established Common Lisp idioms as closely as possible. 
+Their syntactic convenience should justify the additional conceptual and maintenance costs they introduce.
+
+---
+
+# Insight 8.1: Macro expansions require special care.
+
+Macros introduce particular responsibilities because their expansions determine how the forms supplied by the caller are 
+eventually evaluated.
+
+Three common pitfalls deserve special attention:
+
+- **Repeated evaluation:** A supplied form is evaluated more than once, although the caller would reasonably expect 
+  it to be evaluated only once.
+- **Evaluation order:** Supplied forms are evaluated in an unintended order, potentially changing the behaviour of expressions 
+  with side effects.
+- **Variable capture:** Variables introduced or referenced by the macro unintentionally capture variables from the surrounding 
+  environment, or are themselves captured by surrounding bindings.
+
+Seibel relates these pitfalls closely related to the 
+[Law of Leaky Abstractions](https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/): an abstraction can conceal implementation details, but those details may still affect its observable behaviour 
+([Seibel 2011](https://gigamonkeys.com/book/), p. 96).
+
+Common Lisp provides established techniques for addressing these problems. In particular, ```gensym``` allows macro writers 
+to introduce fresh variable names, while appropriate local bindings ensure that supplied forms are evaluated the intended 
+number of times and in the intended order.
+
+The relevant techniques and their application are discussed in:
+
+- Barski, [*[Land of Lisp](http://landoflisp.com/)*](http://landoflisp.com/), pp. 339–353.
+- Seibel, [*Practical Common Lisp*](https://gigamonkeys.com/book/), pp. 89–102.
+- Graham, [*On Lisp*](https://paulgraham.com/onlisp.html), pp. 82–142.
+
+Custom macros should be tested not only for their intended results, but also for their expansion and evaluation 
+behaviour. ```macroexpand-1``` and ```macroexpand``` are useful tools for inspecting the generated forms.
+
+Testing should include expressions with side effects, nested bindings, and potentially conflicting variable names. 
+This helps establish whether the macro preserves the intended evaluation semantics across different calling contexts.
+
+These concerns are manageable, but they should be addressed deliberately rather than left to chance.

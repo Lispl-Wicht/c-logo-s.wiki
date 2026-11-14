@@ -839,11 +839,11 @@ Instead, it provides *a palette of representational strategies*, and places resp
 Macro programming in Common Lisp is a mature abstraction technique to which Graham devoted his textbook 
 [*On Lisp*](https://paulgraham.com/onlisp.html).
 
-Common Lisp Macros operate on unevaluated program forms and transform them into forms that are subsequently evaluated or 
+Common Lisp macros operate on unevaluated program forms and transform them into forms that are subsequently evaluated or 
 compiled. Unlike functions, they therefore allow programmers to abstract not only computations, but also evaluation patterns 
 and syntactic structures.
 
-Those Macros should nevertheless not be preferred over functions (or generic functions and methods in an object-oriented setting) 
+Those macros should nevertheless not be preferred over functions (or generic functions and methods in an object-oriented setting) 
 when ordinary functions suffice. Nor should new syntactic forms or embedded sublanguages be introduced without compelling reason.
 
 In Common Lisp, macros serve particularly well to abstract recurring structures that cannot conveniently be expressed through 

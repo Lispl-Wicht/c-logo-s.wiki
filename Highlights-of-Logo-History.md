@@ -951,18 +951,18 @@ might make possible in children's learning.
 
 > In 1966, Joseph Weizenbaum publishes *ELIZA—A Computer Program for the Study of Natural Language Communication between Man and Machine* 
 > in Communications of the ACM ([Weizenbaum 1966](https://doi.org/10.1145/365153.365168)). 
-> Developed at MIT, ELIZA processes textual input using keyword recognition and transformation rules. Its best-known script, DOCTOR, simulates 
-> a psychotherapist by reformulating a user's statements and responding with questions. Although the program does not understand its 
+> Developed at MIT, *Eliza* processes textual input using keyword recognition and transformation rules. Its best-known script, *Doctor*,
+> simulates a psychotherapist by reformulating a user's statements and responding with questions. Although the program does not understand its 
 > interlocutors in the human sense, some users attribute a remarkable degree of understanding to it.
 >
-> Weizenbaum is disturbed by this response. His experience with ELIZA contributes to his growing criticism of unreflective faith in 
+> Weizenbaum is disturbed by this response. His experience with *Eliza* contributes to his growing criticism of unreflective faith in 
 > technological progress and artificial intelligence. In 
 > [*Computer Power and Human Reason: From Judgment to Calculation*](https://archive.org/details/computerpowerhum0000weiz_v0i3) (1976), 
 > he argues that the question of what computers can be made to do must be distinguished from the question of what they ought to be entrusted 
 > with doing. His work thus offers an important critical perspective from within computer science itself, alongside the enthusiasm surrounding 
 > the development of artificial intelligence and educational computing.
 >
-> See Harvey (1997, pp. [147 ff.](https://people.eecs.berkeley.edu/~bh/pdf/v2ch09.pdf)) for a discussion of ELIZA in Logo, and Norvig (1992, 
+> See Harvey (1997, pp. [147 ff.](https://people.eecs.berkeley.edu/~bh/pdf/v2ch09.pdf)) for a discussion of *Eliza* in Logo, and Norvig (1992, 
 > [Chapter 5](https://norvig.github.io/paip-lisp/#/chapter5)) for another implementation in Common Lisp. Both accounts are very informative 
 > even for readers with little or no prior knowledge of the respective programming language.
 

@@ -879,7 +879,7 @@ Three common pitfalls deserve special attention:
 - **Variable capture:** Variables introduced or referenced by the macro unintentionally capture variables from the surrounding 
   environment, or are themselves captured by surrounding bindings.
 
-Seibel relates these pitfalls closely related to the 
+Seibel relates these pitfalls closely to the 
 [Law of Leaky Abstractions](https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/): an abstraction can conceal implementation details, but those details may still affect its observable behaviour 
 ([Seibel 2011](https://gigamonkeys.com/book/), p. 96).
 

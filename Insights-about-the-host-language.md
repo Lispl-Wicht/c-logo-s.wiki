@@ -900,3 +900,32 @@ Testing should include expressions with side effects, nested bindings, and poten
 This helps establish whether the macro preserves the intended evaluation semantics across different calling contexts.
 
 These concerns are manageable, but they should be addressed deliberately rather than left to chance.
+
+# Insight 8.2: Lisp macros are not macro viruses.
+
+The term *macro* is used in several areas of computing, describing different mechanisms that share the 
+general idea of abbreviating or automating more complex operations.
+
+For example, the scripting language *Visual Basic for Applications* (VBA), used in Microsoft Office products, 
+allows users to define macros that automate recurring tasks. Such macros can combine sequences of instructions 
+to perform complex operations, such as adjusting spreadsheets according to specific rules. They can subsequently 
+be invoked through buttons or keyboard shortcuts.
+
+A related concept had already been established in text editors during the 1970s. The original *Emacs* (Editor MACroS) 
+was developed at MIT in 1976 as a collection of macros for the editor *TECO*. These macros automated editing operations 
+and could be associated with keyboard commands 
+([GNU Emacs FAQ](https://www.gnu.org/software/emacs/manual/html_node/efaq/Origin-of-the-term-Emacs.html)).
+
+During the 1990s, macros in Microsoft Office documents became associated with a different concern: computer security. 
+Malicious code written in Office macro languages could be embedded in documents and distributed when those documents 
+were exchanged. Such programs became known as *macro viruses*. Notable examples include the Concept virus (1995) and 
+Melissa (1999).
+
+These security concerns should not be confused with the concerns associated with macro programming in Common Lisp. 
+Lisp macros are neither inherently malicious nor inherently unsafe. However, like other executable Lisp code, 
+macro definitions and their expansions can perform arbitrary operations and should not be trusted when obtained 
+from untrusted sources.
+
+The different uses of the term *macro* therefore describe distinct mechanisms and concerns. In particular, the 
+security risks associated with Office document macros should not be conflated with the abstraction and maintainability 
+considerations discussed above.

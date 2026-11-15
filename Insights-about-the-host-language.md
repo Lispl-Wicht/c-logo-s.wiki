@@ -1061,8 +1061,8 @@ and could be associated with keyboard commands
 During the 1990s, macros in Microsoft Office documents became associated with a different concern: computer security. 
 Malicious code written in Office macro languages could be embedded in documents and distributed when those documents 
 were exchanged. Such programs became known as *macro viruses*. Notable examples include the 
-[Concept virus](https://virus.wikidot.com/concept) (1995) and 
-[Melissa](https://virus.wikidot.com/melissa) (1999).
+[Concept virus](https://web.archive.org/web/20101108055516/http://vx.netlux.org/lib/static/vdat/mvsol001.htm) (1995) and 
+[Melissa](https://www.sei.cmu.edu/library/1999-cert-advisories/) (1999).
 
 These security concerns should not be confused with the concerns associated with macro programming in Common Lisp. 
 Lisp macros are neither inherently malicious nor inherently unsafe. However, like other executable Lisp code, 

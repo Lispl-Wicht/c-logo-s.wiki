@@ -889,7 +889,7 @@ One possible result is:
 
 ```common-lisp
 (IF (< 4 3)
-    (PROGN (PRINT "What?")))
+    (PRINT "What?"))
 ```
 
 The exact printed representation may vary between implementations. The important point is that `when` is expanded into 

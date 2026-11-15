@@ -863,6 +863,150 @@ Their syntactic convenience should justify the additional conceptual and mainten
 
 (See also [these *style recommendations*](https://github.com/foxsae/The-One-True-Lisp-Style-Guide#11-macros-1).)
 
+## Addendum: A closer look at macro expansion
+
+The following examples illustrate how Common Lisp macros transform forms before their evaluation. We begin with 
+a familiar macro, inspect its expansion, and then look at two examples of how macros can provide more specialised 
+forms of expression.
+
+### 1. A simple example: `when`
+
+Consider the following form:
+
+```common-lisp
+(when (< 4 3)
+  (print "What?"))
+```
+
+The `when` macro provides a convenient way to express a conditional evaluation. We can inspect its expansion using `macroexpand-1`:
+
+```common-lisp
+(macroexpand-1 '(when (< 4 3)
+                  (print "What?")))
+```
+
+One possible result is:
+
+```common-lisp
+(IF (< 4 3)
+    (PROGN (PRINT "What?")))
+```
+
+The exact printed representation may vary between implementations. The important point is that `when` is expanded into 
+an ordinary `if` form. The macro itself does not evaluate the condition or execute the body; it produces a form that 
+can subsequently be evaluated.
+
+Adding a second body form demonstrates another aspect of macro expansion:
+
+```common-lisp
+(macroexpand-1 '(when (< 4 3)
+                  (print "What?")
+                  (print "Indeed?")))
+```
+
+The expansion now contains a `progn` form in the true branch:
+
+```common-lisp
+(IF (< 4 3)
+    (PROGN
+      (PRINT "What?")
+      (PRINT "Indeed?")))
+```
+
+This illustrates how a macro can accommodate several expressions while expanding into a form that provides the required evaluation behaviour. The `progn` form ensures that the body forms are evaluated in sequence.
+
+### 2. An embedded language: `loop`
+
+The `loop` macro demonstrates how Common Lisp macros can introduce specialised sublanguages within ordinary Lisp syntax. Its syntax is characterised by `loop` keywords alternating with Lisp forms. The following example uses keywords from the `KEYWORD` package, indicated by their leading colons:
+
+```common-lisp
+(loop :for i :downfrom 5 :to 1
+      :do (format t "~d " i))
+```
+
+The output is:
+
+```text
+5 4 3 2 1
+```
+
+We can inspect the expansion as before:
+
+```common-lisp
+(macroexpand-1 '(loop :for i :downfrom 5 :to 1
+                      :do (format t "~d " i)))
+```
+
+In SBCL, the resulting expansion is considerably more elaborate. It contains forms such as `block`, `let`, `tagbody`, and `go`, 
+which together implement the iteration and control flow.
+
+The exact expansion is implementation-dependent: Common Lisp specifies the behaviour of `loop`, not the particular forms into 
+which an implementation must expand it. Nevertheless, inspecting the expansion can be instructive. It makes visible how a 
+comparatively expressive notation can be translated into more fundamental language constructs.
+
+### 3. Defining a macro: `do-for`
+
+We can also define our own macro to introduce a specialised form of iteration. The following example, `do-for`, 
+accepts a variable, an initial value, and a final value. It counts upwards or downwards, depending on the values supplied:
+
+```common-lisp
+(defmacro do-for ((step-var init stop) &body body)
+  (let ((start-var (gensym "START-"))
+        (stop-var  (gensym "STOP-")))
+    `(let ((,start-var ,init)
+           (,stop-var  ,stop))
+       (if (<= ,start-var ,stop-var)
+           (do ((,step-var ,start-var (1+ ,step-var)))
+               ((> ,step-var ,stop-var))
+             ,@body)
+           (do ((,step-var ,start-var (1- ,step-var)))
+               ((< ,step-var ,stop-var))
+             ,@body)))))
+```
+
+We can now use the macro as follows:
+
+```common-lisp
+(do-for (i 5 1)
+  (format t "~d " i))
+```
+
+The output is:
+
+```text
+5 4 3 2 1
+```
+
+And, in the opposite direction:
+
+```common-lisp
+(do-for (i 2 5)
+  (format t "~d " i))
+```
+
+The output is:
+
+```text
+2 3 4 5
+```
+
+The initial and final values can also be supplied as variables or expressions:
+
+```common-lisp
+(let ((start 2)
+      (end 5))
+  (do-for (i start end)
+    (format t "~d " i)))
+```
+
+The macro evaluates the initial and final expressions once, at runtime, and determines the direction of iteration from their values. The two temporary variables introduced by the macro are generated with `gensym`, so that they do not accidentally interfere with variables in the surrounding code.
+
+This example also illustrates an important distinction: the macro's own code runs during macro expansion, whereas the forms it produces are evaluated later. The decision about which direction to take is therefore made at runtime, not while the macro is being expanded.
+
+The `step-var` is deliberately supplied by the user: it becomes the iteration variable available to the body. This is a simple example rather than a fully hygienic macro system, but it demonstrates how macros can introduce new abstractions while retaining the familiar structure of Lisp forms.
+
+Taken together, these examples show three different uses of macros: providing convenient alternatives to existing forms, introducing specialised notations such as `loop`, and defining new abstractions for a particular programming task. They also offer a practical way to investigate what macros actually do: rather than treating their notation as something opaque, we can inspect the forms they produce.
+
 # Insight 8.1: Macro expansions require special care.
 
 Macros introduce particular responsibilities because their expansions determine how the forms supplied by the caller are 

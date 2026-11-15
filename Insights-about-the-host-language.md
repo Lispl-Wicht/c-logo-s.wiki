@@ -863,8 +863,6 @@ Their syntactic convenience should justify the additional conceptual and mainten
 
 (See also [these *style recommendations*](https://github.com/foxsae/The-One-True-Lisp-Style-Guide#11-macros-1).)
 
----
-
 # Insight 8.1: Macro expansions require special care.
 
 Macros introduce particular responsibilities because their expansions determine how the forms supplied by the caller are 

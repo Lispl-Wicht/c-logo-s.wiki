@@ -879,7 +879,7 @@ Three common pitfalls deserve special attention:
 
 Seibel relates these pitfalls closely to the 
 [Law of Leaky Abstractions](https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/): an abstraction can conceal implementation details, but those details may still affect its observable behaviour 
-([Seibel 2011](https://gigamonkeys.com/book/), p. 96).
+([Seibel 2011](https://gigamonkeys.com/book/macros-defining-your-own), p. 96).
 
 Common Lisp provides established techniques for addressing these problems. In particular, ```gensym``` allows macro writers 
 to introduce fresh variable names, while appropriate local bindings ensure that supplied forms are evaluated the intended 
@@ -888,7 +888,7 @@ number of times and in the intended order.
 The relevant techniques and their application are discussed in:
 
 - Barski, [*Land of Lisp*](http://landoflisp.com/), pp. 339–353.
-- Seibel, [*Practical Common Lisp*](https://gigamonkeys.com/book/), pp. 89–102.
+- Seibel, [*Practical Common Lisp*](https://gigamonkeys.com/book/macros-defining-your-own), pp. 89–102.
 - Graham, [*On Lisp*](https://paulgraham.com/onlisp.html), pp. 82–142.
 
 Custom macros should be tested not only for their intended results, but also for their expansion and evaluation 

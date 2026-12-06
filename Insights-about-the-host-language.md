@@ -1086,5 +1086,8 @@ Consequently, `(null nil)` evaluates to `T`, while `(not (null nil))` evaluates 
 German speakers should therefore not fall for the false friend *Nil*. `Nil` stays `nil` and is never the *Nile*.
 
 And conceptually, `nil` is something that *represents* nothing. The `null` pointer in C, by contrast, is something that 
-*points* to nothing.
+*points* to nothing. 
+
+Thus, in Common Lisp, `nil` is the only false value. Every other object, including `0`, is treated as *true* in a Boolean 
+context. Unlike in some other programming languages, `0` is never treated as *false*.
 

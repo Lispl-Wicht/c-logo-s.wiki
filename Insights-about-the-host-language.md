@@ -1083,7 +1083,7 @@ Thus, the predicate to test for `nil` is `null`. However, `nil` is also treated 
 Consequently, `(null nil)` evaluates to `T`, while `(not (null nil))` evaluates to `nil` again. And, of course, 
 `'()` (the empty list) is `nil` as well. Therefore `(null '())` is likewise `T`.
 
-German speakers should therefore not fall for the false friend *Nil*. `Nil` stays `nil` and is never the *Nile*.
+German speakers should hence not fall for the false friend *Nil*. `Nil` stays `nil` and is never the *Nile*.
 
 And conceptually, `nil` is something that *represents* nothing. The `null` pointer in C, by contrast, is something that 
 *points* to nothing. 

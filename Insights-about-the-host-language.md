@@ -1090,5 +1090,5 @@ And conceptually, `nil` is something that *represents* nothing. The `null` point
 
 Thus, in Common Lisp, `nil` is the only *false* value. Every other object, including `0`, is treated as *true* in a Boolean 
 context. Unlike in some other programming languages, `0` is never treated as *false*, but always remains an integer. 
-So, `(not nil)` evaluates to `T` whereas `(not 0)` evaluates to `NIL`.
+So, `(not nil)` evaluates to `T`, whereas `(not 0)` evaluates to `NIL`.
 

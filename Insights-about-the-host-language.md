@@ -1079,9 +1079,9 @@ The symbol `nil` in Common Lisp is sometimes interpreted as an acronym for *not 
 it is the English word *nil*, ultimately derived from the Latin *nihil*, meaning *nothing*. It is also used in 
 British football results, as in "Leicester City lost 4 nil."
 
-Thus, the predicate to test for `nil` is `null`. However, `nil` is also the opposite of `T` (*true*). Consequently, 
-`(null nil)` evaluates to `T`, while `(not (null nil))` evaluates to `nil` again. And, of course, `'()` (the empty list) 
-is `nil` as well.
+Thus, the predicate to test for `nil` is `null`. However, `nil` is also treated as the opposite of `T` (*true*). 
+Consequently, `(null nil)` evaluates to `T`, while `(not (null nil))` evaluates to `nil` again. And, of course, 
+`'()` (the empty list) is `nil` as well.
 
 German speakers should therefore not fall for the false friend *Nil*. `Nil` stays `nil` and is never the *Nile*.
 

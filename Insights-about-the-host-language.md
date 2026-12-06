@@ -1085,5 +1085,6 @@ is `nil` as well.
 
 German speakers should therefore not fall for the false friend *Nil*. `Nil` stays `nil` and is never the *Nile*.
 
-Thus, conceptually `Nil` is something that represents nothing. The `null` pointer in C, by contrast, is something that points to nothing.
+Thus, conceptually `Nil` is something that *represents* nothing. The `null` pointer in C, by contrast, is something that 
+*points* to nothing.
 

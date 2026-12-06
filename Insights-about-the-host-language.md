@@ -1081,7 +1081,7 @@ British football results, as in "Leicester City lost 4 nil."
 
 Thus, the predicate to test for `nil` is `null`. However, `nil` is also treated as the opposite of `T` (*true*). 
 Consequently, `(null nil)` evaluates to `T`, while `(not (null nil))` evaluates to `nil` again. And, of course, 
-`'()` (the empty list) is `nil` as well, and therefore `(null '())` is likewise `T`.
+`'()` (the empty list) is `nil` as well. Therefore `(null '())` is likewise `T`.
 
 German speakers should therefore not fall for the false friend *Nil*. `Nil` stays `nil` and is never the *Nile*.
 

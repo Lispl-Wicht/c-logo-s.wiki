@@ -1127,7 +1127,7 @@ These names for the functions that access the respective parts of a `cons` cell 
 names `first` and `rest`, which are independent of the particular technical terminology of a specific machine.
 
 However, `first` and `rest` are equivalent accessors and are often preferable because they describe their purpose more 
-intuitively.
+intuitively. Consequently, they also are the preferable names for the slots.
 ```lisp
 (car '(a b c))  ; => A
 (cdr '(a b c))  ; => (B C)

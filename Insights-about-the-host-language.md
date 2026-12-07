@@ -1167,7 +1167,7 @@ commonly called a *dotted list*:
 The [*Google Common Lisp Style Guide*](https://google.github.io/styleguide/lispguide.html#lists) recommends using `first` 
 (also `second`, `third` etc.) and `rest` for proper lists, while `car` and `cdr` (plus their combinations) are preferred 
 for improper lists. However, the [Carnegie Mellon University Lisp Group](https://www.cs.cmu.edu/Groups/AI/html/faqs/lang/lisp/part1/faq-doc-4.html) discourages the use of the `car`/`cdr` family. The group suggests using `defstruct`s instead, or other list 
-operations between `first` and `rest`, `destructuring-bind`, `nth, or `nthcdr` etc.
+operations between `first` and `rest`, `destructuring-bind`, `nth`, or `nthcdr` etc.
 
 In many applications, lists are not the preferred data structures. List operations are particularly useful in macro programming. 
 When lists are used, they are usually proper lists. Accidentally constructed improper lists are often the result of errors in 

@@ -1090,17 +1090,17 @@ A singly-linked list consists of ordered pairs of pointers. These pairs are idea
 `cdr` (often pronounced: /ˈkʊdər/ or /ˈkʌdər/), holds either another `cons` cell or, at the end of a *proper list*, `nil`, 
 representing the *empty list*.
 ```
-  -------      --------      --------         ---------   
-  |⊙ | ⊙-|---->| ⊙| ⊙-|----->|⊙ | ⊙-|-------->| ⊙ | ⊙-|-->NIL
-  -|-----      --|-----      -|------         -|-------   
-   |             |            |                |        
-   V             V            V                V        
-'defun'       'twice'        --------         ---------   ---------   ---------
-                             |⊙ | ⊙-|-->NIL   | ⊙ | ⊙-|-->| ⊙ | ⊙-|-->| ⊙ | ⊙-|-->NIL
-                             -|------         --|------   --|------   --|------
-                              |                 |           |           |
-                              V                 V           V           V
-                             'x'               '+'         'x'         'x'
+  ---------     ---------      ---------         ---------   
+  | ⊙ | ⊙-|---->| ⊙ | ⊙-|----->| ⊙ | ⊙-|------->| ⊙ | ⊙-|-->NIL
+  --|------     ---|-----      --|------        --|------   
+    |              |             |                |        
+    V              V             V                V        
+ 'defun'        'twice'        ---------        ---------   ---------   ---------
+                               | ⊙ | ⊙-|-->NIL  | ⊙ | ⊙-|-->| ⊙ | ⊙-|-->| ⊙ | ⊙-|-->NIL
+                               --|------        --|------   --|------   --|------
+                                 |                |           |           |
+                                 V                V           V           V
+                                'x'              '+'         'x'         'x'
 
 ```
 This pointer structure can be explicitly represented in Lisp using *dot notation*, in which the ordered pairs 

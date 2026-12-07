@@ -1122,10 +1122,10 @@ CL-USER> '(defun . (twice . ((x . nil) . ((+ . (x . (x . nil))) . nil))))
 The older name for the operation that *accesses* the `first` slot of a cons cell is also `car`. The corresponding 
 name for accessing its second slot is likewise `cdr`.
 
-These names were ad hoc inventions during the development of the first version of Lisp, which took place on 
-the [IBM 704 computer](https://www.ibm.com/history/700). The machine's terminology for its memory representation 
-included an *address part* and a *decrement part*. `CAR` referred to the *Contents of the Address part of the Register*, 
-while `CDR` referred to the *Contents of the Decrement part of the Register*. 
+These names were [ad hoc inventions](https://iwriteiam.nl/HaCAR_CDR.html) during the development of the first version of 
+Lisp, which took place on the [IBM 704 computer](https://www.ibm.com/history/700). The machine's terminology for its memory 
+representation included an *address part* and a *decrement part*. `CAR` referred to the *Contents of the Address part of 
+the Register*, while `CDR` referred to the *Contents of the Decrement part of the Register*. 
 
 These names for the functions that access the respective parts of a `cons` cell became more popular than the clearer 
 names `first` and `rest`, which are independent of the particular technical terminology of a specific machine.

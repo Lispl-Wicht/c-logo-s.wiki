@@ -1087,7 +1087,7 @@ inspected and manipulated to produce adapted forms which are subsequently proces
 
 A singly-linked list consists of ordered pairs of pointers. These pairs are idealised as the `cons` cells, visualised 
 in *box-pointer diagrams*. Each such cell has two *slots*: its first slot, traditionally called the `car`, holds one 
-Lisp object; its second slot, traditionally called the `cdr` (conventionally pronounced /ˈkʊdər/), holds either 
+Lisp object; its second slot, traditionally called the `cdr` (conventionally pronounced: /ˈkʊdər/), holds either 
 another `cons` cell or, at the end of a *proper list*, `nil`, representing the *empty list*.
 ```
   ---------     ---------      ---------        ---------   

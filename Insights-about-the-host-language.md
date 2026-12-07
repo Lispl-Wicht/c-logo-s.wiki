@@ -1085,9 +1085,9 @@ The Lisp reader turns textual expressions into Lisp objects. Compound forms are 
 cells. Macro programming exploits this representation by deliberately treating source forms as data: they can be 
 inspected and manipulated to produce adapted forms which are subsequently processed by the evaluator.
 
-A singly-linked list consists of ordered pairs called `cons` cells. Each cell has two *slots*: its first slot, called the `car`, 
-holds one Lisp object; its second slot, called the `cdr` (often pronounced: /ˈkʊdər/ or /ˈkʌdər/), holds either another `cons` cell 
-or, at the end of a *proper list*, `nil`, representing the *empty list*.
+A singly-linked list consists of ordered pairs of pointers. These pairs are called `cons` cells. Each cell has two *slots*: 
+its first slot, called the `car`, holds one Lisp object; its second slot, called the `cdr` (often pronounced: /ˈkʊdər/ or /ˈkʌdər/), 
+holds either another `cons` cell or, at the end of a *proper list*, `nil`, representing the *empty list*.
 ```
   -------      -------       -------          -------    
   |  |  |----->|  |  |------>|  |  |--------->|  |  |--->NIL

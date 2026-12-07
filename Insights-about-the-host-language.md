@@ -1115,8 +1115,8 @@ be evaluated, too. When quoted, the dotted version is returned in the usual, mor
 CL-USER> '(defun . (twice . ((x . nil) . ((+ . (x . (x . nil))) . nil))))
 (DEFUN TWICE (X) (+ X X))
 ```
-The older name for the operation that accesses the first slot of a cons cell is `car`. The corresponding 
-name for accessing its second slot is `cdr`.
+The older name for the operation that *accesses* the first slot of a cons cell is also `car`. The corresponding 
+name for accessing its second slot is likewise `cdr`.
 
 These names were ad hoc inventions during the development of the first version of Lisp, which took place on 
 the [IBM 704 computer](https://www.ibm.com/history/700). The machine's terminology for its memory representation 

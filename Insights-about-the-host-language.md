@@ -1181,7 +1181,7 @@ it is the English word *nil*, ultimately derived from the Latin *nihil*, meaning
 British football results, as in "Leicester City lost 4 nil."
 
 Thus, the predicate to test for `nil` is `null`. However, `nil` is also the canonical *false* value in Common Lisp, 
-while `T` is the canonical true value. Consequently, `(null nil)` evaluates to `T`, while `(not (null nil))` evaluates 
+while `T` is the canonical *true* value. Consequently, `(null nil)` evaluates to `T`, while `(not (null nil))` evaluates 
 to `nil` again. And, of course, `'()` (the empty list) is `nil` as well. Therefore `(null '())` is likewise `T`.
 
 German speakers should hence not fall for the false friend *Nil*. `Nil` stays `nil` and is never the *Nile*.

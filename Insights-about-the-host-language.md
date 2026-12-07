@@ -1147,7 +1147,7 @@ A *proper list* is a particular arrangement of those building blocks, ending in 
 (cons 'a (cons 'b (cons 'c nil))) ; => (A B C)
 ```
 
-By contrast, a list whose final `cdr` contains an object other than `nil` is an *improper list*, 
+By contrast, a list whose final `rest` contains an object other than `nil` is an *improper list*, 
 commonly called a *dotted list*: 
 ```lisp
 '(a b c . d)

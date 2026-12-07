@@ -1180,27 +1180,31 @@ The symbol `nil` in Common Lisp is sometimes interpreted as an acronym for *not 
 it is the English word *nil*, ultimately derived from the Latin *nihil*, meaning *nothing*. It is also used in 
 British football results, as in "Leicester City lost 4 nil."
 
-Thus, the predicate to test for `nil` is `null`. However, `nil` is also treated as the opposite of `T` (*true*). 
-Consequently, `(null nil)` evaluates to `T`, while `(not (null nil))` evaluates to `nil` again. And, of course, 
-`'()` (the empty list) is `nil` as well. Therefore `(null '())` is likewise `T`.
+Thus, the predicate to test for `nil` is `null`. However, `nil` is also the canonical *false* value in Common Lisp, 
+while `T` is the canonical true value. Consequently, `(null nil)` evaluates to `T`, while `(not (null nil))` evaluates 
+to `nil` again. And, of course, `'()` (the empty list) is `nil` as well. Therefore `(null '())` is likewise `T`.
 
 German speakers should hence not fall for the false friend *Nil*. `Nil` stays `nil` and is never the *Nile*.
 
 And conceptually, `nil` is something that *represents* nothing. The `null` pointer in C, by contrast, is something that 
-*points* to nothing. 
+*points* to nothing (or less informal: it does not designate an object or function). 
 
 Thus, in Common Lisp, `nil` is the only *false* value. Every other object, including `0`, is treated as *true* in a Boolean 
 context. Unlike in some other programming languages, `0` is never treated as *false*, but always remains an integer. 
 So, `(not nil)` evaluates to `T` as well as `(null (not 0))`, because `(not 0)` alone evaluates to `NIL`.
+
+The [Carnegie Mellon University Lisp Group](https://www.cs.cmu.edu/Groups/AI/html/faqs/lang/lisp/part1/faq-doc-4.html) 
+suggests using the empty-list notation, `'()` or `()`, for `nil` in list contexts, and testing it with `null`. When 
+traversing a proper list, however, the canonical way to test for its end is to use the predicate `endp`. The names 
+`nil` and `'nil` may therefore be preferred in Boolean contexts, where `not` expresses logical negation.
+
 ```common-lisp
-(null nil)    ; => T
-(endp nil)    ; => T
+(null '())    ; => T
+(endp '())    ; => T
+(not nil)     ; => T
+
 (atom nil)    ; => T
 (symbolp nil) ; => T
-(listp nil)   ; => T
-(consp nil)   ; => NIL
+(listp '())   ; => T
+(consp '())   ; => NIL
 ```
-The [Carnegie Mellon University Lisp Group](https://www.cs.cmu.edu/Groups/AI/html/faqs/lang/lisp/part1/faq-doc-4.html) 
-suggests to use the empty list for `nil` in list contexts, `'()` or `()`, and test it with `null`. The canonical way
-to test *the end of a proper list*, however, is to use the predicate `endp`. Consequently, `'nil` or `nil` may be reserved 
-for boolean contexts, where it is tested with `not`.

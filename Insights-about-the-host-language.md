@@ -1090,17 +1090,17 @@ in *box-pointer diagrams*. Each such cell has two *slots*: its `first` slot, tra
 Lisp object; its second slot, traditionally called the `cdr` (conventionally pronounced: /ˈkʊdər/), holds either 
 another `cons` cell or, at the end of a *proper list*, `nil`, representing the *empty list*.
 ```
-  ---------     ---------      ---------        ---------   
-  | ⊙ | ⊙-|---->| ⊙ | ⊙-|----->| ⊙ | ⊙-|------->| ⊙ | ⊙-|-->NIL
-  --|------     --|------      --|------        --|------   
-    |             |              |                |        
-    V             V              V                V        
- 'defun'       'twice'         ---------        ---------   ---------   ---------
-                               | ⊙ | ⊙-|-->NIL  | ⊙ | ⊙-|-->| ⊙ | ⊙-|-->| ⊙ | ⊙-|-->NIL
-                               --|------        --|------   --|------   --|------
-                                 |                |           |           |
-                                 V                V           V           V
-                                'x'              '+'         'x'         'x'
+  ---------   ---------   ---------        ---------   
+  | ⊙ | ⊙-|-->| ⊙ | ⊙-|-->| ⊙ | ⊙-|------->| ⊙ | ⊙-|-->NIL
+  --|------   --|------   --|------        --|------   
+    |           |           |                |        
+    V           V           V                V        
+ 'defun'     'twice'      ---------        ---------   ---------   ---------
+                          | ⊙ | ⊙-|-->NIL  | ⊙ | ⊙-|-->| ⊙ | ⊙-|-->| ⊙ | ⊙-|-->NIL
+                          --|------        --|------   --|------   --|------
+                            |                |           |           |
+                            V                V           V           V
+                           'x'              '+'         'x'         'x'
 
 ```
 This pointer structure can be explicitly represented in Lisp using *dot notation*, in which the ordered pairs 

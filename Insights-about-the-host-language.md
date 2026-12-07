@@ -1073,7 +1073,63 @@ The different uses of the term *macro* therefore describe distinct mechanisms an
 security risks associated with Office document macros should not be conflated with the abstraction and maintainability 
 considerations discussed above.
 
-# Insight 999: NIL is /nɪl/.
+# Insight 998: `car` is `first` and `cdr` is `rest`
+
+Lisp is a ***LIS**t **P**rocessor* because its compound source forms are represented as *nested lists*, built 
+from *singly-linked lists* of `cons` *cells*, such as:
+```lisp
+(defun twice (x)
+  (+ x x))
+```
+These lists are recursively processed by the reading, macro-expansion, and evaluation machinery. Macro programming 
+exploits this representation by deliberately treating source forms as data: they can be manipulated to produce 
+adapted forms which are subsequently evaluated to something else.
+
+A singly-linked list consists of ordered pairs called `cons` cells. Each cell has two elements: its first element, 
+also called the `car`, holds one datum; its second element, also called the `cdr` (often pronounced: "koudder" or "kudder"), 
+holds either another cons cell, the remainder of the list, or `nil`, representing an *empty list*.
+```
+  -------      -------       -------          -------    
+  |  |  |----->|  |  |------>|  |  |--------->|  |  |--->NIL
+  -------      -------       -------          -------    
+   |             |            |                |        
+   V             V            V                V        
+'defun'       'twice'        -------          -------    -------    -------
+                             |  |  |--->NIL   |  |  |--->|  |  |--->|  |  |--->NIL
+                             -------          -------    -------    -------
+                              |                 |          |         |
+                              V                 V          V         V
+                             'x'               '+'        'x'       'x'
+
+```
+This pointer structure can be explicitly represented in Lisp using *dot notation*, in which the ordered pairs 
+become visible as *dotted pairs* representing the `cons` cells:
+```lisp
+(defun . (twice . ((x . nil) . ((+ . (x . (x . nil))) . nil))))
+```
+The usual Lisp notation is a convenience which makes the structure more readable for human users by hiding 
+the explicit `cons`-cell structure. Both notations represent the same Lisp object and can be evaluated. When 
+quoted, the dotted version is returned in the usual, more convenient notation:
+```lisp
+CL-USER> '(defun . (twice . ((x . nil) . ((+ . (x . (x . nil))) . nil))))
+(DEFUN TWICE (X) (+ X X))
+```
+The older name for the operation that accesses the first element of a cons cell is `car`. The corresponding 
+name for accessing its second element is `cdr`.
+
+These names were ad hoc inventions during the development of the first version of Lisp, which took place on 
+the [IBM 704 computer](https://www.ibm.com/history/700). The machine's terminology for its memory representation 
+included an *address part* and a *decrement part*. `CAR` referred to the *Contents of the Address part of the Register*, 
+while `CDR` referred to the *Contents of the Decrement part of the Register*. 
+
+These names for the functions that access the respective parts of a `cons` cell became more popular than the clearer 
+names `first` and `rest`, which are independent of the particular technical terminology of a specific machine.
+
+However, `first` and `rest` are equivalent accessors and are often preferable because they describe their purpose more 
+intuitively.
+
+
+# Insight 999: `NIL` is /nɪl/.
 
 The symbol `nil` in Common Lisp is sometimes interpreted as an acronym for *not in list*. Yet, first and foremost, 
 it is the English word *nil*, ultimately derived from the Latin *nihil*, meaning *nothing*. It is also used in 

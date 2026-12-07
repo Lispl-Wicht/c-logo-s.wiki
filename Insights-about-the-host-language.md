@@ -1158,7 +1158,7 @@ commonly called a *dotted list*:
 
 ;; respectively
 
-(cons 'a (cons 'b (cons 'c 'd)))
+(cons 'a (cons 'b (cons 'c 'd))) ; => (A B C . D)
 ```
 ---
 

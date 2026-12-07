@@ -1076,19 +1076,19 @@ considerations discussed above.
 # Insight 998: `car` is `first` and `cdr` is `rest`
 
 Lisp is a ***LIS**t **P**rocessor* because its compound source forms are represented as *nested lists*, built 
-from *singly-linked lists* of `cons` *cells*, such as:
+from *singly-linked lists* of so-called `cons` *cells*, such as:
 ```lisp
 (defun twice (x)
   (+ x x))
 ```
-The Lisp reader turns textual expressions into Lisp objects. Compound forms are represented as nested lists of `cons` 
-cells. Macro programming exploits this representation by deliberately treating source forms as data: they can be 
+The Lisp reader turns textual expressions into Lisp objects. Compound forms are represented as nested lists of such
+`cons` cells. Macro programming exploits this representation by deliberately treating source forms as data: they can be 
 inspected and manipulated to produce adapted forms which are subsequently processed by the evaluator.
 
-A singly-linked list consists of ordered pairs of pointers. These pairs are idealised in *box-pointer diagrams* as so-called 
-`cons` cells. Each cell has two *slots*: its first slot, called the `car`, holds one Lisp object; its second slot, called the 
-`cdr` (often pronounced: /ˈkʊdər/ or /ˈkʌdər/), holds either another `cons` cell or, at the end of a *proper list*, `nil`, 
-representing the *empty list*.
+A singly-linked list consists of ordered pairs of pointers. These pairs are idealised as the `cons` cells, visualised 
+in *box-pointer diagrams*. Each such cell has two *slots*: its first slot, called the `car`, holds one Lisp object; 
+its second slot, called the `cdr` (often pronounced: /ˈkʊdər/ or /ˈkʌdər/), holds either another `cons` cell or, at 
+the end of a *proper list*, `nil`, representing the *empty list*.
 ```
   ---------     ---------      ---------        ---------   
   | ⊙ | ⊙-|---->| ⊙ | ⊙-|----->| ⊙ | ⊙-|------->| ⊙ | ⊙-|-->NIL

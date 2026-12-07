@@ -1137,9 +1137,15 @@ intuitively.
 ```
 ---
 **Notice:**
-A `cons` cell is a structural building block.
+A `cons` cell is a structural building block. The function `cons` constructs a new `cons` cell:
+```lisp
+(cons 'a 'b) ; => (A . B)
+```
 
 A *proper list* is a particular arrangement of those building blocks, ending in `nil`.
+```lisp
+(cons 'a (cons 'b (cons 'c nil))) ; => (A B C)
+```
 
 By contrast, a list whose final `cdr` contains an object other than `nil` is an *improper list*, 
 commonly called a *dotted list*: 
@@ -1149,6 +1155,10 @@ commonly called a *dotted list*:
 ;; or
 
 '(a . (b . (c . d)))
+
+;; respectively
+
+(cons 'a (cons 'b (cons 'c 'd)))
 ```
 ---
 

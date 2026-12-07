@@ -1090,7 +1090,7 @@ A singly-linked list consists of ordered pairs of pointers. These pairs are idea
 `cdr` (often pronounced: /ˈkʊdər/ or /ˈkʌdər/), holds either another `cons` cell or, at the end of a *proper list*, `nil`, 
 representing the *empty list*.
 ```
-  ---------     ---------      ---------         ---------   
+  ---------     ---------      ---------        ---------   
   | ⊙ | ⊙-|---->| ⊙ | ⊙-|----->| ⊙ | ⊙-|------->| ⊙ | ⊙-|-->NIL
   --|------     --|------      --|------        --|------   
     |             |              |                |        

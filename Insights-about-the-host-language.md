@@ -1192,11 +1192,15 @@ And conceptually, `nil` is something that *represents* nothing. The `null` point
 Thus, in Common Lisp, `nil` is the only *false* value. Every other object, including `0`, is treated as *true* in a Boolean 
 context. Unlike in some other programming languages, `0` is never treated as *false*, but always remains an integer. 
 So, `(not nil)` evaluates to `T` as well as `(null (not 0))`, because `(not 0)` alone evaluates to `NIL`.
-
 ```common-lisp
 (null nil)    ; => T
+(endp nil)    ; => T
 (atom nil)    ; => T
 (symbolp nil) ; => T
 (listp nil)   ; => T
 (consp nil)   ; => NIL
 ```
+The [Carnegie Mellon University Lisp Group](https://www.cs.cmu.edu/Groups/AI/html/faqs/lang/lisp/part1/faq-doc-4.html) 
+suggests to use the empty list for `nil` in list contexts: `'()` or `()` and test them with `null`. The canonical way
+to test the end of a proper list, however, is to use the predicate `endp`. Consequently, `'nil` or `nil` may be reserved 
+for boolean contexts, where it is tested with `not`.

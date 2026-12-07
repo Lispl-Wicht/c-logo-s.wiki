@@ -1075,7 +1075,7 @@ considerations discussed above.
 
 # Insight 998: `car` is `first` and `cdr` is `rest`
 
-Lisp is a ***LIS**t **P**rocessor* because its compound source forms are represented as *nested lists*, built 
+Lisp is a ***LIS**t **P**rocessor* because its compound source forms are represented as literal *nested lists*, built 
 from *singly-linked lists* of so-called `cons` *cells*, such as:
 ```lisp
 (defun twice (x)

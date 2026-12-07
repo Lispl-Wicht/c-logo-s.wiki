@@ -1081,13 +1081,13 @@ from *singly-linked lists* of `cons` *cells*, such as:
 (defun twice (x)
   (+ x x))
 ```
-These lists are recursively processed by the reading, macro-expansion, and evaluation machinery. Macro programming 
-exploits this representation by deliberately treating source forms as data: they can be manipulated to produce 
-adapted forms which are subsequently evaluated to something else.
+The Lisp reader turns textual expressions into Lisp objects. Compound forms are represented as nested lists of `cons` 
+cells. Macro programming exploits this representation by deliberately treating source forms as data: they can be 
+inspected and manipulated to produce adapted forms which are subsequently processed by the evaluator.
 
-A singly-linked list consists of ordered pairs called `cons` cells. Each cell has two elements: its first element, 
-also called the `car`, holds one datum; its second element, also called the `cdr` (often pronounced: "koudder" or "kudder"), 
-holds either another cons cell, the remainder of the list, or `nil`, representing an *empty list*.
+A singly-linked list consists of ordered pairs called `cons` cells. Each cell has two *slots*: its first slot, called the `car`, 
+holds one Lisp object; its second slot, called the `cdr` (often pronounced: /ˈkʊdər/ or /ˈkʌdər/), holds either another `cons` cell 
+or, at the end of a *proper list*, `nil`, representing the *empty list*.
 ```
   -------      -------       -------          -------    
   |  |  |----->|  |  |------>|  |  |--------->|  |  |--->NIL
@@ -1108,8 +1108,8 @@ become visible as *dotted pairs* representing the `cons` cells:
 (defun . (twice . ((x . nil) . ((+ . (x . (x . nil))) . nil))))
 ```
 The usual Lisp notation is a convenience which makes the structure more readable for human users by hiding 
-the explicit `cons`-cell structure. Both notations represent the same Lisp object and can be evaluated. When 
-quoted, the dotted version is returned in the usual, more convenient notation:
+the explicit `cons`-cell structure. Both notations represent the same Lisp object. The resulting forms can 
+be evaluated, too. When quoted, the dotted version is returned in the usual, more convenient notation:
 ```lisp
 CL-USER> '(defun . (twice . ((x . nil) . ((+ . (x . (x . nil))) . nil))))
 (DEFUN TWICE (X) (+ X X))
@@ -1127,7 +1127,29 @@ names `first` and `rest`, which are independent of the particular technical term
 
 However, `first` and `rest` are equivalent accessors and are often preferable because they describe their purpose more 
 intuitively.
+```lisp
+(car '(a b c))  ; => A
+(cdr '(a b c))  ; => (B C)
 
+(first '(a b c)) ; => A
+(rest '(a b c))  ; => (B C)
+```
+---
+**Notice:**
+A `cons` cell is a structural building block.
+
+A *proper list* is a particular arrangement of those building blocks, ending in `nil`.
+
+By contrast, a list whose final `cdr` contains an object other than `nil` is an *improper list*, 
+commonly called a *dotted list*: 
+```lisp
+'(a b c . d)
+
+;; or
+
+'(a . (b . (c . d)))
+```
+---
 
 # Insight 999: `NIL` is /nɪl/.
 

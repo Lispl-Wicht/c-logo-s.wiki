@@ -1201,6 +1201,6 @@ So, `(not nil)` evaluates to `T` as well as `(null (not 0))`, because `(not 0)` 
 (consp nil)   ; => NIL
 ```
 The [Carnegie Mellon University Lisp Group](https://www.cs.cmu.edu/Groups/AI/html/faqs/lang/lisp/part1/faq-doc-4.html) 
-suggests to use the empty list for `nil` in list contexts: `'()` or `()` and test them with `null`. The canonical way
-to test the end of a proper list, however, is to use the predicate `endp`. Consequently, `'nil` or `nil` may be reserved 
+suggests to use the empty list for `nil` in list contexts, `'()` or `()`, and test it with `null`. The canonical way
+to test *the end of a proper list*, however, is to use the predicate `endp`. Consequently, `'nil` or `nil` may be reserved 
 for boolean contexts, where it is tested with `not`.

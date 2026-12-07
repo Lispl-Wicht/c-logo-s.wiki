@@ -1164,9 +1164,13 @@ commonly called a *dotted list*:
 
 (cons 'a (cons 'b (cons 'c 'd))) ; => (A B C . D)
 ```
-The [*Google Common Lisp Style Guide*](https://google.github.io/styleguide/lispguide.html#lists) 
-recommends using `first` (also `second`, `third` etc.) and `rest` for proper lists, while `car` and `cdr` 
-(plus their combinations) are preferred for improper lists.
+The [*Google Common Lisp Style Guide*](https://google.github.io/styleguide/lispguide.html#lists) recommends using `first` 
+(also `second`, `third` etc.) and `rest` for proper lists, while `car` and `cdr` (plus their combinations) are preferred 
+for improper lists.
+
+In many applications, lists are not the preferred data structures. List operations are particularly useful in macro programming. 
+When lists are used, they are usually proper lists. Accidentally constructed improper lists are often the result of errors in 
+recursive list construction.
 
 ---
 

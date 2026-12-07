@@ -1165,7 +1165,7 @@ commonly called a *dotted list*:
 (cons 'a (cons 'b (cons 'c 'd))) ; => (A B C . D)
 ```
 The [*Google Common Lisp Style Guide*](https://google.github.io/styleguide/lispguide.html#lists) 
-recommends using `first` and `rest` for proper lists, while `car` and `cdr` 
+recommends using `first` (also `second`, `third` etc.) and `rest` for proper lists, while `car` and `cdr` 
 (plus their combinations) are preferred for improper lists.
 
 ---

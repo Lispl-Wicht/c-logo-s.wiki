@@ -1086,9 +1086,9 @@ The Lisp reader turns textual expressions into Lisp objects. Compound forms are 
 inspected and manipulated to produce adapted forms which are subsequently processed by the evaluator.
 
 A singly-linked list consists of ordered pairs of pointers. These pairs are idealised as the `cons` cells, visualised 
-in *box-pointer diagrams*. Each such cell has two *slots*: its first slot, called the `car`, holds one Lisp object; 
-its second slot, called the `cdr` (often pronounced: /ˈkʊdər/ or /ˈkʌdər/), holds either another `cons` cell or, at 
-the end of a *proper list*, `nil`, representing the *empty list*.
+in *box-pointer diagrams*. Each such cell has two *slots*: its first slot, traditionally called the `car`, holds one 
+Lisp object; its second slot, traditionally called the `cdr` (often pronounced: /ˈkʊdər/ or /ˈkʌdər/), holds either 
+another `cons` cell or, at the end of a *proper list*, `nil`, representing the *empty list*.
 ```
   ---------     ---------      ---------        ---------   
   | ⊙ | ⊙-|---->| ⊙ | ⊙-|----->| ⊙ | ⊙-|------->| ⊙ | ⊙-|-->NIL
@@ -1115,8 +1115,8 @@ be evaluated, too. When quoted, the dotted version is returned in the usual, mor
 CL-USER> '(defun . (twice . ((x . nil) . ((+ . (x . (x . nil))) . nil))))
 (DEFUN TWICE (X) (+ X X))
 ```
-The older name for the operation that accesses the first element of a cons cell is `car`. The corresponding 
-name for accessing its second element is `cdr`.
+The older name for the operation that accesses the first slot of a cons cell is `car`. The corresponding 
+name for accessing its second slot is `cdr`.
 
 These names were ad hoc inventions during the development of the first version of Lisp, which took place on 
 the [IBM 704 computer](https://www.ibm.com/history/700). The machine's terminology for its memory representation 

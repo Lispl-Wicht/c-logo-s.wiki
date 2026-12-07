@@ -1086,7 +1086,11 @@ The Lisp reader turns textual expressions into Lisp objects. Compound forms are 
 inspected and manipulated to produce adapted forms which are subsequently processed by the evaluator.
 
 A singly-linked list consists of ordered pairs of pointers. These pairs are idealised as the `cons` cells, visualised 
-in *box-and-pointer diagrams*. Each such cell has two *slots*: its `first` slot, traditionally called the `car`, holds one 
+in *box-and-pointer diagrams*. 
+
+![Cons cell](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/cons-cell.png)
+
+Each such cell has two *slots*: its `first` slot, traditionally called the `car`, holds one 
 Lisp object; its second slot, traditionally called the `cdr` (conventionally pronounced: /ˈkʊdər/), holds either 
 another `cons` cell or, at the end of a *proper list*, `nil`, representing the *empty list*.
 ```

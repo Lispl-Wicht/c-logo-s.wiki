@@ -1193,3 +1193,10 @@ Thus, in Common Lisp, `nil` is the only *false* value. Every other object, inclu
 context. Unlike in some other programming languages, `0` is never treated as *false*, but always remains an integer. 
 So, `(not nil)` evaluates to `T` as well as `(null (not 0))`, because `(not 0)` alone evaluates to `NIL`.
 
+```common-lisp
+(null nil)    ; => T
+(atom nil)    ; => T
+(symbolp nil) ; => T
+(listp nil)   ; => T
+(consp nil)   ; => NIL
+```

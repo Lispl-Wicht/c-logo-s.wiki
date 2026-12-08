@@ -1095,7 +1095,7 @@ Lisp object; its second slot, traditionally called the `cdr` (conventionally pro
 another `cons` cell or, at the end of a *proper list*, `nil`, representing the *empty list*.
 ```
   ---------   ---------   ---------        ---------   
-  | ⊙ | ⊙-|-->| ⊙ | ⊙-|-->| ⊙ | ⊙-|------->| ⊙ | ⊙-|-->NIL
+  | ⊙ | ⊙-|-->| ⊙ | ⊙-|-->| ⊙ | ⊙-|------->| ⊙ | ⊙-|------------------------------->NIL
   --|------   --|------   --|------        --|------   
     |           |           |                |        
     V           V           V                V        

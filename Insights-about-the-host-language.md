@@ -1096,7 +1096,7 @@ locations: the `first` slot, traditionally called the `car`, holds one Lisp obje
 the `cdr` (conventionally pronounced: /ˈkʊdər/), holds another. Such objects can themselves also be further `cons` 
 cells or, at the end of a *proper* list, `nil`, representing the *empty list*.  The arrows indicate the objects 
 referenced by the respective slots. The cells themselves need not be contiguous in memory; they are linked through 
-their cdr slots. *Nested* lists arise when a `car` slot contains another list, which is itself represented by a chain 
+their `cdr` slots. *Nested* lists arise when a `car` slot contains another list, which is itself represented by a chain 
 of linked `cons` cells.
 ```
   ---------   ---------   ---------        ---------   

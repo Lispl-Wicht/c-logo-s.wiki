@@ -1082,9 +1082,9 @@ are represented as literal *nested lists*, built from *singly-linked lists* of s
   (+ x x))
 ```
 The Lisp reader turns textual expressions into Lisp objects. Compound forms are represented as nested lists of such
-`cons` cells. Macro programming exploits this representation by deliberately treating source forms as data: they can be 
-inspected and manipulated to produce adapted forms which are subsequently processed by the evaluator.
-
+`cons` cells. [Macro programming](#insight-8-macros-abstract-program-structure) exploits this representation by 
+deliberately treating source forms as data: they can be inspected and manipulated to produce adapted forms 
+which are subsequently processed by the evaluator.
 
 A singly-linked list consists of `cons` cells, each representing an ordered pair. These cells are visualised 
 as single structural units in *box-and-pointer diagrams*.

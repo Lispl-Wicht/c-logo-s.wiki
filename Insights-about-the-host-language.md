@@ -1187,6 +1187,11 @@ In many applications, lists are not the preferred data structures. List operatio
 When lists are used, they are usually proper lists. Accidentally constructed improper lists are often the result of errors in 
 recursive list construction.
 
+However, the purpose of representing compound source forms as nested lists is not primarily to provide an efficient container 
+for sequences of values. It is to make the syntactic structure of expressions explicit and accessible to computation. 
+The list is thus not merely a container for data; it is also a representation of the relationships that give the data 
+its meaning.
+
 ---
 
 # Insight 999: `NIL` is /nɪl/.

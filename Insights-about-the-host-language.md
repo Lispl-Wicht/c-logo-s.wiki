@@ -1119,6 +1119,13 @@ become visible as *dotted pairs* representing the `cons` cells:
 ;; or:
 
 (defun . (twice .
+          ((x . nil) .
+           ((+ . (x . (x . nil))) .
+            nil ))))
+
+;; respectively, to highlight each structural level
+
+(defun . (twice .
           (
            (x . nil) .
            (
@@ -1127,7 +1134,8 @@ become visible as *dotted pairs* representing the `cons` cells:
 ```
 The usual Lisp notation is a convenience which makes the structure more readable for human users by hiding 
 the explicit `cons`-cell structure. Both notations represent the same Lisp object. The resulting forms can 
-be evaluated, too. When quoted, the dotted version is returned in the usual, more convenient notation:
+be evaluated, too. When quoted, the dotted version (in either indentation) is returned in the usual, more 
+convenient notation:
 ```lisp
 CL-USER> '(defun . (twice . ((x . nil) . ((+ . (x . (x . nil))) . nil))))
 (DEFUN TWICE (X) (+ X X))

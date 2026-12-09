@@ -1124,7 +1124,7 @@ become visible as *dotted pairs* representing the `cons` cells:
            (x . nil) .
            (
             (+ . (x . (x . nil))) .
-            nil ) ) ))
+            nil ))))
 ```
 The usual Lisp notation is a convenience which makes the structure more readable for human users by hiding 
 the explicit `cons`-cell structure. Both notations represent the same Lisp object. The resulting forms can 

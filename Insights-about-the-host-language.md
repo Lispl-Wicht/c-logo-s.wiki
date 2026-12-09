@@ -1120,9 +1120,11 @@ become visible as *dotted pairs* representing the `cons` cells:
 ;; or:
 
 (defun . (twice .
-          ((x . nil) .
-           ((+ . (x . (x . nil))) .
-            nil))))
+          (
+           (x . nil) .
+           (
+            (+ . (x . (x . nil))) .
+            nil ) ) ))
 ```
 The usual Lisp notation is a convenience which makes the structure more readable for human users by hiding 
 the explicit `cons`-cell structure. Both notations represent the same Lisp object. The resulting forms can 

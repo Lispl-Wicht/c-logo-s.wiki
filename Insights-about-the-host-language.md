@@ -1091,7 +1091,7 @@ as single structural units in *box-and-pointer diagrams*.
 
 ![Cons cell](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/cons-cell.png)
 
-Each such cell has two *slots* (= *fields* in another terminology), conventionally represented as adjacent memory 
+Each such cell has two *slots* (i.e., *fields* in another terminology), conventionally represented as adjacent memory 
 locations: the `first` slot, traditionally called the `car`, holds one Lisp object; the second slot, traditionally called 
 the `cdr` (conventionally pronounced: /ˈkʊdər/), holds another. Such objects can themselves also be further `cons` 
 cells or, at the end of a *proper* list, `nil`, representing the *empty list*.  The arrows indicate the objects 

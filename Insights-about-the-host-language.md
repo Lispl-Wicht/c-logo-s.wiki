@@ -1085,15 +1085,19 @@ The Lisp reader turns textual expressions into Lisp objects. Compound forms are 
 `cons` cells. Macro programming exploits this representation by deliberately treating source forms as data: they can be 
 inspected and manipulated to produce adapted forms which are subsequently processed by the evaluator.
 
-A singly-linked list consists of ordered pairs of pointers. These pairs are idealised as the `cons` cells, visualised 
-in *box-and-pointer diagrams*.
+
+A singly-linked list consists of `cons` cells, each representing an ordered pair. These cells are visualised 
+as single structural units in *box-and-pointer diagrams*.
 
 ![Cons cell](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/cons-cell.png)
 
-Each such cell has two *slots*: its `first` slot, traditionally called the `car`, holds one 
-Lisp object; its second slot, traditionally called the `cdr` (conventionally pronounced: /ˈkʊdər/), holds another.
-Such objects can also be further `cons` cells, or, at the end of a *proper list*, `nil`, representing the 
-*empty list*.
+Each such cell has two *slots* (= *fields* in another terminology), conventionally represented as adjacent memory 
+locations: the `first` slot, traditionally called the `car`, holds one Lisp object; the second slot, traditionally called 
+the `cdr` (conventionally pronounced: /ˈkʊdər/), holds another. Such objects can themselves be further `cons` cells or, 
+at the end of a *proper* list, `nil`, representing the *empty list*.  The arrows indicate the objects referenced by the 
+respective slots. The cells themselves need not be contiguous in memory; they are linked through their cdr slots. 
+*Nested* lists arise when a `car` slot contains another list, which is itself represented by a chain of linked 
+`cons` cells.
 ```
   ---------   ---------   ---------        ---------   
   | ⊙ | ⊙-|-->| ⊙ | ⊙-|-->| ⊙ | ⊙-|------->| ⊙ | ⊙-|------------------------------->NIL
@@ -1108,7 +1112,7 @@ Such objects can also be further `cons` cells, or, at the end of a *proper list*
                            'x'              '+'         'x'         'x'
 
 ```
-This pointer structure can be explicitly represented in Lisp using *dot notation*, in which the ordered pairs 
+This structure can be explicitly represented in Lisp using *dot notation*, in which the ordered pairs 
 become visible as *dotted pairs* representing the `cons` cells:
 ```lisp
 (defun . (twice . ((x . nil) . ((+ . (x . (x . nil))) . nil))))

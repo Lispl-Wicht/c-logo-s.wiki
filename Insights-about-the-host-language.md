@@ -1110,7 +1110,6 @@ of linked `cons` cells.
                             |                |           |           |
                             V                V           V           V
                            'x'              '+'         'x'         'x'
-
 ```
 This structure can be explicitly represented in Lisp using *dot notation*, in which the ordered pairs 
 become visible as *dotted pairs* representing the `cons` cells:

@@ -1191,7 +1191,8 @@ for improper lists. The former functions describe positions, the latter describe
 `cons` cell.
 
 However, the [Carnegie Mellon University Lisp Group](https://www.cs.cmu.edu/Groups/AI/html/faqs/lang/lisp/part1/faq-doc-4.html) 
-discourages the use of the `car`/`cdr` family at all. The group suggests using *structs* defined with `defstruct` instead, or 
+discourages the use of the `car`/`cdr` family at all. The group suggests using 
+[*structs*](#insight-7-common-lisp-is-about-choosing-where-meaning-lives) defined with `defstruct` instead, or 
 other list operations between `first` and `rest`, `destructuring-bind`, `nth`, or `nthcdr` etc.
 
 In many applications, lists are not the preferred data structures. List operations are particularly useful in macro programming. 

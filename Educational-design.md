@@ -118,7 +118,7 @@ Nevertheless, the `for` loop can also be introduced meaningfully by describing i
 
 > *For* each value of the variable `i`, from `1` to `6`, execute the following instructions: `forward 100 left 60`.
 
-This resembles mathematical notation involving bounded quantification, such as \(i \in \{1,\ldots,6\}\). However, the context of programming is different: rather than describing a set of values, a programming loop executes instructions for successive values of a variable.
+This resembles mathematical notation involving bounded quantification, such as $i \in \{1,\ldots,6\}$. However, the context of programming is different: rather than describing a set of values, a programming loop executes instructions for successive values of a variable.
 
 This becomes apparent when comparing different programming languages. In Common Lisp, for instance:
 

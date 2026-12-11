@@ -49,7 +49,7 @@ of mathematics itself.
 
 A teaching intervention designed to introduce German-speaking children to the `for` loop treats the keyword itself as meaningless, although it was originally introduced by [*[Rutishauser](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-design/Highlights-of-Logo-History#1950s)*](Highlights-of-Logo-History#1950s) as the German equivalent of `für`.
 
-To establish a personal connection with the construct among the actual group of learners, one member is identified with the iteration construct in an "unplugged" activity, and their name is subsequently used in place of `for` ([[Förderverein für Jugend und Sozialarbeit e. V. (Hrsg.) 2017](https://www.code-your-life.org/Praxis/Logo_Turtle/mediabase/pdf/3111.pdf)](https://www.code-your-life.org/Praxis/Logo_Turtle/mediabase/pdf/3111.pdf), pp. 26–27).
+To establish a personal connection with the construct among the actual group of learners, one member is identified with the iteration construct in an "unplugged" activity, and their name is subsequently used in place of `for` ([Förderverein für Jugend und Sozialarbeit e. V. (Hrsg.) 2017](https://www.code-your-life.org/Praxis/Logo_Turtle/mediabase/pdf/3111.pdf), pp. 26–27).
 
 Consequently, with a group member named *Bruno*, the following instruction
 

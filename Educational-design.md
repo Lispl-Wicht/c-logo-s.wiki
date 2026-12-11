@@ -35,10 +35,11 @@ something meaningful. Here, meaningfulness or significance appears to be more th
 [*Zone of Proximal Development*](Educational-Perspectives#vygotskys-circle), relating an individual's *level of actual development* to its 
 *level of potential development*, is reflected.
 
-In cLogos, it is therefore posited that, beyond the potential to build things that are meaningful for particular individual reasons, a deeper 
-and more concrete design issue is whether the environment allows learners to **construct, inspect, alter, and reason about relations** 
-during this personal process of appropriation. Relations can thereby become things that learners encounter, make, vary, observe, compare, and 
-eventually represent symbolically.
+An educational environment should not merely provide representations of mathematical relations; it should afford opportunities to make those 
+relations objects of deliberate action and reflection. In cLogos, it is therefore posited that, beyond the potential to build things that are 
+meaningful for particular individual reasons, a deeper and more concrete design issue is whether the environment allows learners to 
+**construct, inspect, alter, and reason about relations** during this personal process of appropriation. Relations can thereby become things 
+that learners encounter, make, vary, observe, compare, and eventually represent symbolically.
 
 Through such activities, a foundational concern of mathematics as a discipline may become a coherent frame for possible individual 
 discoveries. As a possible consequence, the gradual refinement of relational observations, mathematical analyses, and syntheses may foster 

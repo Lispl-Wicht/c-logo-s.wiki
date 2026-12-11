@@ -44,3 +44,55 @@ Through such activities, a foundational concern of mathematics as a discipline m
 discoveries. As a possible consequence, the gradual refinement of relational observations, mathematical analyses, and syntheses may foster 
 generalisations across disciplines and contexts, connect real-world contexts with mathematical thinking, and contribute to an integrated image 
 of mathematics itself.
+
+# A design principle considered less helpful
+
+A teaching intervention designed to introduce German-speaking children to the `for` loop treats the keyword itself as meaningless, although it was originally introduced by [*[Rutishauser](https://github.com/Lispl-Wicht/c-logo-s/wiki/Educational-design/Highlights-of-Logo-History#1950s)*](Highlights-of-Logo-History#1950s) as the German equivalent of `für`.
+
+To establish a personal connection with the construct among the actual group of learners, one member is identified with the iteration construct in an "unplugged" activity, and their name is subsequently used in place of `for` ([[Förderverein für Jugend und Sozialarbeit e. V. (Hrsg.) 2017](https://www.code-your-life.org/Praxis/Logo_Turtle/mediabase/pdf/3111.pdf)](https://www.code-your-life.org/Praxis/Logo_Turtle/mediabase/pdf/3111.pdf), pp. 26–27).
+
+Consequently, with a group member named *Bruno*, the following instruction
+
+```logo
+for [i 1 6]
+  [forward 100 left 60]
+```
+
+is introduced as
+
+```logo
+bruno [i 1 6]
+  [forward 100 left 60]
+```
+
+The purpose is to explore a more concise way of making the Turtle draw a hexagon than by issuing a sequence of individual instructions:
+
+```logo
+[forward 100 left 60]
+[forward 100 left 60]
+[forward 100 left 60]
+[forward 100 left 60]
+[forward 100 left 60]
+[forward 100 left 60]
+```
+
+The same approach is used to name procedures after the group members who give the instructions during the offline activity. In this example:
+
+```logo
+to tara
+  bruno [i 1 6]
+    [forward 100 left 60]
+end
+```
+
+However, Logo also provides a more concise iteration construct that is arguably easier to understand than `for`:
+
+```logo
+repeat 6 [forward 100 left 60]
+```
+
+Thus, the idea of establishing a relationship with the programming language by identifying learners with its *elements* is already less convincing than simply choosing a more approachable construct.
+
+Although enabling learners to identify with elements of their environment (namely, the Logo turtle) is a crucial design principle, replacing programming-language keywords with particularities of the current group of learners in an attempt to lower the barriers to understanding appears problematic.
+
+     

@@ -51,14 +51,14 @@ A teaching intervention designed to introduce German-speaking children to the `f
 
 To establish a personal connection with the construct among the actual group of learners, one member is identified with the iteration construct in an "unplugged" activity, and their name is subsequently used in place of `for` ([Förderverein für Jugend und Sozialarbeit e. V. (Hrsg.) 2017](https://www.code-your-life.org/Praxis/Logo_Turtle/mediabase/pdf/3111.pdf), pp. 26–27).
 
-Consequently, with a group member named *Bruno*, the following instruction
+Consequently, with a group member named *Bruno*, the following instruction in Berkeley Logo
 
 ```logo
 for [i 1 6]
  [forward 100 left 60]
 ```
 
-is introduced as
+would be introduced as
 
 ```logo
 bruno [i 1 6]

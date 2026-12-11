@@ -129,7 +129,7 @@ However, the context of programming is different, as expressed for instance in C
 ```
 or in the more abbreviated form as above in Logo, or most popular in C-style:
 ```c
-for (i = 1; i <6; i++) {
+for (i = 1; i <= 6; i++) {
   forward(100);
   left(60);
   }

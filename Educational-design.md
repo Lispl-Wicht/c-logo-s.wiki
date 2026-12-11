@@ -92,7 +92,7 @@ repeat 6
  [forward 100 left 60]
 ```
 
-Thus, the idea of establishing a relationship with the programming language by identifying learners with its *elements* is already less convincing than simply choosing a more approachable construct.
+Thus, the idea of establishing a relationship with the programming *language* by identifying learners with its *elements* is already less convincing than simply choosing a more approachable construct.
 
 Although enabling learners to identify with elements of their environment (namely, the Logo turtle) is a crucial design principle, replacing programming-language keywords with particularities of the current group of learners in an attempt to lower the barriers to understanding appears problematic.
 

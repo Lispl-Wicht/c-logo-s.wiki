@@ -6,7 +6,7 @@
 
 # Introduction
 
-*Logo is a programming language that invites to ask: "What kind of thinking do we want this feature to cultivate?"*
+*Logo is a programming language that invites us to ask: "What kind of thinking do we want this feature to cultivate?"*
 
 This page is intended as a place for proposals of educational activities, both on and off the computer, within a cLogos framework constituted by the above principle.
 
@@ -31,7 +31,7 @@ Papert and his colleagues arrived, through their educational work with
 > the topic must make sense in terms of a larger social context.
 
 This also resonates with [contemporary positions in mathematics education](https://doi.org/10.3389/feduc.2022.969212). The power principle helps to clarify Papert's relative term *powerful idea*: an idea becomes powerful for the learner insofar as it empowers them to build 
-something meaningful. Here, meaningfulness or significance appears to be more than merely personal, in conjunction with the principle of cultural resonance. Yet the powerful idea also feels powerful while being discovered, explored, applied, and thereby appropriated. The memory associated with such an idea may sustain a warm feeling while the learner moves on to discover new powerful ideas within the continuity principle. At the same time, the experienced "magnitude" of the power of an appropriated idea may diminish. Here, particularly the Vygotskian notion of mutually travelling through the 
+something meaningful. Here, meaningfulness or significance appears to be more than merely personal, in conjunction with the principle of cultural resonance. Yet the powerful idea also feels powerful while being discovered, explored, applied, and thereby appropriated. The memory associated with such an idea may sustain a warm feeling while the learner moves on to discover new powerful ideas within the continuity principle. At the same time, the experienced "magnitude" of the power for an appropriated idea may diminish. Here, particularly the Vygotskian notion of mutually travelling through the 
 [*Zone of Proximal Development*](Educational-Perspectives#vygotskys-circle), relating an individual's *level of actual development* to its 
 *level of potential development*, is reflected.
 
@@ -100,7 +100,7 @@ While acting out an iteration, "Bruno" counts the index variable i up to 6, "Tar
 
 Rather than assigning the construct the name of one participant, the activity could be used to explore names that describe its actual characteristics, such as counting, repeating, or the resulting geometrical construction. Naming the action within this collective activity, rather than assigning it a proper name, may establish a relationship between the participating children and the concept of a loop through a verb.
 
-Even when the loop is abstracted away by giving *the procedure* a name, the name of the resulting product relates more meaningfully to a commonly experienced situation than the name of an individual group member. Questions may also arise as to why three children should name a concept on behalf of the entire class, or why different groups should use different names for the same solution, detached from the result it produces.
+Even when the loop is abstracted away by giving *the procedure* a name, the name of the resulting product relates more meaningfully to a commonly experienced situation than the name of an individual group member does. Questions may also arise as to why three children should name a concept on behalf of the entire class, or why different groups should use different names for the same solution, detached from the result it produces.
 
 Remembering the name of the Bruno-loop might not merely fail to facilitate understanding; it could also become an obstacle. By associating iteration primarily with the person counting its repetitions, learners may develop a conception of the construct that is narrower than the underlying computational principle. This raises the question of whether the instructional approach itself sufficiently distinguishes between counting, controlling repetition, and executing an instruction sequence. Rather than treating `for` as the name of a particular kind of loop, it may be more productive to introduce iteration as a general computational principle, expressed through different combinations of iteration variables, continuation conditions, and instructions. The different syntactic constructs then become alternative ways of expressing aspects of the same underlying principle.
 

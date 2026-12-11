@@ -55,14 +55,14 @@ Consequently, with a group member named *Bruno*, the following instruction
 
 ```logo
 for [i 1 6]
-  [forward 100 left 60]
+ [forward 100 left 60]
 ```
 
 is introduced as
 
 ```logo
 bruno [i 1 6]
-  [forward 100 left 60]
+ [forward 100 left 60]
 ```
 
 The purpose is to explore a more concise way of making the Turtle draw a hexagon than by issuing a sequence of individual instructions:
@@ -80,15 +80,16 @@ The same approach is used to name procedures after the group members who give th
 
 ```logo
 to tara
-  bruno [i 1 6]
-    [forward 100 left 60]
+ bruno [i 1 6]
+  [forward 100 left 60]
 end
 ```
 
 However, Logo also provides a more concise iteration construct that is arguably easier to understand than `for`:
 
 ```logo
-repeat 6 [forward 100 left 60]
+repeat 6 
+ [forward 100 left 60]
 ```
 
 Thus, the idea of establishing a relationship with the programming language by identifying learners with its *elements* is already less convincing than simply choosing a more approachable construct.

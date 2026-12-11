@@ -107,10 +107,11 @@ to hexagon
   hexagon.rec 6
 end
 
-to hexagon.rec :ctr
-  if equalp :ctr 0 [stop]
+to hexagon.rec :i 
+  if equalp :i 0 ~
+     [stop]
   forward 100 left 60
-  hexagon.rec difference :ctr 1
+  hexagon.rec difference :i 1
 end
 ```
 

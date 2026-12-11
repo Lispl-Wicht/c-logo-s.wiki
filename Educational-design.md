@@ -104,14 +104,14 @@ Both the coherence of naming and the concept of repetition can also be mediated 
 
 ```logo
 to hexagon
-  hexagon.rec 6
+ hexagon.rec 6
 end
 
 to hexagon.rec :i 
-  if equalp :i 0 ~
-     [stop]
-  forward 100 left 60
-  hexagon.rec difference :i 1
+ if equalp :i 0 ~
+    [stop]
+ forward 100 left 60
+ hexagon.rec difference :i 1
 end
 ```
 

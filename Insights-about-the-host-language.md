@@ -917,7 +917,8 @@ This illustrates how a macro can accommodate several expressions while expanding
 
 ### 2. An embedded language: `loop`
 
-The `loop` macro demonstrates how Common Lisp macros can introduce specialised sublanguages within ordinary Lisp syntax. Its syntax is characterised by `loop` keywords alternating with Lisp forms. The following example uses keywords from the `KEYWORD` package, indicated here (not necessarily but conveniently) by their leading colons:
+The `loop` macro demonstrates how Common Lisp macros can introduce specialised sublanguages (*Domain Specific Languages, DSL*)
+within ordinary Lisp syntax. Its syntax is characterised by `loop` keywords alternating with Lisp forms. The following example uses keywords from the `KEYWORD` package, indicated here (not necessarily but conveniently) by their leading colons:
 
 ```common-lisp
 (loop :for i :downfrom 5 :to 1

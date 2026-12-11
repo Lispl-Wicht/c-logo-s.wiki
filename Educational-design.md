@@ -54,14 +54,14 @@ To establish a personal connection with the construct among the actual group of 
 Consequently, with a group member named *Bruno*, the following instruction in Berkeley Logo
 
 ```logo
-for [i 1 6]
+for [i 1 6] ~
  [forward 100 left 60]
 ```
 
 would be introduced as
 
 ```logo
-bruno [i 1 6]
+bruno [i 1 6] ~
  [forward 100 left 60]
 ```
 
@@ -80,7 +80,7 @@ The same approach is used to name procedures after the group members who give th
 
 ```logo
 to tara
- bruno [i 1 6]
+ bruno [i 1 6] ~
   [forward 100 left 60]
 end
 ```
@@ -88,7 +88,7 @@ end
 However, Logo also provides a more concise iteration construct that is arguably easier to understand than `for`:
 
 ```logo
-repeat 6 
+repeat 6 ~
  [forward 100 left 60]
 ```
 
@@ -132,7 +132,8 @@ This becomes apparent when comparing different programming languages. In Common 
 Or, in the more abbreviated Logo form:
 
 ```logo
-for [i 1 6] [forward 100 left 60]
+for [i 1 6] ~
+ [forward 100 left 60]
 ```
 
 Or, using the more widely familiar C-style syntax:

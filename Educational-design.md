@@ -96,11 +96,11 @@ Thus, **the idea of establishing a relationship with the programming *language* 
 
 Although **enabling learners to identify with elements of their *environment*** (namely, the Logo turtle) is a crucial design principle, replacing programming-language keywords with particularities of the current group of learners in an attempt to lower the barriers to understanding appears problematic.
 
-While acting out an iteration, "Bruno" counts the index variable `i` up to 6, "Tara" repeatedly announces the turtle commands, and "Marie" executes them. Marie is thus the participant who may identify with the Logo turtle. Tara repeatedly calls out the same instructions while Bruno counts upwards until the upper limit is reached. Alternatively, the activity could be terminated by the condition of Marie returning to her starting point. Tara and Bruno coordinate their actions: counting and announcing instructions are repeated in coordination. Thus, naming the action within this collective activity, rather than assigning it the name of a group member, may potentially establish a relationship between the participating children and the concept of a loop through a verb rather than a proper name.
+While acting out an iteration, "Bruno" counts the index variable i up to 6, "Tara" repeatedly announces the turtle commands, and "Marie" executes them. Marie is thus the participant who may identify with the Logo turtle. The activity offers an opportunity to distinguish between different aspects of iteration: Bruno counts and signals the next execution, Tara announces the instructions, and Marie executes them. These are related but distinct activities: counting and signalling coordinate the process, whereas the repeated execution of the instruction sequence constitutes the iterative operation. Identifying Bruno with the loop therefore conflates the control of repetition with repetition itself.
 
-The unplugged activity itself offers an opportunity to distinguish between the different aspects of iteration. Bruno counts and signals the next execution, Tara repeatedly announces the instructions, and Marie executes them. These are related but distinct activities: counting and signalling coordinate the process, whereas the repeated execution of the instruction sequence constitutes the iterative operation. Identifying Bruno with the loop therefore conflates the control of repetition with repetition itself. Rather than assigning the construct the name of one participant, the activity could be used to explore names that describe its actual characteristics, such as counting, repeating, or the resulting geometrical construction.
+Rather than assigning the construct the name of one participant, the activity could be used to explore names that describe its actual characteristics, such as counting, repeating, or the resulting geometrical construction. Naming the action within this collective activity, rather than assigning it a proper name, may establish a relationship between the participating children and the concept of a loop through a verb.
 
-Even when the loop is abstracted away by giving the procedure a name, the name of the resulting product relates more meaningfully to a commonly experienced situation than the name of an individual group member. Questions may also arise as to why three children should name a concept on behalf of the entire class, or why different groups should use different names for the same solution, detached from the result it produces.
+Even when the loop is abstracted away by giving *the procedure* a name, the name of the resulting product relates more meaningfully to a commonly experienced situation than the name of an individual group member. Questions may also arise as to why three children should name a concept on behalf of the entire class, or why different groups should use different names for the same solution, detached from the result it produces.
 
 Remembering the name of the Bruno-loop might not merely fail to facilitate understanding; it could also become an obstacle. By associating iteration primarily with the person counting its repetitions, learners may develop a conception of the construct that is narrower than the underlying computational principle. This raises the question of whether the instructional approach itself sufficiently distinguishes between counting, controlling repetition, and executing an instruction sequence. Rather than treating `for` as the name of a particular kind of loop, it may be more productive to introduce iteration as a general computational principle, expressed through different combinations of iteration variables, continuation conditions, and instructions. The different syntactic constructs then become alternative ways of expressing aspects of the same underlying principle.
 
@@ -123,7 +123,7 @@ Nevertheless, the `for` loop can also be introduced meaningfully by describing i
 
 > *For* each value of the variable `i`, from `1` to `6`, execute the following instructions: `forward 100 left 60`.
 
-This resembles mathematical notation involving bounded quantification, such as $i \in \{1,\ldots,6\}$, where each $i$ is another argument to $f(i)$—the function that moves and turn the turtle when called. However, the context of programming is different: rather than describing a set of values, a programming loop executes instructions for successive values of a variable.
+This resembles mathematical notation in which an operation is considered for each element of a finite set, such as $i \in \{1,\ldots,6\}$. Each value of $i$ can be associated with an application of an operation $f$, where $f(i)$ represents the corresponding turtle commands. However, the context of programming is different: rather than merely describing a set of values or a mathematical function, a programming loop executes instructions for successive values of a variable, potentially changing the state of the computational environment with each execution.
 
 This becomes apparent when comparing different programming languages. In Common Lisp's 
 [loop sublanguage](Insights-about-the-host-language#2-an-embedded-language-loop), for instance:
@@ -149,6 +149,14 @@ for (int i = 1; i <= 6; ++i) {
     forward(100);
     left(60);
 }
+```
+
+In the more general iteration construct provided by Common Lisp's `do` macro, the keyword `for` is no longer needed::
+```common-lisp
+(do ((i 1 (1+ i)))
+    ((> i 6) nil)
+  (logo:forward 100)
+  (logo:left 60))
 ```
 
 Focusing on the different levels of meaning, rather than repeatedly redirecting attention to the participants themselves, may facilitate learning that is transferable across contexts and programming languages. Deliberately abstracting away from particular keywords presupposes an understanding of the underlying computational relationships; otherwise, replacing a keyword with a more familiar name may merely conceal the absence of that understanding.

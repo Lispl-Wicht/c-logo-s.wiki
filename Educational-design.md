@@ -151,7 +151,7 @@ for (int i = 1; i <= 6; ++i) {
 }
 ```
 
-In the more general iteration construct provided by Common Lisp's `do` macro, the keyword `for` is no longer needed::
+In the more general iteration construct provided by Common Lisp's `do` macro, the keyword `for` is no longer needed:
 ```common-lisp
 (do ((i 1 (1+ i)))
     ((> i 6) nil)

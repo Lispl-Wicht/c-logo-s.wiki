@@ -121,7 +121,8 @@ Nevertheless, the `for` loop can also be introduced meaningfully by describing i
 
 This resembles mathematical notation involving bounded quantification, such as $i \in \{1,\ldots,6\}$. However, the context of programming is different: rather than describing a set of values, a programming loop executes instructions for successive values of a variable.
 
-This becomes apparent when comparing different programming languages. In Common Lisp's loop sublanguage, for instance:
+This becomes apparent when comparing different programming languages. In Common Lisp's 
+[loop sublanguage](Insights-about-the-host-language#2-an-embedded-language-loop), for instance:
 
 ```common-lisp
 (loop :for i :from 1 :to 6

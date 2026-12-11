@@ -96,4 +96,42 @@ Thus, **the idea of establishing a relationship with the programming *language* 
 
 Although **enabling learners to identify with elements of their *environment*** (namely, the Logo turtle) is a crucial design principle, replacing programming-language keywords with particularities of the current group of learners in an attempt to lower the barriers to understanding appears problematic.
 
-     
+While acting out an iteration with "Bruno" counting the index variable `i` up to 6, "Tara" proclaiming the turtle commands, and "Marie" executing them, Marie is the one who may identify with the turtle. Tara iterates calling out the same instructions while Bruno counts upwards until the upper limit, or the halt condition of Marie reaching her starting point. Tara and Bruno coordinate an action, the action of repeating counting and giving instructions. Thus, naming the action within the group action may potentially relate the participating children to the concept of a loop through a verb rather than a proper name.
+
+Even if abstracting away the loop through a name given to a procedure, the name of the product relates more meaningful to the commonly experienced situation then the name of one group member. The question may also arise, why three children name the concept for the whole 
+class, or why several groups use different names for the same solution that are detached from the result.
+
+Both, the coherence of naming and the concept of repetition can also be mediated more coherently with the concept of recursion: repeating
+the same action until the stop condition:
+```logo
+to hexagon
+ hexagon.rec 6
+end
+
+to hexagon.rec :ctr
+ if equalp ctr 0 [stop]
+ forward 100 left 60
+ hexagon.rec difference ctr 1
+end
+```
+
+Still, the `for` loop can be introduced meaningfully by describing it in an unabbreviated form such as:
+
+> *For* any state of the variable `i`, from `1` to `6`, do the instructions `forward 100 left 60`.
+
+This resembles the mathematical definition of a set, such as $for$ *i* $\in {1..6} | ...$ 
+However, the context of programming is different, as expressed for instance in Common Lisp's loop language.
+```common-lisp
+(loop :for i :from 1 :to 6
+      :do (progn
+           (logo:forward 100)
+           (logo:left 60)))
+```
+or in the more abbreviated form as above in Logo, or most popular in C-style:
+```c
+for (i = 1; i <6; i++) {
+  forward(100);
+  left(60);
+  }
+```
+Focusing on the different levels of meaning instead of refocusing on the participants may initiate transferable learning effects.

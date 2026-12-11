@@ -1134,7 +1134,8 @@ become visible as *dotted pairs* representing the `cons` cells:
 ```
 The usual Lisp notation is a convenience which makes the inwards-growing structure more readable for human 
 users by hiding the explicit `cons`-cell structure. Both notations represent the same Lisp object. The resulting 
-forms can be evaluated, too. When quoted, the dotted version (in either indentation) is returned in the usual, more 
+forms can be evaluated, too. When quoted, the dotted version 
+([in either indentation](Style#indentation-is-not-syntax-it-is-optics-7-june-2026)) is returned in the usual, more 
 convenient notation:
 ```lisp
 CL-USER> '(defun . (twice . ((x . nil) . ((+ . (x . (x . nil))) . nil))))

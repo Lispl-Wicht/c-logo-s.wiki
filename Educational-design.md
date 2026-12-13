@@ -133,7 +133,7 @@ Nevertheless, the `for` loop can also be introduced meaningfully by describing i
 
 > *For* each value of the variable `i`, from `1` to `6`, execute the following instructions: `forward 100 left 60`.
 
-This resembles mathematical notation in which an operation is considered for each element of a finite set, such as $i \in \{1,\ldots,6\}$. Each value of $i$ can be associated with an application of an operation $f$, where $f(i)$ represents the corresponding turtle commands. However, the context of programming is different: rather than merely describing a set of values or a mathematical function, a programming loop executes instructions for successive values of a variable, potentially changing the state of the computational environment with each execution.
+This resembles mathematical notation in which an operation is considered for each element of a finite set, such as $i \in {1,\ldots,6}$. Each value of $i$ can be associated with an application of an operation $f$, where $f(i)$ represents the corresponding turtle commands. However, the context of programming is different: rather than merely describing a set of values or a mathematical function, a programming loop executes instructions for successive values of a variable, potentially changing the state of the computational environment with each execution.
 
 This becomes apparent when comparing different programming languages. In Common Lisp's 
 [loop sublanguage](Insights-about-the-host-language#2-an-embedded-language-loop), for instance:

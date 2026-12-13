@@ -257,7 +257,8 @@ end
 `define` allows an existing procedure to be redefined by associating its name with a new procedure-text template. 
 The procedure definition is thus represented as data that can itself be manipulated computationally.
 
-This resembles *Scheme's* use of `define` to associate a name with a function, although the underlying mechanisms differ.
+This resembles [*Scheme's*](https://www.scheme.org/) use of `define` to associate a name with a function, 
+although the underlying mechanisms differ.
 
 The important connection is that Logo, like Lisp, allows executable program structures to be represented and manipulated as data.
 

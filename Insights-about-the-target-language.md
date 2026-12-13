@@ -220,7 +220,7 @@ The parentheses delimit complete procedure invocations and permit explicitly spe
 
 # Insight 2.6: Brackets in Logo are closer to parentheses in Lisp.
 
-The lambda forms of Logo are templates: lists that represent executable procedures.
+The *lambda forms* of Logo are *templates*: lists that represent executable procedures.
 
 ```logo
 ? print apply [[x] [output sum :x 3]] [5]
@@ -240,7 +240,7 @@ CL-USER> (print (apply #'(lambda (x) (+ x 3))
 ```
 
 The two representations have a similar nested-list structure, but their interpretation differs. In Logo, the list is 
-a procedure-text template; in Lisp, the lambda expression is a form that produces a function object.
+a *procedure-text template*; in Lisp, the *lambda expression* is a form that produces a function object.
 
 Another use case in Berkeley Logo is the alternative to `to` for defining a procedure: `define`.
 
@@ -254,7 +254,7 @@ end
 12
 ```
 
-`define` allows an existing procedure to be redefined by associating its name with a new *procedure-text template*. 
+`define` allows an existing procedure to be redefined by associating its name with a new procedure-text template. 
 The procedure definition is thus represented as data that can itself be manipulated computationally.
 
 This resembles *Scheme's* use of `define` to associate a name with a function, although the underlying mechanisms differ.

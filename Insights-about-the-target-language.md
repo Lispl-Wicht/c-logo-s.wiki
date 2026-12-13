@@ -171,7 +171,7 @@ Here, `sum` receives three inputs rather than its default two.
 
 **2) Supplying optional inputs**
 
-A Logo procedure may also define optional inputs with preset default values:
+A Berkeley Logo procedure may also define optional inputs with preset default values:
 
 ```logo
 to foo [:var 1]
@@ -217,6 +217,49 @@ Together, these applications reveal the structural difference between parenthese
 2 5
 ```
 The parentheses delimit complete procedure invocations and permit explicitly specified numbers of inputs. They do not establish nested S-expressions in the Lisp sense.
+
+# Insight 2.6: Brackets in Logo are closer to parentheses in Lisp.
+
+The lambda forms of Logo are templates: lists that represent executable procedures.
+
+```logo
+? print apply [[x] [output sum :x 3]] [5]
+8
+```
+
+The template contains a list of input names and a list of instructions constituting the procedure body. 
+`apply` supplies the actual input and executes the template.
+
+This corresponds conceptually to the evaluation of the following Common Lisp expression:
+
+```lisp
+CL-USER> (print (apply #'(lambda (x) (+ x 3))
+                       '(5)))
+8
+8
+```
+
+The two representations have a similar nested-list structure, but their interpretation differs. In Logo, the list is 
+a procedure-text template; in Lisp, the lambda expression is a form that produces a function object.
+
+Another use case in Berkeley Logo is the alternative to `to` for defining a procedure: `define`.
+
+```logo
+to bar :in1
+ output :in1
+end
+
+? define "bar [[in1 in2] [output word :in1 :in2]]
+? print bar 1 2
+12
+```
+
+`define` allows an existing procedure to be redefined by associating its name with a new *procedure-text template*. 
+The procedure definition is thus represented as data that can itself be manipulated computationally.
+
+This resembles *Scheme's* use of `define` to associate a name with a function, although the underlying mechanisms differ.
+
+The important connection is that Logo, like Lisp, allows executable program structures to be represented and manipulated as data.
 
 # Insight 3: "Turtle Talk" is a (small) *subset* of Logo.
 

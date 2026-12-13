@@ -108,7 +108,7 @@ Remembering the name of the Bruno-loop might not merely fail to facilitate under
 Both the coherence of naming and the concept of repetition can also be mediated through recursion. In this case, the same action is repeated until a termination condition is met:
 
 ```logo
-to hexagon
+to hexagon.v1
  hexagon.rec 1
 end
 
@@ -117,6 +117,15 @@ to hexagon.rec :i
     [stop]
  forward 100 left 60
  hexagon.rec sum :i 1
+end
+
+;; respectively, more concise with optional input
+
+to hexagon.v2 [:i 1]
+ if greaterp :i 6 ~
+    [stop]
+ forward 100 left 60
+ (hexagon.v2 sum :i 1)
 end
 ```
 

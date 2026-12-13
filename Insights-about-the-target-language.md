@@ -1,6 +1,6 @@
 *This page is a draft and will remain in a rough state for a while. (started: 25 June 2026)*
 
-# Insight 1: Logo has three orthogonal composition systems
+# Insight 1: Logo has three orthogonal composition systems.
 
 - procedural (prefix)
 - structural (delimiters)
@@ -26,7 +26,7 @@ print sum 1 2 + difference 4 3 * quotient 5 6
 ```
 Here, prefix procedures and infix operators coexist in a single linear sentence.
 
-# Insight 2: Logo and Lisp are different
+# Insight 2: Logo and Lisp are different.
 
 Both are symbolic, but in a sense with reversed pedagogical direction.
 
@@ -114,7 +114,8 @@ A Lisp form is either an Atom:
 - **Symbol**: ```'foo```
 - **Number**: ```3/2```
 
-Or a Lisp form is at least one **cons cell** (an ordered pair of pointers) that are combined as links to form **singly-linked lists** of arbitrary complexity which are especially suitable as linear representation of a tree structure:
+Or a Lisp form is at least one **cons cell** (an ordered pair of pointers) that are combined as links to form 
+[**singly-linked lists**](Insights-about-the-host-language#insight-998-car-is-first-and-cdr-is-rest) of arbitrary complexity which are especially suitable as linear representation of a tree structure:
 ```common-lisp
 (print (+ (+ 1 2) 
           (* (- 4 3)
@@ -154,7 +155,70 @@ The evaluation model of Lisp is based on algebraic conceptions (Kleene: recursio
 > - Logo's evaluation model is natural-language oriented facing linear imperative sentences that symbolically express well-defined actions.
 > - Lisp's evaluation model is algebra oriented (recursion theorem, lambda calculus) facing relations explicitly defined in trees.
 
-# Insight 3: "Turtle Talk" is a (small) *subset* of Logo
+# Insight 2.5: Parentheses are different in Logo.
+
+Parentheses in Logo may resemble the parentheses of Lisp, but they serve a different syntactic purpose. They delimit complete procedure invocations and allow the programmer to specify explicitly how many inputs a procedure receives. They do not establish the fundamental structure of every compound expression.
+
+**1) Explicitly specifying the number of inputs**
+
+A Logo procedure has a default number of inputs. For example, `sum` ordinarily takes two inputs. Parentheses allow it to receive a different number of inputs, within the limits of its arity:
+
+```logo
+print (sum 2 3 4)
+```
+
+Here, `sum` receives three inputs rather than its default two.
+
+**2) Supplying optional inputs**
+
+A Logo procedure may also define optional inputs with preset default values:
+
+```logo
+to foo [:var 1]
+ output :var
+end
+```
+
+Without parentheses, the procedure is invoked with its default number of inputs, which is zero in this example. The optional input therefore receives its default value:
+
+```logo
+? print foo
+1
+```
+
+An additional input cannot simply follow the unparenthesised invocation:
+
+```logo
+? print foo 2
+1
+You don't say what to do with 2
+```
+
+Parentheses allow the programmer to specify explicitly that the procedure receives one input, overriding its default number of inputs and supplying a value for the optional input:
+
+```logo
+? print (foo 2)
+2
+```
+
+Equivalently, explicitly invoking the procedure with zero inputs also uses its default value:
+
+```logo
+? print (foo)
+1
+```
+
+Thus, parentheses distinguish an invocation using the default number of inputs from one in which the number of inputs is explicitly specified.
+
+Together, these applications reveal the structural difference between parentheses in Logo and Lisp:
+
+```logo
+? (print (foo 2) sum 2 3)
+2 5
+```
+The parentheses delimit complete procedure invocations and permit explicitly specified numbers of inputs. They do not establish nested S-expressions in the Lisp sense.
+
+# Insight 3: "Turtle Talk" is a (small) *subset* of Logo.
 
 Papert introduced Logo to a larger audience in his influential book *Mindstorms* with a strong emphasis on
 **TURTLE TALK** ([Papert 1980](https://worrydream.com/refs/Papert_1980_-_Mindstorms,_1st_ed.pdf), p. 56). 
@@ -265,7 +329,7 @@ runtime, it is not
 a [library](Insights-about-the-host-language#community-terminology-library) defined with Logo primitives, 
 but itself a subset of Logo's instruction set of primitives.
 
-# Insight 3.5: "Turtle talk" is a transferable *conceptual* interface
+# Insight 3.5: "Turtle talk" is a transferable *conceptual* interface.
 
 > The TURTLE TALK subset of LOGO is easily transportable to 
 > other languages.

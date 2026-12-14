@@ -95,7 +95,9 @@ repeat 6 ~
 
 Thus, **the idea of establishing a relationship with the programming *language* by identifying learners with its *elements*** is already less convincing than simply choosing a more approachable construct.
 
-Although **enabling learners to identify with elements of their *environment*** (namely, the Logo turtle) is a crucial design principle, replacing programming-language keywords with particularities of the current group of learners in an attempt to lower the barriers to understanding appears problematic.
+Although **enabling learners to identify with elements of their *environment*** (namely, the 
+[Logo turtle](Representational-shift-considerations#turtle-space)) is a crucial design principle, replacing programming-language 
+keywords with particularities of the current group of learners in an attempt to lower the barriers to understanding appears problematic.
 
 While acting out an iteration, "Bruno" counts the index variable i up to 6, "Tara" repeatedly announces the turtle commands, and "Marie" executes them. Marie is thus the participant who may identify with the Logo turtle. The activity offers an opportunity to distinguish between different aspects of iteration: Bruno counts and signals the next execution, Tara announces the instructions, and Marie executes them. These are related but distinct activities: counting and signalling coordinate the process, whereas the repeated execution of the instruction sequence constitutes the iterative operation. Identifying Bruno with the loop therefore conflates the control of repetition with repetition itself.
 

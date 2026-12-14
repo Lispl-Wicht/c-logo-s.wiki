@@ -182,4 +182,12 @@ In the more general iteration construct provided by Common Lisp's `do` macro, th
   (logo:left 60))
 ```
 
-Focusing on the different levels of meaning, rather than repeatedly redirecting attention to the participants themselves, may facilitate learning that is transferable across contexts and programming languages. Deliberately abstracting away from particular keywords presupposes an understanding of the underlying computational relationships; otherwise, replacing a keyword with a more familiar name may merely conceal the absence of that understanding.
+Focusing on the different levels of meaning, rather than repeatedly redirecting attention to the participants themselves, may facilitate learning that is transferable across contexts and programming languages. Deliberately abstracting away from particular keywords presupposes an understanding of the underlying computational or mathematical relationships; otherwise, replacing a keyword with a more familiar name may merely conceal the absence of that understanding.
+
+This conclusion appears applicable both to programming education and to mathematics education. Here, it follows from the critique of an approach in programming education which utilises *Turtle Geometry* as a means of introducing programming concepts. Conversely, programming Turtle Geometry may foster mathematical understanding by allowing learners to transfer insights gained from acting as the turtle into the derivation of steps and turns for drawing shapes, thereby enabling further geometrical discoveries.
+
+Again, it might appear tempting to name these shapes after the children participating in such an activity, calling them "Bruno," "Tara," or "Marie." However, names that connect more directly with the shared activity or its mathematical properties, such as "the six-edger" or "the hexagon," may provide more meaningful points of departure for further exploration. Similarly, naming the actions involved — such as counting, walking, or repeating — may direct attention towards the relationships through which the geometrical construction is accomplished.
+
+Thus, **a name should ideally help learners attend to the properties and relationships that make an object or an activity what it is.** 
+Names which are memorable and motivating because they are *socially* meaningful may still fail to help learners recognise what is 
+structurally significant about the thing being named.

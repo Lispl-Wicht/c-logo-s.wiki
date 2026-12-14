@@ -108,12 +108,7 @@ Remembering the name of the Bruno-loop might not merely fail to facilitate under
 Both the coherence of naming and the concept of repetition can also be mediated through recursion. In this case, the same action is repeated until a termination condition is met:
 
 ```logo
-;; procedure taking no arguments, 
-;; using a recursive auxiliary procedure
-
-to hexagon.v1
- hexagon.rec 1
-end
+;; recursive auxiliary procedure
 
 to hexagon.rec :i 
  if greaterp :i 6 ~
@@ -122,7 +117,13 @@ to hexagon.rec :i
  hexagon.rec sum :i 1
 end
 
-;; respectively, more concise with optional input
+;; caller of the auxiliary procedure passing the start value
+
+to hexagon.v1
+ hexagon.rec 1
+end
+
+;; Alternative: stand-alone recursive procedure with optional input
 
 to hexagon.v2 [:i 1]
  if greaterp :i 6 ~

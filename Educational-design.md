@@ -69,12 +69,12 @@ bruno [ctr 1 6] ~
 The purpose is to explore a more concise way of making the Turtle draw a hexagon than by issuing a sequence of individual instructions:
 
 ```logo
-[forward 100 left 60]
-[forward 100 left 60]
-[forward 100 left 60]
-[forward 100 left 60]
-[forward 100 left 60]
-[forward 100 left 60]
+forward 100 left 60
+forward 100 left 60
+forward 100 left 60
+forward 100 left 60
+forward 100 left 60
+forward 100 left 60
 ```
 
 The same approach is used to name procedures after the group members who give the instructions during the offline activity. In this example:

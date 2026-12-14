@@ -111,8 +111,10 @@ Both the coherence of naming and the concept of repetition can also be mediated 
 ;;; recursive auxiliary procedure
 
 to hexagon.rec :ctr 
+ ;; stop condition:
  if greaterp :ctr 6 ~
     [stop]
+
  ;; action:
  forward 100 left 60
 

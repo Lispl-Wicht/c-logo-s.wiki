@@ -81,11 +81,11 @@ The same approach is used to name procedures after the group members who give th
 
 ```logo
 to tara
-  [forward 100 left 60]
+ [forward 100 left 60]
 end
 
- bruno [ctr 1 6] ~
-  tara
+bruno [ctr 1 6] ~
+ tara
 ```
 
 However, Logo also provides a more concise iteration construct that is arguably easier to understand than `for`:

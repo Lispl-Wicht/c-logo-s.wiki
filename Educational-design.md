@@ -55,14 +55,14 @@ To establish a personal connection with the construct among the actual group of 
 Consequently, with a group member named *Bruno*, the following instruction in Berkeley Logo
 
 ```logo
-for [i 1 6] ~
+for [ctr 1 6] ~
  [forward 100 left 60]
 ```
 
 would be introduced as
 
 ```logo
-bruno [i 1 6] ~
+bruno [ctr 1 6] ~
  [forward 100 left 60]
 ```
 
@@ -81,7 +81,7 @@ The same approach is used to name procedures after the group members who give th
 
 ```logo
 to tara
- bruno [i 1 6] ~
+ bruno [ctr 1 6] ~
   [forward 100 left 60]
 end
 ```
@@ -110,15 +110,15 @@ Both the coherence of naming and the concept of repetition can also be mediated 
 ```logo
 ;;; recursive auxiliary procedure
 
-to hexagon.rec :i 
- if greaterp :i 6 ~
+to hexagon.rec :ctr 
+ if greaterp :ctr 6 ~
     [stop]
+ ;; action:
  forward 100 left 60
 
  ;; recursive step, i.e. repeating the same procedure with 
- ;; a modified input:
-
- hexagon.rec sum :i 1
+ ;; a modified counter input:
+ hexagon.rec sum :ctr 1
 
 end
 
@@ -130,25 +130,25 @@ end
 
 ;; Alternative: stand-alone recursive procedure with optional input
 
-to hexagon.v2 [:i 1]
- if greaterp :i 6 ~
+to hexagon.v2 [:ctr 1]
+ if greaterp :ctr 6 ~
     [stop]
  forward 100 left 60
- (hexagon.v2 sum :i 1)
+ (hexagon.v2 sum :ctr 1)
 end
 ```
 
 Nevertheless, the `for` loop can also be introduced meaningfully by describing its operation in an unabbreviated form:
 
-> *For* each value of the variable `i`, from `1` to `6`, execute the following instructions: `forward 100 left 60`.
+> *For* each value of the variable `ctr`, from `1` to `6`, execute the following instructions: `forward 100 left 60`.
 
-This resembles mathematical notation in which an operation is considered for each element of a finite set, such as $i \in$ {1,...,6}. Each value of $i$ can be associated with an application of an operation $f$, where $f(i)$ represents the corresponding turtle commands. However, the context of programming is different: rather than merely describing a set of values or a mathematical function, a programming loop executes instructions for successive values of a variable, potentially changing the state of the computational environment with each execution.
+This resembles mathematical notation in which an operation is considered for each element of a finite set, such as $i \in$ {1,...,6}. Each value of $ctr$ can be associated with an application of an operation $f$, where $f(ctr)$ represents the corresponding turtle commands. However, the context of programming is different: rather than merely describing a set of values or a mathematical function, a programming loop executes instructions for successive values of a variable, potentially changing the state of the computational environment with each execution.
 
 This becomes apparent when comparing different programming languages. In Common Lisp's 
 [loop sublanguage](Insights-about-the-host-language#2-an-embedded-language-loop), for instance:
 
 ```common-lisp
-(loop :for i :from 1 :to 6
+(loop :for ctr :from 1 :to 6
       :do (progn
             (logo:forward 100)
             (logo:left 60)))
@@ -157,14 +157,14 @@ This becomes apparent when comparing different programming languages. In Common 
 Or, in the more abbreviated Logo form:
 
 ```logo
-for [i 1 6] ~
+for [ctr 1 6] ~
  [forward 100 left 60]
 ```
 
 Or, using the more widely familiar C-style syntax:
 
 ```c
-for (int i = 1; i <= 6; ++i) {
+for (int ctr = 1; ctr <= 6; ++ctr) {
     forward(100);
     left(60);
 }
@@ -172,8 +172,8 @@ for (int i = 1; i <= 6; ++i) {
 
 In the more general iteration construct provided by Common Lisp's `do` macro, the keyword `for` is no longer needed:
 ```common-lisp
-(do ((i 1 (1+ i)))
-    ((> i 6) nil)
+(do ((ctr 1 (1+ ctr)))
+    ((> ctr 6) nil)
   (logo:forward 100)
   (logo:left 60))
 ```

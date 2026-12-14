@@ -115,10 +115,10 @@ to hexagon.rec :ctr
  if greaterp :ctr 6 ~
     [stop]
 
- ;; action:
+ ;; recursive action:
  forward 100 left 60
 
- ;; recursive step, i.e. repeating the same procedure with 
+ ;; recursion, i.e. repeating the same procedure with 
  ;; a modified counter input:
  hexagon.rec sum :ctr 1
 

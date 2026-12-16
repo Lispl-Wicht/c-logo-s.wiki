@@ -209,5 +209,10 @@ itself*. Also some of M.C. Escher's paintings play with the idea of recursion (e
 ["Drawing Hands"](https://mcescher.com/gallery/lithograph/#awb-lightbox__gallery_image_1__60)) as well as 
 Theodore "Dr. Seuss" Geisel's *The Cat in the Hat Comes Back* (Touretzky 2013/1990, pp. 
 [257-258](https://archive.org/details/common-lisp-a-gentle-introduction-to-symbolic-computation_touretzky/page/256/mode/2up)), 
-or Matryoshka nesting dolls.
+or Matryoshka nesting dolls. But also life is recursive: the cells of a living entity continuously produce copies 
+of themselves before they vanish. As a principle of aging creatures, every copy is a bit modified so that the 
+ultimate halt condition of the individual life is the moment, when cell division in crucial parts of the body are not
+possible anymore. A less existentialistic observation may be the growing of a plant, starting with one or two leaves 
+as seedling and forming increasingly complex bifurcations and expanding numbers of leaves.
+
 

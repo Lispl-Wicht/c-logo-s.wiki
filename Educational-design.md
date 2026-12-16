@@ -199,7 +199,7 @@ structurally significant about the thing being named.
 Recursion is a principle of defining or producing something by referring to an instance of the same kind. In a sequential process, this may take the form of returning to an operation already performed, applying it again to a changed state, and continuing until some condition brings the process to an end. Depending on the conditions, such a process may also continue indefinitely.
 
 Papert experienced recursion in learning settings as *standing out as the one idea that is particularly able to evoke an excited response* (Papert 1980, p. 71). He connects the fascination with recursion to the idea of infinity and to examples from popular culture (ibid.). One example is the riddle: *If you have two wishes, what is the second? (Two more wishes.)* Another is a label depicting a picture of itself. M. C. Escher's paintings also explore self-referential relationships, as in 
-[*Drawing Hands*]((https://mcescher.com/gallery/lithograph/#awb-lightbox__gallery_image_1__60)). Further examples can be found in 
+[*Drawing Hands*](https://mcescher.com/gallery/lithograph/#awb-lightbox__gallery_image_1__60). Further examples can be found in 
 Theodore "Dr. Seuss" Geisel's *The Cat in the Hat Comes Back* (Touretzky 2013/1990, pp. 
 [257–258](https://archive.org/details/common-lisp-a-gentle-introduction-to-symbolic-computation_touretzky/page/256/mode/2up))
 and in Matryoshka nesting dolls.

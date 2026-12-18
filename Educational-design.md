@@ -223,3 +223,6 @@ to spi :distance
 end
 ```
 The recursive steps of the unfolding spiral can thus be inspected, the process resumed, or execution stopped to return to the Logo prompt.
+
+![Spiral pause](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Spiral-pause.png)
+![Spiral stop](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/spiral-stop.png)

@@ -212,14 +212,14 @@ A Logo environment therefore fosters the exploration of recursion by unburdening
 This example from Mindstorms (Papert 1980, p. 71) can be paused in Berkeley Logo with `<Alt>+p` and resumed with `continue`, or stopped with `<Alt>+s`: 
 ```Logo
 to rec.step :distance
+ wait 10 ; slows down the step to make it observable
  forward :distance
  right 90
 end
 
 to spi :distance
- wait 10
- rec.step :distance
- spi :distance + 5
+ rec.step :distance ; recursive step
+ spi :distance + 5  ; recursive call
 end
 ```
 The recursive steps of the unfolding spiral can thus be inspected, the process resumed, or execution stopped to return to the Logo prompt.
@@ -254,3 +254,27 @@ end
 ![cond.countup](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/cond.countup.png)
 
 If desired, an interactive pause can also be configured to occur automatically when an error is encountered, allowing learners to inspect the execution context before returning to the Logo prompt.
+
+Through such behaviour, geometric, arithmetic, and algebraic observations become possible in Logo as an error-friendly environment.
+
+Exploring the successor relationship of integers through a recursive procedure that directly expresses the mathematical mapping 
+$n \mapsto n+1$ enables learners to experience the continuous production of larger numbers without losing the possibility of 
+interrupting the process and returning cleanly to the Logo prompt. The consequences of modifying the parameters of a recursively 
+growing or shrinking geometrical structure, in turn, make relationships between step width and angle visible (Papert 1980, p. 74).
+
+```logo
+to rec.step :distance :angle
+ wait 10
+ forward :distance
+ right :angle
+end
+
+to spi :distance :angle
+ rec.step :distance :angle
+ spi :distance + 5
+end
+```
+![modified spiral](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/spi-mod.png)
+
+Such observations can initially remain independent of the question of when the process should be halted. Recursion itself 
+can therefore be examined first, before attention is directed towards the necessary steps for defining an appropriate halt condition.

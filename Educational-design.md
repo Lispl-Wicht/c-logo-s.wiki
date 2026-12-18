@@ -253,9 +253,8 @@ end
 
 ![cond.countup](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/cond.countup.png)
 
-If desired, an interactive pause can also be configured to occur automatically when an error is encountered, allowing learners to inspect the execution context before returning to the Logo prompt.
-
-Through such behaviour, geometric, arithmetic, and algebraic observations become possible in Logo as an error-friendly environment.
+If desired, an interactive pause can also be configured to occur automatically when an error is encountered, allowing learners 
+to inspect the execution context before returning to the Logo prompt. Through such behaviour, geometric, arithmetic, and algebraic observations become possible in Logo as an error-friendly environment.
 
 Exploring the successor relationship of integers through a recursive procedure that directly expresses the mathematical mapping 
 $n \mapsto n+1$ enables learners to experience the continuous production of larger numbers without losing the possibility of 

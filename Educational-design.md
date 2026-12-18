@@ -205,3 +205,17 @@ Theodore "Dr. Seuss" Geisel's *The Cat in the Hat Comes Back* (Touretzky 2013/19
 Also Matryoshka nesting dolls implement this recursive pattern.
 
 Recursion-like patterns can also be observed in living organisms. At the cellular level, life involves processes of replication and differentiation: cells divide, producing new cells that may themselves divide, specialise, or eventually cease functioning. A less existential observation is the growth of a plant: starting from a seedling with one or two leaves, its development may produce increasingly complex branching structures and successively larger numbers of leaves.
+
+A Logo environment therefore fosters the exploration of recursion by unburdening learners from having to anticipate proper halt conditions too early. Thus, entering an infinite recursive process, interrupting it, and recovering from it are treated as ordinary parts of the user experience.  
+[→ *For the corresponding insight about the target language:* The *Berkeley Logo* implementation provides *tail-call elimination* and *stack-overflow detection*.]
+
+This example from Mindstorms (Papert 1980, p. 71) can be paused in Berkeley Logo with `<Alt>+p` and resumed with `continue`, or stopped with `<Alt>+s`: 
+```Logo
+to spi :distance
+ wait 10
+ forward :distance
+ right 90
+ spi :distance + 5
+end
+```
+The recursive steps of the unfolding spiral can thus be inspected, the process resumed, or execution stopped to return to the Logo prompt.

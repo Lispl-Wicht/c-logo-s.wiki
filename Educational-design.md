@@ -226,3 +226,31 @@ The recursive steps of the unfolding spiral can thus be inspected, the process r
 
 ![Spiral pause](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Spiral-pause.png)
 ![Spiral stop](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/spiral-stop.png)
+
+On the symbolic level, corresponding observations can be made with tail-recursive procedures.
+```logo
+to countup :nmb
+ wait 10
+ print :nmb
+ countup sum :nmb 1
+end
+```
+![countup](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/countup.png)
+
+Also, a non-tail-recursive procedure without a halt condition eventually reaches the interpreter's stack limit. 
+Berkeley Logo detects the stack overflow and returns control to the Logo prompt rather than allowing the recursive 
+calls to exhaust the host environment.
+```logo
+to cond.countup :n
+ if :n < 20 ~
+    [print :n]
+ ifelse :n < 10 ~
+        [cond.countup sum :n 1] ~
+        [cond.countup sum :n 2]
+ print :n
+end
+```
+
+![cond.countup](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/cond.countup.png)
+
+If desired, an interactive pause can also be configured to occur automatically when an error is encountered, allowing learners to inspect the execution context before returning to the Logo prompt.

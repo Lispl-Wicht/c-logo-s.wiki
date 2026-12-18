@@ -270,7 +270,7 @@ end
 
 to spi :distance :angle
  rec.step :distance :angle
- spi :distance + 5
+ spi :distance + 5 :angle
 end
 ```
 ![modified spiral](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/spi-mod.png)

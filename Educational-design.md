@@ -211,10 +211,14 @@ A Logo environment therefore fosters the exploration of recursion by unburdening
 
 This example from Mindstorms (Papert 1980, p. 71) can be paused in Berkeley Logo with `<Alt>+p` and resumed with `continue`, or stopped with `<Alt>+s`: 
 ```Logo
-to spi :distance
- wait 10
+to rec.step :distance
  forward :distance
  right 90
+end
+
+to spi :distance
+ wait 10
+ rec.step :distance
  spi :distance + 5
 end
 ```

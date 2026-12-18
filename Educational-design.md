@@ -227,7 +227,7 @@ The recursive steps of the unfolding spiral can thus be inspected, the process r
 ![Spiral pause](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/Spiral-pause.png)
 ![Spiral stop](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/spiral-stop.png)
 
-On the symbolic level, corresponding observations can be made with tail-recursive procedures.
+On the symbolic level, corresponding observations can be made with other tail-recursive procedures.
 ```logo
 to countup :nmb
  wait 10

@@ -202,6 +202,6 @@ Papert experienced recursion in learning settings as *standing out as the one id
 [*Drawing Hands*](https://mcescher.com/gallery/lithograph/#awb-lightbox__gallery_image_1__60), and further examples can be found in 
 Theodore "Dr. Seuss" Geisel's *The Cat in the Hat Comes Back* (Touretzky 2013/1990, pp. 
 [257–258](https://archive.org/details/common-lisp-a-gentle-introduction-to-symbolic-computation_touretzky/page/256/mode/2up)).
-Also Matryoshka nesting dolls represent this recursive pattern.
+Also Matryoshka nesting dolls implement this recursive pattern.
 
 Recursion-like patterns can also be observed in living organisms. At the cellular level, life involves processes of replication and differentiation: cells divide, producing new cells that may themselves divide, specialise, or eventually cease functioning. A less existential observation is the growth of a plant: starting from a seedling with one or two leaves, its development may produce increasingly complex branching structures and successively larger numbers of leaves.

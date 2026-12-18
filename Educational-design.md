@@ -238,8 +238,8 @@ end
 ![countup](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/countup.png)
 
 Also, a non-tail-recursive procedure without a halt condition eventually reaches the interpreter's stack limit. 
-Berkeley Logo detects the stack overflow and returns control to the Logo prompt rather than allowing the recursive 
-calls to exhaust the host environment.
+Berkeley Logo detects the stack overflow and let the learner take control of the Logo prompt with `<Alt>+s` 
+rather than allowing the recursive calls to exhaust the host environment.
 ```logo
 to cond.countup :n
  if :n < 20 ~

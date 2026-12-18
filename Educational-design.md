@@ -275,5 +275,9 @@ end
 ```
 ![modified spiral](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/spi-mod.png)
 
-Such observations can initially remain independent of the question of when the process should be halted. Recursion itself 
-can therefore be examined first, before attention is directed towards the necessary steps for defining an appropriate halt condition.
+In programming, recursion and iteration differ in their syntax and in the way the continuation of a process is represented 
+and managed by the implementation. In mathematics, iteration can be understood as a special case of recursion: the repeated 
+application of an operation can be expressed through a recursive definition. Conversely, such processes can also be 
+implemented using looping constructs such as `for`, `do.while`, `while`, or `do.until`. However, these constructs require a 
+control expression to determine whether the iteration continues or terminates. They offer an alternative way of expressing 
+repetition, but are of less interest here, where the focus is on recursion as a procedure recurrently calling itself.

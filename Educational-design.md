@@ -210,7 +210,7 @@ A Logo environment therefore fosters the exploration of recursion by unburdening
 [→ *For the corresponding insight about the target language:* The *Berkeley Logo* implementation provides *tail-call elimination* and *stack-overflow detection*.]
 
 This example from Mindstorms (Papert 1980, p. 71) can be paused in Berkeley Logo with `<Alt>+p` and resumed with `continue`, or stopped with `<Alt>+s`: 
-```Logo
+```lisp
 to rec.step :distance
  wait 10 ; slows down the step to make it observable
  forward :distance

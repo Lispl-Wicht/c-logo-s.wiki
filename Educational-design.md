@@ -332,52 +332,45 @@ The result of applying `map` is a new list containing the Boolean values returne
 The corresponding mathematical idea is a function that takes another function as an argument. Thus, a simple function
 
 $$
-f(x) = x + 1
+\mathrm{f}(x) = x + 1
 $$
 
 may be passed as an argument to another function
 
 $$
-H(f,x) = f(x)
+\mathrm{H}(\mathrm{f},x) = \mathrm{f}(x)
 $$
 
 so that
 
 $$
-H(f,5) = 6.
+\mathrm{H}(\mathrm{f},5) = 6.
 $$
 
-Thus, the Logo example corresponds with this mathematical notation:
+Thus, the Logo example corresponds to the following mathematical notation:
 
 $$
-evenp:\mathbb{Z}\rightarrow\{\mathrm{false},\mathrm{true}\}
+\mathrm{evenp}(x)=
+(x \mathrm{mod} 2 = 0),
 $$
 
-defined as:
-
-$$
-evenp(x)=
-\begin{cases}
-\mathrm{true} & \text{if } 2|x\\
-\mathrm{false} & \text{otherwise}
-\end{cases}
-$$
+and $\mathrm{evenp}:\mathbb{Z}\rightarrow\$ {false, true}.
 
 The general form of $map$ is:
 
 $$
-map(f,[x_1,\ldots,x_n])=
-[f(x_1),\ldots,f(x_n)]
+\mathrm{map}(\mathrm{f},[x_1,\ldots,x_n])=
+[\mathrm{f}(x_1),\ldots,\mathrm{f}(x_n)]
 $$
 
-Conclusively, $evenp$ will be applied in $map$ as follows:
+Consequently, $evenp$ will be applied in $map$ as follows:
 
 $$
-map(evenp,[1,2,3,4]) =
+\mathrm{map}(\mathrm{evenp},[1,2,3,4]) =
 [\mathrm{false},\mathrm{true},\mathrm{false},\mathrm{true}]
 $$
 
-By contrast, the procedure `filter` takes the same predicate and input list, but returns a different value by establishing a different relationship between the predicate and the input values: it returns those *numbers* for which the predicate returns `true`.
+By contrast, the procedure `filter` takes the same predicate and input list, but returns a different value by establishing a different relationship between the predicate and the input values: it returns only those *elements* for which the predicate returns `true`.
 ```logo
 ? show filter "evenp [1 2 3 4]
 [2 4]
@@ -385,12 +378,13 @@ By contrast, the procedure `filter` takes the same predicate and input list, but
 Or:
 
 $$
-filter(evenp,[1,2,3,4])=[2,4]
+\mathrm{filter}(\mathrm{evenp},[1,2,3,4])=[2,4]
 $$
 
-If $p$ stands for a predicate and $L$ represents a list, the relation could be generally expressed as
+The relation could be generally expressed as
 
 $$
-filter(p,L) =
-[x\in L\mid p(x)=\mathrm{true}]
+\mathrm{filter}(p,[x_1,\ldots,x_n])={}
+[x_i\mid 1\leq i\leq n\ \land 
+\ p(x_i)=\mathrm{true}]
 $$

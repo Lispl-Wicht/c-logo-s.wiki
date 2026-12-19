@@ -356,8 +356,20 @@ map(evenp,[1,2,3,4]) =
 [\mathrm{false},\mathrm{true},\mathrm{false},\mathrm{true}]
 $$
 
-By contrast, the procedure `filter` takes the same predicate and input list, but returns a different value by establishing a different relationship between the predicate and the input values by returning those values for which the predicate returns `true`:
+By contrast, the procedure `filter` takes the same predicate and input list, but returns a different value by establishing a different relationship between the predicate and the input values: it returns those *values* for which the predicate returns `true`.
 ```logo
 ? show filter "evenp [1 2 3 4]
 [2 4]
 ```
+Or:
+
+$$
+filter(\operatorname{evenp},[1,2,3,4])=[2,4]
+$$
+
+If $p$ stands for a predicate and $L$ represents a list, the relation could be generally expressed as
+
+$$
+filter(p,L) =
+[x\in L\mid p(x)=\mathrm{true}]
+$$

@@ -325,3 +325,26 @@ so that
 $$
 H(f,5) = 6.
 $$
+
+So, the Logo example corresponds with this mathematical notation:
+
+$$
+evenp:\mathbb{Z}\rightarrow\{\mathrm{false},\mathrm{true}\}
+$$
+
+defined as:
+
+$$
+evenp(x)=
+\begin{cases}
+\mathrm{true} & \text{if } x\bmod 2=0\\
+\mathrm{false} & \text{otherwise}
+\end{cases}
+$$
+
+Conclusively $evenp$ will be applied in $map$ as follows:
+
+$$
+map(evenp,[1,2,3,4]) =
+[\mathrm{false},\mathrm{true},\mathrm{false},\mathrm{true}]
+$$

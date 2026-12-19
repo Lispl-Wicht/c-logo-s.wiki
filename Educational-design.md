@@ -285,3 +285,43 @@ application of an operation can be expressed through a recursive definition. Con
 implemented using looping constructs such as `for`, `do.while`, `while`, or `do.until`. However, these constructs require a 
 control expression to determine whether the iteration continues or terminates. They offer an alternative way of expressing 
 repetition, but are of less interest here, where the focus is on recursion as a procedure recurrently calling itself.
+
+# Fostering algebraic thinking with higher-order procedures
+
+A higher-order procedure takes another procedure as an argument or returns a procedure as its result. Higher-order procedures can be used to express iteration by abstracting away from the particular operation being applied and the mechanism used to repeat it. The procedure implementing this iteration may itself be defined recursively or utilise a loop construct.
+
+The predicate procedure `evenp`
+
+```logo
+to evenp :nmb
+  output equalp remainder :nmb 2 ~
+                0
+end
+```
+
+may, for instance, be applied by `map` to a list of numbers:
+
+```logo
+? show map "evenp [1 2 3 4]
+[false true false true]
+```
+
+The result of applying `map` is a new list containing the Boolean values returned by applying `evenp` to each number in the input list.
+
+The corresponding mathematical idea is a function that takes another function as an argument. Thus, a simple function
+
+$$
+f(x) = x + 1
+$$
+
+may be passed as an argument to another function
+
+$$
+H(f,x) = f(x)
+$$
+
+so that
+
+$$
+H(f,5) = 6.
+$$

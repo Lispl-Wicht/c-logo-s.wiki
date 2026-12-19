@@ -238,8 +238,9 @@ The recursive steps of the unfolding spiral can thus be inspected, the process r
 ![Spiral stop](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/spiral-stop.png)
 
 > **For your own experiments:**  
-> When using Berkeley Logo, it is advisable to switch to the US keyboard layout. The codebase is relatively old and does not handle 
-> Unicode properly. As a result, characters entered using a non-US keyboard layout may not be displayed correctly, or may not be 
+> When using Berkeley Logo, it is advisable to switch to the US keyboard layout. The codebase is relatively old and 
+> [does not handle Unicode properly](https://github.com/jrincayc/ucblogo-code/issues/5). 
+> As a result, characters entered using a non-US keyboard layout may not be displayed correctly, or may not be 
 > displayed at all.  
 > The current Berkeley Logo source code is available on [GitHub](https://github.com/jrincayc/ucblogo-code). Compiled versions for 
 > Linux and Unix are available through the respective package managers. Version 6.2.4 for 

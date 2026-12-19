@@ -388,3 +388,5 @@ $$
 [x_i\mid 1\leq i\leq n\ \land 
 \ p(x_i)=\mathrm{true}].
 $$
+
+The resulting list therefore contains the original elements, in their original order, for which the predicate holds.

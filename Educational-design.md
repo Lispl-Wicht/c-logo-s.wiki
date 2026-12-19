@@ -294,8 +294,8 @@ The predicate procedure `evenp`
 
 ```logo
 to evenp :nmb
-  output equalp remainder :nmb 2 ~
-                0
+ output equalp remainder :nmb 2 ~
+               0
 end
 ```
 

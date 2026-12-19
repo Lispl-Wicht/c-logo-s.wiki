@@ -360,14 +360,14 @@ The general form of $map$ is:
 
 $$
 \mathrm{map}(\mathrm{f},[x_1,\ldots,x_n])=
-[\mathrm{f}(x_1),\ldots,\mathrm{f}(x_n)]
+[\mathrm{f}(x_1),\ldots,\mathrm{f}(x_n)].
 $$
 
 Consequently, $evenp$ will be applied in $map$ as follows:
 
 $$
 \mathrm{map}(\mathrm{evenp},[1,2,3,4]) =
-[\mathrm{false},\mathrm{true},\mathrm{false},\mathrm{true}]
+[\mathrm{false},\mathrm{true},\mathrm{false},\mathrm{true}].
 $$
 
 By contrast, the procedure `filter` takes the same predicate and input list, but returns a different value by establishing a different relationship between the predicate and the input values: it returns only those *elements* for which the predicate returns `true`.
@@ -378,13 +378,13 @@ By contrast, the procedure `filter` takes the same predicate and input list, but
 Or:
 
 $$
-\mathrm{filter}(\mathrm{evenp},[1,2,3,4])=[2,4]
+\mathrm{filter}(\mathrm{evenp},[1,2,3,4])=[2,4].
 $$
 
-The relation could be generally expressed as
+With $p$ representing an arbitrary predicate, the relation could be generally expressed as
 
 $$
 \mathrm{filter}(p,[x_1,\ldots,x_n])={}
 [x_i\mid 1\leq i\leq n\ \land 
-\ p(x_i)=\mathrm{true}]
+\ p(x_i)=\mathrm{true}].
 $$

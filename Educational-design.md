@@ -356,14 +356,14 @@ $$
 
 and $\mathrm{evenp}:\mathbb{Z}\rightarrow\$ {false, true}.
 
-The general form of $map$ is:
+The general form of $\mathrm{map}$ is:
 
 $$
 \mathrm{map}(\mathrm{f},[x_1,\ldots,x_n])=
 [\mathrm{f}(x_1),\ldots,\mathrm{f}(x_n)].
 $$
 
-Consequently, $evenp$ will be applied in $map$ as follows:
+Consequently, $\mathrm{evenp}$ will be applied in $\mathrm{map}$ as follows:
 
 $$
 \mathrm{map}(\mathrm{evenp},[1,2,3,4]) =

@@ -326,7 +326,7 @@ $$
 H(f,5) = 6.
 $$
 
-So, the Logo example corresponds with this mathematical notation:
+Thus, the Logo example corresponds with this mathematical notation:
 
 $$
 evenp:\mathbb{Z}\rightarrow\{\mathrm{false},\mathrm{true}\}

@@ -337,14 +337,27 @@ defined as:
 $$
 evenp(x)=
 \begin{cases}
-\mathrm{true} & \text{if } x\bmod 2=0\\
+\mathrm{true} & \text{if } 2|x\\
 \mathrm{false} & \text{otherwise}
 \end{cases}
 $$
 
-Conclusively $evenp$ will be applied in $map$ as follows:
+The general form of $map$ is:
+
+$$
+map(f,[x_1,\ldots,x_n])=
+[f(x_1),\ldots,f(x_n)]
+$$
+
+Conclusively, $evenp$ will be applied in $map$ as follows:
 
 $$
 map(evenp,[1,2,3,4]) =
 [\mathrm{false},\mathrm{true},\mathrm{false},\mathrm{true}]
 $$
+
+By contrast, the procedure `filter` takes the same predicate and input list, but returns a different value by establishing a different relationship between the predicate and the input values:
+```logo
+? show filter "evenp [1 2 3 4]
+[2 4]
+```

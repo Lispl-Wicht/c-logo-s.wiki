@@ -4,6 +4,16 @@
 > objects of attention, and what the representational environment enables learners to do 
 > with them.
 
+**Main Sections — *elaborated so far***
+
+- [Introduction](#introduction)
+- [A design principle considered less helpful](#a-design-principle-considered-less-helpful)
+- [Recursion as a fruitful excitement](#recursion-as-a-fruitful-excitement)
+- [Fostering algebraic thinking with higher-order procedures](#fostering-algebraic-thinking-with-higher-order-procedures) 
+  [*](#fostering-algebraic-thinking-with-higher-order-procedures)
+
+(The asterisk * references the current [sub]section under development.)
+
 # Introduction
 
 *Logo is a programming language that invites us to ask: "What kind of thinking do we want this feature to cultivate?"*

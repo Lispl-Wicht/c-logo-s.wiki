@@ -364,7 +364,7 @@ By contrast, the procedure `filter` takes the same predicate and input list, but
 Or:
 
 $$
-filter(\operatorname{evenp},[1,2,3,4])=[2,4]
+filter(evenp,[1,2,3,4])=[2,4]
 $$
 
 If $p$ stands for a predicate and $L$ represents a list, the relation could be generally expressed as

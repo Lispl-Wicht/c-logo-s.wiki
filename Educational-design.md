@@ -377,7 +377,7 @@ map(evenp,[1,2,3,4]) =
 [\mathrm{false},\mathrm{true},\mathrm{false},\mathrm{true}]
 $$
 
-By contrast, the procedure `filter` takes the same predicate and input list, but returns a different value by establishing a different relationship between the predicate and the input values: it returns those *values* for which the predicate returns `true`.
+By contrast, the procedure `filter` takes the same predicate and input list, but returns a different value by establishing a different relationship between the predicate and the input values: it returns those *numbers* for which the predicate returns `true`.
 ```logo
 ? show filter "evenp [1 2 3 4]
 [2 4]

@@ -23,25 +23,27 @@ end
 The two words `to` and `end` delimit the definition of the *operation* named `evenp`. This procedure name is associated with its *input* starting with a colon in the same line, and with the content of the following line. 
 
 Here, `output` is a *command* that terminates the execution of the procedure `evenp` and hands on the value computed by the *operation* `equalp` as the output of `evenp`. There, the first input is the value passed on by `remainder` handling the inputs `nmb` and `2`. 
-The output of `remainder` is the remainder of the division of `nmb` by `2`. For an even number, this remainder is `0`. The second input of `equalp` is also `0`, which for an even number equals the first input. In this case, `equalp` outputs `true` to `output` which hands this value on.
+The output of `remainder` is the remainder of the division of `nmb` by `2`. For an even number, this remainder is `0`. The second input of `equalp` is also `0`. For an even number, this equals the first input so the output is `true`. For an odd number, the remainder is `1`, and `equalp` therefore hands on `false`.
 
 Such a procedure can be **invoked** which *means to carry it out, to do what the procedure says* (CSLS 1997 v1, p. 13). In other programming
 languages the equivalent term may be *calling* instead of invoking. In Logo, procedures are invoked with **instructions** which therefore 
 tell Logo *to do something*, so *an instruction has to contain enough information to specify exactly what* action 
 Logo ought to perform (CSLS 1997 v1, p. 12). 
 
-In Logo, an operation cannot be invoked alone. So, trying to hand the input `4` on to `evenp` will be insufficient:
+In Logo, invoking an operation alone is an incomplete instruction. So, trying to hand the input `4` on to `evenp` will make Logo complain:
 ```logo
 ? evenp 4
 You don't say what to do with true
 ?
 ```
-The invocation of `evenp 4` is a valid **expression** specifying an operation and providing its input. A Logo expression *is one of two things: either an explicitly provided value such as a number, or else the name of an operation, followed by as many expressions as necessary to provide its inputs* (CSLS 1997 v1, p. 18). Thus, `evenp 4` is an expression in the latter sense.  However, this invocation lacks the information what to do with the resulting value.
+The invocation of `evenp 4` is a valid **expression** specifying an operation and providing its input. A Logo expression *is one of two things: either an explicitly provided value such as a number, or else the name of an operation, followed by as many expressions as necessary to provide its inputs* (CSLS 1997 v1, p. 18). Thus, `evenp 4` is an expression in the latter sense.  However, this invocation does not 
+specify what to do with the resulting value.
 
 A **complete instruction** in Logo hence describes an action which says what to do with its inputs for which it 
 *consists of the name of a command, followed by as many expressions as necessary to provide its inputs* (CSLS 1997 v1, p. 17).
 
-In this example, a proper action might be to `show` the `output` of the invocation of `evenp` with `4`, so a complete instruction could be:
+In this example, an appropriate action might be to `show` the value computed by the invocation of `evenp` with `4`. 
+A complete instruction could therefore be:
 ```logo
 ? show evenp 4
 true

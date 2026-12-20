@@ -158,6 +158,7 @@ bar
 foo
 ```
 To retrieve the datum of `foo` through the new global variable `baz`, this relation must be made explicit with `thing`:
+```logo
 ? show thing :baz
 bar
 ```

@@ -148,3 +148,17 @@ hello
 If no accessible variable with the name passed to `make` exists, `make` creates a **global variable** at the 
 **top level** of the workspace, where it remains available throughout the Logo session unless explicitly erased. 
 The inputs of a procedure, by contrast, are **local variables** which cease to exist when their procedure terminates.
+
+Variables can also hold the names of other variables as their datum.
+```logo
+? show foo
+bar
+? make "baz "foo 
+? show baz
+foo
+```
+To retrieve the datum of `foo` through the new global variable `baz`, this relation must be made explicit with `thing`:
+? show thing :baz
+bar
+```
+The same technique can be used with local variables.

@@ -5,7 +5,7 @@ The cLogos project adopts the terminological decisions made in the book series
 
 Following the CSLS terminology, a **procedure** *is a piece of a computer program that has a particular specialised task* 
 (CSLS 1997 v1, p. 11). 
-This is the *general* term which subsumes two particular terms:
+This is the *general* term encompassing two more specific terms:
 
 - An **operation** *is a procedure that computes a value and outputs it* (CSLS 1997 v1, p.17).
 - A **command** *is a procedure that does* not *output a value but instead has some* effect 
@@ -23,9 +23,9 @@ to evenp :nmb
 end
 ```
 
-The two words `to` and `end` delimit the definition of the *operation* named `evenp`. This procedure name is associated with its *input*, indicated with a colon, in the same line, and with the content of the following line. 
+The two words `to` and `end` delimit the definition of the *operation* named `evenp`. This procedure name is associated with its *input*, indicated by a colon, in the same line, and with the content of the following line. 
 
-Here, `output` is a *command* that terminates the execution of the procedure `evenp` and hands on the value computed by the *operation* `equalp` as the output of `evenp`. There, the first input is the value passed on by `remainder` handling the inputs `nmb` and `2`. 
+In that line, `output` is a *command* that terminates the execution of the procedure `evenp` and hands on the value computed by the *operation* `equalp` as the output of `evenp`. Here, the first input is the value passed on by `remainder` handling the inputs `nmb` and `2`. 
 The output of `remainder` is the remainder of the division of `nmb` by `2`. For an even number, this remainder is `0`. The second input of `equalp` is also `0`. For an even number, this equals the first input so the output is `true`. For an odd number, the remainder is `1`, and `equalp` therefore hands on `false`.
 
 Such a procedure can be **invoked** which *means to carry it out, to do what the procedure says* (CSLS 1997 v1, p. 13). In other programming
@@ -42,7 +42,7 @@ You don't say what to do with  true
 The invocation of `evenp 4` is a valid **expression** specifying an operation and providing its input. A Logo expression *is one of two things: either an explicitly provided value such as a number, or else the name of an operation, followed by as many expressions as necessary to provide its inputs* (CSLS 1997 v1, p. 18). Thus, `evenp 4` is an expression in the latter sense.  However, this invocation does not 
 specify what to do with the resulting value.
 
-A **complete instruction** in Logo hence describes an action which says what to do with its inputs for which it 
+A **complete instruction** in Logo therefore describes an action. It  
 *consists of the name of a command, followed by as many expressions as necessary to provide its inputs* (CSLS 1997 v1, p. 17).
 
 In this example, an appropriate action might be to `show` the value computed by the invocation of `evenp` with `4`. 
@@ -88,5 +88,10 @@ A Logo **datum** is *either a word or a list* (CSLS 1997 v1, p. 20). Thus the fo
 at the same time:
 ```logo
 ? show [A [nested list] containing [9 [words and]] 2 sentences.]
+[A [nested list] containing [9 [words and]] 2 sentences.]
+```
+The outer brackets delimit and quote the whole list, which consequently evaluates to itself. The same list can also be constructed explicitly using the `list` operation:
+```logo
+? show (list "A (list "nested "list) "containing (list 9 (list "words "and)) "2 "sentences.)
 [A [nested list] containing [9 [words and]] 2 sentences.]
 ```

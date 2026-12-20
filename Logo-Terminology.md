@@ -134,4 +134,17 @@ commonly, the *argument* of the procedure.
 ? show evenp 5
 false
 ```
-Thus, the input variable of a Logo procedure is created when the procedure is invoked.
+Thus, the input variable of a Logo procedure is created when the procedure is invoked. 
+Its value can subsequently be changed using `make`:
+```logo
+to change :in
+ make "in "hello
+ output :in
+end
+
+? print change 5
+hello
+```
+If no accessible variable with the name passed to `make` exists, `make` creates a **global variable** at the 
+**top level** of the workspace, where it remains available throughout the Logo session unless explicitly erased. 
+The inputs of a procedure, by contrast, are **local variables** which cease to exist when their procedure terminates.

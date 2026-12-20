@@ -1,7 +1,10 @@
 The cLogos project adopts the terminological decisions made in the book series 
 [Computer Science Logo Style](https://people.eecs.berkeley.edu/~bh/v1-toc2.html) (CSLS). 
 
-Following this, a **procedure** *is a piece of a computer program that has a particular specialised task* (CSLS 1997 v1, p. 11). 
+# Foundational terms
+
+Following the CSLS terminology, a **procedure** *is a piece of a computer program that has a particular specialised task* 
+(CSLS 1997 v1, p. 11). 
 This is the *general* term which subsumes two particular terms:
 
 - An **operation** *is a procedure that computes a value and outputs it* (CSLS 1997 v1, p.17).
@@ -33,7 +36,7 @@ Logo ought to perform (CSLS 1997 v1, p. 12).
 In Logo, invoking an operation alone is an incomplete instruction. So, trying to hand the input `4` on to `evenp` will make Logo complain:
 ```logo
 ? evenp 4
-You don't say what to do with true
+You don't say what to do with  true
 ?
 ```
 The invocation of `evenp 4` is a valid **expression** specifying an operation and providing its input. A Logo expression *is one of two things: either an explicitly provided value such as a number, or else the name of an operation, followed by as many expressions as necessary to provide its inputs* (CSLS 1997 v1, p. 18). Thus, `evenp 4` is an expression in the latter sense.  However, this invocation does not 
@@ -57,5 +60,33 @@ However, passing only the name of an operation that takes inputs does not consti
 to provide its inputs are missing:
 ```logo
 ? evenp
-not enough inputs to evenp
+not enough inputs to  evenp
+```
+Therefore, a valid expression can be **evaluated**, meaning that its value is determined. If the expression specifies an operation, this involves invoking the operation, which operates on its provided inputs *to compute the value of the expression* (CSLS 1997 v1, p. 13). 
+
+In this context, **quoting** something means preventing *it from being evaluated*; the quoted expression *evaluates to itself*: *its value* 
+after *evaluation is the same as what it is* before *evaluation* (CSLS 1997 v1, p. 18). Hence, quoting `evenp` yields that word 
+as output:
+```logo
+? "evenp
+You don't say what to do with  evenp
+? show "evenp
+evenp
+```
+In Logo, a **word** is a data object consisting of a sequence of characters. Numbers are also words, **numeric words** 
+([Harvey 2024](https://people.eecs.berkeley.edu/~bh/downloads/ucblogo.pdf), p. 2). The double quotation mark is only used to 
+quote words. If a word other than a number is not quoted, Logo interprets it as the *name* of a procedure to be invoked.  
+Numeric words do not need to be quoted explicitly.
+```logo
+? show 4
+4
+? show "4
+4
+```
+A Logo **sentence** is a **list** whose elements are only words. An alternative label for sentence is *flat list*, or *unnested list*. 
+A Logo **datum** is *either a word or a list* (CSLS 1997 v1, p. 20). Thus the following list is itself a datum and a data container 
+at the same time:
+```logo
+? show [A [nested list] containing [9 [words and]] 2 sentences.]
+[A [nested list] containing [9 [words and]] 2 sentences.]
 ```

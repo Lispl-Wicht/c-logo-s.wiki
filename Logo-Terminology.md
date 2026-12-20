@@ -12,7 +12,7 @@ Therefore, the **output** of an operation is *a value that* this procedure *comp
 that needs an input* (CSLS 1997 v1, p. 13). Conversely, the **input** of a procedure, either a command or an operation, 
 *is a piece of information [...] that Logo procedures can handle* if they **accept** inputs (CSLS 1997 v1, p. 12).
 
-An example of the definition of a Logo operation that takes one input `nmb` may be as follows:
+An example of the definition of a Logo operation that **takes** one input `nmb` may be as follows:
 ```logo
 to evenp :nmb
  output equalp remainder :nmb 2 ~

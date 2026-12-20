@@ -75,8 +75,9 @@ evenp
 ```
 In Logo, a **word** is a data object consisting of a sequence of characters. Numbers are also words, **numeric words** 
 ([Harvey 2024](https://people.eecs.berkeley.edu/~bh/downloads/ucblogo.pdf), p. 2). The double quotation mark is only used to 
-quote words. If a word other than a number is not quoted, Logo interprets it as the *name* of a procedure to be invoked. 
-Numeric words do not need to be quoted explicitly.
+quote words. If a word other than a number is not quoted, Logo interprets it as a *name*. Depending on the context, this name may refer 
+to a procedure to invoke or, in Berkeley Logo, to a variable whose value is to be retrieved if no procedure with this name exists. Numeric 
+words do not need to be quoted explicitly.
 ```logo
 ? show 4
 4
@@ -84,8 +85,8 @@ Numeric words do not need to be quoted explicitly.
 4
 ```
 A Logo **sentence** is a **list** whose elements are only words. An alternative label for sentence is *flat list*, or *unnested list*. 
-A Logo **datum** is *either a word or a list* (CSLS 1997 v1, p. 20). Thus the following list is itself a datum and a data container 
-at the same time:
+A Logo **datum** is *either a word or a list* (CSLS 1997 v1, p. 20), or an *array*. Thus the following list is itself a datum and 
+a data container at the same time:
 ```logo
 ? show [A [nested list] containing [9 [words and]] 2 sentences.]
 [A [nested list] containing [9 [words and]] 2 sentences.]
@@ -95,3 +96,26 @@ The outer brackets delimit and quote the whole list, which consequently evaluate
 ? show (list "A (list "nested "list) "containing (list 9 (list "words "and)) "2 "sentences.)
 [A [nested list] containing [9 [words and]] 2 sentences.]
 ```
+
+# Further terminology
+
+A **variable** *is a named container that holds a* datum (Harvey 2024, p. 2). Thus a *variable has a* name *and a* 
+**thing** or *value* which is the datum (CSLS 1997 v1, p. 40). Such a variable can be created with `make`, by associating
+a name with a thing:
+```logo
+? make "foo "bar
+?
+```
+This instruction has no visible effect, but changes the Logo **workspace**. The workspace is that segment of memory in which 
+procedures are stored and variables are made. After `foo` has been created, its value can be accessed in three ways:
+```logo
+? show foo
+bar
+? show thing "foo
+bar
+? show :foo
+bar
+```
+In Berkeley Logo, an unquoted word is first interpreted as the name of a procedure to invoke. If no procedure with that name exists, Logo interprets the word as a variable name and retrieves its value (Harvey 2024, p. 3).
+
+The second option explicitly passes the variable's name to `thing`. The third option, using the colon, is shorthand for the same operation: `:foo` is equivalent to `thing "foo` (Harvey 2024, p. 58). For avoiding ambiguities, the explicit options 2 and 3 are preferable to the implicit option 1. In Logo, the same name can be given to a procedure and a variable, and unquoted names default to a procedure lookup.

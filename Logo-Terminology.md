@@ -20,7 +20,7 @@ to evenp :nmb
 end
 ```
 
-The two words `to` and `end` delimit the definition of the *operation* named `evenp`. This procedure name is associated with its *input* starting with a colon in the same line, and with the content of the following line. 
+The two words `to` and `end` delimit the definition of the *operation* named `evenp`. This procedure name is associated with its *input*, indicated with a colon, in the same line, and with the content of the following line. 
 
 Here, `output` is a *command* that terminates the execution of the procedure `evenp` and hands on the value computed by the *operation* `equalp` as the output of `evenp`. There, the first input is the value passed on by `remainder` handling the inputs `nmb` and `2`. 
 The output of `remainder` is the remainder of the division of `nmb` by `2`. For an even number, this remainder is `0`. The second input of `equalp` is also `0`. For an even number, this equals the first input so the output is `true`. For an odd number, the remainder is `1`, and `equalp` therefore hands on `false`.

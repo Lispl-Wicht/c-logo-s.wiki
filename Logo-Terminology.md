@@ -42,7 +42,7 @@ You don't say what to do with  true
 The invocation of `evenp 4` is a valid **expression** specifying an operation and providing its input. A Logo expression *is one of two things: either an explicitly provided value such as a number, or else the name of an operation, followed by as many expressions as necessary to provide its inputs* (CSLS 1997 v1, p. 18). Thus, `evenp 4` is an expression in the latter sense.  However, this invocation does not 
 specify what to do with the resulting value.
 
-A **complete instruction** in Logo therefore describes an action. It  
+A **complete instruction** in Logo therefore describes an action. It 
 *consists of the name of a command, followed by as many expressions as necessary to provide its inputs* (CSLS 1997 v1, p. 17).
 
 In this example, an appropriate action might be to `show` the value computed by the invocation of `evenp` with `4`. 
@@ -75,7 +75,7 @@ evenp
 ```
 In Logo, a **word** is a data object consisting of a sequence of characters. Numbers are also words, **numeric words** 
 ([Harvey 2024](https://people.eecs.berkeley.edu/~bh/downloads/ucblogo.pdf), p. 2). The double quotation mark is only used to 
-quote words. If a word other than a number is not quoted, Logo interprets it as the *name* of a procedure to be invoked.  
+quote words. If a word other than a number is not quoted, Logo interprets it as the *name* of a procedure to be invoked. 
 Numeric words do not need to be quoted explicitly.
 ```logo
 ? show 4

@@ -118,4 +118,20 @@ bar
 ```
 In Berkeley Logo, an unquoted word is first interpreted as the name of a procedure to invoke. If no procedure with that name exists, Logo interprets the word as a variable name and retrieves its value (Harvey 2024, p. 3).
 
-The second option explicitly passes the variable's name to `thing`. The third option, using the colon, is shorthand for the same operation: `:foo` is equivalent to `thing "foo` (Harvey 2024, p. 58). For avoiding ambiguities, the explicit options 2 and 3 are preferable to the implicit option 1. In Logo, the same name can be given to a procedure and a variable, and unquoted names default to a procedure lookup.
+The second option explicitly passes the variable's name to `thing`. The third option, using the colon, is shorthand for the same operation: `:foo` is equivalent to `thing "foo` (Harvey 2024, p. 58). For avoiding ambiguities, the explicit options 2 and 3 are preferable to the implicit option 1. In Logo, the same name can be given to a procedure and a variable, and unquoted names *default* to a procedure lookup.
+
+Revisiting the definition of `evenp` shows that a procedure's inputs are associated with variables:
+```logo
+to evenp :nmb
+ output equalp remainder :nmb 2 ~
+               0
+end
+```
+In other programming languages, the input variable `:nmb` in the first line of the procedure definition would be called the 
+*formal parameter* of `evenp`. The value supplied when `evenp` is invoked would be called the *actual parameter*, or more 
+commonly, the *argument* of the procedure.
+```logo
+? show evenp 5
+false
+```
+Thus, the input variable of a Logo procedure is created when the procedure is invoked.

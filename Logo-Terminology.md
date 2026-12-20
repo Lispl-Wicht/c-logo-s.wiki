@@ -53,7 +53,8 @@ Since explicitly provided values are expressions as well, the following is also 
 ? show 4
 4
 ```
-However, passing only the name of a procedure that takes inputs is an invalid expression, lacking necessary informations to determine a value:
+However, passing only the name of an operation that takes inputs does not constitute a valid expression, because the expressions necessary 
+to provide its inputs are missing:
 ```logo
 ? evenp
 not enough inputs to evenp

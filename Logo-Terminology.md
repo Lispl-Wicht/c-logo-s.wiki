@@ -1,0 +1,53 @@
+The cLogos project adopts the terminological decisions made in the book series 
+[Computer Science Logo Style](https://people.eecs.berkeley.edu/~bh/v1-toc2.html) (CSLS). 
+
+Following this, a **procedure** *is a piece of a computer program that has a particular specialised task* (CSLS 1997 v1, p. 11). 
+This is the *general* term which subsumes two particular terms:
+
+- An **operation** *is a procedure that computes a value and outputs it* (CSLS 1997 v1, p.17).
+- A **command** *is a procedure that does* not *output a value but instead has some* effect 
+  *such as printing something on the screen, moving a turtle, or making a sound.* (ibid.).
+
+Therefore, the **output** of an operation is *a value that* this procedure *computes and hands on to another procedure 
+that needs an input* (CSLS 1997 v1, p. 13). Conversely, the **input** of a procedure, either a command or an operation, 
+*is a piece of information [...] that Logo procedures can handle* if they **accept** inputs (CSLS 1997 v1, p. 12).
+
+An example of the definition of a Logo operation that takes one input `nmb` may be as follows:
+```logo
+to evenp :nmb
+ output equalp remainder :nmb 2 ~
+               0
+end
+```
+
+The two words `to` and `end` delimit the definition of the *operation* named `evenp`. This procedure name is associated with its *input* starting with a colon in the same line, and with the content of the following line. 
+
+Here, `output` is a *command* that terminates the execution of the procedure `evenp` and hands on the value computed by the *operation* `equalp` as the output of `evenp`. There, the first input is the value passed on by `remainder` handling the inputs `nmb` and `2`. 
+The output of `remainder` is the remainder of the division of `nmb` by `2`. For an even number, this remainder is `0`. The second input of `equalp` is also `0`, which for an even number equals the first input. In this case, `equalp` outputs `true` to `output` which hands this value on.
+
+Such a procedure can be **invoked** which *means to carry it out, to do what the procedure says* (CSLS 1997 v1, p. 13). In other programming
+languages the equivalent term may be *calling* instead of invoking. In Logo, procedures are invoked with **instructions** which therefore 
+tell Logo *to do something*, so *an instruction has to contain enough information to specify exactly what* action 
+Logo ought to perform (CSLS 1997 v1, p. 12). 
+
+In Logo, an operation cannot be invoked alone. So, trying to hand the input `4` on to `evenp` will be insufficient:
+```logo
+? evenp 4
+You don't say what to do with true
+?
+```
+The invocation of `evenp 4` is a valid **expression** specifying an operation and providing its input. A Logo expression *is one of two things: either an explicitly provided value such as a number, or else the name of an operation, followed by as many expressions as necessary to provide its inputs* (CSLS 1997 v1, p. 18). Thus, `evenp 4` is an expression in the latter sense.  However, this invocation lacks the information what to do with the resulting value.
+
+A **complete instruction** in Logo hence describes an action which says what to do with its inputs for which it 
+*consists of the name of a command, followed by as many expressions as necessary to provide its inputs* (CSLS 1997 v1, p. 17).
+
+In this example, a proper action might be to `show` the `output` of the invocation of `evenp` with `4`, so a complete instruction could be:
+```logo
+? show evenp 4
+true
+```
+Since explicitly provided values are expressions as well, the following is also a complete instruction:
+```logo
+? show 4
+4
+```

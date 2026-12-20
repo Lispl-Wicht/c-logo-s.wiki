@@ -9,7 +9,7 @@ This is the *general* term encompassing two more specific terms:
 
 - An **operation** *is a procedure that computes a value and outputs it* (CSLS 1997 v1, p.17).
 - A **command** *is a procedure that does* not *output a value but instead has some* effect 
-  *such as printing something on the screen, moving a turtle, or making a sound.* (ibid.).
+  *such as printing something on the screen, moving a turtle, or making a sound* (ibid.).
 
 Therefore, the **output** of an operation is *a value that* this procedure *computes and hands on to another procedure 
 that needs an input* (CSLS 1997 v1, p. 13). Conversely, the **input** of a procedure, either a command or an operation, 

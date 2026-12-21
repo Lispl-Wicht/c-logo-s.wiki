@@ -296,9 +296,6 @@ end
 ? f 4
 13
 ```
-The input names and the instructions are the essential components of the procedure. Its name, `f`, provides a means of referring 
-to these components without having to reproduce them. Changing the name does not change the procedure itself. In certain contexts,
-it is also favourable to have the opportunity of deliberately abstaining from naming a procedure, merely using its necessary parts. 
-These contexts often involve short and simple functional procedures: **anonymous functions**.
+The input names and the instructions are the essential components of the procedure. Its name `f`, by contrast, is not substantial to this functional relationship. The same computation can be expressed by a mere procedure-text form and applied directly, without defining a named procedure.
 
 

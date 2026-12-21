@@ -302,7 +302,8 @@ end
 ```
 The variable name and the instruction are the essential components of the procedure. Its name `f`, by contrast, is not substantial to this functional relationship. The same computation can be expressed by a mere procedure-text form and applied directly, without defining a named procedure.
 ```logo
-? show apply [[x] [output sum product :m :x 1]] ~
+? show apply [[x] ~
+              [output sum product :m :x 1]] ~
 ~            [4]
 13
 ```

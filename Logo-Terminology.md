@@ -276,7 +276,7 @@ the command or operation `apply`.
 ? show apply [[in1 in2] [output sum :in1 :in2]] [2 3]
 5
 ```
-Here, `define` acts as the opposite of `text` (CSLS 1997 v2, p. 74): it associates a procedure-text form with a procedure name, 
+Here, `define` acts as *the opposite of `text`* (CSLS 1997 v2, p. 74): it associates a procedure-text form with a procedure name, 
 thereby defining or redefining the procedure. In turn, `apply` uses the same procedure-text form directly without associating 
 it with any name.
 

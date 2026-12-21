@@ -97,7 +97,7 @@ The outer brackets delimit and quote the whole list, which consequently evaluate
 [A [nested list] containing [9 [words and]] 2 sentences.]
 ```
 
-# Further terminology
+# Further terms
 
 A **variable** is regarded as *a named container that holds a* datum (Harvey 2024, p. 2). Thus a *variable has a* name *and a* 
 **thing** or *value* which is the datum (CSLS 1997 v1, p. 40). Such a variable can be created with `make`, by associating
@@ -237,3 +237,12 @@ end
 something
 ```
 The counterpart of `local` is `global`, which provides variable names at top level. A `globalmake`, however, is not needed. As discussed above, invoking `make` with a name that does not refer to an existing variable creates a *global variable*, regardless of whether `make` is invoked at top level or from within a procedure.
+
+# Specific terms
+
+Berkeley Logo provides three **special forms**, of which one is central to the discussion here. 
+(The other two are too specific to be discussed here.) 
+In Logo, a special form *takes as its inputs the actual words typed in the instruction line, as if they were all quoted, rather 
+than the results of evaluating expressions to provide the inputs* (Harvey 2024, p. 55). This describes the behaviour of `to`, 
+which takes the procedure definition as its input and continues reading it until the keyword `end` is reached, as demonstrated 
+throughout the examples above.

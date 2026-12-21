@@ -287,7 +287,7 @@ it with any name.
 The ability to use a procedure-text form without associating it with a name allows Logo to express **anonymous procedures**, also called **nameless procedures**. When such a procedure is an operation that produces an output, it can also be regarded as an 
 **anonymous function**. A Logo procedure is considered **functional** *if it always gives the same output when invoked with the same input(s)* (CSLS 1997 v1, p. 60). This assumes that any global variables on which it may depend remain unchanged.
 
-Such a procedure may express a mathematical function such as $f(x) = mx + 1$ as follows:
+Such a procedure may express a mathematical function, e.g., $f(x) = mx + 1$ as follows:
 ```logo
 global "m
 

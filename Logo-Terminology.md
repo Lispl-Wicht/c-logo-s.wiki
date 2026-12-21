@@ -300,7 +300,7 @@ end
 ? f 4
 13
 ```
-The input names and the instructions are the essential components of the procedure. Its name `f`, by contrast, is not substantial to this functional relationship. The same computation can be expressed by a mere procedure-text form and applied directly, without defining a named procedure.
+The variable name and the instruction are the essential components of the procedure. Its name `f`, by contrast, is not substantial to this functional relationship. The same computation can be expressed by a mere procedure-text form and applied directly, without defining a named procedure.
 ```logo
 ? show apply [[x] [output sum product :m :x 1]] ~
 ~            [4]

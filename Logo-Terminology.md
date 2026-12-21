@@ -99,6 +99,8 @@ The outer brackets delimit and quote the whole list, which consequently evaluate
 
 # Further terms
 
+## Variables and scope
+
 A **variable** is regarded as *a named container that holds a* datum (Harvey 2024, p. 2). Thus a *variable has a* name *and a* 
 **thing** or *value* which is the datum (CSLS 1997 v1, p. 40). Such a variable can be created with `make`, by associating
 a name with a thing:
@@ -238,7 +240,7 @@ something
 ```
 The counterpart of `local` is `global`, which provides variable names at top level. A `globalmake`, however, is not needed. As discussed above, invoking `make` with a name that does not refer to an existing variable creates a *global variable*, regardless of whether `make` is invoked at top level or from within a procedure.
 
-# Specific terms
+## Special forms
 
 Berkeley Logo provides three **special forms**, of which one is central to the discussion here. 
 (The other two are too specific to be discussed here.) 

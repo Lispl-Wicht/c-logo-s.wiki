@@ -168,7 +168,8 @@ bar
 ```
 The same technique can be used with local variables. 
 
-Global and local variables in Logo therefore differ in their *lifetime*. And they differ in their *visibility*. A global variable is accessible from top level and from within any procedure, unless it is shadowed by a local variable of the same name. A local variable, by contrast, cannot be accessed from top level but from within the procedure that created it. Consequently, this local variable is also visible to the first procedure's **subprocedures**, and to the subprocedures of these subprocedures. A subprocedure is a procedure 
+Global and local variables in Logo therefore differ in their *lifetime*. And they differ in their *visibility*. A global variable is 
+accessible from top level and from within any procedure, unless it is shadowed by a local variable of the same name. A local variable, by contrast, cannot be accessed from top level but from within the procedure that created it. Consequently, this local variable is also visible to the first procedure's **subprocedures**, and to the subprocedures of these subprocedures. A subprocedure is a procedure 
 called from within another procedure. The calling procedure is its **superprocedure**. 
 
 This is demonstrated with the paradigmatic textbook example with one superprocedure and one subprocedure (CSLS 1997 v1, p. 50):
@@ -205,6 +206,33 @@ The local variable lookup is consistent with the more general rule for resolving
 > Logo looks for a variable of that name in the superprocedure of that
 > procedure. (ibid.)
 
-Consequently, using the same variable name in a subprocedure and one of its superprocedures does not cause a conflict. 
-The local variable belonging to the subprocedure is found first and therefore shadows the variable of the same name belonging 
-to the superprocedure.
+Consequently, using the same variable name in a subprocedure and one of its superprocedures does not lead to ambiguity. 
+The accessibility of variables in different parts of a Logo program is described by their **scope**. In Logo, the scope of 
+local variables is **dynamic**: their visibility follows the chain of procedure invocations. When local variables with the same 
+name occur in this chain, the one belonging to the currently running procedure is found first and hence takes precedence. This is 
+what is called **shadowing**.
+
+Local variables are not only created through inputs to procedures. The command `local` also creates a local variable, associating a 
+name with a storage location in the currently running procedure. The variable initially has no value. A subsequent invocation of 
+`make` can assign one to it.
+```logo
+to add.a.thing :input 
+ local "within
+ make "within 2
+ output sum :input :within
+end
+
+? print add.a.thing 3
+5
+```
+A local variable can also be created in a superprocedure and subsequently assigned or reassigned in its subprocedures.
+Initial assignment is also possible through `localmake`, which creates a local variable and assigns its initial value.
+```logo
+to output.a.thing  
+ localmake "within "something
+ output :within
+end
+
+? print output.a.thing
+something
+```

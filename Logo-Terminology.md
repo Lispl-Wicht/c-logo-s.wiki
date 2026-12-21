@@ -168,7 +168,7 @@ bar
 ```
 The same technique can be used with local variables. 
 
-Global and local variables in Logo therefore differ in their *lifetime*. And they differ in their *visibility*. A global variable is 
+Global and local variables in Logo therefore differ in their *lifetime*. And they differ in their *visibility*: a global variable is 
 accessible from top level and from within any procedure, unless it is shadowed by a local variable of the same name. A local variable, by contrast, cannot be accessed from top level but from within the procedure that created it. Consequently, this local variable is also visible to the first procedure's **subprocedures**, and to the subprocedures of these subprocedures. A subprocedure is a procedure 
 called from within another procedure. The calling procedure is its **superprocedure**. 
 

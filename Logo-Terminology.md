@@ -214,11 +214,11 @@ what is called **shadowing**.
 
 Local variables are not only created through inputs to procedures. The command `local` also creates a local variable, associating a 
 name with a storage location in the currently running procedure. The variable initially has no value. A subsequent invocation of 
-`make` can assign one to it.
+`make` can **assign** one to it.
 ```logo
 to add.a.thing :input 
- local "within
- make "within 2
+ local "within  ; <-- creation
+ make "within 2 ; <-- assignment
  output sum :input :within
 end
 

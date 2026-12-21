@@ -242,9 +242,8 @@ The counterpart of `local` is `global`, which provides variable names at top lev
 
 ## Special forms
 
-Berkeley Logo provides three **special forms**, of which one is central to the discussion here. 
-(The other two are too specific to be discussed here.) 
-In Logo, a special form *takes as its inputs the actual words typed in the instruction line, as if they were all quoted, rather 
+Berkeley Logo provides three **special forms**, of which one is central to the discussion here. In Logo, 
+a special form *takes as its inputs the actual words typed in the instruction line, as if they were all quoted, rather 
 than the results of evaluating expressions to provide the inputs* (Harvey 2024, p. 55). 
 
 Thus, in general, *special form* denotes a special evaluation behaviour. This describes `to`, which takes the procedure definition 

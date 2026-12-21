@@ -99,7 +99,7 @@ The outer brackets delimit and quote the whole list, which consequently evaluate
 
 # Further terminology
 
-A **variable** *is a named container that holds a* datum (Harvey 2024, p. 2). Thus a *variable has a* name *and a* 
+A **variable** is regarded as *a named container that holds a* datum (Harvey 2024, p. 2). Thus a *variable has a* name *and a* 
 **thing** or *value* which is the datum (CSLS 1997 v1, p. 40). Such a variable can be created with `make`, by associating
 a name with a thing:
 ```logo
@@ -107,7 +107,11 @@ a name with a thing:
 ?
 ```
 This instruction has no visible effect, but changes the Logo **workspace**. The workspace is that segment of memory in which 
-procedures are stored and variables are made. After `foo` has been created, its value can be accessed in three ways:
+procedures are stored and variables are made. A variable can therefore also be understood as a named storage location in the 
+Logo workspace, holding a datum that can be retrieved or changed by referring to the variable's name. More generally, a 
+variable establishes an association between a name and a storage location in which a datum is held.
+
+After `foo` has been created, its value can be accessed in three ways:
 ```logo
 ? show foo
 bar

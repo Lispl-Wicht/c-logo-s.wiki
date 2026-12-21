@@ -166,4 +166,45 @@ To retrieve the datum of `foo` through the new global variable `baz`, this relat
 ? show thing :baz
 bar
 ```
-The same technique can be used with local variables.
+The same technique can be used with local variables. 
+
+Global and local variables in Logo therefore differ in their *lifetime*. And they differ in their *visibility*. A global variable is accessible from top level and from within any procedure, unless it is shadowed by a local variable of the same name. A local variable, by contrast, cannot be accessed from top level but from within the procedure that created it. Consequently, this local variable is also visible to the first procedure's **subprocedures**, and to the subprocedures of these subprocedures. A subprocedure is a procedure 
+called from within another procedure. The calling procedure is its **superprocedure**. 
+
+This is demonstrated with the paradigmatic textbook example with one superprocedure and one subprocedure (CSLS 1997 v1, p. 50):
+```logo
+to top :outer :inner
+print [I’m in top.]
+print sentence [:outer is] :outer
+print sentence [:inner is] :inner
+bottom "x
+print [I’m in top again.]
+print sentence [:outer is] :outer
+print sentence [:inner is] :inner
+end
+
+to bottom :inner
+print [I’m in bottom.]
+print sentence [:outer is] :outer
+print sentence [:inner is] :inner
+end
+
+? top "a "b
+I’m in top.
+:outer is a
+:inner is b
+I’m in bottom.
+:outer is a
+:inner is x
+I’m in top again.
+:outer is a
+:inner is b
+```
+The local variable lookup is consistent with the more general rule for resolving procedure and variable names discussed above:
+> If a procedure refers to a variable that does not belong to that procedure,
+> Logo looks for a variable of that name in the superprocedure of that
+> procedure. (ibid.)
+
+Consequently, using the same variable name in a subprocedure and one of its superprocedures does not cause a conflict. 
+The local variable belonging to the subprocedure is found first and therefore shadows the variable of the same name belonging 
+to the superprocedure.

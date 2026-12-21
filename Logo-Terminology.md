@@ -245,6 +245,8 @@ The counterpart of `local` is `global`, which provides variable names at top lev
 Berkeley Logo provides three **special forms**, of which one is central to the discussion here. 
 (The other two are too specific to be discussed here.) 
 In Logo, a special form *takes as its inputs the actual words typed in the instruction line, as if they were all quoted, rather 
-than the results of evaluating expressions to provide the inputs* (Harvey 2024, p. 55). This describes the behaviour of `to`, 
-which takes the procedure definition as its input and continues reading it until the keyword `end` is reached, as demonstrated 
-throughout the examples above.
+than the results of evaluating expressions to provide the inputs* (Harvey 2024, p. 55). Thus, in general, *special form* denotes a special evaluation behaviour. This describes `to`, which takes the procedure definition as its input and continues reading it until the keyword `end` 
+is reached, as demonstrated throughout the examples above.
+
+However, it still is a *command* that that initiates the definition of a procedure.  This involves associating a procedure 
+name with its inputs and with the sequence of instructions that describes its behaviour.

@@ -248,5 +248,5 @@ In Logo, a special form *takes as its inputs the actual words typed in the instr
 than the results of evaluating expressions to provide the inputs* (Harvey 2024, p. 55). Thus, in general, *special form* denotes a special evaluation behaviour. This describes `to`, which takes the procedure definition as its input and continues reading it until the keyword `end` 
 is reached, as demonstrated throughout the examples above.
 
-However, it still is a *command* that that initiates the definition of a procedure.  This involves associating a procedure 
+However, it still is a *command* that initiates the definition of a procedure.  This involves associating a procedure 
 name with its inputs and with the sequence of instructions that describes its behaviour.

@@ -270,7 +270,7 @@ The procedure-text form of `add.a.thing` demonstrates a procedure with more than
 
 The general term for such lists is **template lists**, or simply **templates**. A procedure-text form represents 
 the structure of a procedure independently of its name. It can be supplied as an input to the command `define`, or 
-the command or operation `apply`. 
+to the command or operation `apply`. 
 ```logo
 ? define "add.a.thing [[in1 in2] [output sum :in1 :in2]]
 ? show add.a.thing 2 3

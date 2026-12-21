@@ -259,7 +259,9 @@ The operation `text` outputs the **procedure-text form** of a named procedure, s
 ? show text "evenp
 [[nmb] [output equalp remainder :nmb 2 0]]
 ```
-Thus, a procedure-text form is a nested list containing the input name(s) of a procedure and its instruction(s). 
+Thus, a procedure-text form is a nested list containing the input name(s) of a procedure in its first sublist, and its 
+instruction(s) in the following sublist(s).
+ 
 The procedure-text form of `add.a.thing` demonstrates a procedure with more than one instruction.
 ```logo
 ? show text "add.a.thing

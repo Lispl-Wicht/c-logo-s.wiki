@@ -236,3 +236,4 @@ end
 ? print output.a.thing
 something
 ```
+The counterpart of `local` is `global`, which provides variable names at top level. A `globalmake`, however, is not needed. As discussed above, invoking `make` with a name that does not refer to an existing variable creates a global variable, regardless of whether `make` is invoked at top level or from within a procedure.

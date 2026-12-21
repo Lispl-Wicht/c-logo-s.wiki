@@ -107,7 +107,7 @@ a name with a thing:
 ?
 ```
 This instruction has no visible effect, but changes the Logo **workspace**. The workspace is that segment of memory in which 
-procedures are stored and variables are made. A variable can therefore also be understood as a named storage location in the 
+procedures are stored and variables are created. A variable can therefore also be understood as a named storage location in the 
 Logo workspace, holding a datum that can be retrieved or changed by referring to the variable's name. More generally, a 
 variable establishes an association between a name and a storage location in which a datum is held.
 

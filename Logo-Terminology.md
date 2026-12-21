@@ -251,7 +251,7 @@ Thus, in general, *special form* denotes a special evaluation behaviour. This de
 as its input and continues reading it until the keyword `end` is reached, as demonstrated throughout the examples above.
 
 However, it still is a *command* that initiates the definition of a procedure.  This involves associating a procedure 
-name with its inputs and with the sequence of instructions that describes its behaviour.
+name with its inputs in the current workspace, and with the sequence of instructions that describes its behaviour.
 
 ## Templates
 

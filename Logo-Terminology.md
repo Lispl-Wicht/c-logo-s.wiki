@@ -254,3 +254,40 @@ name in the current workspace with its inputs and with the sequence of instructi
 
 ## Templates
 
+Logo provides **anonymous functions** or **nameless functions**. A Logo procedure is considered **functional** 
+*if it always gives the same output when invoked with the same input(s)* (CSLS 1997 v1, p. 60). This assumes that any global 
+variables on which it may depend remain unchanged.
+
+Such a procedure may express a mathematical function such as $f(x) = mx + 1$ as follows:
+```logo
+global "m
+
+make "m 3
+
+to f :x
+ output :m * :x + 1
+end
+
+? f 4
+13
+```
+The input names and the instructions are the essential components of the procedure. Its name, `f`, provides a means of referring 
+to these components without having to reproduce them. Changing the name does not change the procedure itself. In certain contexts,
+it is also favourable to have the opportunity of deliberately abstaining from naming a procedure, merely using its necessary parts. 
+These contexts often involve short and simple functional procedures: *anonymous functions*.
+
+In Logo, such a procedure—more precisely, an operation—may be a nested list containing the input names and the instruction(s) of the
+procedure, called a **template list**. The following example uses the **procedure-text form** of a template:
+```Logo
+[[x] [output :m * :x + 1]]
+```
+This form can be used with the command `define` to explicitly associate a new name to that form,
+as well as to redefine the procedure text of an existing procedure name:
+```Logo
+? define "lineary [[x] [output :m * :x + 1]]
+? print lineary 2
+7
+? define "f [[x] [output :m * :x + 3]]
+? print f 2
+9
+```

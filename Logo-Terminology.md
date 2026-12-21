@@ -99,7 +99,7 @@ The outer brackets delimit and quote the whole list, which consequently evaluate
 
 # Further terms
 
-## Variables and scope
+## Variables and their scope
 
 A **variable** is regarded as *a named container that holds a* datum (Harvey 2024, p. 2). Thus a *variable has a* name *and a* 
 **thing** or *value* which is the datum (CSLS 1997 v1, p. 40). Such a variable can be created with `make`, by associating

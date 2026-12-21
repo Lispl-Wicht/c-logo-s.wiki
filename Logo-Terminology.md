@@ -275,7 +275,9 @@ the command or operation `apply`.
 ? define "add.a.thing [[in1 in2] [output sum :in1 :in2]]
 ? show add.a.thing 2 3
 5
-? show apply [[in1 in2] [output sum :in1 :in2]] [2 3]
+? show apply [[in1 in2] ~
+~             [output sum :in1 :in2]] ~
+~            [2 3]
 5
 ```
 Here, `define` acts as *the opposite of `text`* (CSLS 1997 v2, p. 74): it associates a procedure-text form with a procedure name, 
@@ -300,7 +302,8 @@ end
 ```
 The input names and the instructions are the essential components of the procedure. Its name `f`, by contrast, is not substantial to this functional relationship. The same computation can be expressed by a mere procedure-text form and applied directly, without defining a named procedure.
 ```logo
-? show apply [[x] [output :m * :x + 1]] [4]
+? show apply [[x] [output sum product :m :x 1]] ~
+~            [4]
 13
 ```
 

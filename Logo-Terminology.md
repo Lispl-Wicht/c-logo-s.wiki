@@ -369,3 +369,15 @@ hello
 hello
 ```
 Here, the complete instruction `print "hello` is passed to `repeat` as part of the instruction list supplied as its second input.
+
+The last form of templates, eventually, is the **named-procedure form** (Harvey 2024, p. 81). Here, the expressions or instructions 
+are abstracted away behind a *procedure name*, as in the following example:
+```logo
+? show apply "f [4]
+13
+```
+This is equivalent to invoking the named procedure directly:
+```logo
+? show f 4
+13
+```

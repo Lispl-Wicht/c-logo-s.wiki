@@ -357,7 +357,7 @@ this example from the manual (Harvey 2024, p. 81):
 
 The templates introduced so far are considered *a generalization of an **instruction list** or an **expression list** 
 in which slots are provided for the tool to insert varying data* (Harvey 2024, p. 80). The simplest and most common 
-forms of instruction lists and expression lists can thus be understood as **templates without slots**. 
+forms of instruction lists and expression lists can thus be understood as **without-slot form templates**. 
 They are lists containing Logo instructions or expressions but providing no slots for a tool to insert additional data. 
 This may be demonstrated with a simple iteration:
 ```logo

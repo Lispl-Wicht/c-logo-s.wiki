@@ -385,6 +385,7 @@ This is equivalent to invoking the named procedure directly:
 ? show f 4
 13
 ```
-So, in general, templates are Logo lists that represent instructions, expressions or procedures—also hidden behind a name—and can be supplied as data to other Logo procedures. Depending on the procedure receiving them, they can be evaluated directly, have their slots supplied with 
-additional data, or be evaluated repeatedly. Procedures that accept templates as inputs—**higher-order procedures**—can thus operate on 
-instructions, expressions or procedures supplied by their caller, rather than being restricted to a particular, predefined computation.
+So, in general, templates are Logo data that represent instructions, expressions or procedures—either directly as lists or indirectly through a procedure name—and can be supplied as inputs to other Logo procedures.  Depending on the procedure receiving them, they can be evaluated 
+directly, have their slots supplied with additional data, or be evaluated repeatedly. Procedures that accept templates as 
+inputs—**higher-order procedures**—can thus operate on instructions, expressions or procedures supplied by their caller, rather than being 
+restricted to a particular, predefined computation.

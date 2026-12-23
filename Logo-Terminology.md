@@ -330,9 +330,9 @@ it serves as the base case of the lambda form. More frequently, however, the fol
 The Berkeley Logo manual calls this the **named-slot form**, or simply the **lambda form**. In cLogos, *lambda-form templates* 
 is the general term encompassing both the procedure-text form and the named-slot form.
 
-In the context of apply, the first form is interpreted as a *procedure* with one input variable, `x`, and an instruction list. 
-The first element of the second input to `apply`, here `4`, is assigned to `x`. The procedure then executes its instruction 
-and outputs the computed value.
+In the context of apply, the first form is interpreted as a *procedure* with one input variable, `x`, and one or more 
+lists with instructions. The first element of the second input to `apply`, here `4`, is assigned to `x`. The procedure 
+then executes its instruction and outputs the computed value.
 
 The second form, by contrast, is interpreted as a named-slot template. Its first sublist specifies the local variable `x` 
 to be created and supplied with the corresponding input. The *expression* `sum product :m :x 1` is then evaluated using 

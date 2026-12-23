@@ -370,6 +370,10 @@ hello
 ```
 Here, the complete instruction `print "hello` is passed to `repeat` as part of the instruction list supplied as its second input.
 
+In general, the templates introduced so far can be divided into **expression templates** (CSLS 1997 v1, p. 92) and 
+**instruction templates** (CSLS 1997 v1, p. 94). Among the instruction templates, only the procedure-text form 
+allows `output` and `stop` to be used explicitly in the anonymous procedure.
+
 The final form of templates considered here is the **named-procedure form** (Harvey 2024, p. 81). Here, the expressions or 
 instructions are abstracted away behind a *procedure name*, as in the following example:
 ```logo

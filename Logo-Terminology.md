@@ -390,3 +390,31 @@ through a procedure name—and can be supplied as inputs to other Logo procedure
 evaluated directly, have their slots supplied with additional data, or be evaluated repeatedly. Procedures that accept templates as 
 inputs—**higher-order procedures**—can thus operate on instructions, expressions or procedures supplied by their caller, rather than being 
 restricted to a particular, predefined computation.
+
+## Library procedures and primitive procedures
+
+A **library procedure** is provided as part of a Logo implementation's library and is defined in Logo itself. 
+Berkeley Logo, for instance, is equipped with this definition of the library procedure `map`:
+```logo
+? show text "map
+[[map.template [template.lists] 2] [op map1 :template.lists 1]]
+
+? printout "map
+to map :map.template [:template.lists] 2
+op map1 :template.lists 1
+end
+```
+A **primitive procedure**, by contrast, is part of the interpreter's built-in procedure set and is implemented in the host language. 
+Its implementation is therefore part of the interpreter rather than a Logo-level procedure definition. Here, *primitive* means 
+"primordial" in the sense of being present from the outset, not "unsophisticated". Its procedure-text form cannot be the output of 
+`text`, and its definition cannot be printed out.
+```logo
+? show text "apply
+apply is a primitive
+
+? printout "apply
+apply is a primitive
+```
+User-defined procedures can combine primitive and library procedures, as well as other user-defined procedures, into new procedures. 
+In this way, the available procedures can be extended by defining new ones in Logo itself. Ultimately, however, their execution relies on the 
+primitives and evaluation mechanisms provided by the interpreter.

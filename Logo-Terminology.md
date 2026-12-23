@@ -250,7 +250,7 @@ Thus, in general, *special form* denotes a special evaluation behaviour. This de
 as its input and continues reading it until the keyword `end` is reached, as demonstrated throughout the examples above.
 
 However, it still is a *command* that initiates the definition of a procedure.  This involves associating a procedure 
-name in the current workspace with its inputs and with the sequence of instructions that describes its behaviour
+name in the current workspace with its inputs and with the sequence of instructions that describes its behaviour.
 
 ## Templates
 
@@ -332,7 +332,7 @@ is the general term encompassing both the procedure-text form and the named-slot
 
 In the context of `apply`, the first form is interpreted as a *procedure* with one input variable, `x`, and one or more lists 
 of instructions that together constitute its **procedure body**. The first element of the second input to `apply`, here `4`, is 
-assigned to `x`. The procedure then executes its instruction and *outputs* the computed value.
+assigned to `x`. The procedure then executes its body and *outputs* the computed value.
 
 The second form, by contrast, is interpreted as a named-slot form template. Its first sublist specifies the local variable `x` 
 to be created—the *named slot*—and supplied with the corresponding input. In this example, `x` receives the value `4` from the 
@@ -356,8 +356,8 @@ this example from the manual (Harvey 2024, p. 81):
 ```
 
 The templates introduced so far are considered *a generalization of an **instruction list** or an **expression list** 
-in which slots are provided for the tool to insert varying data* (Harvey 2024, p. 80). Thus, *the most simple case of*, 
-and most frequent use case of instruction lists and expression lists can be understood as **without-slot form templates**. 
+in which slots are provided for the tool to insert varying data* (Harvey 2024, p. 80). The simplest and most common 
+forms of instruction lists and expression lists can thus be understood as **templates without slots**. 
 They are lists containing Logo instructions or expressions but providing no slots for a tool to insert additional data. 
 This may be demonstrated with a simple iteration:
 ```logo
@@ -375,7 +375,7 @@ In general, the templates introduced so far can be divided into **expression tem
 allows `output` and `stop` to be used explicitly in the anonymous procedure.
 
 The final form of templates considered here is the **named-procedure form** (Harvey 2024, p. 81). Here, the expressions or 
-instructions are abstracted away behind a *procedure name*, as in the following example:
+instructions are hidden behind a *procedure name*, as in the following example:
 ```logo
 ? show apply "f [4]
 13

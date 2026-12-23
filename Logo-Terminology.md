@@ -330,7 +330,7 @@ it serves as the base case of the lambda form. More frequently, however, the fol
 The Berkeley Logo manual calls this the **named-slot form**, or simply the **lambda form**. In cLogos, *lambda-form templates* 
 is the general term encompassing both the procedure-text form and the named-slot form.
 
-In the context of apply, the first form is interpreted as a *procedure* with one input variable, `x`, and one or more lists 
+In the context of `apply`, the first form is interpreted as a *procedure* with one input variable, `x`, and one or more lists 
 of instructions that together constitute its **procedure body**. The first element of the second input to `apply`, here `4`, is 
 assigned to `x`. The procedure then executes its instruction and *outputs* the computed value.
 
@@ -356,10 +356,10 @@ this example from the manual (Harvey 2024, p. 81):
 ```
 
 The templates introduced so far are considered *a generalization of an **instruction list** or an **expression list** 
-in which slots are provided for the tool to insert varying data* (Harvey 2024, p. 80). Thus, *the most simple case of* 
-instruction lists and expression lists can be understood as **without-slot form templates**. They are lists containing Logo 
-instructions or expressions but providing no slots for a tool to insert additional data. This may be demonstrated with a 
-simple iteration:
+in which slots are provided for the tool to insert varying data* (Harvey 2024, p. 80). Thus, *the most simple case of*, 
+and most frequent use case of instruction lists and expression lists can be understood as **without-slot form templates**. 
+They are lists containing Logo instructions or expressions but providing no slots for a tool to insert additional data. 
+This may be demonstrated with a simple iteration:
 ```logo
 ? repeat 5 [print "hello]
 hello

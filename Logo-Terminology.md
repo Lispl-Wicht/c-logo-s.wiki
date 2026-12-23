@@ -330,10 +330,14 @@ it serves as the base case of the lambda form. More frequently, however, the fol
 The Berkeley Logo manual calls this the **named-slot form**, or simply the **lambda form**. In cLogos, *lambda-form templates* 
 is the general term encompassing both the procedure-text form and the named-slot form.
 
-In the context of apply, the first form is interpreted as a *procedure* with one input variable, `x`, and one or more 
-lists with instructions. The first element of the second input to `apply`, here `4`, is assigned to `x`. The procedure 
-then executes its instruction and outputs the computed value.
+In the context of apply, the first form is interpreted as a *procedure* with one input variable, `x`, and one or more lists 
+of instructions that together constitute its **procedure body**. The first element of the second input to `apply`, here `4`, is 
+assigned to `x`. The procedure then executes its instruction and *outputs* the computed value.
 
-The second form, by contrast, is interpreted as a named-slot template. Its first sublist specifies the local variable `x` 
-to be created and supplied with the corresponding input. The *expression* `sum product :m :x 1` is then evaluated using 
-that variable. In this example, `x` receives the value `4` from the first element of the second input to apply (Harvey 2024, p. 82).
+The second form, by contrast, is interpreted as a named-slot form template. Its first sublist specifies the local variable `x` 
+to be created—the *named slot*—and supplied with the corresponding input. The *expression* `sum product :m :x 1` is then evaluated 
+using that variable. Unlike the procedure-text form, the named-slot form does not contain a list of instructions: *its expression 
+directly supplies the output (Harvey 2024, p. 82).
+
+In this example, `x` receives the value `4` from the first element of the second input to apply. Hence, the named-slot form can 
+be understood as a structural abbreviation of the procedure-text form when the latter consists of only one list in its body.

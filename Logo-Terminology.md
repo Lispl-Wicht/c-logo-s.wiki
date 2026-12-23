@@ -340,3 +340,32 @@ first element of the second input to `apply`. The *expression* `sum product :m :
 Unlike the procedure-text form, the named-slot form does not contain a list of instructions: 
 *its expression directly supplies the output* (Harvey 2024, p. 82). Hence, the named-slot form can be understood as a 
 structural abbreviation of the procedure-text form when the latter consists of only one list in its body.
+
+As a further simplification, Logo also provides templates in **explicit-slot form** or **question-mark form**. Here, the 
+first sublist specifying the names of the local variables is no longer needed:
+```logo
+? show apply [sum product :m ? 1] [4]
+13
+```
+Thus, the template consists only of the expression, with `?` serving as the notation for its local variable. 
+To refer to distinct local variables in the explicit-slot form, the question marks can be numbered, as in 
+this example from the manual (Harvey 2024, p. 81):
+```logo
+? show (map [(word ?1 ?2 ?1)] [a b c] [d e f])
+[ada beb cfc]
+```
+
+The templates introduced so far are considered *a generalization of an **instruction list** or an **expression list** 
+in which slots are provided for the tool to insert varying data* (Harvey 2024, p. 80). Thus, instruction lists and 
+expression lists can be understood as templates without slots. They are lists containing Logo instructions or 
+expressions but providing no slots for a tool to insert additional data. This may be demonstrated with a 
+simple iteration:
+```logo
+? repeat 5 [print "hello]
+hello
+hello
+hello
+hello
+hello
+```
+Here, the complete instruction `print "hello` is passed to `repeat` as part of the instruction list supplied as its second input.

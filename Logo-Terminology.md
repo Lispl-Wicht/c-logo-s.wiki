@@ -406,8 +406,8 @@ end
 ```
 A **primitive procedure**, by contrast, is part of the interpreter's built-in procedure set and is implemented in the host language. 
 Its implementation is therefore part of the interpreter rather than a Logo-level procedure definition. Here, *primitive* means 
-"primordial" in the sense of being present from the outset, not "unsophisticated". Its procedure-text form cannot be the output of 
-`text`, and its definition cannot be printed out.
+"primordial" in the sense of being present from the outset, not "unsophisticated". A primitive's procedure-text form cannot be 
+the output of `text`, and its definition cannot be printed out.
 ```logo
 ? show text "apply
 apply is a primitive

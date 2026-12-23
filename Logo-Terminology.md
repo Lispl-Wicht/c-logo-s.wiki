@@ -300,7 +300,9 @@ end
 ? f 4
 13
 ```
-The variable name and the instruction are the essential components of the procedure. Its name `f`, by contrast, is not substantial to this functional relationship. The same computation can be expressed by a mere procedure-text form and applied directly, without defining a named procedure.
+The input variable and the instruction defining the computation are essential components of this procedure. Its name `f`, by contrast, 
+is not essential to the functional relationship. The same computation can be expressed by a procedure-text form and applied directly, 
+without defining a named procedure.
 ```logo
 ? show apply [[x] ~
 ~             [output sum product :m :x ~
@@ -308,4 +310,30 @@ The variable name and the instruction are the essential components of the proced
 ~            [4]
 13
 ```
+Anonymous Logo procedures have a structural correspondence with Lisp's *lambda expressions*:
+```lisp
+(lambda (x) (+ (* m x) 1))
+```
+which, in turn, are related to the mathematical lambda notation:
 
+$$
+(\lambda x . m \times x + 1)(4).
+$$
+
+The procedure-text form is therefore considered *a variant of* **lambda-form templates** (Harvey 2024, p. 81). In cLogos, 
+it serves as the base case of the lambda form. More frequently, however, the following simplified variant is used:
+```
+? show apply [[x] sum product :m :x 1] ~
+~            [4]
+13
+```
+The Berkeley Logo manual calls this the **named-slot form**, or simply the **lambda form**. In cLogos, *lambda-form templates* 
+is the general term encompassing both the procedure-text form and the named-slot form.
+
+In the context of apply, the first form is interpreted as a *procedure* with one input variable, `x`, and an instruction list. 
+The first element of the second input to `apply`, here `4`, is assigned to `x`. The procedure then executes its instruction 
+and outputs the computed value.
+
+The second form, by contrast, is interpreted as a named-slot template. Its first sublist specifies the local variable `x` 
+to be created and supplied with the corresponding input. The *expression* `sum product :m :x 1` is then evaluated using 
+that variable. In this example, `x` receives the value `4` from the first element of the second input to apply (Harvey 2024, p. 82).

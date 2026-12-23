@@ -337,7 +337,7 @@ assigned to `x`. The procedure then executes its instruction and *outputs* the c
 The second form, by contrast, is interpreted as a named-slot form template. Its first sublist specifies the local variable `x` 
 to be created—the *named slot*—and supplied with the corresponding input. The *expression* `sum product :m :x 1` is then evaluated 
 using that variable. Unlike the procedure-text form, the named-slot form does not contain a list of instructions: *its expression 
-directly supplies the output (Harvey 2024, p. 82).
+directly supplies the output* (Harvey 2024, p. 82).
 
 In this example, `x` receives the value `4` from the first element of the second input to apply. Hence, the named-slot form can 
 be understood as a structural abbreviation of the procedure-text form when the latter consists of only one list in its body.

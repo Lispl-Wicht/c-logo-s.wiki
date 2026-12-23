@@ -312,7 +312,7 @@ without defining a named procedure.
 ```
 Anonymous Logo procedures have a structural correspondence with Lisp's *lambda expressions*:
 ```lisp
-(lambda (x) (+ (* m x) 1))
+((lambda (x) (+ (* m x) 1)) 4)
 ```
 which, in turn, are related to the mathematical lambda notation:
 

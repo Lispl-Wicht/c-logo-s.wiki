@@ -480,6 +480,46 @@ g.v2 outputs 40
 40
 ? untrace "g.v2
 ```
+Here, `g.v2` performs the same operation as `g` on the current value of `:y` and then calls itself with the resulting value and a decremented 
+counter. A procedure that calls itself is called a [**recursive procedure**](Educational-design#recursion-as-a-fruitful-excitement). In this example, recursion thus provides a way of expressing repeated composition of a procedure with itself.
+
+In order to define predictable compositions, functional programming encourages the use of *pure functions*, which always produce the same 
+output for the same inputs and do not modify any state outside their computation. Revisiting the definition of `f` as a linear function from 
+the preceding subsection about [templates](#templates) demonstrates a design decision that would be less favoured in strict functional 
+programming:
+
+```logo
+global "m
+
+make "m 3
+
+to f :x
+ output :m * :x + 1
+end
+
+? f 4
+13
+```
+
+The output of `f` depends not only on its explicit input `:x`, but also on the value of the global variable `:m`. This value is not controlled 
+within the definition of `f`. Consequently, the procedure cannot guarantee that an invocation with the same explicit input will always produce 
+the same output. An instruction executed elsewhere in the program can **mutate** the global variable and thereby change the result of a 
+subsequent invocation:
+
+```logo
+? make "m 4
+? show f 4
+17
+```
+
+Here, `make` is a side-effecting instruction: it changes the global state on which `f` depends. The output of `f` is therefore predictable 
+only as long as the value of `:m` remains unchanged or any changes to it are anticipated.
+
+Functional programming therefore encourages making dependencies explicit by passing the necessary values as inputs and returning results as 
+outputs. This makes the flow of data through composed functions easier to understand and reduces dependence on mutable state and side effects.
+
+
+
 
 ## Library procedures and primitive procedures
 

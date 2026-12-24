@@ -396,6 +396,8 @@ restricted to a particular, predefined computation.
 **Functional programming** and **sequential programming** are two ways of organising computation. Functional programming makes use of the principle of **function composition** adopted from mathematics. Sequential programming, by contrast, describes the steps to be performed in 
 an ordered sequence. These approaches are not mutually exclusive: a program may combine function composition with sequential execution.
 
+### Functional programming
+
 The composition of functions can be understood as connecting them in series. Given three functions $f$, $g$, and $h$, defined as
 follows
 
@@ -519,8 +521,30 @@ Functional programming therefore encourages making dependencies explicit by pass
 outputs. This makes the *flow of data* through composed functions easier to understand and reduces dependence on mutable state and side 
 effects.
 
+### Sequential programming
 
+Another version of `g` with the same input may use [**iteration**](Educational-design#a-design-principle-considered-less-helpful) instead of 
+recursion.
+```logo
+to g.v3 :inlist
+ localmake "y first :inlist
+ for (list "i 1 (first butfirst :inlist)) ~
+  [make "y ~
+        2 * :y]
+ output :y 
+end
+? show g.v3 [5 3]
+40
+```
+Here, `g.v3` *carries out a sequence of steps* (CSLS 1997 v3, p. 162). For the input `[5 3]`, these steps are:
+1. Take the first element of the input list, and assign it to the variable `y`.
+2. Multiply the value of `y` by `2` and assign the product back to `y`.
+3. Repeat the multiplication and reassignment two more times.
+4. Output the final value of `y`.
 
+Each iteration updates the value associated with the variable `y`, so that it changes throughout the procedure's invocation. 
+Thus, the iterative version creates one local variable and repeatedly updates its value, whereas the recursive version 
+creates a new local variable with each invocation.
 
 ## Library procedures and primitive procedures
 

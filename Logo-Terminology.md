@@ -425,6 +425,7 @@ $$
 \begin{align}
   h(g(f(5))) &= (2 \times (5 + 1))^2 \\
              &= 144
+\end{align}
 $$
 
 In Logo terms, this could be expressed in the same way, with three operations defined and named accordingly:

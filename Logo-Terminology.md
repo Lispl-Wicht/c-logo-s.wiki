@@ -528,7 +528,7 @@ recursion.
 ```logo
 to g.v3 :inlist
  localmake "y first :inlist
- for (list "i 1 (first butfirst :inlist)) ~
+ repeat first butfirst :inlist ~
   [make "y ~
         2 * :y]
  output :y 

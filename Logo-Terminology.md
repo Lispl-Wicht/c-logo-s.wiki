@@ -533,6 +533,7 @@ to g.v3 :inlist
         2 * :y]
  output :y 
 end
+
 ? show g.v3 [5 3]
 40
 ```

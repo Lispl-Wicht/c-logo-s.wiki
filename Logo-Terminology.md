@@ -391,6 +391,95 @@ evaluated directly, have their slots supplied with additional data, or be evalua
 inputs—**higher-order procedures**—can thus operate on instructions, expressions or procedures supplied by their caller, rather than being 
 restricted to a particular, predefined computation.
 
+## Functional programming and sequential programming
+
+**Functional programming** and **sequential programming** are two ways of organising computation. Functional programming makes use of the principle of **function composition** adopted from mathematics. Sequential programming, by contrast, describes the steps to be performed in 
+an ordered sequence. These approaches are not mutually exclusive: a program may combine function composition with sequential execution.
+
+The composition of functions can be understood as connecting them in series. Given three functions $f$, $g$, and $h$, defined as
+follows
+
+$$
+\begin{align}
+  f(x) &= x + 1 \\
+  g(y) &= 2y \\
+  h(z) &= z^2,
+\end{align}
+$$
+
+These functions may be composed so that $f$ is applied first, its result becomes the argument of $g$, and the same principle is applied with $h$:
+
+$$
+h(g(f(x))).
+$$
+
+An equivalent notation is:
+
+$$
+(h \circ g \circ f)(x).
+$$
+
+For $x = 5$ this particular composition of the functions $f,g,h$ would result in:
+
+$$
+\begin{align}
+  h(g(f(5))) &= (2 \times (5 + 1))^2 \\
+             &= 144
+$$
+
+In Logo terms, this could be expressed in the same way, with three operations defined and named accordingly:
+```logo
+to f :x
+ output :x + 1
+end
+
+to g :y 
+ output 2 * :y
+end
+
+to h :z
+ output power :z 2
+end
+
+? show h g f 5
+144
+```
+Another possibility is to compose the same function repeatedly, as in:
+```
+? show g g g 5
+40
+```
+These repetitions can equivalently be defined in a procedure that calls itself:
+```logo
+to g.v2 :inlist
+ localmake "y ~
+           first :inlist
+ localmake "times ~
+           first butfirst :inlist
+ if :times = 0 ~
+    [output :y]
+ output g.v2 (list (2 * :y) (:times - 1))
+end
+
+? show g.v2 [5 3]
+40
+```
+**Tracing** the progress of the repeated invocations of this procedure helps to understand its inner workings:
+```logo
+? trace "g.v2
+? show g.v2 [5 3]
+( g.v2 [5 3] )
+ ( g.v2 [10 2] )
+  ( g.v2 [20 1] )
+   ( g.v2 [40 0] )
+   g.v2 outputs 40
+  g.v2 outputs 40
+ g.v2 outputs 40
+g.v2 outputs 40
+40
+? untrace "g.v2
+```
+
 ## Library procedures and primitive procedures
 
 A **library procedure** is provided as part of a Logo implementation's library and is defined in Logo itself. 
@@ -418,3 +507,5 @@ apply is a primitive
 User-defined procedures can combine primitive and library procedures, as well as other user-defined procedures, into new procedures. 
 In this way, the available procedures can be extended by defining new ones in Logo itself. Ultimately, however, their execution relies on the 
 primitives and evaluation mechanisms provided by the interpreter.
+
+

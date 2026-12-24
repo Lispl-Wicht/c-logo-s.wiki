@@ -512,11 +512,12 @@ subsequent invocation:
 17
 ```
 
-Here, `make` is a side-effecting instruction: it changes the global state on which `f` depends. The output of `f` is therefore predictable 
-only as long as the value of `:m` remains unchanged or any changes to it are anticipated.
+Here, `make` is a **side-effecting** instruction: it changes the global state on which `f` depends. The output of `f` is therefore 
+predictable only as long as the value of `:m` remains unchanged or any changes to it are anticipated.
 
 Functional programming therefore encourages making dependencies explicit by passing the necessary values as inputs and returning results as 
-outputs. This makes the flow of data through composed functions easier to understand and reduces dependence on mutable state and side effects.
+outputs. This makes the *flow of data* through composed functions easier to understand and reduces dependence on mutable state and side 
+effects.
 
 
 

@@ -629,6 +629,12 @@ The analogy with the arrangement of drainpipes gave rise to the programming term
 The representation of function machines *dates back to the 1960s* ([Feurzeig 2011](https://www.walden-family.com/bbn/feurzeig.pdf), 
 p.298).
 
+Plumbing diagrams also make higher-order procedures tangible by illustrating templates as input data.
+
+![apply machine](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/apply-machine.png)
+
+Likewise, a template may also be the output datum to be passed to another procedure.
+
 ## Library procedures and primitive procedures
 
 A **library procedure** is provided as part of a Logo implementation's library and is defined in Logo itself. 

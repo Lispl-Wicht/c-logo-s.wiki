@@ -676,3 +676,65 @@ In many cases, however, the presumed impossibility of translation is premature. 
 For learners who do not speak English as their first language, particularly children, it is important that educators have a clear understanding of the concepts they teach and can explain them in the language used for instruction.
 
 The following table provides a synopsis of the original English terms and the preferred German translations.
+
+| **English**                   | **German**                |
+|-------------------------------|---------------------------|
+| procedure                     | Prozedur (Verfahren)      |
+| operation                     | Operation                 |
+| command                       | Kommando (Befehl)         |
+| output                        | Ausgabe                   |
+| input                         | Eingabe                   |
+| to accept / take              | entgegennehmen            |
+| to invoke                     | aufrufen                  |
+| complete instruction          | vollständige Anweisung    |
+| expression                    | Ausdruck                  |  
+| to evaluate                   | auswerten                 |
+| to quote                      | zitieren                  |
+| word                          | Wort                      |
+| numeric word                  | Zahlenwort                |
+| sentence                      | Satz                      |
+| list                          | Liste                     |
+| datum                         | Datum                     |
+| variable                      | Variable                  |
+| global                        | global                    |
+| top level                     | oberste Ebene             |
+| local                         | lokal                     |
+| thing                         | Ding                      |
+| workspace                     | Arbeitsumgebung           |
+| subprocedure                  | Unterprozedur             |
+| superprocedure                | Oberprozedur              |
+| scope                         | Geltungsbereich           |
+| dynamic                       | dynamisch                 |
+| to shadow                     | verdecken (überschatten)  |
+| to assign                     | zuweisen                  |
+| special form                  | Spezialform (Sonderform)  |
+| anonymous procedure/function  | anonyme Prozedur/Funktion | 
+| nameless procedure            | namenlose Prozedur        |
+| procedure body                | Prozedurrumpf           |
+| template                      | Vorlage                   |
+| lambda-form template          | Lambdaform-Vorlage        |
+| procedure-text form template  | Vorlage in Prozedurtextform           |
+| named-slot form template      | Vorlage in benannter Platzhalterform  |
+| explicit-slot form template   | Vorlage in expliziter Platzhalterform |
+| question-mark form template   | Vorlage in Fragezeichenform           |
+| without-slot form template    | Vorlage ohne Platzhalter              |
+| named-procedure form template | Vorlage in Prozedurnamenform          |
+| instruction template          | Anweisungsvorlage                     |
+| expression template           | Ausdrucksvorlage                      |
+| instruction list              | Anweisungsliste                       |
+| expression list               | Ausdrucksliste                        |
+| higher-order procedure        | Prozedur höherer Ordnung              |
+| functional programming        | funktionale Programmierung            |
+| sequential programming        | sequenzielle Programmierung           |
+| function composition          | Funktionskomposition (Verkettung)     |
+| recursive procedure           | rekursive Prozedur                    |
+| to mutate                     | verändern (mutieren)                  |
+| side effect                   | Nebenwirkung                          |
+| iteration                     | Iteration (Wiederholung)              |
+| state-oriented                | zustandsorientiert                    |
+| imperative programming        | imperative Programmierung             |
+| function machine              | Funktionsmaschine                     |
+| plumbing diagram              | Rohrleitungsdiagramm                  |
+| primitive procedure           | Grundprozedur                         |
+| library procedure             | Bibliotheksprozedur                   |
+

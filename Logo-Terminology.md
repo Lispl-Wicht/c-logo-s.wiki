@@ -618,10 +618,10 @@ that brings those values about.
 
 ## Plumbing diagrams
 
-An effective way of visualising the data flow in function compositions is to arrange **function machines** (operations) in a top-down 
-sequence ([Feurzeig 2011](https://www.walden-family.com/bbn/feurzeig.pdf), p.298), connecting the output of one machine to the input 
-of the next. The sequence may end in a command that takes the final output as its input and produces an effect, such as displaying 
-the computed value on the screen.
+An effective way of visualising the data flow in function compositions *that dates back to the 1960s* 
+([Feurzeig 2011](https://www.walden-family.com/bbn/feurzeig.pdf), p.298) is to arrange **function machines** (operations) in a top-down 
+sequence, connecting the output of one machine to the input of the next. The sequence may end in a command that takes the final output as its 
+input and produces an effect, such as displaying the computed value on the screen.
 
 ![plumbing diagram](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/plumbing-diagram.png)  
 (CSLS 1997 v1, p. 12)

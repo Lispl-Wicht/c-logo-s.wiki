@@ -561,17 +561,15 @@ $$
 may illustrate the distinction between sequential and functional organisation of computation once more:
 ```logo
 to gof :x
- localmake "y :x
- make "y sum :y 1
- make "y product :y 2
- output :y
+ make "x sum :x 1 
+ make "x product :x 2
+ output :x 
 end
 
 to fog :x
- localmake "y :x
- make "y product :y 2
- make "y sum :y 1
- output :y
+ make "x product :x 2
+ make "x sum :x 1 
+ output :x  
 end
 
 ? show gof 5
@@ -579,7 +577,7 @@ end
 ? show fog 5
 11
 ```
-Here, each instruction in `gof` operates on the value of `:y` established by the preceding instruction. In `fog`, the order of 
+Here, each instruction in `gof` operates on the value of `:x` established by the preceding instruction. In `fog`, the order of 
 these instructions is reversed, so that the two sequences arrive at different results.
 
 > The first sequence: **`5` → `6` → `12`**.  

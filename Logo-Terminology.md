@@ -523,8 +523,8 @@ effects.
 
 ### Sequential programming
 
-Another version of `g` with the same input may use [**iteration**](Educational-design#a-design-principle-considered-less-helpful) instead of 
-recursion.
+The repeated application of `g` can also be expressed using [**iteration**](Educational-design#a-design-principle-considered-less-helpful) 
+instead of recursion.
 ```logo
 to g.v3 :inlist
  localmake "y first :inlist
@@ -538,7 +538,7 @@ end
 40
 ```
 Here, `g.v3` *carries out a sequence of steps* (CSLS 1997 v3, p. 162). For the input `[5 3]`, these steps are:
-1. Take the first element of the input list, and assign it to the variable `y`.
+1. Take the first element of the input list and assign its value to the variable `y`.
 2. Multiply the value of `y` by `2` and assign the product back to `y`.
 3. Repeat the multiplication and reassignment two more times.
 4. Output the final value of `y`.
@@ -546,6 +546,76 @@ Here, `g.v3` *carries out a sequence of steps* (CSLS 1997 v3, p. 162). For the i
 Each iteration updates the value associated with the variable `y`, so that it changes throughout the procedure's invocation. 
 Thus, the iterative version creates one local variable and repeatedly updates its value, whereas the recursive version 
 creates a new local variable with each invocation.
+
+However, sequential programming is not limited to iteration constructs. The example below highlights another aspect of 
+sequential execution: its **state-oriented character**. Instructions are carried out consecutively, and each may 
+change the program's state.
+
+$$
+\begin{align}
+  (g \circ f)(x) &= 2(x + 1)\\
+  (f \circ g)(x) &= 2x + 1
+\end{align}
+$$
+
+may illustrate the distinction between sequential and functional organisation of computation once more:
+```logo
+to gof :x
+ localmake "y :x
+ make "y sum :y 1
+ make "y product :y 2
+ output :y
+end
+
+to fog :x
+ localmake "y :x
+ make "y product :y 2
+ make "y sum :y 1
+ output :y
+end
+
+? show gof 5
+12
+? show fog 5
+11
+```
+Here, each instruction in `gof` operates on the value of `:y` established by the preceding instruction. In `fog`, the order of 
+these instructions is reversed, so that the two sequences arrive at different results.
+
+> The first sequence: **`5` → `6` → `12`**.  
+> The second sequence: **`5` → `10` → `11`**.
+
+Thus in sequential programming, the order in which instructions are carried out can determine the outcome 
+of a computation. An instruction may change the state of the program, and subsequent instructions can 
+operate on the state established by preceding ones.
+
+A similar dependence on order can be observed in function composition, where reversing the order of the 
+composed functions generally changes the result:
+
+$$
+\begin{align}
+  (g \circ f)(5) &= 12\\
+  (f \circ g)(5) &= 11\\
+\end{align}
+$$
+
+Or in Logo:
+```logo
+to f :x
+ output :x + 1
+end
+
+to g :y 
+ output 2 * :y
+end
+
+? show g f 5
+12
+? show f g 5
+11
+```
+Thus, a computation can be understood either through the *relationships* between values or through *the sequence of changes*
+that brings those values about.
 
 ## Library procedures and primitive procedures
 

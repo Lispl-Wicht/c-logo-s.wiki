@@ -549,7 +549,7 @@ creates a new local variable with each invocation.
 
 However, sequential programming is not limited to iteration constructs. The example below highlights another aspect of 
 sequential execution: its **state-oriented character**. Instructions are carried out consecutively, and each may 
-change the program's state.
+change the program's state: *a stateful implementation*.
 
 $$
 \begin{align}
@@ -585,7 +585,8 @@ these instructions is reversed, so that the two sequences arrive at different re
 
 Thus in sequential programming, the order in which instructions are carried out can determine the outcome 
 of a computation. An instruction may change the state of the program, and subsequent instructions can 
-operate on the state established by preceding ones.
+operate on the state established by preceding ones. This programming strategy is also called 
+**imperative programming**.
 
 A similar dependence on order can be observed in function composition, where reversing the order of the 
 composed functions generally changes the result:

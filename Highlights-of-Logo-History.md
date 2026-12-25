@@ -1003,7 +1003,7 @@ computer mouse, hypertext, shared document editing, and videoconferencing. The c
 BBC's 1967 vision of the "[home computer of tomorrow](https://www.youtube.com/watch?v=aJ6SbvrjxZA)" makes tangible the gap between 
 experimental research and contemporary visions of personal computing.
 
-**1969** BBN issues Report No. 1889, *Programming-Languages as a Conceptual Framework for Teaching Mathematics: Final Report on the First Fifteen Months of the LOGO Project* [Feurzeig et al. 1969](https://files.eric.ed.gov/fulltext/ED038034.pdf). It provides the first comprehensive account of the project's research into teaching mathematics through Logo.
+**1969** BBN issues Report No. 1889, *Programming-Languages as a Conceptual Framework for Teaching Mathematics: Final Report on the First Fifteen Months of the LOGO Project* ([Feurzeig et al. 1969](https://files.eric.ed.gov/fulltext/ED038034.pdf)). It provides the first comprehensive account of the project's research into teaching mathematics through Logo.
 
 In the summer, Cynthia Solomon leaves BBN to join Seymour Papert at MIT's AI Laboratory, where they establish the *Logo Group* within Marvin Minsky's research environment. Papert's group and Feurzeig's Educational Technology Department (ETD) at BBN subsequently continue their Logo research independently (Solomon et al. 2020, p. 36; Feurzeig 2011, p. 294).
 

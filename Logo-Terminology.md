@@ -663,4 +663,16 @@ User-defined procedures can combine primitive and library procedures, as well as
 In this way, the available procedures can be extended by defining new ones in Logo itself. Ultimately, however, their execution relies on the 
 primitives and evaluation mechanisms provided by the interpreter.
 
+# Translation considerations
 
+Programming languages predominantly adopt English vocabulary, and international discourse about programming commonly takes place in English. This gives learners whose national language is also English an advantage: they can draw on their existing linguistic knowledge when encountering programming concepts.
+
+Learners in other linguistic environments face an additional obstacle. Alongside learning programming, they must become familiar with its English terminology. Moreover, they may come to regard English as an inherent requirement for designing and understanding programming languages.
+
+In German, it is commonly claimed that certain English terms are not "really translatable". Such terms are readily adopted as technical vocabulary, often retaining a narrow meaning that reflects the particular understanding of those who introduced them into the jargon.
+
+In many cases, however, the presumed impossibility of translation is premature. It may reflect a reluctance to analyse the meaning of an English term and identify an adequate equivalent in German. Sometimes a literal translation is appropriate; in other cases, the same concept can be expressed through a different word or phrase.
+
+For learners who do not speak English as their first language, particularly children, it is important that educators have a clear understanding of the concepts they teach and can explain them in the language used for instruction.
+
+The following table provides a synopsis of the original English terms and the preferred German translations.

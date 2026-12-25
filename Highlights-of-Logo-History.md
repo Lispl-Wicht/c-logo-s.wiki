@@ -1003,7 +1003,9 @@ computer mouse, hypertext, shared document editing, and videoconferencing. The c
 BBC's 1967 vision of the "[home computer of tomorrow](https://www.youtube.com/watch?v=aJ6SbvrjxZA)" makes tangible the gap between 
 experimental research and contemporary visions of personal computing.
 
-**1969** Papert and Feurzeig's former collaborator Solomon return to MIT, where both establish a *Logo Group* within Marvin Minsky's AI 
+**1969** The BBN report No. 1889 is published with the title *Programming-languages as a conceptual framework for teaching mathematics" [Feurzeig et. al. 1968](https://files.eric.ed.gov/fulltext/ED038034.pdf). It summarises the research and teaching mathematics through Logo 
+between 1968/69.  
+Papert and Feurzeig's former collaborator Solomon return to MIT, where both establish a *Logo Group* within Marvin Minsky's AI 
 Group. Papert's Logo Group and Feurzeig's ETD continue their Logo research independently (Solomon et al. 2020, p. 36; Feurzeig 2011, p. 294).
 
 Minsky and Papert publish 

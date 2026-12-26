@@ -1,6 +1,12 @@
 The cLogos project adopts the terminological decisions made in the book series 
 [Computer Science Logo Style](https://people.eecs.berkeley.edu/~bh/v1-toc2.html) (CSLS). 
 
+**Main Sections**
+
+- [Foundational terms](#foundational-terms)
+- [Further terms](#further-terms)
+- [Translation considerations](#translation-considerations)
+
 # Foundational terms
 
 Following the CSLS terminology, a **procedure** *is a piece of a computer program that has a particular specialised task* 
@@ -97,7 +103,18 @@ The outer brackets delimit and quote the whole list, which consequently evaluate
 [A [nested list] containing [9 [words and]] 2 sentences.]
 ```
 
+[Back to top](https://github.com/Lispl-Wicht/c-logo-s/wiki/Logo-Terminology)
+
 # Further terms
+
+**Subsections:**
+
+- [Variables and their scope](#variables-and-their-scope)
+- [Special forms](#special-forms)
+- [Templates](#templates)
+- [Functional programming and sequential programming](#functional-programming-and-sequential-programming)
+- [Plumbing diagrams](#plumbing-diagrams)
+- [Library procedures and primitive procedures](#library-procedures-and-primitive-procedures)
 
 ## Variables and their scope
 

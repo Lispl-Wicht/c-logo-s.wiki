@@ -642,8 +642,7 @@ input and produces an effect, such as displaying the computed value on the scree
 ![plumbing diagram](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/plumbing-diagram.png)  
 (CSLS 1997 v1, p. 12)
 
-The analogy with the arrangement of drainpipes gave rise to the programming term **plumbing diagram** for this kind of illustration. 
-The representation of function machines *dates back to the 1960s* ([Feurzeig 2011](https://www.walden-family.com/bbn/feurzeig.pdf), 
+The analogy with plumbing, in which pipes connect different components and carry something from one place to another, gave rise to the programming term **plumbing diagram** for this kind of illustration. The representation of function machines *dates back to the 1960s* ([Feurzeig 2011](https://www.walden-family.com/bbn/feurzeig.pdf), 
 p.298).
 
 Plumbing diagrams also make higher-order procedures tangible by illustrating templates as input data.

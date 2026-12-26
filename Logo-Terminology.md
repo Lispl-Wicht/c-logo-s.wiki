@@ -635,21 +635,33 @@ that brings those values about.
 
 ## Plumbing diagrams
 
-An effective way of visualising the data flow in function compositions is to arrange **function machines** (operations) in a top-down 
-sequence, connecting the output of one machine to the input of the next. The sequence may end in a command that takes the final output as its 
-input and produces an effect, such as displaying the computed value on the screen.
+An effective way of visualising the data flow in function compositions is to arrange **function machines** (operations) 
+in a top-down sequence, connecting the output of one machine to the input of the next. The sequence may end in a command 
+that takes the final output as its input and produces an effect, such as displaying the computed value on the screen.
 
 ![plumbing diagram](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/plumbing-diagram.png)  
 (CSLS 1997 v1, p. 12)
 
-The analogy with plumbing, in which pipes connect different components and carry something from one place to another, gave rise to the programming term **plumbing diagram** for this kind of illustration. The representation of function machines *dates back to the 1960s* ([Feurzeig 2011](https://www.walden-family.com/bbn/feurzeig.pdf), 
-p.298).
+The analogy with plumbing, in which pipes connect different components and carry something from one place to another, 
+gave rise to the programming term **plumbing diagram** for this kind of illustration. Feurzeig (2011, p. 298) dates 
+the representation of functions as machines to the 1960s, although the precise historical origin of the Logo 
+plumbing-diagram notation remains unclear. (The first edition of CSLS volume 1 was published in 1984.)
 
-Plumbing diagrams also make higher-order procedures tangible by illustrating templates as input data.
+The plumbing metaphor also appeared in video games in the 1980s, such as 
+[Plumb Crazy!](https://www.mobygames.com/game/72068/plumb-crazy/?utm_source=chatgpt.com) (1983) 
+and [Pipe Mania](https://youtu.be/wUCKC_-8rnM?utm_source=chatgpt.com) (1989). In these games, players had to plan 
+connections and consider how the flow would proceed through the pipes. An incorrectly placed component could 
+disrupt the entire system.
+
+Plumbing diagrams can also make higher-order procedures tangible by representing templates as input 
+data to a procedure.
 
 ![apply machine](https://github.com/Lispl-Wicht/c-logo-s/blob/development/conceptual-work/apply-machine.png)
 
-Likewise, a template may also be the output datum to be passed to another procedure.
+Conversely, a procedure may output a template, which can then be passed as data to another procedure.
+
+Thus, in ordinary function composition, the output of one operation becomes the input of another. 
+With higher-order procedures, the *representation of a computation itself* can become an input or output.
 
 ## Library procedures and primitive procedures
 

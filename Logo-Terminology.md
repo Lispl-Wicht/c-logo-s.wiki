@@ -713,7 +713,7 @@ The following table provides a synopsis of the original English terms and the pr
 | numeric word                  | Zahlenwort (numerisches Wort)         |
 | sentence                      | Satz                                  |
 | list                          | Liste                                 |
-| datum                         | Datum                                 |
+| datum                         | Datum (als Einzahl von: Daten)        |
 | variable                      | Variable                              |
 | global                        | global                                |
 | top level                     | oberste Ebene                         |

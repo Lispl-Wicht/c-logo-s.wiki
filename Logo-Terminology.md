@@ -726,8 +726,8 @@ The following table provides a synopsis of the original English terms and the pr
 | list                          | Liste                                 |
 | datum                         | Datum (als Einzahl von: Daten)        |
 | variable                      | Variable                              |
-| global                        | global                                |
 | top level                     | oberste Ebene                         |
+| global                        | global                                |
 | local                         | lokal                                 |
 | thing                         | Ding                                  |
 | workspace                     | Arbeitsumgebung                       |

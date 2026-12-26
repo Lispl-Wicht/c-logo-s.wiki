@@ -714,8 +714,8 @@ The following table provides a synopsis of the original English terms and the pr
 | template                      | Vorlage                   |
 | lambda-form template          | Lambdaform-Vorlage        |
 | procedure-text form template  | Vorlage in Prozedurtextform           |
-| named-slot form template      | Vorlage in benannter Platzhalterform  |
-| explicit-slot form template   | Vorlage in expliziter Platzhalterform |
+| named-slot form template      | Vorlage in benannter-Platzhalterform  |
+| explicit-slot form template   | Vorlage in expliziter-Platzhalterform |
 | question-mark form template   | Vorlage in Fragezeichenform           |
 | without-slot form template    | Vorlage ohne Platzhalter              |
 | named-procedure form template | Vorlage in Prozedurnamenform          |

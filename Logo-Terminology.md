@@ -740,13 +740,13 @@ The following table provides a synopsis of the original English terms and the pr
 | special form                  | Spezialform (Sonderform)              |
 | anonymous procedure/function  | anonyme Prozedur/Funktion             | 
 | nameless procedure            | namenlose Prozedur                    |
-| procedure body                | Prozedur-Rumpf                         |
+| procedure body                | Prozedur-Rumpf                        |
 | template                      | Vorlage                               |
 | slot                          | Steckplatz (Slot)                     |
 | lambda-form template          | Lambdaform-Vorlage                    |
 | procedure-text form template  | Vorlage in Prozedurtextform           |
-| named-slot form template      | Vorlage in benannter-Steckplatzform   |
-| explicit-slot form template   | Vorlage in expliziter-Steckplatzform  |
+| named-slot form template      | Vorlage mit benanntem Steckplatz      |
+| explicit-slot form template   | Vorlage mit explizitem Steckplatz     |
 | question-mark form template   | Vorlage in Fragezeichenform           |
 | without-slot form template    | Vorlage ohne Steckplatz               |
 | named-procedure form template | Vorlage in Prozedurnamenform          |

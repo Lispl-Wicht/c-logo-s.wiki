@@ -745,8 +745,8 @@ The following table provides a synopsis of the original English terms and the pr
 | slot                          | Steckplatz (Slot)                     |
 | lambda-form template          | Lambdaform-Vorlage                    |
 | procedure-text form template  | Vorlage in Prozedurtextform           |
-| named-slot form template      | Vorlage mit benanntem Steckplatz      |
-| explicit-slot form template   | Vorlage mit explizitem Steckplatz     |
+| named-slot form template      | Vorlage mit benannten Steckplätzen    |
+| explicit-slot form template   | Vorlage mit expliziten Steckplätzen   |
 | question-mark form template   | Vorlage in Fragezeichenform           |
 | without-slot form template    | Vorlage ohne Steckplatz               |
 | named-procedure form template | Vorlage in Prozedurnamenform          |

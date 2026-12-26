@@ -351,9 +351,9 @@ is the general term encompassing both the procedure-text form and the named-slot
 (The term *form* is used differently in Logo and Common Lisp. In Logo, it refers to *the structural representation of a template*; 
 in Common Lisp, a form is an expression that can be evaluated or compiled, commonly represented by a Lisp object such as a list.)
 
-In the context of `apply`, the first form is interpreted as a *procedure* with one input variable, `x`, and one or more lists 
-of instructions that together constitute its **procedure body**. The first element of the second input to `apply`, here `4`, is 
-assigned to `x`. The procedure then executes its body and *outputs* the computed value.
+In the context of `apply`, the procedure-text form above is interpreted as a *procedure* with one input variable, `x`, and one 
+or more lists of instructions that together constitute its **procedure body**. The first element of the second input to `apply`, 
+here `4`, is assigned to `x`. The procedure then executes its body and *outputs* the computed value.
 
 The second form, by contrast, is interpreted as a named-slot form template. Its first sublist specifies the local variable `x` 
 to be created—the *named slot*—and supplied with the corresponding input. In this example, `x` receives the value `4` from the 

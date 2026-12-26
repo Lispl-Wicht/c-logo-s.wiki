@@ -680,6 +680,8 @@ User-defined procedures can combine primitive and library procedures, as well as
 In this way, the available procedures can be extended by defining new ones in Logo itself. Ultimately, however, their execution relies on the 
 primitives and evaluation mechanisms provided by the interpreter.
 
+[Back to top](https://github.com/Lispl-Wicht/c-logo-s/wiki/Logo-Terminology)
+
 # Translation considerations
 
 Programming languages predominantly adopt English vocabulary, and international discourse about programming commonly takes place in English. This gives learners whose national language is also English an advantage: they can draw on their existing linguistic knowledge when encountering programming concepts.
@@ -694,47 +696,48 @@ For learners who do not speak English as their first language, particularly chil
 
 The following table provides a synopsis of the original English terms and the preferred German translations.
 
-| **English**                   | **German**                |
-|-------------------------------|---------------------------|
-| procedure                     | Prozedur (Verfahren)      |
-| operation                     | Operation                 |
-| command                       | Kommando (Befehl)         |
-| output                        | Ausgabe                   |
-| input                         | Eingabe                   |
-| to accept / take              | entgegennehmen            |
-| to invoke                     | aufrufen                  |
-| complete instruction          | vollständige Anweisung    |
-| expression                    | Ausdruck                  |  
-| to evaluate                   | auswerten                 |
-| to quote                      | zitieren                  |
-| word                          | Wort                      |
-| numeric word                  | Zahlenwort                |
-| sentence                      | Satz                      |
-| list                          | Liste                     |
-| datum                         | Datum                     |
-| variable                      | Variable                  |
-| global                        | global                    |
-| top level                     | oberste Ebene             |
-| local                         | lokal                     |
-| thing                         | Ding                      |
-| workspace                     | Arbeitsumgebung           |
-| subprocedure                  | Unterprozedur             |
-| superprocedure                | Oberprozedur              |
-| scope                         | Geltungsbereich           |
-| dynamic                       | dynamisch                 |
-| to shadow                     | verdecken (überschatten)  |
-| to assign                     | zuweisen                  |
-| special form                  | Spezialform (Sonderform)  |
-| anonymous procedure/function  | anonyme Prozedur/Funktion | 
-| nameless procedure            | namenlose Prozedur        |
-| procedure body                | Prozedurrumpf           |
-| template                      | Vorlage                   |
-| lambda-form template          | Lambdaform-Vorlage        |
+| **English**                   | **German**                            |
+|-------------------------------|---------------------------------------|
+| procedure                     | Prozedur (Verfahren)                  |
+| operation                     | Operation                             |
+| command                       | Kommando (Befehl)                     |
+| output                        | Ausgabe                               |
+| input                         | Eingabe                               |
+| to accept / take              | entgegennehmen                        |
+| to invoke                     | aufrufen                              |
+| complete instruction          | vollständige Anweisung                |
+| expression                    | Ausdruck                              |  
+| to evaluate                   | auswerten                             |
+| to quote                      | zitieren                              |
+| word                          | Wort                                  |
+| numeric word                  | Zahlenwort                            |
+| sentence                      | Satz                                  |
+| list                          | Liste                                 |
+| datum                         | Datum                                 |
+| variable                      | Variable                              |
+| global                        | global                                |
+| top level                     | oberste Ebene                         |
+| local                         | lokal                                 |
+| thing                         | Ding                                  |
+| workspace                     | Arbeitsumgebung                       |
+| subprocedure                  | Unterprozedur                         |
+| superprocedure                | Oberprozedur                          |
+| scope                         | Geltungsbereich                       |
+| dynamic                       | dynamisch                             |
+| to shadow                     | verdecken (überschatten)              |
+| to assign                     | zuweisen                              |
+| special form                  | Spezialform (Sonderform)              |
+| anonymous procedure/function  | anonyme Prozedur/Funktion             | 
+| nameless procedure            | namenlose Prozedur                    |
+| procedure body                | Prozedurrumpf                         |
+| template                      | Vorlage                               |
+| slot                          | Steckplatz (Slot)                     |
+| lambda-form template          | Lambdaform-Vorlage                    |
 | procedure-text form template  | Vorlage in Prozedurtextform           |
-| named-slot form template      | Vorlage in benannter-Platzhalterform  |
-| explicit-slot form template   | Vorlage in expliziter-Platzhalterform |
+| named-slot form template      | Vorlage in benannter-Steckplatzform   |
+| explicit-slot form template   | Vorlage in expliziter-Steckplatzform  |
 | question-mark form template   | Vorlage in Fragezeichenform           |
-| without-slot form template    | Vorlage ohne Platzhalter              |
+| without-slot form template    | Vorlage ohne Steckplatz               |
 | named-procedure form template | Vorlage in Prozedurnamenform          |
 | instruction template          | Anweisungsvorlage                     |
 | expression template           | Ausdrucksvorlage                      |
@@ -755,3 +758,4 @@ The following table provides a synopsis of the original English terms and the pr
 | primitive procedure           | Grundprozedur                         |
 | library procedure             | Bibliotheksprozedur                   |
 
+[Back to top](https://github.com/Lispl-Wicht/c-logo-s/wiki/Logo-Terminology)

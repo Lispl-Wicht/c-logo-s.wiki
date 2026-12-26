@@ -346,7 +346,10 @@ it serves as the base case of the lambda form. More frequently, however, the fol
 13
 ```
 The Berkeley Logo manual calls this the **named-slot form**, or simply the **lambda form**. In cLogos, *lambda-form templates* 
-is the general term encompassing both the procedure-text form and the named-slot form.
+is the general term encompassing both the procedure-text form and the named-slot form. 
+
+(The term *form* is used differently in Logo and Common Lisp. In Logo, it refers to *the structural representation of a template*; 
+in Common Lisp, a form is an expression that can be evaluated or compiled, commonly represented by a Lisp object such as a list.)
 
 In the context of `apply`, the first form is interpreted as a *procedure* with one input variable, `x`, and one or more lists 
 of instructions that together constitute its **procedure body**. The first element of the second input to `apply`, here `4`, is 

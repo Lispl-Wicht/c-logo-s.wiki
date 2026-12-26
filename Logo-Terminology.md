@@ -710,7 +710,7 @@ The following table provides a synopsis of the original English terms and the pr
 | to evaluate                   | auswerten                             |
 | to quote                      | zitieren                              |
 | word                          | Wort                                  |
-| numeric word                  | Zahlenwort                            |
+| numeric word                  | Zahlenwort (numerisches Wort)         |
 | sentence                      | Satz                                  |
 | list                          | Liste                                 |
 | datum                         | Datum                                 |

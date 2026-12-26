@@ -705,7 +705,7 @@ The following table provides a synopsis of the original English terms and the pr
 | input                         | Eingabe                               |
 | to accept / take              | entgegennehmen                        |
 | to invoke                     | aufrufen                              |
-| complete instruction          | vollständige Anweisung                |
+| complete instruction          | vollständige Anweisung (Instruktion)  |
 | expression                    | Ausdruck                              |  
 | to evaluate                   | auswerten                             |
 | to quote                      | zitieren                              |

@@ -729,7 +729,7 @@ The following table provides a synopsis of the original English terms and the pr
 | special form                  | Spezialform (Sonderform)              |
 | anonymous procedure/function  | anonyme Prozedur/Funktion             | 
 | nameless procedure            | namenlose Prozedur                    |
-| procedure body                | Prozedurrumpf                         |
+| procedure body                | Prozedur-Rumpf                         |
 | template                      | Vorlage                               |
 | slot                          | Steckplatz (Slot)                     |
 | lambda-form template          | Lambdaform-Vorlage                    |

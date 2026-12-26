@@ -37,7 +37,8 @@ The output of `remainder` is the remainder of the division of `nmb` by `2`. For 
 Such a procedure can be **invoked** which *means to carry it out, to do what the procedure says* (CSLS 1997 v1, p. 13). In other programming
 languages the equivalent term may be *calling* instead of invoking. In Logo, procedures are invoked with **instructions** which therefore 
 tell Logo *to do something*, so *an instruction has to contain enough information to specify exactly what* action 
-Logo ought to perform (CSLS 1997 v1, p. 12). 
+Logo ought to perform (CSLS 1997 v1, p. 12). See linguistic considerations in 
+[Insight 2 about the target language](Insights-about-the-target-language#insight-2-logo-and-lisp-are-different).
 
 In Logo, invoking an operation alone is an incomplete instruction. So, trying to hand the input `4` on to `evenp` will make Logo complain:
 ```logo
